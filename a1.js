@@ -954,7 +954,7 @@
 الصفات|Adjectives|Big=كبير=/bɪɡ/;Small=صغير=/smɔːl/;Tall=طويل=/tɔːl/;Short=قصير=/ʃɔːrt/;Wide=واسع=/waɪd/;Narrow=ضيق=/ˈnæroʊ/|المنزل كبير=The house is big;هي طويلة=She is tall|The elephant is ___.;big;small;short;tall;big;الفيل كبير~This street is very ___.;narrow;wide;big;short;narrow;ضيق|موضع الصفة|الصفة تسبق الاسم: a big house
 الصفات المعاكسة|Opposites|Old=قديم=/oʊld/;New=جديد=/njuː/;Young=شاب=/jʌŋ/;Fast=سريع=/fæst/;Slow=بطيء=/sloʊ/;Strong=قوي=/strɒŋ/|سيارتي جديدة=My car is new;الأرنب سريع=A rabbit is fast|A rabbit is ___.;fast;slow;cold;new;fast;الأرنب سريع~This car is very ___.;slow;fast;new;old;slow;بطيء|الأضداد|تعلم الصفات مع أضدادها يضاعف الحصيلة
 المشاعر|Emotions|Happy=سعيد=/ˈhæpi/;Sad=حزين=/sæd/;Angry=غاضب=/ˈæŋɡri/;Tired=متعب=/ˈtaɪərd/;Excited=متحمس=/ɪkˈsaɪtɪd/;Scared=خائف=/skerd/|أنا سعيد اليوم=I am happy today;هي حزينة=She is sad|I want to sleep. I am ___.;tired;fast;green;sad;tired;متعب يريد النوم~She has a gift. She is ___.;excited;sad;tired;old;excited;متحمس|المشاعر|نستخدم I am + صفة للمشاعر
-أبواب ونوافذ|Doors & Windows|Door=باب=/dɔːr/;Window=نافذة=/ˈwɪndoʊ/;Key=مفتاح=/kiː/;Wall=جدار=/wɒl/;Roof=سقف=/ruːf/;Floor=أرضية=/flɔːr/|افتح الباب=Open the door;النافذة مفتوحة=The window is open|I open the ___ with a key.;door;wall;sofa;roof;door;نفتح الباب بالمفتاح~The window is on the ___.;wall;floor;door;roof;wall;النافذة على الجدار|البيت|door, window, wall, roof, floor
+أبواب ونوافذ|Doors & Windows|Door=باب=/dɔːr/;Window=نافذة=/ˈwɪndoʊ/;Key=مفتاح=/kiː/;Wall=جدار=/wɔːl/;Roof=سقف=/ruːf/;Floor=أرضية=/flɔːr/|افتح الباب=Open the door;النافذة مفتوحة=The window is open|I open the ___ with a key.;door;wall;sofa;roof;door;نفتح الباب بالمفتاح~The window is on the ___.;wall;floor;door;roof;wall;النافذة على الجدار|البيت|door, window, wall, roof, floor
 النظافة|Hygiene|Soap=صابون=/soʊp/;Towel=منشفة=/ˈtaʊəl/;Shower=دش=/ˈʃaʊər/;Toothbrush=فرشاة أسنان=/ˈtuːθbrʌʃ/;Toothpaste=معجون أسنان=/ˈtuːθpeɪst/;Comb=مشط=/koʊm/|أغسل يدي بالصابون=I wash my hands with soap;أستحم كل صباح=I shower every morning|I brush my teeth with a ___.;toothbrush;towel;soap;comb;toothbrush;فرشاة الأسنان~I wash my hands with ___.;soap;comb;shower;towel;soap;نغسل بالصابون|النظافة|أدوات النظافة اليومية
 أدوات المطبخ|Kitchen Tools|Spoon=ملعقة=/spuːn/;Fork=شوكة=/fɔːrk/;Knife=سكين=/naɪf/;Plate=صحن=/pleɪt/;Cup=كوب=/kʌp/;Bowl=وعاء=/boʊl/|أريد ملعقة=I want a spoon;الطبق على الطاولة=The plate is on the table|We eat soup with a ___.;spoon;knife;plate;cup;spoon;الحساء بالملعقة~I drink water from a ___.;cup;plate;knife;fork;cup;نشرب من الكوب|المطبخ|أدوات المائدة
 وجبات اليوم|Meals|Breakfast=فطور=/ˈbrekfəst/;Lunch=غداء=/lʌntʃ/;Dinner=عشاء=/ˈdɪnər/;Snack=وجبة خفيفة=/snæk/;Morning=صباح=/ˈmɔːrnɪŋ/;Evening=مساء=/ˈiːvnɪŋ/|أتناول الفطور في الصباح=I eat breakfast in the morning;نأكل العشاء مساءً=We eat dinner in the evening|We eat ___ at night.;dinner;breakfast;lunch;snack;dinner;العشاء مساءً~I eat ___ in the morning.;breakfast;dinner;lunch;snack;breakfast;الفطور صباحاً|الوجبات|breakfast صباحاً، lunch ظهراً، dinner مساءً
@@ -1019,8 +1019,7 @@
 الأرقام الترتيبية|Ordinal Numbers|First=الأول=/fɜːrst/;Second=الثاني=/ˈsekənd/;Third=الثالث=/θɜːrd/;Last=الأخير=/læst/;Fourth=الرابع=/fɔːrθ/;Fifth=الخامس=/fɪfθ/|هذا الدرس الأول=This is the first lesson;هو الثاني=He is the second|January is the ___ month.;first;one;two;third;first;الأول first~She is the ___ in line.;first;one;two;three;first;الأول في الصف|الأرقام الترتيبية|first, second, third...
 المراجعة الشاملة|Comprehensive Review|Learn=يتعلم=/lɜːrn/;Practice=يتدرب=/ˈpræktɪs/;Remember=يتذكر=/rɪˈmembər/;Finish=ينهي=/ˈfɪnɪʃ/;Review=يراجع=/rɪˈvjuː/;Progress=يتقدم=/ˈprɒɡres/|أنهيت المستوى الأول=I finished the first level;أراجع كل يوم=I review every day|I ___ English every day.;practice;practices;practicing;practiced;practice;مع I المصدر~I ___ the lesson before the exam.;review;reviews;reviewing;reviewed;review;أراجع الدرس|خاتمة المستوى|مبروك! أنهيت المستوى A1`;
 
-  let lessonNum = 31;
-  D.split(/\r?\n/).map(l => l.trim()).filter(Boolean).forEach((line) => {
+  D.trim().split('\n').forEach((line, i) => {
     const [t, tEn, wRaw, sRaw, cRaw, gTitle, gBody] = line.split('|');
     const w = wRaw.split(';').map(p => {
       const [en, ar, ipa] = p.split('=');
@@ -1032,14 +1031,13 @@
     });
     const c = cRaw.split('~').map(q => {
       const parts = q.split(';');
-      const qText = parts[0];
+      const [qText, ...opts] = parts;
       const ans = parts[parts.length - 2];
       const exp = parts[parts.length - 1];
       const choices = parts.slice(1, parts.length - 2);
       return [qText, choices, ans, exp];
     });
-    const num = lessonNum++;
-    window.LESSONS_A1.push(mk(num, {
+    window.LESSONS_A1.push(mk(31 + i, {
       t, tEn,
       obj: [`إتقان مفردات درس "${t}"`, `استخدامها في جمل يومية`],
       w, s, c,
@@ -1048,27 +1046,21 @@
     }));
   });
 
-  /* ───────────── دوال مساعدة والتحقق ───────────── */
+  /* ───────────── دوال مساعدة ───────────── */
 
   window.A1 = {
     /** الحصول على درس بالمعرّف */
     get: (id) => window.LESSONS_A1.find(l => l.id === id),
-
     /** دروس وحدة كاملة */
     byUnit: (u) => window.LESSONS_A1.filter(l => l.unit === u),
-
-    /** بحث نصي آمن في العنوان والمفردات */
+    /** بحث نصي في العنوان والمفردات */
     search: (q) => {
-      const raw = String(q ?? '').trim();
-      if (!raw) return [];
-      const s = raw.toLowerCase();
+      const s = q.toLowerCase();
       return window.LESSONS_A1.filter(l =>
-        l.t.includes(raw) ||
-        l.tEn.toLowerCase().includes(s) ||
-        l.w.some(([en, ar]) => en.toLowerCase().includes(s) || ar.includes(raw))
+        l.t.includes(q) || l.tEn.toLowerCase().includes(s) ||
+        l.w.some(([en, ar]) => en.toLowerCase().includes(s) || ar.includes(q))
       );
     },
-
     /** إحصاءات المنهج */
     stats: () => ({
       lessons: window.LESSONS_A1.length,
@@ -1076,40 +1068,7 @@
       words: window.LESSONS_A1.reduce((n, l) => n + l.w.length, 0),
       questions: window.LESSONS_A1.reduce((n, l) => n + l.c.length, 0),
       level: 'A1'
-    }),
-
-    /** التحقق من سلامة جميع الدروس والأسئلة والمعرّفات */
-    validate: () => {
-      const issues = [];
-      const seenIds = new Set();
-
-      if (window.LESSONS_A1.length !== 100) {
-        issues.push(`عدد الدروس ${window.LESSONS_A1.length} بدلاً من 100`);
-      }
-
-      window.LESSONS_A1.forEach((l, idx) => {
-        const expectedNum = idx + 1;
-        const expectedId = 'a1-' + String(expectedNum).padStart(2, '0');
-
-        if (l.n !== expectedNum) issues.push(`ترتيب غير متسق في الدرس ${l.id}: n=${l.n}`);
-        if (l.id !== expectedId) issues.push(`معرّف غير متوقع: ${l.id} (المتوقع ${expectedId})`);
-        if (seenIds.has(l.id)) issues.push(`معرّف مكرر: ${l.id}`);
-        seenIds.add(l.id);
-
-        if (!l.t || !l.tEn) issues.push(`عنوان ناقص في ${l.id}`);
-        if (!Array.isArray(l.w) || l.w.length === 0) issues.push(`مفردات فارغة في ${l.id}`);
-        if (!Array.isArray(l.s) || l.s.length === 0) issues.push(`جمل فارغة في ${l.id}`);
-
-        (l.c || []).forEach(([qText, opts, ans], qIdx) => {
-          if (!qText || !Array.isArray(opts) || opts.length < 2) {
-            issues.push(`سؤال ناقص في ${l.id} رقم ${qIdx + 1}`);
-          } else if (!opts.includes(ans)) {
-            issues.push(`الإجابة "${ans}" غير موجودة ضمن خيارات السؤال ${qIdx + 1} في ${l.id}`);
-          }
-        });
-      });
-
-      return { ok: issues.length === 0, issues };
-    }
+    })
   };
 })();
+ 
