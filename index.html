@@ -88,12 +88,41 @@ h1{font-size:21px;margin:0 0 16px}
 .bd{flex:none;background:var(--s);border:2px solid var(--line);border-radius:14px;padding:6px 12px;font-size:12px;font-weight:700;text-align:center}
 .bd i{display:block;font-style:normal;font-size:22px}.bd.off{opacity:.35;filter:grayscale(1)}
 .note{background:var(--badt);color:var(--bad);border-radius:12px;padding:8px 12px;font-weight:700;font-size:13px;margin-bottom:12px}
+
+/* ===== الشهادة ===== */
+.cert-wrap{margin-top:8px}
+.cert{background:#fffdf7;border:3px double var(--pri);border-radius:14px;padding:8px;box-shadow:0 10px 28px rgba(0,0,0,.15);margin-bottom:14px}
+.cert-inner{border:2px solid var(--sun);border-radius:10px;padding:22px 16px;text-align:center;color:#16233B;background:
+  radial-gradient(circle at top right,#f8e6bd 0,transparent 45%),
+  radial-gradient(circle at bottom left,#e0ecff 0,transparent 45%),
+  #fffdf7}
+.cert-seal{font-size:56px;line-height:1;margin-bottom:4px}
+.cert-org{font-weight:800;color:#1F5FBF;letter-spacing:2px;font-size:12px}
+.cert h2{margin:6px 0 0;font-size:26px;color:#1F5FBF;font-weight:800}
+.cert-sub{margin:2px 0 14px;font-size:11px;color:#a07a2c;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+.cert-line{font-size:13px;color:#5B6B85;margin:10px 0}
+.cert-name{font-size:26px;font-weight:800;color:#16233B;border-bottom:2px dashed #1F5FBF;display:inline-block;padding:2px 18px;margin:4px 0;min-width:55%;max-width:100%;line-height:1.6}
+.cert-level{font-size:20px;font-weight:800;color:#1F5FBF;background:#E4EEFC;display:inline-block;padding:6px 22px;border-radius:999px;margin:6px 0}
+.cert-foot{display:flex;justify-content:space-between;margin-top:18px;font-size:11px;color:#5B6B85;border-top:1px solid #e6d8b0;padding-top:10px;font-weight:700}
+.cert-badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.mini.sun{border-color:var(--sun);color:var(--sun);background:var(--s)}
+
+/* ===== طباعة الشهادة ===== */
+@media print{
+  @page{size:A4 portrait;margin:10mm}
+  html,body{margin:0!important;padding:0!important;background:#fff!important;color-scheme:light!important}
+  #app{max-width:none!important;margin:0!important;padding:0!important}
+  #app > *:not(.cert-wrap){display:none!important}
+  .cert-wrap{margin:0!important;padding:0!important;overflow:visible!important}
+  .cert{margin:0!important;box-shadow:none!important;border-width:4px!important;page-break-inside:avoid}
+  .cert-inner{padding:28mm 18mm!important}
+  .foot,.lt,.no-print,.top,.toolbar,.banner,.badges,.tabs,.path,.card{display:none!important}
+}
 </style>
 </head>
 <body>
 <div id="app"></div>
 
-<!-- ملفات الدروس: ملف لكل مستوى. الملف المفقود أو الفارغ لا يكسر التطبيق (تُعرض الدروس التجريبية بدلاً منه) -->
 <script src="a1.js"></script>
 <script src="a2.js"></script>
 <script src="b1.js"></script>
@@ -101,10 +130,7 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="c1.js"></script>
 
 <script>
-/* ================= 1) المحتوى =================
-   لإضافة دروس: عرّف window.LESSONS_A1 (أو A2..C1) قبل هذا السكربت.
-   صيغة الدرس: {id, t, w:[[en,ar]], s:[[ar,en]], c:[[q,[opts],ans,شرح]], r:[passage,[[q,[opts],ans]]]}
-   المعرّف id ثابت ولا يتغير أبداً (يُحفظ عليه تقدم المستخدم). */
+/* ================= 1) المحتوى ================= */
 const SEED = {
 A1:[
  {id:'a1-01',t:'التحيات',w:[['Hello','مرحباً'],['Goodbye','مع السلامة'],['Thanks','شكراً'],['Please','من فضلك']],s:[['اسمي سارة','My name is Sara']],c:[['She ___ a teacher.',['is','are','am'],'is','مع she نستخدم is']]},
@@ -121,16 +147,50 @@ B2:[
 C1:[
  {id:'c1-01',t:'لغة البحث',w:[['Hypothesis','فرضية'],['Correlation','ارتباط'],['Methodology','منهجية'],['Nuance','فارق دقيق']],s:[['الدراسة تفتقر إلى منهجية واضحة','The study lacks a clear methodology']],c:[['Correlation does not imply ___.',['causation','nuance','allocation'],'causation','عبارة علمية شهيرة']]}]
 };
+
+/* ================= اختبار تحديد المستوى: 25 سؤالاً =================
+   التوزيع: 5 لكل مستوى (A1 → C1) */
 const PLACEMENT=[
- {q:'She ___ a student and lives in Cairo.',o:['am','is','are','be'],a:'is'},
- {q:'Yesterday we ___ to the museum.',o:['go','went','going','gone'],a:'went'},
- {q:'By the time we arrived, the meeting ___.',o:['had started','starts','has started','starting'],a:'had started'},
- {q:'___ the heavy rain, the match continued.',o:['Although','Despite','Whereas','Unless'],a:'Despite'},
- {q:'Correlation does not imply ___.',o:['causation','hypothesis','allocation','nuance'],a:'causation'}];
+  /* ---- A1 (1-5) ---- */
+  {q:'She ___ a student.',o:['am','is','are','be'],a:'is'},
+  {q:'I ___ coffee every morning.',o:['drink','drinks','drinking','drank'],a:'drink'},
+  {q:'They ___ my parents.',o:['are','is','am','be'],a:'are'},
+  {q:'This is ___ apple.',o:['a','an','the','—'],a:'an'},
+  {q:'He ___ to school every day.',o:['go','goes','going','gone'],a:'goes'},
+
+  /* ---- A2 (6-10) ---- */
+  {q:'Yesterday we ___ to the museum.',o:['go','went','going','gone'],a:'went'},
+  {q:'She ___ TV when I called.',o:['watches','watched','was watching','is watching'],a:'was watching'},
+  {q:'I have lived here ___ 2010.',o:['for','since','from','during'],a:'since'},
+  {q:"There isn't ___ milk in the fridge.",o:['some','any','many','a'],a:'any'},
+  {q:'This book is ___ than that one.',o:['good','well','better','best'],a:'better'},
+
+  /* ---- B1 (11-15) ---- */
+  {q:'By the time we arrived, the meeting ___.',o:['had started','starts','has started','starting'],a:'had started'},
+  {q:'If I ___ rich, I would travel the world.',o:['am','was','were','be'],a:'were'},
+  {q:'She suggested ___ a short break.',o:['take','to take','taking','took'],a:'taking'},
+  {q:'The report ___ by the manager yesterday.',o:['wrote','was written','has written','is writing'],a:'was written'},
+  {q:"I'm looking forward to ___ you.",o:['see','seeing','saw','seen'],a:'seeing'},
+
+  /* ---- B2 (16-20) ---- */
+  {q:'___ the heavy rain, the match continued.',o:['Although','Despite','Whereas','Unless'],a:'Despite'},
+  {q:'Hardly ___ when the phone rang.',o:['I had sat down','had I sat down','I sat down','did I sat'],a:'had I sat down'},
+  {q:'I wish I ___ more attention in class.',o:['paid','had paid','pay','have paid'],a:'had paid'},
+  {q:'The company is ___ a new product next month.',o:['launch','launched','launching','to launch'],a:'launching'},
+  {q:"She's used to ___ up early.",o:['wake','waking','woke','woken'],a:'waking'},
+
+  /* ---- C1 (21-25) ---- */
+  {q:'Correlation does not imply ___.',o:['causation','hypothesis','allocation','nuance'],a:'causation'},
+  {q:'The proposal was met with ___ enthusiasm.',o:['lukewarm','feeble','vulnerable','abrupt'],a:'lukewarm'},
+  {q:'He was ___ to admit his mistake.',o:['reluctant','redundant','relentless','resilient'],a:'reluctant'},
+  {q:'The findings ___ previous research.',o:['corroborate','deteriorate','proliferate','exacerbate'],a:'corroborate'},
+  {q:"It's ___ that she will win the election.",o:['unlikely','unlike','likeness','likely'],a:'unlikely'}
+];
+
 const PRON=['I would like a cup of tea.','Where is the nearest station?','We should prioritise clear communication.'];
 const ORD=['A1','A2','B1','B2','C1'];
 const LV={A1:'مبتدئ A1',A2:'أساسي A2',B1:'متوسط B1',B2:'فوق المتوسط B2',C1:'متقدم C1'};
-const BADGES=[{em:'🌱',t:'البداية',n:1},{em:'🔥',t:'5 دروس',n:5},{em:'⚡',t:'10 دروس',n:10},{em:'💎',t:'200 XP',x:200},{em:'👑',t:'20 درساً',n:20}];
+const BADGES=[{em:'🌱',t:'البداية',n:1},{em:'🔥',t:'5 دروس',n:5},{em:'⚡',t:'10 دروس',n:10},{em:'💎',t:'200 XP',x:200},{em:'👑',t:'20 درساً',n:20},{em:'🎓',t:'شهادة',c:1}];
 
 /* ================= 2) تحقق المحتوى ================= */
 const isStrArr=a=>Array.isArray(a)&&a.length>0&&a.every(x=>typeof x==='string');
@@ -152,10 +212,11 @@ const ALL=ORD.flatMap(lv=>{
 const WORDS=ALL.flatMap(L=>L.w||[]);
 
 /* ================= 3) الحالة والتخزين ================= */
-const KEY='lughat_state_v6', VER=6, HEART_MS=20*60*1000, GOAL=50;
+const KEY='lughat_state_v8', VER=8, HEART_MS=20*60*1000, GOAL=50;
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const def=()=>({v:VER,xp:0,hearts:5,heartsAt:Date.now(),streak:0,lastDay:null,xpDay:{d:today(),v:0},
   done:[],mistakes:[],srs:{},activeLv:'A1',recLv:null,theme:'auto',voice:'',pron:PRON[0],
+  certs:{},name:'',
   chat:[{r:'bot',t:'اكتب جملة إنجليزية وسأراجع بنيتها.'}]});
 function load(){
   try{
@@ -169,6 +230,9 @@ function sanitize(o){
   s.done=(Array.isArray(s.done)?s.done:[]).filter(id=>seen.has(id));
   s.mistakes=Array.isArray(s.mistakes)?s.mistakes.slice(-50):[];
   s.srs=s.srs&&typeof s.srs==='object'?s.srs:{};
+  s.certs=s.certs&&typeof s.certs==='object'?s.certs:{};
+  Object.keys(s.certs).forEach(k=>{if(!ORD.includes(k))delete s.certs[k]});
+  s.name=typeof s.name==='string'?s.name.slice(0,40):'';
   s.chat=Array.isArray(s.chat)?s.chat.slice(-20):d.chat;
   if(!ORD.includes(s.activeLv))s.activeLv='A1';
   return s;
@@ -176,8 +240,6 @@ function sanitize(o){
 let S=load();
 let CLOUD=null,ct=0,cloudOn=false;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(CLOUD){clearTimeout(ct);ct=setTimeout(()=>CLOUD.set({json:JSON.stringify(S),xp:S.xp}).catch(()=>{}),2000)}};
-/* مزامنة اختيارية ومستقلة عن أي منصة: عرّف window.SYNC={load:async()=>state|null, save:async(state)=>{}}
-   (مثلاً fetch إلى خادمك الخاص) قبل هذا السكربت. بدونها يبقى التخزين محلياً في المتصفح. */
 async function initCloud(){
   try{
     const Y=window.SYNC;if(!Y)return;
@@ -201,6 +263,7 @@ function touchStreak(){
   S.streak=S.lastDay===t-1?S.streak+1:1;S.lastDay=t;
 }
 const streakNow=()=>S.lastDay!==null&&today()-S.lastDay<=1?S.streak:0;
+const certCount=()=>Object.keys(S.certs).length;
 
 /* ================= 4) أدوات ================= */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -217,7 +280,6 @@ function voiceSel(){
   if(v.length<2)return '';
   return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)}</option>`).join('')}</select>`;
 }
-/* تسجيلات بشرية: عرّف window.AUDIO={'Hello':'https://.../hello.mp3'} وسيُفضَّل الملف على الصوت الآلي */
 function speak(t,r=.95){
   if(!t)return;
   const url=(window.AUDIO||{})[t];
@@ -243,6 +305,7 @@ function compare(target,said){
 
 /* ================= 5) محرك الدروس ================= */
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
+let certLv=null, certJustEarned=null;
 const stepKey=s=>s.word||s.en||s.q;
 function vocabStep(en,ar){
   const pool=WORDS.filter(p=>p[0]!==en&&p[1]!==ar).map(p=>p[1]);
@@ -261,7 +324,7 @@ function buildSteps(L){
 function begin(L,st){
   regen();
   if(S.hearts<=0){msg='نفدت قلوبك. يعود قلب جديد كل 20 دقيقة.';return render()}
-  msg='';lesson=L;steps=st;idx=0;view='lesson';resetStep();speakStep();save();render();
+  msg='';lesson=L;steps=st;idx=0;view='lesson';certJustEarned=null;resetStep();speakStep();save();render();
 }
 function speakStep(){const s=steps[idx];if(s&&!(s.type==='type'&&s.ar))speak(s.word||s.en)}
 function resetStep(){sel=null;checked=false;right=false;fb='';chips=[];typed='';pr=null}
@@ -289,11 +352,20 @@ function next(){
   if(idx+1<steps.length){idx++;resetStep();speakStep();return render()}
   const rev=lesson.id.startsWith('review');
   if(!rev&&!S.done.includes(lesson.id)){S.done.push(lesson.id);addXP(25)}else if(rev)addXP(20);
-  touchStreak();save();view='result';render();
+  touchStreak();
+  if(!rev&&lesson.lv){
+    const lvLessons=ALL.filter(l=>l.lv===lesson.lv);
+    if(lvLessons.length&&lvLessons.every(l=>S.done.includes(l.id))&&!S.certs[lesson.lv]){
+      S.certs[lesson.lv]={date:new Date().toISOString(),score:S.xp,lessons:lvLessons.length};
+      certJustEarned=lesson.lv;
+      addXP(100);
+    }
+  }
+  save();view='result';render();
 }
 function home(){
   if(rec)try{rec.stop()}catch(e){}
-  rec=null;view='home';lesson=null;steps=[];idx=0;resetStep();msg='';save();render();
+  rec=null;view='home';lesson=null;steps=[];idx=0;resetStep();msg='';certLv=null;certJustEarned=null;save();render();
 }
 
 /* ================= 6) النطق ================= */
@@ -345,22 +417,26 @@ function vHome(){
     :'<p style="color:var(--mute);text-align:center">لا توجد دروس في هذا المستوى بعد.</p>';
   return `
   <div class="top"><div class="logo">لغات<small>LANGUAGES · ${esc(LV[S.activeLv])}</small></div>
-   <div class="stats"><span class="pill">🔥 ${streakNow()}</span><span class="pill">⚡ ${S.xp}</span><span class="pill">❤️ ${S.hearts}</span>${cloudOn?'<span class="pill" title="مزامنة سحابية">☁️</span>':''}<button class="pill" data-a="theme" aria-label="تبديل المظهر">🌓</button></div></div>
+   <div class="stats"><span class="pill">🔥 ${streakNow()}</span><span class="pill">⚡ ${S.xp}</span><span class="pill">❤️ ${S.hearts}</span>${certCount()?`<span class="pill" title="شهادات">🎓 ${certCount()}</span>`:''}${cloudOn?'<span class="pill" title="مزامنة سحابية">☁️</span>':''}<button class="pill" data-a="theme" aria-label="تبديل المظهر">🌓</button></div></div>
   ${msg?`<div class="note">${esc(msg)}</div>`:''}
   <div class="toolbar">
    <button class="act pri" data-a="place">🎯 تحديد المستوى</button>
    <button class="act ${due?'pri':''}" ${due?'data-a="srs"':'disabled'}>🧠 مراجعة (${due})</button>
    <button class="act ${S.mistakes.length?'warn':''}" ${S.mistakes.length?'data-a="review"':'disabled'}>🔁 أخطاء (${S.mistakes.length})</button>
   </div>
-  <div class="badges">${BADGES.map(b=>`<div class="bd ${(b.n&&done>=b.n)||(b.x&&S.xp>=b.x)?'':'off'}"><i>${b.em}</i>${b.t}</div>`).join('')}</div>
+  <div class="badges">${BADGES.map(b=>`<div class="bd ${(b.n&&done>=b.n)||(b.x&&S.xp>=b.x)||(b.c&&certCount()>=b.c)?'':'off'}"><i>${b.em}</i>${b.t}</div>`).join('')}</div>
   <div class="banner"><h2>هدف اليوم: ${Math.min(xd,GOAL)} / ${GOAL} XP</h2><p>أكملت ${done} من ${ALL.length} درساً (${pct}%)${S.recLv?` · المستوى المرشح ${S.recLv}`:''}</p></div>
   <div class="card"><div class="row"><span>${esc(LV[S.activeLv])}</span><span>${lvDone}/${lvl.length}</span></div><div class="mbar"><i style="width:${lp}%"></i></div>
-   <div style="display:flex;gap:8px;margin-top:10px"><button class="mini" data-a="export">💾 حفظ التقدم</button><label class="mini" style="cursor:pointer">📥 استيراد<input type="file" id="imp" accept=".json,application/json" hidden></label></div></div>
+   <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+     <button class="mini" data-a="export">💾 حفظ التقدم</button>
+     <label class="mini" style="cursor:pointer">📥 استيراد<input type="file" id="imp" accept=".json,application/json" hidden></label>
+     ${S.certs[S.activeLv]?`<button class="mini sun" data-a="viewcert" data-v="${esc(S.activeLv)}">🎓 عرض شهادة ${esc(LV[S.activeLv])}</button>`:''}
+   </div></div>
   <div class="card"><h3>مختبر النطق</h3>
    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">${PRON.map((p,i)=>`<button class="mini" data-a="sample" data-v="${i}">جملة ${i+1}</button>`).join('')}</div>
    <input class="ti ltr" id="pt" value="${esc(S.pron)}" maxlength="200" placeholder="اكتب جملة إنجليزية...">
    <div style="margin:10px 0;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap">${spk(S.pron)}${voiceSel()}</div>${pronBox('lab',S.pron)}</div>
-  <div class="tabs">${ORD.map(l=>`<button class="tab ${S.activeLv===l?'on':''}" data-a="lv" data-v="${l}">${LV[l]}${S.recLv===l?' ★':''}</button>`).join('')}</div>
+  <div class="tabs">${ORD.map(l=>`<button class="tab ${S.activeLv===l?'on':''}" data-a="lv" data-v="${l}">${LV[l]}${S.recLv===l?' ★':''}${S.certs[l]?' 🏆':''}</button>`).join('')}</div>
   <div class="path">${path}</div>
   <div class="card" style="margin-top:26px"><h3>محلل الجمل</h3>${S.chat.slice(-6).map(m=>`<div class="msg ${m.r}">${esc(m.t)}</div>`).join('')}
    <form id="tf" style="margin-top:8px"><input class="ti" id="ti" placeholder="اكتب جملة لمراجعتها..." maxlength="300"></form></div>`;
@@ -382,21 +458,82 @@ function vLesson(){
   <div class="foot ${checked?(right?'ok':'bad'):''}"><div class="in">${checked?`<div class="fb">${right?'إجابة صحيحة!':'إجابة غير دقيقة'}<span>${esc(fb)}</span></div><button class="go" data-a="next">${idx+1<steps.length?'التالي':'إنهاء الدرس'}</button>`:`<button class="go" ${canCheck()?'':'disabled'} data-a="check">تحقق</button>`}</div></div>`;
 }
 function vPlace(){
+  const total=PLACEMENT.length;
   if(place.done){
     const lv=S.recLv;
-    return `<div class="res"><div class="em">🎯</div><h1>مستواك المرشح: ${esc(LV[lv])}</h1><p style="color:var(--mute)">${place.score} من ${PLACEMENT.length} إجابات صحيحة</p><button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button></div>`;
+    const pct=Math.round(place.score/total*100);
+    return `<div class="res"><div class="em">🎯</div><h1>مستواك المرشح: ${esc(LV[lv])}</h1>
+    <p style="color:var(--mute)">${place.score} من ${total} إجابة صحيحة (${pct}%)</p>
+    <div class="rs">
+      <div><b>${place.score}</b>صحيحة</div>
+      <div><b>${total-place.score}</b>خاطئة</div>
+      <div><b>${pct}%</b>النسبة</div>
+    </div>
+    <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button></div>`;
   }
   const q=PLACEMENT[place.i];
-  return `<div class="lt"><button class="x" data-a="home" aria-label="خروج">✕</button><div class="bar"><i style="width:${place.i/PLACEMENT.length*100}%"></i></div><span class="pill">${place.i+1}/${PLACEMENT.length}</span></div>
+  return `<div class="lt"><button class="x" data-a="home" aria-label="خروج">✕</button><div class="bar"><i style="width:${place.i/total*100}%"></i></div><span class="pill">${place.i+1}/${total}</span></div>
   <h1>اختبار تحديد المستوى</h1><div class="big sm ltr"><span>${esc(q.q)}</span></div>
   <div class="opts">${q.o.map((o,i)=>`<button class="opt ${sel===o?'sel':''}" data-a="pickp" data-v="${i}">${esc(o)}</button>`).join('')}</div>
-  <div class="foot"><div class="in"><button class="go" ${sel===null?'disabled':''} data-a="pnext">${place.i+1<PLACEMENT.length?'التالي':'عرض النتيجة'}</button></div></div>`;
+  <div class="foot"><div class="in"><button class="go" ${sel===null?'disabled':''} data-a="pnext">${place.i+1<total?'التالي':'عرض النتيجة'}</button></div></div>`;
 }
-const vResult=()=>`<div class="res"><div class="em">🎉</div><h1>أحسنت! أكملت «${esc(lesson.t)}»</h1><div class="rs"><div><b>${S.xp}</b>إجمالي XP</div><div><b>${streakNow()}</b>أيام متتالية</div><div><b>${S.mistakes.length}</b>أخطاء متبقية</div></div><button class="go" data-a="home">العودة إلى المسار</button></div>`;
+function vResult(){
+  const certCard=certJustEarned?`
+    <div class="card" style="text-align:center;border-color:var(--sun)">
+      <div style="font-size:56px;line-height:1">🎓</div>
+      <h3 style="color:var(--sun);margin:8px 0 4px">مبروك! حصلت على شهادة ${esc(LV[certJustEarned])}</h3>
+      <p style="color:var(--mute);font-size:13px;margin:0 0 12px">أكملت جميع دروس هذا المستوى (+100 XP مكافأة)</p>
+      <button class="go" data-a="viewcert" data-v="${esc(certJustEarned)}">عرض الشهادة</button>
+    </div>`:'';
+  return `<div class="res"><div class="em">🎉</div><h1>أحسنت! أكملت «${esc(lesson.t)}»</h1><div class="rs"><div><b>${S.xp}</b>إجمالي XP</div><div><b>${streakNow()}</b>أيام متتالية</div><div><b>${S.mistakes.length}</b>أخطاء متبقية</div></div>${certCard}<button class="go" data-a="home">العودة إلى المسار</button></div>`;
+}
 const vFail=()=>`<div class="res"><div class="em">💔</div><h1>نفدت القلوب</h1><p style="color:var(--mute)">يعود قلب جديد كل 20 دقيقة. راجع أخطاءك أو عد لاحقاً.</p><button class="go" data-a="home">العودة</button></div>`;
+function vCert(){
+  const lv=certLv, c=S.certs[lv];
+  if(!c)return vHome();
+  const d=new Date(c.date);
+  const dateStr=d.toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'});
+  return `
+  <div class="lt no-print"><button class="x" data-a="home" aria-label="خروج">✕</button><h1 style="flex:1;margin:0;font-size:18px">شهادة إتمام ${esc(LV[lv])}</h1></div>
+  <div class="cert-wrap">
+    <div class="cert">
+      <div class="cert-inner">
+        <div class="cert-seal">🏆</div>
+        <div class="cert-org">لغات · LANGUAGES</div>
+        <h2>شهادة إتمام مستوى</h2>
+        <p class="cert-sub">Certificate of Completion</p>
+        <p class="cert-line">تشهد المنصة بأن المتعلم</p>
+        <div class="cert-name">${esc(S.name || '— اكتب اسمك بالأسفل —')}</div>
+        <p class="cert-line">قد أكمل بنجاح جميع دروس المستوى</p>
+        <div class="cert-level">${esc(LV[lv])}</div>
+        <p class="cert-line">برصيد ${esc(c.score)} نقطة خبرة · ${esc(c.lessons||'')} دروس</p>
+        <div class="cert-foot">
+          <span>${esc(dateStr)}</span>
+          <span>lughat.app</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="no-print" style="margin-top:6px">
+    <input class="ti" id="nm" value="${esc(S.name)}" placeholder="اكتب اسمك على الشهادة" maxlength="40" autocomplete="off">
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <button class="go" data-a="print" style="flex:1">🖨️ طباعة / حفظ PDF</button>
+      <button class="mini" data-a="home">رجوع</button>
+    </div>
+    <p style="color:var(--mute);font-size:12px;text-align:center;margin:10px 0 0">
+      إن لم تُفتح النافذة، اضغط <b>Ctrl+P</b> (أو <b>Cmd+P</b> على Mac) ثم اختر «حفظ كـ PDF».
+    </p>
+  </div>`;
+}
 
 function render(){
-  document.getElementById('app').innerHTML=view==='place'?vPlace():view==='lesson'?vLesson():view==='result'?vResult():view==='fail'?vFail():vHome();
+  document.getElementById('app').innerHTML=
+    view==='place'?vPlace():
+    view==='lesson'?vLesson():
+    view==='result'?vResult():
+    view==='fail'?vFail():
+    view==='cert'?vCert():
+    vHome();
 }
 
 /* ================= 8) الأحداث ================= */
@@ -426,7 +563,14 @@ const A={
     if(sel===PLACEMENT[place.i].a)place.score++;
     sel=null;
     if(place.i+1<PLACEMENT.length)place.i++;
-    else{place.done=true;S.recLv=ORD[Math.max(0,place.score-1)];S.activeLv=S.recLv;addXP(place.score*15)}
+    else{
+      place.done=true;
+      /* حساب المستوى: 5 أسئلة لكل مستوى — 0-4=A1، 5-9=A2، 10-14=B1، 15-19=B2، 20-25=C1 */
+      S.recLv=ORD[Math.min(4,Math.floor(place.score/5))];
+      S.activeLv=S.recLv;
+      /* مكافأة XP: 6 لكل إجابة صحيحة (حد أقصى 150 XP) */
+      addXP(place.score*6);
+    }
     save();render();
   },
   pick(v){if(!checked){sel=steps[idx].opts[+v];render()}},
@@ -434,6 +578,16 @@ const A={
   unchip(v){if(!checked){chips=chips.filter(c=>c.i!==+v);render()}},
   check,next,home,
   sample(v){S.pron=PRON[+v];pr=null;save();render()},
+  viewcert(v){certLv=v;view='cert';render()},
+  print(){
+    if(typeof window.print!=='function'){
+      alert('الطباعة غير مدعومة في هذا المتصفح.');return;
+    }
+    setTimeout(()=>{
+      try{ window.print(); }
+      catch(e){ alert('تعذر فتح نافذة الطباعة. جرّب Ctrl+P (أو Cmd+P على Mac).'); }
+    }, 80);
+  },
   export(){
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:'application/json'}));
     a.download='lughat-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
@@ -455,6 +609,11 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('input',e=>{
   if(e.target.id==='ty'){typed=e.target.value;const g=document.querySelector('.foot .go');if(g)g.disabled=!canCheck()}
+  if(e.target.id==='nm'){
+    S.name=e.target.value.slice(0,40);save();
+    const cn=document.querySelector('.cert-name');
+    if(cn)cn.textContent=S.name||'— اكتب اسمك بالأسفل —';
+  }
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id==='ty'&&canCheck()){e.preventDefault();check()}
