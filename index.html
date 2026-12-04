@@ -39,8 +39,7 @@ button:disabled{cursor:not-allowed}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
 .tab,.mini{flex:none;background:var(--s);border:2px solid var(--line);border-radius:12px;padding:6px 14px;font-weight:700;font-size:13px}
 .tab.on{background:var(--prit);border-color:var(--pri);color:var(--pri)}
-.path-wrap{margin-top:10px}
-.path{display:flex;flex-direction:column;align-items:center;gap:22px;padding:8px 0}
+.path{display:flex;flex-direction:column;align-items:center;gap:22px;margin-top:10px}
 .node{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:8px;transform:translateX(var(--o,0px));width:170px}
 .node .c{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:800;color:var(--on);background:var(--pri);box-shadow:0 6px 0 var(--prid)}
 .node.done .c{background:var(--ok);box-shadow:0 6px 0 color-mix(in srgb,var(--ok) 65%,#000)}
@@ -100,7 +99,6 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="b1.js"></script>
 <script src="b2.js"></script>
 <script src="c1.js"></script>
-<script src="srs.js"></script>
 
 <script>
 /* ================= 1) المحتوى =================
@@ -149,10 +147,9 @@ const seen=new Set();
 const ALL=ORD.flatMap(lv=>{
   const ext=window['LESSONS_'+lv];
   const src=Array.isArray(ext)&&ext.length?ext:SEED[lv];
-  return src.filter(validLesson).filter(L=>!seen.has(L.id)&&seen.add(L.id)).map((L,i)=>({...L,lv,n:i+1}));
+  return src.filter(validLesson).filter(L=>!seen.has(L.id)&&seen.add(L.id)).map((L,i)=>({...L,lv,n:i+1,w:L.w&&L.w.map(p=>[String(p[0]).trim(),String(p[1]).trim()])}));
 });
-const EXTRA_WORDS=Array.isArray(window.SRS_WORDS)?window.SRS_WORDS.map(w=>[w.en,w.ar]):[];
-const WORDS=[...ALL.flatMap(L=>L.w||[]),...EXTRA_WORDS];
+const WORDS=ALL.flatMap(L=>L.w||[]);
 
 /* ================= 3) الحالة والتخزين ================= */
 const KEY='lughat_state_v6', VER=6, HEART_MS=20*60*1000, GOAL=50;
@@ -248,7 +245,7 @@ function compare(target,said){
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 const stepKey=s=>s.word||s.en||s.q;
 function vocabStep(en,ar){
-  const pool=WORDS.filter(p=>p[1]!==ar).map(p=>p[1]);
+  const pool=WORDS.filter(p=>p[0]!==en&&p[1]!==ar).map(p=>p[1]);
   return {type:'vocab',prompt:'اختر المعنى الصحيح',word:en,ar,opts:shuffle([ar,...shuffle([...new Set(pool)]).slice(0,3)]),answer:ar,explain:`${en} = ${ar}`};
 }
 function buildSteps(L){
@@ -272,7 +269,7 @@ function canCheck(){const s=steps[idx];return s&&!checked&&(s.type==='build'?chi
 function check(){
   const s=steps[idx];if(!canCheck())return;
   checked=true;
-  const n=x=>x.toLowerCase().replace(/[.,!?]/g,'').replace(/\s+/g,' ').trim();
+  const n=x=>x.toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?]/g,'').replace(/\s+/g,' ').trim();
   if(s.type==='build'){
     right=n(chips.map(c=>c.w).join(' '))===n(s.en);fb=right?s.en:'الصحيح: '+s.en;
   }else if(s.type==='type'){
@@ -296,7 +293,6 @@ function next(){
 }
 function home(){
   if(rec)try{rec.stop()}catch(e){}
-  S=sanitize(load());
   rec=null;view='home';lesson=null;steps=[];idx=0;resetStep();msg='';save();render();
 }
 
@@ -336,7 +332,6 @@ function optsHtml(list){
     return `<button class="${c}" data-a="pick" data-v="${i}">${esc(o)}</button>`}).join('')}</div>`;
 }
 function vHome(){
-  S=sanitize(load());
   regen();
   const lvl=ALL.filter(l=>l.lv===S.activeLv),done=S.done.length;
   const lvDone=lvl.filter(l=>S.done.includes(l.id)).length;
@@ -344,7 +339,7 @@ function vHome(){
   const due=Object.values(S.srs).filter(r=>r.due<=today()).length;
   const xd=S.xpDay.d===today()?S.xpDay.v:0;
   const off=[0,36,60,36,0,-36,-60,-36];
-  const pathNodes=lvl.length?lvl.map((l,i)=>{
+  const path=lvl.length?lvl.map((l,i)=>{
     const d=S.done.includes(l.id),u=i===0||S.done.includes(lvl[i-1].id);
     return `<button class="node ${d?'done':u?'':'lock'}" style="--o:${off[i%8]}px" ${u?`data-a="start" data-v="${esc(l.id)}"`:'disabled'}><div class="c">${d?'✓':i+1}</div><b>${esc(l.t)}</b><small>درس ${i+1} / ${lvl.length}</small></button>`}).join('')
     :'<p style="color:var(--mute);text-align:center">لا توجد دروس في هذا المستوى بعد.</p>';
@@ -366,7 +361,7 @@ function vHome(){
    <input class="ti ltr" id="pt" value="${esc(S.pron)}" maxlength="200" placeholder="اكتب جملة إنجليزية...">
    <div style="margin:10px 0;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap">${spk(S.pron)}${voiceSel()}</div>${pronBox('lab',S.pron)}</div>
   <div class="tabs">${ORD.map(l=>`<button class="tab ${S.activeLv===l?'on':''}" data-a="lv" data-v="${l}">${LV[l]}${S.recLv===l?' ★':''}</button>`).join('')}</div>
-  <div class="path-wrap"><div class="path">${pathNodes}</div></div>
+  <div class="path">${path}</div>
   <div class="card" style="margin-top:26px"><h3>محلل الجمل</h3>${S.chat.slice(-6).map(m=>`<div class="msg ${m.r}">${esc(m.t)}</div>`).join('')}
    <form id="tf" style="margin-top:8px"><input class="ti" id="ti" placeholder="اكتب جملة لمراجعتها..." maxlength="300"></form></div>`;
 }
@@ -422,9 +417,7 @@ const A={
   start(v){const L=ALL.find(l=>l.id===v);if(L)begin(L,buildSteps(L))},
   review(){begin({id:'review-m',t:'مراجعة الأخطاء'},S.mistakes.slice(-10).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)})))},
   srs(){
-    S=sanitize(load());
     const d=Object.entries(S.srs).filter(([,r])=>r.due<=today()).slice(0,10);
-    if(!d.length){msg='لا توجد مفردات مستحقة للمراجعة حالياً.';return render()}
     begin({id:'review-s',t:'مراجعة المفردات'},d.map(([en,r])=>vocabStep(en,r.ar)));
   },
   place(){place={i:0,score:0,done:false};sel=null;view='place';render()},
@@ -449,9 +442,6 @@ const A={
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-a]');
   if(t&&!t.disabled&&A[t.dataset.a])A[t.dataset.a](t.dataset.v,t);
-  if(e.target.closest('#srs-modal .close, #srs-close-ft')||(e.target.id==='srs-modal')){
-    setTimeout(()=>{if(view==='home'&&!rec){S=sanitize(load());render()}},40);
-  }
 });
 document.addEventListener('change',e=>{
   if(e.target.id==='pt'){S.pron=e.target.value.slice(0,200);pr=null;save();render()}
@@ -468,9 +458,6 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id==='ty'&&canCheck()){e.preventDefault();check()}
-  if(e.key==='Escape'&&document.getElementById('srs-modal')){
-    setTimeout(()=>{if(view==='home'&&!rec){S=sanitize(load());render()}},40);
-  }
 });
 document.addEventListener('submit',e=>{
   if(e.target.id!=='tf')return;
