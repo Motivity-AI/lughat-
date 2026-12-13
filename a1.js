@@ -1,1776 +1,941 @@
-(function () {
+/* ============================================================
+   a1.js — بيانات دروس A1 (100 درس)
+   ⚠️ هذا الملف يحتوي على البيانات فقط — لا تضع كود التطبيق هنا
+   ⚠️ يجب تحميله قبل كود التطبيق في index.html:
+        <script src="a1.js"></script>
+        <script>/* كود التطبيق */</script>
+   ============================================================ */
+(function(){
 'use strict';
 
-window.LESSONS_A1 = [];
-
-const L = (n, t, w, s, c) => ({
-  id: 'a1-' + String(n).padStart(2, '0'),
-  t, w, s, c
-});
-
-/* ===== الدروس 1 - 10 ===== */
-window.LESSONS_A1.push(
-
-L(1, 'التحيات والتعارف', [
-  ['Hello', 'مرحباً'], ['Hi', 'أهلاً'], ['Good morning', 'صباح الخير'], ['Good evening', 'مساء الخير'],
-  ['Goodbye', 'مع السلامة'], ['Please', 'من فضلك'], ['Thank you', 'شكراً لك'], ['You are welcome', 'العفو']
-], [
-  ['مرحباً، اسمي أحمد.', 'Hello, my name is Ahmed.'],
-  ['صباح الخير، كيف حالك؟', 'Good morning, how are you?'],
-  ['أنا بخير، شكراً لك.', 'I am fine, thank you.'],
-  ['سعيد بلقائك.', 'Nice to meet you.']
-], [
-  ['What does Hello mean?', ['مرحباً', 'وداعاً', 'شكراً'], 'مرحباً', 'Hello تعني مرحباً.'],
-  ['How do you say صباح الخير?', ['Good night', 'Good morning', 'Goodbye'], 'Good morning', 'Good morning تعني صباح الخير.'],
-  ['___ name is Sara.', ['My', 'Me', 'I'], 'My', 'نستخدم My قبل الاسم للدلالة على الملكية.'],
-  ['How do you respond to Thank you?', ['Goodbye', 'You are welcome', 'Sorry'], 'You are welcome', 'You are welcome تعني العفو.']
-]),
-
-L(2, 'تقديم نفسك', [
-  ['Name', 'اسم'], ['Age', 'عمر'], ['Country', 'بلد'], ['City', 'مدينة'],
-  ['Student', 'طالب'], ['Teacher', 'معلم'], ['Live', 'يسكن'], ['From', 'من']
-], [
-  ['اسمي سارة.', 'My name is Sara.'],
-  ['أنا من السودان.', 'I am from Sudan.'],
-  ['أعيش في الخرطوم.', 'I live in Khartoum.'],
-  ['عمري عشرون سنة.', 'I am twenty years old.']
-], [
-  ['My ___ is Ali.', ['name', 'age', 'city'], 'name', 'Name تعني الاسم.'],
-  ['I am ___ Sudan.', ['from', 'at', 'on'], 'from', 'نستخدم from للتعبير عن البلد الأصلي.'],
-  ['I ___ in Nairobi.', ['live', 'lives', 'living'], 'live', 'مع I نستخدم الفعل بصيغته الأساسية.'],
-  ['How old are you? asks about:', ['العمر', 'الاسم', 'المدينة'], 'العمر', 'How old are you? تعني كم عمرك؟']
-]),
-
-L(3, 'الضمائر وأفعال الكينونة', [
-  ['I', 'أنا'], ['You', 'أنت'], ['He', 'هو'], ['She', 'هي'],
-  ['It', 'هو أو هي لغير العاقل'], ['We', 'نحن'], ['They', 'هم'], ['Are', 'تكون / يكونون']
-], [
-  ['أنا طالب.', 'I am a student.'],
-  ['هي معلمة.', 'She is a teacher.'],
-  ['نحن أصدقاء.', 'We are friends.'],
-  ['هم في المنزل.', 'They are at home.']
-], [
-  ['I ___ happy.', ['am', 'is', 'are'], 'am', 'نستخدم am مع I.'],
-  ['She ___ a doctor.', ['is', 'are', 'am'], 'is', 'نستخدم is مع he وshe وit.'],
-  ['They ___ students.', ['are', 'is', 'am'], 'are', 'نستخدم are مع they.'],
-  ['Which pronoun means نحن?', ['We', 'They', 'You'], 'We', 'We تعني نحن.']
-]),
-
-L(4, 'العائلة والأقارب', [
-  ['Family', 'عائلة'], ['Mother', 'أم'], ['Father', 'أب'], ['Brother', 'أخ'],
-  ['Sister', 'أخت'], ['Son', 'ابن'], ['Daughter', 'ابنة'], ['Parents', 'الوالدان']
-], [
-  ['هذه عائلتي.', 'This is my family.'],
-  ['أمي طبيبة.', 'My mother is a doctor.'],
-  ['لدي أخ وأخت.', 'I have a brother and a sister.'],
-  ['أبي يعمل في شركة.', 'My father works in a company.']
-], [
-  ['Mother means:', ['أم', 'أخت', 'ابنة'], 'أم', 'Mother تعني أم.'],
-  ['My father ___ kind.', ['is', 'are', 'am'], 'is', 'Father مفرد، لذلك نستخدم is.'],
-  ['I have two ___.', ['brothers', 'brother', 'brotheres'], 'brothers', 'بعد two نستخدم الاسم الجمع.'],
-  ['Parents means:', ['الوالدان', 'الأصدقاء', 'الأطفال'], 'الوالدان', 'Parents تعني الأب والأم.']
-]),
-
-L(5, 'الأرقام والعمر', [
-  ['One', 'واحد'], ['Two', 'اثنان'], ['Three', 'ثلاثة'], ['Four', 'أربعة'],
-  ['Five', 'خمسة'], ['Ten', 'عشرة'], ['Twenty', 'عشرون'], ['Hundred', 'مئة']
-], [
-  ['لدي ثلاثة كتب.', 'I have three books.'],
-  ['أخي عمره عشر سنوات.', 'My brother is ten years old.'],
-  ['أريد خمسة أقلام.', 'I want five pens.'],
-  ['عمري خمسة وعشرون عاماً.', 'I am twenty-five years old.']
-], [
-  ['What is the meaning of Five?', ['خمسة', 'أربعة', 'عشرة'], 'خمسة', 'Five تعني خمسة.'],
-  ['I have three ___.', ['books', 'book', 'a book'], 'books', 'بعد three نستخدم الجمع.'],
-  ['Twenty means:', ['عشرون', 'اثنا عشر', 'مئة'], 'عشرون', 'Twenty تعني عشرين.'],
-  ['How do you say عمري عشر سنوات?', ['I am ten years old', 'I have ten years', 'I ten old'], 'I am ten years old', 'هذه هي الصيغة الصحيحة للتعبير عن العمر.']
-]),
-
-L(6, 'الألوان والوصف', [
-  ['Red', 'أحمر'], ['Blue', 'أزرق'], ['Green', 'أخضر'], ['Black', 'أسود'],
-  ['White', 'أبيض'], ['Yellow', 'أصفر'], ['Beautiful', 'جميل'], ['Color', 'لون']
-], [
-  ['السيارة حمراء.', 'The car is red.'],
-  ['السماء زرقاء.', 'The sky is blue.'],
-  ['هذا منزل جميل.', 'This is a beautiful house.'],
-  ['ما لون حقيبتك؟', 'What color is your bag?']
-], [
-  ['The sky is usually ___.', ['blue', 'red', 'black'], 'blue', 'Blue تعني أزرق.'],
-  ['White means:', ['أبيض', 'أسود', 'أصفر'], 'أبيض', 'White تعني أبيض.'],
-  ['This is ___ beautiful house.', ['a', 'an', 'are'], 'a', 'نستخدم a قبل الاسم المفرد الذي يبدأ بصوت ساكن.'],
-  ['What color is your bag? asks about:', ['اللون', 'العمر', 'الاسم'], 'اللون', 'What color للسؤال عن اللون.']
-]),
-
-L(7, 'الطعام والوجبات', [
-  ['Food', 'طعام'], ['Bread', 'خبز'], ['Rice', 'أرز'], ['Meat', 'لحم'],
-  ['Chicken', 'دجاج'], ['Fish', 'سمك'], ['Breakfast', 'إفطار'], ['Lunch', 'غداء']
-], [
-  ['أنا أحب الأرز.', 'I like rice.'],
-  ['أتناول الإفطار في الصباح.', 'I eat breakfast in the morning.'],
-  ['نحن نأكل الدجاج.', 'We eat chicken.'],
-  ['أريد بعض الخبز.', 'I want some bread.']
-], [
-  ['Rice means:', ['أرز', 'خبز', 'لحم'], 'أرز', 'Rice تعني أرز.'],
-  ['I ___ chicken every week.', ['eat', 'eats', 'eating'], 'eat', 'مع I نستخدم eat.'],
-  ['Breakfast means:', ['إفطار', 'عشاء', 'غداء'], 'إفطار', 'Breakfast هي وجبة الصباح.'],
-  ['I want ___ bread.', ['some', 'many', 'two'], 'some', 'نستخدم some مع الأسماء غير المعدودة مثل bread.']
-]),
-
-L(8, 'المشروبات والطلبات', [
-  ['Water', 'ماء'], ['Milk', 'حليب'], ['Tea', 'شاي'], ['Coffee', 'قهوة'],
-  ['Juice', 'عصير'], ['Drink', 'يشرب'], ['Glass', 'كوب زجاجي'], ['Bottle', 'زجاجة']
-], [
-  ['أشرب الماء كل يوم.', 'I drink water every day.'],
-  ['أريد كوباً من الشاي.', 'I want a cup of tea.'],
-  ['هل تريد عصيراً؟', 'Would you like some juice?'],
-  ['زجاجة الماء على الطاولة.', 'The bottle of water is on the table.']
-], [
-  ['Water means:', ['ماء', 'حليب', 'عصير'], 'ماء', 'Water تعني ماء.'],
-  ['She ___ coffee every morning.', ['drinks', 'drink', 'drinking'], 'drinks', 'مع she نضيف s للفعل في المضارع البسيط.'],
-  ['I want a cup ___ tea.', ['of', 'at', 'in'], 'of', 'نقول a cup of tea.'],
-  ['Would you like some juice? is:', ['عرض مهذب', 'وداع', 'سؤال عن العمر'], 'عرض مهذب', 'Would you like صيغة مهذبة لتقديم شيء.']
-]),
-
-L(9, 'أيام الأسبوع والوقت', [
-  ['Monday', 'الاثنين'], ['Tuesday', 'الثلاثاء'], ['Wednesday', 'الأربعاء'], ['Thursday', 'الخميس'],
-  ['Friday', 'الجمعة'], ['Saturday', 'السبت'], ['Sunday', 'الأحد'], ['Today', 'اليوم']
-], [
-  ['اليوم هو الاثنين.', 'Today is Monday.'],
-  ['أعمل يوم الجمعة.', 'I work on Friday.'],
-  ['غداً يوم السبت.', 'Tomorrow is Saturday.'],
-  ['أذهب إلى المدرسة كل يوم.', 'I go to school every day.']
-], [
-  ['Friday means:', ['الجمعة', 'الأحد', 'الثلاثاء'], 'الجمعة', 'Friday تعني الجمعة.'],
-  ['Today ___ Sunday.', ['is', 'are', 'am'], 'is', 'Today مفرد ونستخدم معه is.'],
-  ['I work ___ Friday.', ['on', 'in', 'at'], 'on', 'نستخدم on مع أيام الأسبوع.'],
-  ['Tomorrow means:', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Tomorrow تعني غداً.']
-]),
-
-L(10, 'الوقت والساعة والروتين', [
-  ['Time', 'وقت'], ['Hour', 'ساعة'], ['Minute', 'دقيقة'], ['Morning', 'صباح'],
-  ['Afternoon', 'بعد الظهر'], ['Evening', 'مساء'], ['Night', 'ليل'], ['Early', 'مبكراً']
-], [
-  ['الساعة الآن الثالثة.', 'It is three o’clock.'],
-  ['أستيقظ في السادسة صباحاً.', 'I wake up at six in the morning.'],
-  ['أذهب إلى العمل مبكراً.', 'I go to work early.'],
-  ['أنام في العاشرة مساءً.', 'I go to sleep at ten in the evening.']
-], [
-  ['The class starts ___ nine.', ['at', 'on', 'in'], 'at', 'نستخدم at مع الساعة المحددة.'],
-  ['Morning means:', ['صباح', 'مساء', 'ليل'], 'صباح', 'Morning تعني صباح.'],
-  ['I ___ up early.', ['wake', 'wakes', 'waking'], 'wake', 'مع I نستخدم wake.'],
-  ['It is ten o’clock means:', ['الساعة العاشرة', 'عشرة أيام', 'عشرة كتب'], 'الساعة العاشرة', 'O’clock تستخدم لقراءة الساعة.']
-])
-
-);
-
-/* ===== الدروس 11 - 20 ===== */
-window.LESSONS_A1.push(
-
-L(11, 'الملابس والمظهر', [
-  ['Shirt', 'قميص'], ['T-shirt', 'قميص قصير الأكمام'], ['Trousers', 'بنطال'], ['Shoes', 'حذاء'],
-  ['Dress', 'فستان'], ['Jacket', 'سترة'], ['Hat', 'قبعة'], ['Wear', 'يرتدي']
-], [
-  ['أنا أرتدي قميصاً أبيض.', 'I am wearing a white shirt.'],
-  ['هي ترتدي فستاناً جميلاً.', 'She is wearing a beautiful dress.'],
-  ['حذائي جديد.', 'My shoes are new.'],
-  ['أحتاج إلى سترة في الشتاء.', 'I need a jacket in winter.']
-], [
-  ['What does Shoes mean?', ['حذاء', 'قميص', 'قبعة'], 'حذاء', 'Shoes تعني أحذية أو حذاء.'],
-  ['She is ___ a red dress.', ['wearing', 'wear', 'wears'], 'wearing', 'بعد is في المضارع المستمر نستخدم الفعل مع ing.'],
-  ['My ___ are black.', ['shoes', 'shirt', 'hat'], 'shoes', 'نستخدم are مع shoes لأنها جمع.'],
-  ['What do you wear in winter?', ['A jacket', 'A swimsuit', 'Sandals'], 'A jacket', 'السترة مناسبة للطقس البارد.']
-]),
-
-L(12, 'أجزاء الجسم والصحة', [
-  ['Head', 'رأس'], ['Face', 'وجه'], ['Eye', 'عين'], ['Ear', 'أذن'], ['Nose', 'أنف'],
-  ['Mouth', 'فم'], ['Hand', 'يد'], ['Foot', 'قدم'], ['Body', 'جسم'], ['Stomach', 'معدة']
-], [
-  ['لدي عينان وأذنان.', 'I have two eyes and two ears.'],
-  ['رأسي يؤلمني.', 'My head hurts.'],
-  ['أغسل يدي قبل الطعام.', 'I wash my hands before eating.'],
-  ['فمي صغير.', 'My mouth is small.']
-], [
-  ['We see with our ___.', ['eyes', 'ears', 'hands'], 'eyes', 'نرى باستخدام أعيننا.'],
-  ['I hear with my ___.', ['ears', 'nose', 'feet'], 'ears', 'نسمع باستخدام الأذنين.'],
-  ['My stomach ___.', ['hurts', 'hurt', 'hurting'], 'hurts', 'Stomach مفرد، لذلك نضيف s للفعل في المضارع البسيط.'],
-  ['What does Hand mean?', ['يد', 'قدم', 'وجه'], 'يد', 'Hand تعني يد.']
-]),
-
-L(13, 'الحيوانات والطبيعة', [
-  ['Cat', 'قطة'], ['Dog', 'كلب'], ['Bird', 'طائر'], ['Fish', 'سمكة'], ['Horse', 'حصان'],
-  ['Elephant', 'فيل'], ['Lion', 'أسد'], ['Rabbit', 'أرنب'], ['Animal', 'حيوان'], ['Forest', 'غابة']
-], [
-  ['لدي قطة صغيرة.', 'I have a small cat.'],
-  ['الأسد حيوان قوي.', 'The lion is a strong animal.'],
-  ['الطيور تطير في السماء.', 'Birds fly in the sky.'],
-  ['الفيل كبير جداً.', 'The elephant is very big.']
-], [
-  ['Which animal can fly?', ['Bird', 'Fish', 'Cat'], 'Bird', 'الطائر يستطيع الطيران.'],
-  ['The elephant is ___.', ['big', 'small', 'tiny'], 'big', 'الفيل حيوان كبير.'],
-  ['A fish lives in ___.', ['water', 'trees', 'houses'], 'water', 'السمكة تعيش في الماء.'],
-  ['What does Forest mean?', ['غابة', 'بحر', 'مدينة'], 'غابة', 'Forest تعني غابة.']
-]),
-
-L(14, 'المنزل والغرف', [
-  ['House', 'منزل'], ['Home', 'بيت'], ['Kitchen', 'مطبخ'], ['Bedroom', 'غرفة نوم'],
-  ['Bathroom', 'حمام'], ['Living room', 'غرفة المعيشة'], ['Garden', 'حديقة'], ['Door', 'باب'],
-  ['Window', 'نافذة'], ['Roof', 'سقف']
-], [
-  ['منزلي كبير.', 'My house is big.'],
-  ['أمي في المطبخ.', 'My mother is in the kitchen.'],
-  ['أنام في غرفة النوم.', 'I sleep in the bedroom.'],
-  ['لدينا حديقة جميلة.', 'We have a beautiful garden.']
-], [
-  ['Where do you sleep?', ['In the bedroom', 'In the kitchen', 'In the garden'], 'In the bedroom', 'ننام في غرفة النوم.'],
-  ['My mother is ___ the kitchen.', ['in', 'on', 'under'], 'in', 'نستخدم in للتعبير عن وجود شيء داخل مكان.'],
-  ['What does Window mean?', ['نافذة', 'باب', 'سقف'], 'نافذة', 'Window تعني نافذة.'],
-  ['We cook food in the ___.', ['kitchen', 'bedroom', 'bathroom'], 'kitchen', 'نطبخ الطعام في المطبخ.']
-]),
-
-L(15, 'الأثاث والأشياء المنزلية', [
-  ['Table', 'طاولة'], ['Chair', 'كرسي'], ['Bed', 'سرير'], ['Sofa', 'أريكة'], ['Desk', 'مكتب'],
-  ['Lamp', 'مصباح'], ['Mirror', 'مرآة'], ['Cupboard', 'خزانة'], ['Carpet', 'سجادة'], ['Refrigerator', 'ثلاجة']
-], [
-  ['الكتاب على الطاولة.', 'The book is on the table.'],
-  ['أجلس على الكرسي.', 'I sit on the chair.'],
-  ['الثلاجة في المطبخ.', 'The refrigerator is in the kitchen.'],
-  ['هناك مصباح بجانب السرير.', 'There is a lamp next to the bed.']
-], [
-  ['We sit on a ___.', ['chair', 'lamp', 'mirror'], 'chair', 'نجلس على الكرسي.'],
-  ['The food is in the ___.', ['refrigerator', 'bed', 'carpet'], 'refrigerator', 'نحفظ الطعام في الثلاجة.'],
-  ['The book is ___ the table.', ['on', 'in', 'under'], 'on', 'On تعني على.'],
-  ['What does Mirror mean?', ['مرآة', 'مصباح', 'خزانة'], 'مرآة', 'Mirror تعني مرآة.']
-]),
-
-L(16, 'الأماكن في المدينة', [
-  ['City', 'مدينة'], ['Street', 'شارع'], ['Hospital', 'مستشفى'], ['School', 'مدرسة'],
-  ['Bank', 'بنك'], ['Market', 'سوق'], ['Restaurant', 'مطعم'], ['Park', 'حديقة عامة'],
-  ['Mosque', 'مسجد'], ['Pharmacy', 'صيدلية']
-], [
-  ['المستشفى قريب من منزلي.', 'The hospital is near my house.'],
-  ['أذهب إلى السوق كل أسبوع.', 'I go to the market every week.'],
-  ['المسجد بجانب المدرسة.', 'The mosque is next to the school.'],
-  ['نحن نأكل في المطعم.', 'We eat at the restaurant.']
-], [
-  ['Where can you buy medicine?', ['Pharmacy', 'School', 'Park'], 'Pharmacy', 'Pharmacy تعني صيدلية.'],
-  ['We study at a ___.', ['school', 'bank', 'restaurant'], 'school', 'ندرس في المدرسة.'],
-  ['The park is ___ my house.', ['near', 'eat', 'drink'], 'near', 'Near تعني قريب من.'],
-  ['What does Hospital mean?', ['مستشفى', 'سوق', 'مطعم'], 'مستشفى', 'Hospital تعني مستشفى.']
-]),
-
-L(17, 'وسائل النقل والسفر', [
-  ['Car', 'سيارة'], ['Bus', 'حافلة'], ['Train', 'قطار'], ['Airplane', 'طائرة'],
-  ['Taxi', 'سيارة أجرة'], ['Bicycle', 'دراجة'], ['Airport', 'مطار'], ['Station', 'محطة'],
-  ['Ticket', 'تذكرة'], ['Travel', 'يسافر']
-], [
-  ['أسافر بالطائرة.', 'I travel by airplane.'],
-  ['أذهب إلى العمل بالحافلة.', 'I go to work by bus.'],
-  ['أحتاج إلى تذكرة قطار.', 'I need a train ticket.'],
-  ['المطار بعيد عن المدينة.', 'The airport is far from the city.']
-], [
-  ['I travel ___ airplane.', ['by', 'on', 'at'], 'by', 'نستخدم by عند الحديث عن وسيلة النقل.'],
-  ['Where do airplanes arrive?', ['Airport', 'School', 'Hospital'], 'Airport', 'Airport تعني مطار.'],
-  ['I need a ___ to travel by train.', ['ticket', 'window', 'chair'], 'ticket', 'Ticket تعني تذكرة.'],
-  ['What does Bicycle mean?', ['دراجة', 'قطار', 'سيارة'], 'دراجة', 'Bicycle تعني دراجة.']
-]),
-
-L(18, 'المهن والعمل', [
-  ['Doctor', 'طبيب'], ['Teacher', 'معلم'], ['Engineer', 'مهندس'], ['Driver', 'سائق'],
-  ['Nurse', 'ممرض'], ['Farmer', 'مزارع'], ['Police officer', 'شرطي'], ['Chef', 'طاهٍ'],
-  ['Job', 'وظيفة'], ['Work', 'عمل']
-], [
-  ['أبي مهندس.', 'My father is an engineer.'],
-  ['أمي معلمة.', 'My mother is a teacher.'],
-  ['الطبيب يعمل في المستشفى.', 'The doctor works in a hospital.'],
-  ['أخي سائق.', 'My brother is a driver.']
-], [
-  ['A person who teaches is a ___.', ['teacher', 'doctor', 'driver'], 'teacher', 'Teacher تعني معلم.'],
-  ['A doctor works in a ___.', ['hospital', 'school', 'bank'], 'hospital', 'الطبيب يعمل في المستشفى.'],
-  ['My father ___ an engineer.', ['is', 'are', 'am'], 'is', 'نستخدم is مع المفرد الغائب.'],
-  ['What does Farmer mean?', ['مزارع', 'شرطي', 'طاهٍ'], 'مزارع', 'Farmer تعني مزارع.']
-]),
-
-L(19, 'الأفعال اليومية والروتين', [
-  ['Wake up', 'يستيقظ'], ['Get up', 'ينهض من السرير'], ['Wash', 'يغسل'], ['Eat', 'يأكل'],
-  ['Drink', 'يشرب'], ['Go', 'يذهب'], ['Study', 'يدرس'], ['Work', 'يعمل'],
-  ['Come back', 'يعود'], ['Sleep', 'ينام']
-], [
-  ['أستيقظ في السادسة صباحاً.', 'I wake up at six in the morning.'],
-  ['أغسل وجهي كل صباح.', 'I wash my face every morning.'],
-  ['أذهب إلى العمل في الثامنة.', 'I go to work at eight.'],
-  ['أعود إلى المنزل مساءً.', 'I come back home in the evening.']
-], [
-  ['I ___ up at seven.', ['wake', 'wakes', 'waking'], 'wake', 'مع I نستخدم الفعل الأساسي wake.'],
-  ['He ___ to school every day.', ['goes', 'go', 'going'], 'goes', 'مع he نضيف s، ويتحول go إلى goes.'],
-  ['What does Sleep mean?', ['ينام', 'يأكل', 'يستيقظ'], 'ينام', 'Sleep تعني ينام.'],
-  ['I ___ water every morning.', ['drink', 'drinks', 'drinking'], 'drink', 'مع I نستخدم drink دون إضافة s.']
-]),
-
-L(20, 'المضارع البسيط والعادات', [
-  ['Always', 'دائماً'], ['Usually', 'عادةً'], ['Often', 'غالباً'], ['Sometimes', 'أحياناً'],
-  ['Never', 'أبداً'], ['Every day', 'كل يوم'], ['Every week', 'كل أسبوع'], ['Habit', 'عادة'],
-  ['Like', 'يحب'], ['Play', 'يلعب']
-], [
-  ['أنا أقرأ كل يوم.', 'I read every day.'],
-  ['هي تشرب القهوة صباحاً.', 'She drinks coffee in the morning.'],
-  ['نحن نلعب كرة القدم يوم الجمعة.', 'We play football on Friday.'],
-  ['هو لا يعمل يوم الأحد.', 'He does not work on Sunday.']
-], [
-  ['She ___ English every day.', ['studies', 'study', 'studying'], 'studies', 'مع she نضيف s، ويتحول study إلى studies.'],
-  ['I ___ football on Friday.', ['play', 'plays', 'playing'], 'play', 'مع I نستخدم play.'],
-  ['Never means:', ['أبداً', 'دائماً', 'غالباً'], 'أبداً', 'Never تعني أبداً.'],
-  ['He does not ___ coffee.', ['like', 'likes', 'liking'], 'like', 'بعد does not نستخدم الفعل بصيغته الأساسية.']
-])
-
-);
-
-/* ===== الدروس 21 - 30 ===== */
-window.LESSONS_A1.push(
-
-L(21, 'تكوين الأسئلة الأساسية', [
-  ['What', 'ماذا / ما'], ['Where', 'أين'], ['Who', 'من'], ['When', 'متى'], ['Why', 'لماذا'],
-  ['How', 'كيف'], ['Which', 'أي'], ['Question', 'سؤال'], ['Answer', 'إجابة'], ['Ask', 'يسأل']
-], [
-  ['ما اسمك؟', 'What is your name?'],
-  ['أين تعيش؟', 'Where do you live?'],
-  ['من هذا الرجل؟', 'Who is this man?'],
-  ['كيف حالك اليوم؟', 'How are you today?'],
-  ['متى تبدأ المدرسة؟', 'When does school start?']
-], [
-  ['___ is your name?', ['What', 'Where', 'Who'], 'What', 'نستخدم What للسؤال عن الاسم أو الشيء.'],
-  ['___ do you live?', ['Where', 'When', 'Why'], 'Where', 'Where للسؤال عن المكان.'],
-  ['___ is your brother?', ['Who', 'How', 'What'], 'Who', 'Who للسؤال عن الأشخاص.'],
-  ['___ are you late?', ['Why', 'Where', 'Who'], 'Why', 'Why للسؤال عن السبب.']
-]),
-
-L(22, 'النفي في اللغة الإنجليزية', [
-  ['Not', 'ليس / لا'], ['No', 'لا'], ['Never', 'أبداً'], ['Nothing', 'لا شيء'],
-  ['Nobody', 'لا أحد'], ['Do not', 'لا يفعل'], ['Does not', 'لا يفعل للمفرد الغائب'],
-  ['Cannot', 'لا يستطيع'], ['Don’t', 'اختصار do not'], ['Doesn’t', 'اختصار does not']
-], [
-  ['أنا لا أحب القهوة.', 'I do not like coffee.'],
-  ['هي لا تعمل يوم الجمعة.', 'She does not work on Friday.'],
-  ['نحن لا نعيش في لندن.', 'We do not live in London.'],
-  ['هو لا يستطيع السباحة.', 'He cannot swim.'],
-  ['ليس لدي سيارة.', 'I do not have a car.']
-], [
-  ['I ___ like tea.', ['do not', 'does not', 'is not'], 'do not', 'نستخدم do not مع I.'],
-  ['She ___ speak French.', ['does not', 'do not', 'are not'], 'does not', 'نستخدم does not مع she.'],
-  ['He does not ___ football.', ['play', 'plays', 'playing'], 'play', 'بعد does not يأتي الفعل الأساسي.'],
-  ['Cannot means:', ['لا يستطيع', 'يستطيع', 'يريد'], 'لا يستطيع', 'Cannot تعني عدم القدرة على فعل شيء.']
-]),
-
-L(23, 'الملكية والعلاقات', [
-  ['My', 'لي / خاصتي'], ['Your', 'لك / خاصتك'], ['His', 'له / خاصته'], ['Her', 'لها / خاصتها'],
-  ['Our', 'لنا / خاصتنا'], ['Their', 'لهم / خاصتهم'], ['Mine', 'ملكي'], ['Yours', 'ملكك'],
-  ['Family', 'عائلة'], ['Belong', 'ينتمي']
-], [
-  ['هذا كتابي.', 'This is my book.'],
-  ['هذه سيارتها.', 'This is her car.'],
-  ['منزله كبير.', 'His house is big.'],
-  ['هذه مدرستنا.', 'This is our school.'],
-  ['هذا القلم ملكي.', 'This pen is mine.']
-], [
-  ['This is ___ house.', ['my', 'I', 'me'], 'my', 'نستخدم my قبل الاسم للدلالة على الملكية.'],
-  ['Ahmed loves ___ mother.', ['his', 'her', 'their'], 'his', 'نستخدم his عندما نتحدث عن ملكية أحمد.'],
-  ['This is ___ classroom.', ['our', 'we', 'us'], 'our', 'Our تعني خاصتنا.'],
-  ['Mine means:', ['ملكي', 'ملكك', 'ملكهم'], 'ملكي', 'Mine ضمير ملكية ويأتي دون اسم بعده.']
-]),
-
-L(24, 'أسماء الإشارة والمكان', [
-  ['This', 'هذا / هذه'], ['That', 'ذلك / تلك'], ['These', 'هؤلاء / هذه للجمع القريب'],
-  ['Those', 'أولئك / تلك للجمع البعيد'], ['Here', 'هنا'], ['There', 'هناك'],
-  ['Near', 'قريب'], ['Far', 'بعيد'], ['Next to', 'بجانب'], ['Between', 'بين']
-], [
-  ['هذا كتابي.', 'This is my book.'],
-  ['تلك سيارة جميلة.', 'That is a beautiful car.'],
-  ['هؤلاء أصدقائي.', 'These are my friends.'],
-  ['المدرسة بجانب المسجد.', 'The school is next to the mosque.'],
-  ['المتجر بين البنك والمستشفى.', 'The shop is between the bank and the hospital.']
-], [
-  ['___ is my pen here.', ['This', 'Those', 'These'], 'This', 'This للمفرد القريب.'],
-  ['___ are my friends.', ['These', 'This', 'That'], 'These', 'These للجمع القريب.'],
-  ['The bank is ___ the hospital and school.', ['between', 'under', 'behind'], 'between', 'Between تعني بين شيئين.'],
-  ['Far means:', ['بعيد', 'قريب', 'هنا'], 'بعيد', 'Far تعني بعيد.']
-]),
-
-L(25, 'حروف الجر الأساسية', [
-  ['In', 'في / داخل'], ['On', 'على'], ['At', 'عند / في'], ['Under', 'تحت'],
-  ['Behind', 'خلف'], ['In front of', 'أمام'], ['Between', 'بين'], ['Next to', 'بجانب'],
-  ['Above', 'فوق'], ['Inside', 'بالداخل']
-], [
-  ['الكتاب في الحقيبة.', 'The book is in the bag.'],
-  ['الهاتف على الطاولة.', 'The phone is on the table.'],
-  ['القطة تحت الكرسي.', 'The cat is under the chair.'],
-  ['السيارة أمام المنزل.', 'The car is in front of the house.'],
-  ['أنا في المدرسة.', 'I am at school.']
-], [
-  ['The keys are ___ the table.', ['on', 'under', 'behind'], 'on', 'On تعني على.'],
-  ['The cat is ___ the chair.', ['under', 'between', 'above'], 'under', 'Under تعني تحت.'],
-  ['I am ___ school.', ['at', 'on', 'under'], 'at', 'At تستخدم في تعبيرات مثل at school.'],
-  ['The car is ___ the house.', ['in front of', 'inside', 'under'], 'in front of', 'In front of تعني أمام.']
-]),
-
-L(26, 'الصفات ووصف الأشخاص', [
-  ['Tall', 'طويل القامة'], ['Short', 'قصير'], ['Young', 'شاب / صغير السن'], ['Old', 'كبير السن / قديم'],
-  ['Beautiful', 'جميل'], ['Friendly', 'ودود'], ['Kind', 'لطيف'], ['Funny', 'مضحك'],
-  ['Smart', 'ذكي'], ['Strong', 'قوي']
-], [
-  ['أخي طويل.', 'My brother is tall.'],
-  ['صديقتي لطيفة.', 'My friend is kind.'],
-  ['المعلم ذكي.', 'The teacher is smart.'],
-  ['هذا الرجل ودود.', 'This man is friendly.'],
-  ['الطفل مضحك.', 'The child is funny.']
-], [
-  ['A person who helps others is ___.', ['kind', 'angry', 'lazy'], 'kind', 'Kind تعني لطيف.'],
-  ['My brother is very ___. He is 190 cm.', ['tall', 'short', 'small'], 'tall', 'Tall تعني طويل القامة.'],
-  ['Smart means:', ['ذكي', 'حزين', 'غاضب'], 'ذكي', 'Smart تعني ذكي.'],
-  ['The opposite of old is:', ['young', 'strong', 'friendly'], 'young', 'Young عكس old عند وصف العمر.']
-]),
-
-L(27, 'الطقس والفصول', [
-  ['Weather', 'طقس'], ['Sunny', 'مشمس'], ['Rainy', 'ممطر'], ['Cloudy', 'غائم'], ['Windy', 'عاصف'],
-  ['Hot', 'حار'], ['Cold', 'بارد'], ['Spring', 'الربيع'], ['Summer', 'الصيف'],
-  ['Winter', 'الشتاء'], ['Autumn', 'الخريف']
-], [
-  ['الطقس مشمس اليوم.', 'The weather is sunny today.'],
-  ['الجو بارد في الشتاء.', 'The weather is cold in winter.'],
-  ['أحب فصل الصيف.', 'I like summer.'],
-  ['إنها تمطر الآن.', 'It is raining now.'],
-  ['السماء غائمة.', 'The sky is cloudy.']
-], [
-  ['It is ___ today. Take an umbrella.', ['rainy', 'sunny', 'hot'], 'rainy', 'Rainy تعني ممطر.'],
-  ['Winter means:', ['الشتاء', 'الصيف', 'الربيع'], 'الشتاء', 'Winter تعني الشتاء.'],
-  ['The opposite of hot is:', ['cold', 'warm', 'sunny'], 'cold', 'Cold عكس hot.'],
-  ['The sky is full of clouds. It is ___.', ['cloudy', 'windy', 'hot'], 'cloudy', 'Cloudy تعني غائم.']
-]),
-
-L(28, 'في المطعم وطلب الطعام', [
-  ['Menu', 'قائمة الطعام'], ['Waiter', 'نادل'], ['Waitress', 'نادلة'], ['Order', 'يطلب / طلب'],
-  ['Bill', 'فاتورة'], ['Table', 'طاولة'], ['Delicious', 'لذيذ'], ['Hungry', 'جائع'],
-  ['Thirsty', 'عطشان'], ['Water', 'ماء'], ['Please', 'من فضلك']
-], [
-  ['أريد قائمة الطعام من فضلك.', 'I would like the menu, please.'],
-  ['هل يمكنني طلب الطعام؟', 'Can I order food?'],
-  ['هذا الطعام لذيذ جداً.', 'This food is very delicious.'],
-  ['أريد الفاتورة من فضلك.', 'I would like the bill, please.'],
-  ['أنا عطشان، أريد ماءً.', 'I am thirsty. I want some water.']
-], [
-  ['I am very ___. I need food.', ['hungry', 'thirsty', 'sleepy'], 'hungry', 'Hungry تعني جائع.'],
-  ['Can I ___ a pizza?', ['order', 'orders', 'ordering'], 'order', 'بعد can نستخدم الفعل الأساسي.'],
-  ['The ___ brings food to the table.', ['waiter', 'doctor', 'driver'], 'waiter', 'Waiter هو النادل.'],
-  ['I want the ___, please.', ['bill', 'window', 'pencil'], 'bill', 'Bill تعني الفاتورة.']
-]),
-
-L(29, 'التسوق والمال والأسعار', [
-  ['Shop', 'متجر'], ['Market', 'سوق'], ['Buy', 'يشتري'], ['Sell', 'يبيع'], ['Price', 'سعر'],
-  ['Cheap', 'رخيص'], ['Expensive', 'غالي'], ['Money', 'مال'], ['Cash', 'نقد'],
-  ['Change', 'الباقي / فكة'], ['How much', 'بكم']
-], [
-  ['كم سعر هذا القميص؟', 'How much is this shirt?'],
-  ['أريد شراء حذاء جديد.', 'I want to buy new shoes.'],
-  ['هذا الهاتف غالي جداً.', 'This phone is very expensive.'],
-  ['هل تقبل الدفع نقداً؟', 'Do you accept cash?'],
-  ['هذا المتجر يبيع الملابس.', 'This shop sells clothes.']
-], [
-  ['How much means:', ['بكم', 'أين', 'متى'], 'بكم', 'How much تستخدم للسؤال عن السعر أو الكمية.'],
-  ['I want to ___ a new phone.', ['buy', 'buys', 'buying'], 'buy', 'بعد want to نستخدم الفعل الأساسي.'],
-  ['The opposite of expensive is:', ['cheap', 'beautiful', 'strong'], 'cheap', 'Cheap تعني رخيص.'],
-  ['Do you accept ___?', ['cash', 'weather', 'home'], 'cash', 'Cash تعني الدفع النقدي.']
-]),
-
-L(30, 'الساعة والمواعيد والحياة اليومية', [
-  ['Clock', 'ساعة حائط'], ['Watch', 'ساعة يد'], ['Time', 'وقت'], ['Early', 'مبكراً'],
-  ['Late', 'متأخراً'], ['Appointment', 'موعد'], ['Today', 'اليوم'], ['Tomorrow', 'غداً'],
-  ['Yesterday', 'أمس'], ['Minute', 'دقيقة'], ['Weekend', 'عطلة نهاية الأسبوع']
-], [
-  ['لدي موعد في الساعة العاشرة.', 'I have an appointment at ten o’clock.'],
-  ['أنا متأخر خمس دقائق.', 'I am five minutes late.'],
-  ['سأراك غداً.', 'I will see you tomorrow.'],
-  ['أذهب إلى العمل مبكراً.', 'I go to work early.'],
-  ['أمس ذهبت إلى السوق.', 'Yesterday, I went to the market.']
-], [
-  ['The meeting starts ___ eight.', ['at', 'on', 'under'], 'at', 'نستخدم at مع الساعة المحددة.'],
-  ['Tomorrow means:', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Tomorrow تعني غداً.'],
-  ['I am five minutes ___.', ['late', 'early', 'hungry'], 'late', 'Late تعني متأخر.'],
-  ['Weekend means:', ['عطلة نهاية الأسبوع', 'بداية الأسبوع', 'منتصف اليوم'], 'عطلة نهاية الأسبوع', 'Weekend تعني عطلة نهاية الأسبوع.']
-])
-
-);
-
-/* ===== الدروس 31 - 40 ===== */
-window.LESSONS_A1.push(
-
-L(31, 'المضارع المستمر', [
-  ['Now', 'الآن'], ['At the moment', 'في هذه اللحظة'], ['Doing', 'يفعل'], ['Watching', 'يشاهد'],
-  ['Playing', 'يلعب'], ['Reading', 'يقرأ'], ['Writing', 'يكتب'], ['Listening', 'يستمع'],
-  ['Speaking', 'يتحدث'], ['Studying', 'يدرس']
-], [
-  ['أنا أقرأ الآن.', 'I am reading now.'],
-  ['هي تشاهد التلفاز.', 'She is watching TV.'],
-  ['هم يلعبون كرة القدم.', 'They are playing football.'],
-  ['نحن ندرس الإنجليزية حالياً.', 'We are studying English at the moment.'],
-  ['ماذا تفعل الآن؟', 'What are you doing now?']
-], [
-  ['She ___ TV now.', ['is watching', 'watch', 'watches'], 'is watching', 'المضارع المستمر: am/is/are + V-ing.'],
-  ['They ___ playing.', ['are', 'is', 'am'], 'are', 'مع they نستخدم are.'],
-  ['I am ___ (study).', ['studying', 'study', 'studies'], 'studying', 'نضيف ing للفعل في المضارع المستمر.'],
-  ['Present continuous describes:', ['حدث الآن', 'عادة', 'حدث ماضٍ'], 'حدث الآن', 'المضارع المستمر يصف حدثاً يقع الآن.']
-]),
-
-L(32, 'القدرة can / can’t', [
-  ['Can', 'يستطيع'], ['Cannot / Can’t', 'لا يستطيع'], ['Swim', 'يسبح'], ['Drive', 'يقود'],
-  ['Cook', 'يطبخ'], ['Speak', 'يتحدث'], ['Understand', 'يفهم'], ['Play', 'يلعب'],
-  ['Help', 'يساعد'], ['Ability', 'قدرة']
-], [
-  ['أستطيع السباحة.', 'I can swim.'],
-  ['لا أستطيع الطهي.', 'I cannot cook.'],
-  ['هل تستطيع التحدث بالإنجليزية؟', 'Can you speak English?'],
-  ['هي تستطيع القيادة.', 'She can drive.'],
-  ['هل يمكنك مساعدتي؟', 'Can you help me?']
-], [
-  ['I ___ swim.', ['can', 'cans', 'can to'], 'can', 'Can لا تأخذ s مع I.'],
-  ['She ___ speak French.', ['can', 'cans', 'can to'], 'can', 'Can لا تتغير مع she.'],
-  ['Can you...? asks about:', ['القدرة', 'الوقت', 'المكان'], 'القدرة', 'Can you للسؤال عن القدرة.'],
-  ['After "can" we use:', ['الفعل الأساسي', 'الفعل + ing', 'الفعل + s'], 'الفعل الأساسي', 'بعد can نستخدم الفعل بصيغته الأساسية.']
-]),
-
-L(33, 'الماضي البسيط: was / were', [
-  ['Was', 'كان'], ['Were', 'كانوا'], ['Yesterday', 'أمس'], ['Last night', 'الليلة الماضية'],
-  ['Ago', 'منذ'], ['Born', 'مولود'], ['Tired', 'متعب'], ['Happy', 'سعيد'],
-  ['Sad', 'حزين'], ['At home', 'في المنزل']
-], [
-  ['كنت في المنزل أمس.', 'I was at home yesterday.'],
-  ['كان الجو بارداً.', 'The weather was cold.'],
-  ['كنا في المدرسة.', 'We were at school.'],
-  ['كانوا متعبين.', 'They were tired.'],
-  ['أين كنت أمس؟', 'Where were you yesterday?']
-], [
-  ['I ___ at home yesterday.', ['was', 'were', 'am'], 'was', 'مع I نستخدم was.'],
-  ['They ___ happy.', ['were', 'was', 'are'], 'were', 'مع they نستخدم were.'],
-  ['Past of "am/is" is:', ['was', 'were', 'been'], 'was', 'الماضي من am/is هو was.'],
-  ['Past of "are" is:', ['were', 'was', 'be'], 'were', 'الماضي من are هو were.']
-]),
-
-L(34, 'الماضي البسيط: الأفعال المنتظمة', [
-  ['Played', 'لعب'], ['Worked', 'عمل'], ['Studied', 'درس'], ['Visited', 'زار'],
-  ['Watched', 'شاهد'], ['Walked', 'مشى'], ['Talked', 'تحدث'], ['Liked', 'أحب'],
-  ['Wanted', 'أراد'], ['Last week', 'الأسبوع الماضي']
-], [
-  ['لعبت كرة القدم أمس.', 'I played football yesterday.'],
-  ['زرت جدي الأسبوع الماضي.', 'I visited my grandfather last week.'],
-  ['درست الإنجليزية أمس.', 'I studied English yesterday.'],
-  ['عملت في المكتب.', 'I worked in the office.'],
-  ['شاهدت فيلماً جيداً.', 'I watched a good movie.']
-], [
-  ['I ___ football yesterday.', ['played', 'play', 'playing'], 'played', 'الماضي المنتظم: فعل + ed.'],
-  ['She ___ TV last night.', ['watched', 'watch', 'watching'], 'watched', 'Watch → watched.'],
-  ['Past of "play" is:', ['played', 'plaied', 'playd'], 'played', 'نضيف ed مباشرة.'],
-  ['Past of "study" is:', ['studied', 'studyed', 'studed'], 'studied', 'y تتحول إلى i ثم نضيف ed.']
-]),
-
-L(35, 'الماضي البسيط: الأفعال الشاذة', [
-  ['Went', 'ذهب'], ['Came', 'جاء'], ['Saw', 'رأى'], ['Ate', 'أكل'], ['Drank', 'شرب'],
-  ['Had', 'ملك / تناول'], ['Made', 'صنع'], ['Took', 'أخذ'], ['Said', 'قال'], ['Got', 'حصل على']
-], [
-  ['ذهبت إلى السوق.', 'I went to the market.'],
-  ['أكلت الطعام.', 'I ate the food.'],
-  ['رأيت صديقي.', 'I saw my friend.'],
-  ['أخذت الحافلة.', 'I took the bus.'],
-  ['شربت الماء.', 'I drank water.']
-], [
-  ['I ___ to school.', ['went', 'goed', 'go'], 'went', 'الماضي من go هو went.'],
-  ['She ___ a book.', ['read', 'readed', 'reads'], 'read', 'Read فعل شاذ لا يتغير شكله.'],
-  ['Past of "go" is:', ['went', 'goed', 'gone'], 'went', 'Go → went.'],
-  ['Past of "eat" is:', ['ate', 'eated', 'eat'], 'ate', 'Eat → ate.']
-]),
-
-L(36, 'المستقبل مع going to', [
-  ['Going to', 'سوف'], ['Tomorrow', 'غداً'], ['Next week', 'الأسبوع القادم'], ['Next year', 'السنة القادمة'],
-  ['Soon', 'قريباً'], ['Plan', 'خطة'], ['Will', 'سوف'], ['Travel', 'يسافر'],
-  ['Visit', 'يزور'], ['Future', 'مستقبل']
-], [
-  ['سأسافر غداً.', 'I am going to travel tomorrow.'],
-  ['هي ستدرس الليلة.', 'She is going to study tonight.'],
-  ['نحن سنزور جدتي.', 'We are going to visit my grandmother.'],
-  ['هل ستأتي معنا؟', 'Are you going to come with us?'],
-  ['سيمطر غداً.', 'It is going to rain tomorrow.']
-], [
-  ['I am ___ to travel.', ['going', 'go', 'went'], 'going', 'be going to + فعل أساسي.'],
-  ['She ___ going to study.', ['is', 'are', 'am'], 'is', 'مع she نستخدم is.'],
-  ['"be going to" expresses:', ['خطة مستقبلية', 'حدث ماضٍ', 'عادة'], 'خطة مستقبلية', 'Going to تعبر عن خطة أو نية مستقبلية.'],
-  ['After going to we use:', ['الفعل الأساسي', 'الفعل + ing', 'الفعل + ed'], 'الفعل الأساسي', 'بعد going to نستخدم الفعل الأساسي.']
-]),
-
-L(37, 'There is / There are', [
-  ['There is', 'يوجد (مفرد)'], ['There are', 'يوجد (جمع)'], ['Some', 'بعض'], ['Any', 'أي'],
-  ['Many', 'كثير'], ['A lot of', 'الكثير من'], ['Room', 'غرفة'], ['People', 'أشخاص'],
-  ['Book', 'كتاب'], ['Children', 'أطفال']
-], [
-  ['هناك كتاب على الطاولة.', 'There is a book on the table.'],
-  ['هناك أطفال في الحديقة.', 'There are children in the garden.'],
-  ['هل هناك مطعم قريب؟', 'Is there a restaurant near here?'],
-  ['لا يوجد ماء.', 'There is no water.'],
-  ['هناك كثير من الناس.', 'There are a lot of people.']
-], [
-  ['___ a book on the table.', ['There is', 'There are', 'There'], 'There is', 'There is مع المفرد.'],
-  ['___ many students.', ['There are', 'There is', 'It is'], 'There are', 'There are مع الجمع.'],
-  ['"There is" is used with:', ['المفرد', 'الجمع', 'كلاهما'], 'المفرد', 'There is مع الاسم المفرد.'],
-  ['"There are" is used with:', ['الجمع', 'المفرد', 'لا شيء'], 'الجمع', 'There are مع الاسم الجمع.']
-]),
-
-L(38, 'Have got / Has got', [
-  ['Have got', 'لدي'], ['Has got', 'لديه / لديها'], ['Haven’t got', 'ليس لدي'], ['Hasn’t got', 'ليس لديه'],
-  ['Pet', 'حيوان أليف'], ['Brother', 'أخ'], ['Sister', 'أخت'], ['Hair', 'شعر'],
-  ['Eyes', 'عيون'], ['Car', 'سيارة']
-], [
-  ['لدي أخ.', 'I have got a brother.'],
-  ['لديها قطة.', 'She has got a cat.'],
-  ['لدينا سيارة.', 'We have got a car.'],
-  ['ليس لدي سيارة.', 'I haven’t got a car.'],
-  ['هل لديك كلب؟', 'Have you got a dog?']
-], [
-  ['I ___ a cat.', ['have got', 'has got', 'am got'], 'have got', 'مع I نستخدم have got.'],
-  ['She ___ long hair.', ['has got', 'have got', 'is got'], 'has got', 'مع she نستخدم has got.'],
-  ['"have got" means:', ['لدي', 'أنا', 'ليست'], 'لدي', 'Have got تعني الملكية.'],
-  ['Negative of "have got":', ['haven’t got', 'don’t got', 'not got'], 'haven’t got', 'النفي: haven’t got.']
-]),
-
-L(39, 'أدوات التعريف a / an / the', [
-  ['A', 'أداة تنكير قبل ساكن'], ['An', 'أداة تنكير قبل متحرك'], ['The', 'أداة تعريف'],
-  ['Apple', 'تفاحة'], ['Book', 'كتاب'], ['Egg', 'بيضة'], ['Hour', 'ساعة'], ['University', 'جامعة'],
-  ['Hospital', 'مستشفى'], ['Sun', 'الشمس']
-], [
-  ['أنا طالب.', 'I am a student.'],
-  ['أريد تفاحة.', 'I want an apple.'],
-  ['القمر مضيء.', 'The moon is bright.'],
-  ['هذه ساعة.', 'This is an hour.'],
-  ['الجامعة قريبة.', 'The university is near.']
-], [
-  ['I have ___ apple.', ['an', 'a', 'the'], 'an', 'قبل صوت متحرك نستخدم an.'],
-  ['She is ___ teacher.', ['a', 'an', 'the'], 'a', 'قبل صوت ساكن نستخدم a.'],
-  ['"university" takes "a" because:', ['يبدأ بصوت ساكن /juː/', 'يبدأ بحرف متحرك', 'كلمة طويلة'], 'يبدأ بصوت ساكن /juː/', 'رغم أن الحرف u، الصوت ساكن.'],
-  ['"hour" takes "an" because:', ['h صامتة', 'كلمة قصيرة', 'جمع'], 'h صامتة', 'الحرف h لا يُنطق.']
-]),
-
-L(40, 'صيغ الجمع', [
-  ['Books', 'كتب'], ['Children', 'أطفال'], ['Women', 'نساء'], ['Men', 'رجال'],
-  ['Feet', 'أقدام'], ['Teeth', 'أسنان'], ['People', 'أشخاص'], ['Sheep', 'خراف'],
-  ['Fish', 'أسماك'], ['Mice', 'فئران']
-], [
-  ['لدي ثلاثة كتب.', 'I have three books.'],
-  ['الأطفال يلعبون.', 'The children are playing.'],
-  ['النساء يعملن.', 'The women are working.'],
-  ['هناك أرجل كثيرة.', 'There are many feet.'],
-  ['أسنانك نظيفة.', 'Your teeth are clean.']
-], [
-  ['Plural of "child" is:', ['children', 'childs', 'childes'], 'children', 'جمع شاذ.'],
-  ['Plural of "foot" is:', ['feet', 'foots', 'footes'], 'feet', 'جمع شاذ.'],
-  ['Plural of "man" is:', ['men', 'mans', 'menes'], 'men', 'جمع شاذ.'],
-  ['Plural of "sheep" is:', ['sheep', 'sheeps', 'sheepes'], 'sheep', 'Sheep لا تتغير.']
-])
-
-);
-
-/* ===== الدروس 41 - 50 ===== */
-window.LESSONS_A1.push(
-
-L(41, 'المعدود وغير المعدود: some / any / much / many', [
-  ['Some', 'بعض'], ['Any', 'أي'], ['Much', 'كثير (غير معدود)'], ['Many', 'كثير (معدود)'],
-  ['A lot of', 'الكثير من'], ['Water', 'ماء'], ['Rice', 'أرز'], ['Money', 'مال'],
-  ['People', 'أشخاص'], ['Time', 'وقت']
-], [
-  ['عندي بعض الماء.', 'I have some water.'],
-  ['هل لديك أي أطفال؟', 'Do you have any children?'],
-  ['ليس لدينا وقت كثير.', 'We don’t have much time.'],
-  ['هناك أموال كثيرة.', 'There is a lot of money.'],
-  ['كم عدد الطلاب؟', 'How many students are there?']
-], [
-  ['I have ___ water.', ['some', 'many', 'a'], 'some', 'Some مع غير المعدود في الإثبات.'],
-  ['Do you have ___ questions?', ['any', 'some', 'much'], 'any', 'Any في السؤال والنفي.'],
-  ['"much" is used with:', ['غير المعدود', 'المعدود', 'الجمع'], 'غير المعدود', 'Much مع غير المعدود.'],
-  ['"many" is used with:', ['المعدود', 'غير المعدود', 'المفرد'], 'المعدود', 'Many مع المعدود.']
-]),
-
-L(42, 'ظروف التكرار', [
-  ['Always', 'دائماً'], ['Usually', 'عادةً'], ['Often', 'غالباً'], ['Sometimes', 'أحياناً'],
-  ['Never', 'أبداً'], ['Rarely', 'نادراً'], ['Occasionally', 'من حين لآخر'], ['Every day', 'كل يوم'],
-  ['Once', 'مرة'], ['Twice', 'مرتين']
-], [
-  ['دائماً أستيقظ مبكراً.', 'I always wake up early.'],
-  ['عادةً أشرب القهوة.', 'I usually drink coffee.'],
-  ['أحياناً أذهب إلى السوق.', 'I sometimes go to the market.'],
-  ['لا أذهب أبداً.', 'I never go.'],
-  ['أذهب مرتين في الأسبوع.', 'I go twice a week.']
-], [
-  ['I ___ wake up early.', ['always', 'always to', 'to always'], 'always', 'ظرف التكرار قبل الفعل الأساسي.'],
-  ['"never" means:', ['أبداً', 'دائماً', 'غالباً'], 'أبداً', 'Never تعني أبداً.'],
-  ['"always" means:', ['دائماً', 'أبداً', 'أحياناً'], 'دائماً', 'Always تعني دائماً.'],
-  ['Position of frequency adverb:', ['قبل الفعل الأساسي', 'بعد الفعل', 'آخر الجملة'], 'قبل الفعل الأساسي', 'يوضع عادةً قبل الفعل الأساسي.']
-]),
-
-L(43, 'المقارنة (Comparatives)', [
-  ['Taller', 'أطول'], ['Shorter', 'أقصر'], ['Older', 'أكبر'], ['Younger', 'أصغر'],
-  ['Bigger', 'أكبر حجماً'], ['Smaller', 'أصغر'], ['Better', 'أفضل'], ['Worse', 'أسوأ'],
-  ['Than', 'من'], ['More', 'أكثر']
-], [
-  ['أخي أطول مني.', 'My brother is taller than me.'],
-  ['القاهرة أكبر من أسيوط.', 'Cairo is bigger than Asyut.'],
-  ['هذه السيارة أفضل من تلك.', 'This car is better than that one.'],
-  ['هو أصغر من أخته.', 'He is younger than his sister.'],
-  ['هذا الكتاب أكثر إثارة.', 'This book is more interesting.']
-], [
-  ['She is ___ than me.', ['taller', 'tall', 'tallest'], 'taller', 'المقارنة: taller + than.'],
-  ['This is ___ than that.', ['better', 'good', 'best'], 'better', 'مقارنة good هي better.'],
-  ['Comparative of "big":', ['bigger', 'biger', 'more big'], 'bigger', 'نضاعف الحرف الأخير ثم ed.'],
-  ['Comparative of "expensive":', ['more expensive', 'expensiver', 'expensivest'], 'more expensive', 'الصفات الطويلة تأخذ more.']
-]),
-
-L(44, 'التفضيل (Superlatives)', [
-  ['The tallest', 'الأطول'], ['The best', 'الأفضل'], ['The biggest', 'الأكبر'], ['The most beautiful', 'الأجمل'],
-  ['The oldest', 'الأقدم'], ['The worst', 'الأسوأ'], ['In the world', 'في العالم'], ['Of all', 'من بين الكل'],
-  ['The most', 'الأكثر'], ['The least', 'الأقل']
-], [
-  ['هو الأطول في الصف.', 'He is the tallest in the class.'],
-  ['هذه أفضل سيارة.', 'This is the best car.'],
-  ['إنها أجمل مدينة.', 'It is the most beautiful city.'],
-  ['القاهرة أكبر مدينة في مصر.', 'Cairo is the biggest city in Egypt.'],
-  ['هذا أسوأ فيلم.', 'This is the worst movie.']
-], [
-  ['She is ___ in the class.', ['the tallest', 'taller', 'tall'], 'the tallest', 'التفضيل: the + tallest.'],
-  ['Superlative of "good":', ['the best', 'the goodest', 'better'], 'the best', 'Good → best.'],
-  ['Superlative with long adjectives:', ['the most + adj', 'adj + est', 'more + adj'], 'the most + adj', 'الصفات الطويلة: the most.'],
-  ['"biggest" is superlative of:', ['big', 'bigger', 'bigly'], 'big', 'Big → bigger → biggest.']
-]),
-
-L(45, 'صيغة الأمر (Imperatives)', [
-  ['Sit down', 'اجلس'], ['Stand up', 'قف'], ['Open', 'افتح'], ['Close', 'أغلق'],
-  ['Come here', 'تعال هنا'], ['Don’t', 'لا'], ['Please', 'من فضلك'], ['Listen', 'استمع'],
-  ['Stop', 'توقف'], ['Look', 'انظر']
-], [
-  ['اجلس من فضلك.', 'Sit down, please.'],
-  ['افتح الكتاب.', 'Open the book.'],
-  ['لا تتأخر.', 'Don’t be late.'],
-  ['استمع إلي.', 'Listen to me.'],
-  ['انظر إلى السبورة.', 'Look at the board.']
-], [
-  ['___ the door.', ['Open', 'Opens', 'Opening'], 'Open', 'الأمر بالفعل الأساسي.'],
-  ['___ smoke here.', ['Don’t', 'Not', 'No'], 'Don’t', 'النفي في الأمر: Don’t + فعل.'],
-  ['Imperative form of "come":', ['Come', 'Comes', 'Coming'], 'Come', 'الأمر: الفعل الأساسي.'],
-  ['Imperatives are used for:', ['الأوامر والطلبات', 'الماضي', 'المستقبل'], 'الأوامر والطلبات', 'صيغة الأمر للأوامر والطلبات.']
-]),
-
-L(46, 'ضمائر المفعول (Object Pronouns)', [
-  ['Me', 'إياي'], ['You', 'إياك'], ['Him', 'إياه'], ['Her', 'إياها'], ['It', 'إياه / إياها'],
-  ['Us', 'إيانا'], ['Them', 'إياهم'], ['Love', 'يحب'], ['Help', 'يساعد'],
-  ['See', 'يرى'], ['Know', 'يعرف']
-], [
-  ['أحبك.', 'I love you.'],
-  ['أعرفه.', 'I know him.'],
-  ['ساعدهم.', 'Help them.'],
-  ['شاهدتها.', 'I saw her.'],
-  ['هل يمكنك مساعدتي؟', 'Can you help me?']
-], [
-  ['I love ___ (she).', ['her', 'she', 'hers'], 'her', 'ضمير مفعول she هو her.'],
-  ['She helped ___ (I).', ['me', 'I', 'my'], 'me', 'ضمير مفعول I هو me.'],
-  ['Object of "he" is:', ['him', 'he', 'his'], 'him', 'He → him.'],
-  ['Object of "they" is:', ['them', 'they', 'their'], 'them', 'They → them.']
-]),
-
-L(47, 'الملكية بـ ’s', [
-  ['Ahmed’s', 'خاص بأحمد'], ['My brother’s', 'خاص بأخي'], ['My mother’s', 'خاص بأمي'],
-  ['Sara’s', 'خاص بسارة'], ['House', 'منزل'], ['Car', 'سيارة'], ['Book', 'كتاب'],
-  ['Friend', 'صديق'], ['Name', 'اسم'], ['Possessive', 'ملكية']
-], [
-  ['هذا كتاب أحمد.', 'This is Ahmed’s book.'],
-  ['سيارة أمي جديدة.', 'My mother’s car is new.'],
-  ['صديق أخي طبيب.', 'My brother’s friend is a doctor.'],
-  ['بيت سارة كبير.', 'Sara’s house is big.'],
-  ['ما اسم صديقك؟', 'What is your friend’s name?']
-], [
-  ['This is ___ book.', ['Ahmed’s', 'Ahmed', 'Ahmeds'], 'Ahmed’s', 'نضيف ’s للملكية.'],
-  ['___ car is red.', ['Sara’s', 'Sara', 'Saras'], 'Sara’s', 'الملكية: Sara’s.'],
-  ['Possessive ’s shows:', ['الملكية', 'الجمع', 'الماضي'], 'الملكية', '’s تدل على الملكية.'],
-  ['"my brother’s car" means:', ['سيارة أخي', 'أخي وسيارة', 'سيارة وأخ'], 'سيارة أخي', 'الملكية تعني سيارة أخي.']
-]),
-
-L(48, 'أشهر السنة والتواريخ', [
-  ['January', 'يناير'], ['February', 'فبراير'], ['March', 'مارس'], ['April', 'أبريل'],
-  ['May', 'مايو'], ['June', 'يونيو'], ['July', 'يوليو'], ['August', 'أغسطس'],
-  ['September', 'سبتمبر'], ['October', 'أكتوبر'], ['November', 'نوفمبر'], ['December', 'ديسمبر']
-], [
-  ['عيد ميلادي في مارس.', 'My birthday is in March.'],
-  ['الشهر الأول هو يناير.', 'The first month is January.'],
-  ['نذهب في يوليو.', 'We go in July.'],
-  ['أعيادنا في ديسمبر.', 'Our holidays are in December.'],
-  ['ما تاريخ اليوم؟', 'What is the date today?']
-], [
-  ['First month of the year:', ['January', 'February', 'December'], 'January', 'يناير هو الشهر الأول.'],
-  ['"March" is month number:', ['3', '5', '1'], '3', 'مارس هو الشهر الثالث.'],
-  ['We use ___ with months.', ['in', 'on', 'at'], 'in', 'نستخدم in مع الأشهر.'],
-  ['December is month number:', ['12', '10', '2'], '12', 'ديسمبر هو الشهر الثاني عشر.']
-]),
-
-L(49, 'الأرقام الترتيبية', [
-  ['First', 'الأول'], ['Second', 'الثاني'], ['Third', 'الثالث'], ['Fourth', 'الرابع'],
-  ['Fifth', 'الخامس'], ['Sixth', 'السادس'], ['Seventh', 'السابع'], ['Eighth', 'الثامن'],
-  ['Ninth', 'التاسع'], ['Tenth', 'العاشر']
-], [
-  ['هو الأول في الفصل.', 'He is the first in the class.'],
-  ['اليوم الثالث من الأسبوع.', 'It is the third day of the week.'],
-  ['أخي الثاني.', 'My brother is the second.'],
-  ['الشهر الخامس هو مايو.', 'The fifth month is May.'],
-  ['هذا هو العاشر.', 'This is the tenth.']
-], [
-  ['Ordinal of "one":', ['first', 'oneth', 'one'], 'first', 'One → first.'],
-  ['"3rd" is:', ['third', 'thirth', 'threeth'], 'third', '3rd = third.'],
-  ['"second" means:', ['الثاني', 'الأول', 'الثالث'], 'الثاني', 'Second تعني الثاني.'],
-  ['Ordinal of "five":', ['fifth', 'fiveth', 'five'], 'fifth', 'Five → fifth.']
-]),
-
-L(50, 'الساعة بالتفصيل', [
-  ['O’clock', 'تمام الساعة'], ['Half past', 'والنصف'], ['Quarter past', 'والربع'],
-  ['Quarter to', 'إلا ربعاً'], ['A.M.', 'صباحاً'], ['P.M.', 'مساءً'], ['Noon', 'الظهر'],
-  ['Midnight', 'منتصف الليل'], ['Sharp', 'تماماً'], ['About', 'حوالي']
-], [
-  ['الساعة الآن الثالثة تماماً.', 'It is three o’clock.'],
-  ['الساعة الثالثة والنصف.', 'It is half past three.'],
-  ['الساعة الثالثة والربع.', 'It is quarter past three.'],
-  ['الساعة الرابعة إلا ربعاً.', 'It is quarter to four.'],
-  ['الاجتماع في الثانية عشرة ظهراً.', 'The meeting is at twelve noon.']
-], [
-  ['Half past three =', ['3:30', '3:15', '2:30'], '3:30', 'Half past = والنصف.'],
-  ['Quarter to four =', ['3:45', '4:15', '4:45'], '3:45', 'Quarter to = إلا ربعاً.'],
-  ['12:00 PM is:', ['noon', 'midnight', 'morning'], 'noon', '12:00 PM = الظهر.'],
-  ['Quarter past two =', ['2:15', '2:45', '1:45'], '2:15', 'Quarter past = والربع.']
-])
-
-);
-
-/* ===== الدروس 51 - 60 ===== */
-window.LESSONS_A1.push(
-
-L(51, 'الأرقام الكبيرة والكميات', [
-  ['Hundred', 'مئة'], ['Thousand', 'ألف'], ['Million', 'مليون'], ['Billion', 'مليار'],
-  ['Half', 'نصف'], ['Quarter', 'ربع'], ['Pair', 'زوج'], ['Dozen', 'دستة'],
-  ['Double', 'ضعف'], ['Single', 'واحد / فردي']
-], [
-  ['مئة قلم.', 'One hundred pens.'],
-  ['ألف شخص.', 'One thousand people.'],
-  ['نصف الكعكة.', 'Half the cake.'],
-  ['كيلو تفاح.', 'A kilo of apples.'],
-  ['اشتريت دستة بيض.', 'I bought a dozen eggs.']
-], [
-  ['100 =', ['one hundred', 'one thousand', 'ten'], 'one hundred', '100 = one hundred.'],
-  ['1,000 =', ['one thousand', 'one hundred', 'one million'], 'one thousand', '1,000 = one thousand.'],
-  ['Half of 10 =', ['5', '2', '20'], '5', 'نصف العشرة خمسة.'],
-  ['A dozen =', ['12', '10', '20'], '12', 'الدستة 12.']
-]),
-
-L(52, 'الاتجاهات', [
-  ['Left', 'يسار'], ['Right', 'يمين'], ['Straight', 'مستقيم'], ['Turn', 'انعطف'],
-  ['Corner', 'زاوية'], ['Opposite', 'مقابل'], ['Between', 'بين'], ['Near', 'قريب'],
-  ['Far', 'بعيد'], ['Cross', 'يعبر']
-], [
-  ['اذهب إلى اليمين.', 'Go right.'],
-  ['استمر مستقيماً.', 'Go straight.'],
-  ['المستشفى على اليسار.', 'The hospital is on the left.'],
-  ['البنك مقابل المسجد.', 'The bank is opposite the mosque.'],
-  ['انعطف عند الزاوية.', 'Turn at the corner.']
-], [
-  ['Turn ___ at the corner.', ['left', 'in', 'at'], 'left', 'Left تعني يسار.'],
-  ['Go ___ ahead.', ['straight', 'right', 'left'], 'straight', 'Straight تعني مستقيم.'],
-  ['"opposite" means:', ['مقابل', 'بجانب', 'خلف'], 'مقابل', 'Opposite تعني مقابل.'],
-  ['"near" means:', ['قريب', 'بعيد', 'فوق'], 'قريب', 'Near تعني قريب.']
-]),
-
-L(53, 'في الفندق', [
-  ['Hotel', 'فندق'], ['Room', 'غرفة'], ['Key', 'مفتاح'], ['Check in', 'تسجيل الوصول'],
-  ['Check out', 'تسجيل المغادرة'], ['Reception', 'استقبال'], ['Single room', 'غرفة مفردة'],
-  ['Double room', 'غرفة مزدوجة'], ['Reservation', 'حجز'], ['Breakfast', 'إفطار']
-], [
-  ['أريد غرفة مفردة.', 'I would like a single room.'],
-  ['لدي حجز.', 'I have a reservation.'],
-  ['المفتاح في الاستقبال.', 'The key is at reception.'],
-  ['متى الإفطار؟', 'When is breakfast?'],
-  ['أريد تسجيل المغادرة.', 'I want to check out.']
-], [
-  ['"check in" means:', ['تسجيل الوصول', 'تسجيل المغادرة', 'الحجز'], 'تسجيل الوصول', 'Check in = تسجيل الوصول.'],
-  ['"reception" means:', ['استقبال', 'غرفة', 'مفتاح'], 'استقبال', 'Reception = استقبال.'],
-  ['A room for one person:', ['single room', 'double room', 'big room'], 'single room', 'Single room = غرفة مفردة.'],
-  ['"reservation" means:', ['حجز', 'فاتورة', 'مفتاح'], 'حجز', 'Reservation = حجز.']
-]),
-
-L(54, 'عند الطبيب', [
-  ['Doctor', 'طبيب'], ['Patient', 'مريض'], ['Headache', 'صداع'], ['Fever', 'حمى'], ['Cough', 'سعال'],
-  ['Medicine', 'دواء'], ['Prescription', 'وصفة طبية'], ['Pain', 'ألم'], ['Sick', 'مريض'],
-  ['Healthy', 'صحي']
-], [
-  ['أشعر بالصداع.', 'I have a headache.'],
-  ['لدي حمى.', 'I have a fever.'],
-  ['أحتاج دواء.', 'I need medicine.'],
-  ['اشرب الماء وارتاح.', 'Drink water and rest.'],
-  ['أين يؤلمك؟', 'Where does it hurt?']
-], [
-  ['I have a ___.', ['headache', 'doctor', 'medicine'], 'headache', 'Headache = صداع.'],
-  ['"prescription" means:', ['وصفة طبية', 'دواء', 'طبيب'], 'وصفة طبية', 'Prescription = وصفة طبية.'],
-  ['A ___ examines patients.', ['doctor', 'driver', 'teacher'], 'doctor', 'الطبيب يفحص المرضى.'],
-  ['"healthy" means:', ['صحي', 'مريض', 'متعب'], 'صحي', 'Healthy = صحي.']
-]),
-
-L(55, 'في المطار', [
-  ['Airport', 'مطار'], ['Passport', 'جواز سفر'], ['Luggage', 'أمتعة'], ['Boarding pass', 'بطاقة صعود'],
-  ['Gate', 'بوابة'], ['Flight', 'رحلة جوية'], ['Departure', 'مغادرة'], ['Arrival', 'وصول'],
-  ['Delay', 'تأخير'], ['Seat', 'مقعد']
-], [
-  ['أين بوابة الطيران؟', 'Where is the gate?'],
-  ['هذه تذكرتي وجواز سفري.', 'This is my ticket and passport.'],
-  ['الرحلة متأخرة.', 'The flight is delayed.'],
-  ['أين حقيبتي؟', 'Where is my luggage?'],
-  ['أحتاج بطاقة الصعود.', 'I need a boarding pass.']
-], [
-  ['You need a ___ to travel abroad.', ['passport', 'menu', 'bill'], 'passport', 'جواز السفر للسفر.'],
-  ['"luggage" means:', ['أمتعة', 'طعام', 'تذكرة'], 'أمتعة', 'Luggage = أمتعة.'],
-  ['"delay" means:', ['تأخير', 'وصول', 'مغادرة'], 'تأخير', 'Delay = تأخير.'],
-  ['You board a plane at the ___.', ['gate', 'kitchen', 'garden'], 'gate', 'البوابة = gate.']
-]),
-
-L(56, 'الإعجاب والتفضيل: love / like / hate + ing', [
-  ['Love', 'يحب بشدة'], ['Like', 'يحب'], ['Enjoy', 'يستمتع'], ['Hate', 'يكره'],
-  ['Dislike', 'لا يحب'], ['Prefer', 'يفضل'], ['Interested in', 'مهتم بـ'], ['Favourite', 'المفضل'],
-  ['Reading', 'القراءة'], ['Swimming', 'السباحة']
-], [
-  ['أحب القراءة.', 'I love reading.'],
-  ['أكره الرياضيات.', 'I hate math.'],
-  ['أفضل الشاي.', 'I prefer tea.'],
-  ['أنا مهتم بالموسيقى.', 'I am interested in music.'],
-  ['ما هو طعامك المفضل؟', 'What is your favourite food?']
-], [
-  ['After "love/like/hate" we use:', ['V-ing', 'to + V', 'V + ed'], 'V-ing', 'نستخدم الفعل + ing.'],
-  ['I enjoy ___.', ['reading', 'read', 'reads'], 'reading', 'Enjoy + V-ing.'],
-  ['"prefer" means:', ['يفضل', 'يكره', 'يحب'], 'يفضل', 'Prefer = يفضل.'],
-  ['"favourite" means:', ['المفضل', 'المكروه', 'الممل'], 'المفضل', 'Favourite = المفضل.']
-]),
-
-L(57, 'الهوايات ووقت الفراغ', [
-  ['Hobby', 'هواية'], ['Reading', 'القراءة'], ['Writing', 'الكتابة'], ['Drawing', 'الرسم'],
-  ['Painting', 'التلوين'], ['Singing', 'الغناء'], ['Dancing', 'الرقص'], ['Cooking', 'الطبخ'],
-  ['Swimming', 'السباحة'], ['Hiking', 'المشي الطويل']
-], [
-  ['هوايتي القراءة.', 'My hobby is reading.'],
-  ['أحب الرسم.', 'I like drawing.'],
-  ['أطبخ في وقتي الحر.', 'I cook in my free time.'],
-  ['ألعب كرة القدم.', 'I play football.'],
-  ['ما هوايتك؟', 'What is your hobby?']
-], [
-  ['"hobby" means:', ['هواية', 'عمل', 'طعام'], 'هواية', 'Hobby = هواية.'],
-  ['A person who paints is interested in:', ['painting', 'cooking', 'singing'], 'painting', 'Painting = التلوين/الرسم.'],
-  ['"dancing" means:', ['الرقص', 'الغناء', 'السباحة'], 'الرقص', 'Dancing = الرقص.'],
-  ['Free time activity:', ['hobby', 'work', 'school'], 'hobby', 'الهواية نشاط وقت الفراغ.']
-]),
-
-L(58, 'الرياضة', [
-  ['Football', 'كرة القدم'], ['Basketball', 'كرة السلة'], ['Tennis', 'التنس'], ['Swimming', 'السباحة'],
-  ['Running', 'الجري'], ['Cycling', 'ركوب الدراجة'], ['Team', 'فريق'], ['Player', 'لاعب'],
-  ['Match', 'مباراة'], ['Coach', 'مدرب']
-], [
-  ['أحب كرة القدم.', 'I love football.'],
-  ['هو لاعب ممتاز.', 'He is an excellent player.'],
-  ['نلعب التنس.', 'We play tennis.'],
-  ['المباراة اليوم.', 'The match is today.'],
-  ['المدرب في الملعب.', 'The coach is at the field.']
-], [
-  ['A person who plays sport:', ['player', 'coach', 'referee'], 'player', 'Player = لاعب.'],
-  ['A group of players:', ['team', 'match', 'ball'], 'team', 'Team = فريق.'],
-  ['"match" means:', ['مباراة', 'مدرب', 'لاعب'], 'مباراة', 'Match = مباراة.'],
-  ['A person who trains players:', ['coach', 'player', 'fan'], 'coach', 'Coach = مدرب.']
-]),
-
-L(59, 'التكنولوجيا والهواتف', [
-  ['Phone', 'هاتف'], ['Computer', 'حاسوب'], ['Internet', 'إنترنت'], ['Email', 'بريد إلكتروني'],
-  ['Message', 'رسالة'], ['Call', 'مكالمة'], ['Camera', 'كاميرا'], ['Screen', 'شاشة'],
-  ['Battery', 'بطارية'], ['Charge', 'يشحن']
-], [
-  ['هاتفي ميت (نفدت بطاريته).', 'My phone is dead.'],
-  ['أحتاج للاتصال.', 'I need to call.'],
-  ['الإنترنت بطيء.', 'The internet is slow.'],
-  ['أنا أرسل رسالة.', 'I am sending a message.'],
-  ['أحتاج لشحن هاتفي.', 'I need to charge my phone.']
-], [
-  ['"battery" means:', ['بطارية', 'شاشة', 'كاميرا'], 'بطارية', 'Battery = بطارية.'],
-  ['To give power to a phone:', ['charge', 'call', 'send'], 'charge', 'Charge = يشحن.'],
-  ['"screen" means:', ['شاشة', 'بطارية', 'رسالة'], 'شاشة', 'Screen = شاشة.'],
-  ['A written message sent online:', ['email', 'battery', 'screen'], 'email', 'Email = بريد إلكتروني.']
-]),
-
-L(60, 'الأفلام والترفيه', [
-  ['Movie', 'فيلم'], ['Cinema', 'سينما'], ['Theatre', 'مسرح'], ['Actor', 'ممثل'],
-  ['Actress', 'ممثلة'], ['Film', 'فيلم'], ['Watch', 'يشاهد'], ['Funny', 'مضحك'],
-  ['Boring', 'ممل'], ['Interesting', 'ممتع / مثير للاهتمام']
-], [
-  ['أحب الأفلام.', 'I love movies.'],
-  ['الفيلم ممتع.', 'The movie is interesting.'],
-  ['دعنا نذهب إلى السينما.', 'Let’s go to the cinema.'],
-  ['هذا المسلسل ممل.', 'This series is boring.'],
-  ['من هو ممثلك المفضل؟', 'Who is your favourite actor?']
-], [
-  ['We watch a movie at the ___.', ['cinema', 'kitchen', 'market'], 'cinema', 'السينما = cinema.'],
-  ['"boring" means:', ['ممل', 'ممتع', 'مضحك'], 'ممل', 'Boring = ممل.'],
-  ['A female actor:', ['actress', 'actor', 'player'], 'actress', 'Actress = ممثلة.'],
-  ['"interesting" means:', ['مثير للاهتمام', 'ممل', 'غريب'], 'مثير للاهتمام', 'Interesting = مثير للاهتمام.']
-])
-
-);
-
-/* ===== الدروس 61 - 70 ===== */
-window.LESSONS_A1.push(
-
-L(61, 'المشاعر والأحاسيس', [
-  ['Happy', 'سعيد'], ['Sad', 'حزين'], ['Angry', 'غاضب'], ['Tired', 'متعب'], ['Hungry', 'جائع'],
-  ['Thirsty', 'عطشان'], ['Bored', 'مملول'], ['Excited', 'متحمس'], ['Afraid', 'خائف'],
-  ['Surprised', 'متفاجئ']
-], [
-  ['أنا سعيد.', 'I am happy.'],
-  ['هي حزينة.', 'She is sad.'],
-  ['هم متعبون.', 'They are tired.'],
-  ['أشعر بالبرد.', 'I am cold.'],
-  ['لماذا أنت غاضب؟', 'Why are you angry?']
-], [
-  ['I feel ___.', ['sad', 'sadness', 'sadly'], 'sad', 'نستخدم الصفة بعد feel.'],
-  ['"afraid" means:', ['خائف', 'سعيد', 'غاضب'], 'خائف', 'Afraid = خائف.'],
-  ['"excited" means:', ['متحمس', 'متعب', 'حزين'], 'متحمس', 'Excited = متحمس.'],
-  ['Opposite of happy:', ['sad', 'glad', 'angry'], 'sad', 'Sad عكس happy.']
-]),
-
-L(62, 'صفات الشخصية', [
-  ['Friendly', 'ودود'], ['Kind', 'لطيف'], ['Funny', 'مضحك'], ['Smart', 'ذكي'], ['Shy', 'خجول'],
-  ['Confident', 'واثق'], ['Patient', 'صبور'], ['Generous', 'كريم'], ['Honest', 'صادق'],
-  ['Lazy', 'كسول']
-], [
-  ['صديقي ودود.', 'My friend is friendly.'],
-  ['هي ذكية.', 'She is smart.'],
-  ['هو خجول.', 'He is shy.'],
-  ['معلمتي صبورة.', 'My teacher is patient.'],
-  ['أخي كسول.', 'My brother is lazy.']
-], [
-  ['A person who tells the truth is ___.', ['honest', 'lazy', 'shy'], 'honest', 'Honest = صادق.'],
-  ['A person who shares with others is ___.', ['generous', 'lazy', 'shy'], 'generous', 'Generous = كريم.'],
-  ['"patient" means:', ['صبور', 'غاضب', 'ممل'], 'صبور', 'Patient = صبور.'],
-  ['Opposite of hardworking:', ['lazy', 'smart', 'kind'], 'lazy', 'Lazy = كسول.']
-]),
-
-L(63, 'وصف المظهر', [
-  ['Tall', 'طويل'], ['Short', 'قصير'], ['Thin', 'نحيف'], ['Fat', 'سمين'], ['Young', 'شاب'],
-  ['Old', 'كبير'], ['Beautiful', 'جميل'], ['Handsome', 'وسيم'], ['Curly hair', 'شعر مجعد'],
-  ['Straight hair', 'شعر مستقيم']
-], [
-  ['أخي طويل.', 'My brother is tall.'],
-  ['صديقتي جميلة.', 'My friend is beautiful.'],
-  ['جدي كبير السن.', 'My grandfather is old.'],
-  ['شعري مجعد.', 'My hair is curly.'],
-  ['هو وسيم.', 'He is handsome.']
-], [
-  ['My hair is ___.', ['curly', 'curls', 'curling'], 'curly', 'Curly = مجعد.'],
-  ['A man who looks good is ___.', ['handsome', 'beautiful', 'ugly'], 'handsome', 'Handsome = وسيم.'],
-  ['Opposite of thin:', ['fat', 'tall', 'short'], 'fat', 'Fat = سمين.'],
-  ['"short" means:', ['قصير', 'طويل', 'نحيف'], 'قصير', 'Short = قصير.']
-]),
-
-L(64, 'وصف الأشياء', [
-  ['Big', 'كبير'], ['Small', 'صغير'], ['New', 'جديد'], ['Old', 'قديم'], ['Heavy', 'ثقيل'],
-  ['Light', 'خفيف'], ['Expensive', 'غالي'], ['Cheap', 'رخيص'], ['Beautiful', 'جميل'],
-  ['Ugly', 'قبيح']
-], [
-  ['هذا كتاب جديد.', 'This is a new book.'],
-  ['الحقيبة ثقيلة.', 'The bag is heavy.'],
-  ['السيارة غالية.', 'The car is expensive.'],
-  ['البيت جميل.', 'The house is beautiful.'],
-  ['الهاتف خفيف.', 'The phone is light.']
-], [
-  ['The bag is very ___. I can’t carry it.', ['heavy', 'light', 'cheap'], 'heavy', 'Heavy = ثقيل.'],
-  ['Opposite of new:', ['old', 'big', 'small'], 'old', 'Old = قديم.'],
-  ['"cheap" means:', ['رخيص', 'غالي', 'ثقيل'], 'رخيص', 'Cheap = رخيص.'],
-  ['Opposite of beautiful:', ['ugly', 'nice', 'good'], 'ugly', 'Ugly = قبيح.']
-]),
-
-L(65, 'وصف الأماكن', [
-  ['Busy', 'مزدحم'], ['Quiet', 'هادئ'], ['Noisy', 'صاخب'], ['Clean', 'نظيف'], ['Dirty', 'متسخ'],
-  ['Crowded', 'مزدحم'], ['Peaceful', 'هادئ / مسالم'], ['Modern', 'حديث'], ['Beautiful', 'جميل'],
-  ['Old', 'قديم']
-], [
-  ['المدينة مزدحمة.', 'The city is busy.'],
-  ['الحديقة هادئة.', 'The park is quiet.'],
-  ['الشارع نظيف.', 'The street is clean.'],
-  ['السوق صاخب.', 'The market is noisy.'],
-  ['المنزل حديث.', 'The house is modern.']
-], [
-  ['A place with many people:', ['crowded', 'quiet', 'clean'], 'crowded', 'Crowded = مزدحم.'],
-  ['Opposite of noisy:', ['quiet', 'busy', 'clean'], 'quiet', 'Quiet = هادئ.'],
-  ['"dirty" means:', ['متسخ', 'نظيف', 'حديث'], 'متسخ', 'Dirty = متسخ.'],
-  ['Opposite of modern:', ['old', 'new', 'clean'], 'old', 'Old = قديم.']
-]),
-
-L(66, 'أدوات الربط', [
-  ['And', 'و'], ['But', 'لكن'], ['Or', 'أو'], ['Because', 'لأن'], ['So', 'لذلك'],
-  ['Also', 'أيضاً'], ['Too', 'أيضاً'], ['However', 'لكن'], ['Although', 'رغم أن'],
-  ['If', 'إذا']
-], [
-  ['أحب الشاي والقهوة.', 'I like tea and coffee.'],
-  ['هو ذكي لكنه خجول.', 'He is smart but shy.'],
-  ['أنا متعب لأنني عملت.', 'I am tired because I worked.'],
-  ['أذهب أو أبقى.', 'I go or stay.'],
-  ['إذا أمطرت، سنبقى.', 'If it rains, we will stay.']
-], [
-  ['I am tired ___ I worked.', ['because', 'but', 'or'], 'because', 'Because = لأن.'],
-  ['He is smart ___ shy.', ['but', 'and', 'or'], 'but', 'But = لكن.'],
-  ['"so" means:', ['لذلك', 'لأن', 'لكن'], 'لذلك', 'So = لذلك.'],
-  ['"although" means:', ['رغم أن', 'بسبب', 'أيضاً'], 'رغم أن', 'Although = رغم أن.']
-]),
-
-L(67, 'الطلبات المهذبة', [
-  ['Could you', 'هل يمكنك'], ['Would you', 'هل تود'], ['Can you', 'هل تستطيع'],
-  ['Please', 'من فضلك'], ['May I', 'هل يمكنني'], ['Excuse me', 'عذراً'],
-  ['Sorry', 'آسف'], ['Pardon', 'عذراً'], ['Kindly', 'بلطف'], ['Thank you', 'شكراً']
-], [
-  ['هل يمكنك مساعدتي؟', 'Could you help me?'],
-  ['هل تمانع فتح النافذة؟', 'Would you mind opening the window?'],
-  ['هل يمكنني الدخول؟', 'May I come in?'],
-  ['من فضلك، أعطني الماء.', 'Please, give me water.'],
-  ['عذراً، أين الحمام؟', 'Excuse me, where is the bathroom?']
-], [
-  ['___ I come in?', ['May', 'Do', 'Am'], 'May', 'May I = هل يمكنني.'],
-  ['___ you help me, please?', ['Could', 'Are', 'Is'], 'Could', 'Could you = طلب مهذب.'],
-  ['A polite way to say "I’m sorry":', ['Excuse me', 'Hey', 'No'], 'Excuse me', 'Excuse me أسلوب مهذب.'],
-  ['"Please" means:', ['من فضلك', 'شكراً', 'عذراً'], 'من فضلك', 'Please = من فضلك.']
-]),
-
-L(68, 'الدعوات والعروض', [
-  ['Would you like', 'هل تود'], ['Let’s', 'دعنا'], ['How about', 'ما رأيك في'], ['Invite', 'يدعو'],
-  ['Party', 'حفلة'], ['Free', 'متفرغ'], ['Join', 'ينضم'], ['Together', 'معاً'], ['Offer', 'عرض'],
-  ['Accept', 'يقبل']
-], [
-  ['هل تود الحضور؟', 'Would you like to come?'],
-  ['دعنا نذهب.', 'Let’s go.'],
-  ['ما رأيك في فيلم؟', 'How about a movie?'],
-  ['انضم إلينا.', 'Join us.'],
-  ['أنا متفرغ غداً.', 'I am free tomorrow.']
-], [
-  ['___ go to the park.', ['Let’s', 'Let', 'We'], 'Let’s', 'Let’s = دعنا.'],
-  ['Would you like ___ come?', ['to', 'for', 'at'], 'to', 'Would you like to + فعل.'],
-  ['"join" means:', ['ينضم', 'يدعو', 'يقبل'], 'ينضم', 'Join = ينضم.'],
-  ['"free" means:', ['متفرغ', 'مشغول', 'سعيد'], 'متفرغ', 'Free = متفرغ.']
-]),
-
-L(69, 'الاعتذار', [
-  ['Sorry', 'آسف'], ['Apologize', 'يعتذر'], ['Forgive me', 'سامحني'], ['My mistake', 'خطئي'],
-  ['No problem', 'لا مشكلة'], ['It’s okay', 'لا بأس'], ['Don’t worry', 'لا تقلق'],
-  ['Excuse me', 'عذراً'], ['Late', 'متأخر'], ['Fault', 'خطأ']
-], [
-  ['أنا آسف.', 'I am sorry.'],
-  ['أعتذر عن التأخير.', 'I apologize for being late.'],
-  ['لا مشكلة.', 'No problem.'],
-  ['لا تقلق.', 'Don’t worry.'],
-  ['هذا خطئي.', 'It’s my mistake.']
-], [
-  ['I ___ for being late.', ['apologize', 'sorry', 'excuse'], 'apologize', 'Apologize = يعتذر.'],
-  ['"No problem" means:', ['لا مشكلة', 'شكراً', 'آسف'], 'لا مشكلة', 'No problem = لا مشكلة.'],
-  ['A response to an apology:', ['It’s okay', 'Thank you', 'Hello'], 'It’s okay', 'It’s okay = لا بأس.'],
-  ['"forgive me" means:', ['سامحني', 'شكراً', 'من فضلك'], 'سامحني', 'Forgive me = سامحني.']
-]),
-
-L(70, 'شراء الملابس', [
-  ['Size', 'مقاس'], ['Small', 'صغير'], ['Medium', 'متوسط'], ['Large', 'كبير'],
-  ['Try on', 'يقيس'], ['Fitting room', 'غرفة القياس'], ['Fit', 'يناسب'], ['Suit', 'يلائم'],
-  ['Style', 'نمط'], ['Fashion', 'موضة']
-], [
-  ['ما مقاسك؟', 'What is your size?'],
-  ['هل يمكنني تجربته؟', 'Can I try it on?'],
-  ['هذا كبير جداً.', 'This is too big.'],
-  ['إنه يناسبني.', 'It fits me.'],
-  ['أين غرفة القياس؟', 'Where is the fitting room?']
-], [
-  ['Can I ___ it on?', ['try', 'fit', 'suit'], 'try', 'Try on = يقيس.'],
-  ['What is your ___?', ['size', 'fit', 'style'], 'size', 'Size = مقاس.'],
-  ['"It fits me" means:', ['يناسبني', 'كبير', 'صغير'], 'يناسبني', 'Fits = يناسب.'],
-  ['A room to try clothes:', ['fitting room', 'bedroom', 'kitchen'], 'fitting room', 'Fitting room = غرفة القياس.']
-])
-
-);
-
-/* ===== الدروس 71 - 80 ===== */
-window.LESSONS_A1.push(
-
-L(71, 'المال والدفع', [
-  ['Pay', 'يدفع'], ['Cash', 'نقد'], ['Credit card', 'بطاقة ائتمان'], ['Change', 'الباقي'],
-  ['Receipt', 'إيصال'], ['Cost', 'تكلفة'], ['Price', 'سعر'], ['Discount', 'خصم'],
-  ['Free', 'مجاني'], ['Total', 'الإجمالي']
-], [
-  ['كم السعر؟', 'How much is the price?'],
-  ['هل يمكنني الدفع بالبطاقة؟', 'Can I pay by card?'],
-  ['أعطني الإيصال.', 'Give me the receipt.'],
-  ['هل هناك خصم؟', 'Is there a discount?'],
-  ['الإجمالي عشرة دولارات.', 'The total is ten dollars.']
-], [
-  ['Can I ___ by card?', ['pay', 'paid', 'paying'], 'pay', 'بعد can نستخدم الفعل الأساسي.'],
-  ['"receipt" means:', ['إيصال', 'سعر', 'خصم'], 'إيصال', 'Receipt = إيصال.'],
-  ['"discount" means:', ['خصم', 'دفع', 'سعر'], 'خصم', 'Discount = خصم.'],
-  ['"change" here means:', ['الباقي', 'تغيير', 'تبديل'], 'الباقي', 'Change = الباقي من النقود.']
-]),
-
-L(72, 'الطبخ والطعام', [
-  ['Cook', 'يطبخ'], ['Boil', 'يغلي'], ['Fry', 'يقلي'], ['Bake', 'يخبز'], ['Cut', 'يقطع'],
-  ['Mix', 'يخلط'], ['Add', 'يضيف'], ['Recipe', 'وصفة'], ['Ingredient', 'مكون'],
-  ['Taste', 'يتذوق']
-], [
-  ['أطبخ العشاء.', 'I cook dinner.'],
-  ['أضف الملح.', 'Add salt.'],
-  ['اخلط المكونات.', 'Mix the ingredients.'],
-  ['هذا لذيذ.', 'This tastes delicious.'],
-  ['ما هي وصفة الكعكة؟', 'What is the cake recipe?']
-], [
-  ['___ salt to the soup.', ['Add', 'Cut', 'Mix'], 'Add', 'Add = يضيف.'],
-  ['"boil" means:', ['يغلي', 'يقلي', 'يخبز'], 'يغلي', 'Boil = يغلي.'],
-  ['"ingredient" means:', ['مكون', 'وصفة', 'طبق'], 'مكون', 'Ingredient = مكون.'],
-  ['To cook in an oven:', ['bake', 'boil', 'fry'], 'bake', 'Bake = يخبز.']
-]),
-
-L(73, 'العادات الصحية', [
-  ['Exercise', 'يمارس الرياضة'], ['Sleep', 'ينام'], ['Eat healthy', 'يأكل صحياً'], ['Drink water', 'يشرب الماء'],
-  ['Walk', 'يمشي'], ['Rest', 'يرتاح'], ['Smoke', 'يدخن'], ['Vegetables', 'خضروات'],
-  ['Fruits', 'فواكه'], ['Sugar', 'سكر']
-], [
-  ['أنام ثماني ساعات.', 'I sleep eight hours.'],
-  ['آكل الفواكه.', 'I eat fruits.'],
-  ['أتمشى يومياً.', 'I walk every day.'],
-  ['لا أدخن.', 'I don’t smoke.'],
-  ['أشرب الماء كثيراً.', 'I drink a lot of water.']
-], [
-  ['I ___ every day to stay fit.', ['exercise', 'smoke', 'sleep'], 'exercise', 'Exercise = يمارس الرياضة.'],
-  ['Smoking is bad. So, don’t ___.', ['smoke', 'walk', 'rest'], 'smoke', 'لا تدخن = don’t smoke.'],
-  ['"vegetables" means:', ['خضروات', 'فواكه', 'لحوم'], 'خضروات', 'Vegetables = خضروات.'],
-  ['To stay healthy you should:', ['sleep well', 'smoke', 'eat sugar'], 'sleep well', 'النوم الجيد صحي.']
-]),
-
-L(74, 'المواد الدراسية', [
-  ['Math', 'الرياضيات'], ['Science', 'العلوم'], ['English', 'الإنجليزية'], ['Arabic', 'العربية'],
-  ['History', 'التاريخ'], ['Geography', 'الجغرافيا'], ['Art', 'الفن'], ['Music', 'الموسيقى'],
-  ['PE', 'التربية البدنية'], ['Computer', 'الحاسوب']
-], [
-  ['أحب الرياضيات.', 'I like math.'],
-  ['الإنجليزية مفيدة.', 'English is useful.'],
-  ['التاريخ ممتع.', 'History is interesting.'],
-  ['ندرس الفن.', 'We study art.'],
-  ['ما هو درسك المفضل؟', 'What is your favourite subject?']
-], [
-  ['We study numbers in ___.', ['math', 'art', 'music'], 'math', 'Math = الرياضيات.'],
-  ['"history" means:', ['التاريخ', 'الجغرافيا', 'الفن'], 'التاريخ', 'History = التاريخ.'],
-  ['We sing in ___ class.', ['music', 'math', 'science'], 'music', 'Music = الموسيقى.'],
-  ['"subject" means:', ['مادة دراسية', 'مدرسة', 'كتاب'], 'مادة دراسية', 'Subject = مادة دراسية.']
-]),
-
-L(75, 'العمل وجدول اليوم', [
-  ['Meeting', 'اجتماع'], ['Boss', 'مدير'], ['Colleague', 'زميل'], ['Office', 'مكتب'],
-  ['Deadline', 'موعد نهائي'], ['Project', 'مشروع'], ['Lunch break', 'استراحة الغداء'],
-  ['Schedule', 'جدول'], ['Task', 'مهمة'], ['Report', 'تقرير']
-], [
-  ['لدي اجتماع.', 'I have a meeting.'],
-  ['المدير في المكتب.', 'The boss is in the office.'],
-  ['موعدي في الثالثة.', 'My appointment is at three.'],
-  ['استراحة الغداء الساعة الواحدة.', 'Lunch break is at one.'],
-  ['أحتاج لكتابة تقرير.', 'I need to write a report.']
-], [
-  ['My ___ is at 10 AM.', ['meeting', 'lunch', 'report'], 'meeting', 'Meeting = اجتماع.'],
-  ['A person you work with:', ['colleague', 'boss', 'teacher'], 'colleague', 'Colleague = زميل.'],
-  ['"deadline" means:', ['موعد نهائي', 'استراحة', 'مهمة'], 'موعد نهائي', 'Deadline = موعد نهائي.'],
-  ['"schedule" means:', ['جدول', 'مكتب', 'تقرير'], 'جدول', 'Schedule = جدول.']
-]),
-
-L(76, 'السفر والعطلات', [
-  ['Holiday', 'عطلة'], ['Vacation', 'إجازة'], ['Trip', 'رحلة'], ['Tour', 'جولة'],
-  ['Guide', 'مرشد'], ['Sightseeing', 'مشاهدة المعالم'], ['Beach', 'شاطئ'], ['Mountains', 'جبال'],
-  ['Souvenir', 'تذكار'], ['Camera', 'كاميرا']
-], [
-  ['أنا في عطلة.', 'I am on holiday.'],
-  ['السفر ممتع.', 'Travel is fun.'],
-  ['نذهب إلى الشاطئ.', 'We go to the beach.'],
-  ['هذه صورة تذكارية.', 'This is a souvenir photo.'],
-  ['أين المرشد السياحي؟', 'Where is the tour guide?']
-], [
-  ['We swim at the ___.', ['beach', 'mountains', 'office'], 'beach', 'Beach = شاطئ.'],
-  ['"souvenir" means:', ['تذكار', 'شاطئ', 'رحلة'], 'تذكار', 'Souvenir = تذكار.'],
-  ['A person who shows tourists around:', ['guide', 'boss', 'player'], 'guide', 'Guide = مرشد.'],
-  ['"sightseeing" means:', ['مشاهدة المعالم', 'النوم', 'الطبخ'], 'مشاهدة المعالم', 'Sightseeing = مشاهدة المعالم.']
-]),
-
-L(77, 'الطقس والنشرة الجوية', [
-  ['Forecast', 'توقعات الجو'], ['Degree', 'درجة'], ['Temperature', 'درجة الحرارة'], ['Rain', 'مطر'],
-  ['Snow', 'ثلج'], ['Sun', 'شمس'], ['Wind', 'رياح'], ['Storm', 'عاصفة'],
-  ['Cloudy', 'غائم'], ['Hot', 'حار']
-], [
-  ['الجو حار اليوم.', 'The weather is hot today.'],
-  ['ستمطر غداً.', 'It will rain tomorrow.'],
-  ['درجة الحرارة ثلاثون.', 'The temperature is thirty degrees.'],
-  ['هناك عاصفة قادمة.', 'There is a storm coming.'],
-  ['الجو بارد في الشتاء.', 'The weather is cold in winter.']
-], [
-  ['The ___ will rain tomorrow.', ['forecast', 'degree', 'sun'], 'forecast', 'Forecast = توقعات الجو.'],
-  ['"temperature" means:', ['درجة الحرارة', 'مطر', 'رياح'], 'درجة الحرارة', 'Temperature = درجة الحرارة.'],
-  ['Water falls from the sky as ___.', ['rain', 'wind', 'sun'], 'rain', 'Rain = مطر.'],
-  ['"storm" means:', ['عاصفة', 'شمس', 'ثلج'], 'عاصفة', 'Storm = عاصفة.']
-]),
-
-L(78, 'الاحتفالات والأعياد', [
-  ['Birthday', 'عيد ميلاد'], ['Wedding', 'حفل زفاف'], ['Party', 'حفلة'], ['Cake', 'كعكة'],
-  ['Gift', 'هدية'], ['Celebrate', 'يحتفل'], ['Guests', 'ضيوف'], ['Invitation', 'دعوة'],
-  ['Candle', 'شمعة'], ['Happy', 'سعيد']
-], [
-  ['عيد ميلادي اليوم.', 'My birthday is today.'],
-  ['حفلة رائعة.', 'It is a great party.'],
-  ['هذه هدية.', 'This is a gift.'],
-  ['نحتفل معاً.', 'We celebrate together.'],
-  ['شكراً على الدعوة.', 'Thank you for the invitation.']
-], [
-  ['We celebrate a birthday with a ___.', ['cake', 'book', 'car'], 'cake', 'Cake = كعكة.'],
-  ['"gift" means:', ['هدية', 'دعوة', 'كعكة'], 'هدية', 'Gift = هدية.'],
-  ['"wedding" means:', ['زفاف', 'عيد ميلاد', 'حفلة'], 'زفاف', 'Wedding = زفاف.'],
-  ['People who come to a party:', ['guests', 'bosses', 'players'], 'guests', 'Guests = ضيوف.']
-]),
-
-L(79, 'العائلة الممتدة والعلاقات', [
-  ['Grandfather', 'جد'], ['Grandmother', 'جدة'], ['Uncle', 'عم / خال'], ['Aunt', 'عمة / خالة'],
-  ['Cousin', 'ابن عم / خال'], ['Nephew', 'ابن أخ / أخت'], ['Niece', 'ابنة أخ / أخت'],
-  ['Husband', 'زوج'], ['Wife', 'زوجة'], ['Married', 'متزوج']
-], [
-  ['جدي كبير السن.', 'My grandfather is old.'],
-  ['عمي في السوق.', 'My uncle is at the market.'],
-  ['ابن عمي طالب.', 'My cousin is a student.'],
-  ['هي متزوجة.', 'She is married.'],
-  ['زوجها طبيب.', 'Her husband is a doctor.']
-], [
-  ['My father’s brother is my ___.', ['uncle', 'cousin', 'nephew'], 'uncle', 'Uncle = عم.'],
-  ['My mother’s sister is my ___.', ['aunt', 'uncle', 'niece'], 'aunt', 'Aunt = خالة.'],
-  ['A man who is married is a ___.', ['husband', 'wife', 'cousin'], 'husband', 'Husband = زوج.'],
-  ['"cousin" means:', ['ابن عم/خال', 'جد', 'زوج'], 'ابن عم/خال', 'Cousin = ابن عم/خال.']
-]),
-
-L(80, 'المعلومات الشخصية', [
-  ['Name', 'اسم'], ['Age', 'عمر'], ['Address', 'عنوان'], ['Phone number', 'رقم الهاتف'],
-  ['Email', 'بريد إلكتروني'], ['Nationality', 'جنسية'], ['Married', 'متزوج'], ['Single', 'أعزب'],
-  ['Occupation', 'مهنة'], ['City', 'مدينة']
-], [
-  ['ما اسمك؟', 'What is your name?'],
-  ['عمري 25 سنة.', 'I am 25 years old.'],
-  ['أنا من السودان.', 'I am from Sudan.'],
-  ['رقم هاتفي هو 123456.', 'My phone number is 123456.'],
-  ['أنا طالب.', 'I am a student.']
-], [
-  ['What is your ___?', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
-  ['My ___ is 20.', ['age', 'name', 'address'], 'age', 'Age = عمر.'],
-  ['"occupation" means:', ['مهنة', 'عمر', 'مدينة'], 'مهنة', 'Occupation = مهنة.'],
-  ['A person who is not married is ___.', ['single', 'married', 'old'], 'single', 'Single = أعزب.']
-])
-
-);
-
-/* ===== الدروس 81 - 90 ===== */
-window.LESSONS_A1.push(
-
-L(81, 'الإجابات القصيرة', [
-  ['Yes', 'نعم'], ['No', 'لا'], ['Do', 'فعل مساعد'], ['Does', 'فعل مساعد'],
-  ['Am', 'أكون'], ['Is', 'يكون'], ['Are', 'يكونون'], ['Can', 'يستطيع'],
-  ['Have', 'يملك'], ['Will', 'سوف']
-], [
-  ['هل تحب القهوة؟ نعم، أحبها.', 'Do you like coffee? Yes, I do.'],
-  ['هل هي معلمة؟ لا، ليست كذلك.', 'Is she a teacher? No, she isn’t.'],
-  ['هل تستطيع السباحة؟ نعم، أستطيع.', 'Can you swim? Yes, I can.'],
-  ['هل لديك سيارة؟ لا، ليس لدي.', 'Do you have a car? No, I don’t.']
-], [
-  ['Do you like tea? ___, I do.', ['Yes', 'No', 'Not'], 'Yes', 'إجابة إيجابية قصيرة.'],
-  ['Is he a doctor? No, he ___.', ['isn’t', 'aren’t', 'don’t'], 'isn’t', 'النفي مع is = isn’t.'],
-  ['Can she swim? Yes, she ___.', ['can', 'does', 'is'], 'can', 'Yes, she can.'],
-  ['Short answers start with:', ['Yes / No', 'What / Who', 'How / Why'], 'Yes / No', 'الإجابات القصيرة تبدأ بـ Yes/No.']
-]),
-
-L(82, 'مراجعة أدوات الاستفهام', [
-  ['What', 'ماذا / ما'], ['Where', 'أين'], ['Who', 'من'], ['When', 'متى'], ['Why', 'لماذا'],
-  ['How', 'كيف'], ['Which', 'أي'], ['Whose', 'لمن'], ['How much', 'كم (سعر)'],
-  ['How many', 'كم (عدد)']
-], [
-  ['ما هذا؟', 'What is this?'],
-  ['أين تعيش؟', 'Where do you live?'],
-  ['من هو؟', 'Who is he?'],
-  ['كم عمرك؟', 'How old are you?'],
-  ['لماذا أنت حزين؟', 'Why are you sad?']
-], [
-  ['___ is this? It is a book.', ['What', 'Where', 'Who'], 'What', 'What = ماذا.'],
-  ['___ do you live? In Cairo.', ['Where', 'When', 'Why'], 'Where', 'Where = أين.'],
-  ['___ are you crying? Because I’m sad.', ['Why', 'Where', 'How'], 'Why', 'Why = لماذا.'],
-  ['___ much is this bag?', ['How', 'What', 'Where'], 'How', 'How much للسعر.']
-]),
-
-L(83, 'أسئلة نعم/لا', [
-  ['Do', 'هل (فعل)'], ['Does', 'هل (مع he/she/it)'], ['Am', 'هل أنا'], ['Is', 'هل هو/هي'],
-  ['Are', 'هل أنت/نحن/هم'], ['Can', 'هل يستطيع'], ['Have', 'هل يملك'], ['Has', 'هل يملك (مفرد غائب)'],
-  ['Will', 'هل سوف'], ['Was', 'هل كان']
-], [
-  ['هل تعرف أحمد؟', 'Do you know Ahmed?'],
-  ['هل هي هنا؟', 'Is she here?'],
-  ['هل تستطيع الطهي؟', 'Can you cook?'],
-  ['هل لديك وقت؟', 'Do you have time?'],
-  ['هل ستأتي غداً؟', 'Will you come tomorrow?']
-], [
-  ['___ you like tea?', ['Do', 'Does', 'Is'], 'Do', 'مع you نستخدم Do.'],
-  ['___ she like coffee?', ['Does', 'Do', 'Is'], 'Does', 'مع she نستخدم Does.'],
-  ['Yes/No questions begin with:', ['فعل مساعد', 'اسم', 'ظرف'], 'فعل مساعد', 'تبدأ بالفعل المساعد.'],
-  ['___ you swim?', ['Can', 'Is', 'Do'], 'Can', 'Can you swim? سؤال قدرة.']
-]),
-
-L(84, 'حروف جر الزمن', [
-  ['In', 'في (شهر/سنة/فترة)'], ['On', 'في (يوم/تاريخ)'], ['At', 'في (ساعة/لحظة)'],
-  ['Before', 'قبل'], ['After', 'بعد'], ['During', 'خلال'], ['Until', 'حتى'],
-  ['Since', 'منذ'], ['For', 'لمدة'], ['From', 'من']
-], [
-  ['في الصباح.', 'In the morning.'],
-  ['يوم الجمعة.', 'On Friday.'],
-  ['الساعة الثالثة.', 'At three o’clock.'],
-  ['قبل الغداء.', 'Before lunch.'],
-  ['بعد المدرسة.', 'After school.']
-], [
-  ['I will see you ___ Friday.', ['on', 'in', 'at'], 'on', 'On مع أيام الأسبوع.'],
-  ['We meet ___ 5 PM.', ['at', 'on', 'in'], 'at', 'At مع الساعة.'],
-  ['It is hot ___ summer.', ['in', 'on', 'at'], 'in', 'In مع الفصول.'],
-  ['___ the meeting, we had lunch.', ['After', 'At', 'In'], 'After', 'After = بعد.']
-]),
-
-L(85, 'مراجعة حروف جر المكان', [
-  ['In', 'في'], ['On', 'على'], ['At', 'عند'], ['Under', 'تحت'], ['Over', 'فوق'],
-  ['Behind', 'خلف'], ['In front of', 'أمام'], ['Between', 'بين'], ['Among', 'بين (أكثر من 2)'],
-  ['Near', 'قريب من']
-], [
-  ['الكتاب على الطاولة.', 'The book is on the table.'],
-  ['القطة تحت الكرسي.', 'The cat is under the chair.'],
-  ['أنا في المنزل.', 'I am at home.'],
-  ['البنك بين المدرسة والمستشفى.', 'The bank is between the school and the hospital.'],
-  ['السيارة أمام المنزل.', 'The car is in front of the house.']
-], [
-  ['The pen is ___ the desk.', ['on', 'in', 'under'], 'on', 'On = على.'],
-  ['I am ___ home.', ['at', 'in', 'on'], 'at', 'At home تعبير ثابت.'],
-  ['She is standing ___ the door.', ['behind', 'in', 'at'], 'behind', 'Behind = خلف.'],
-  ['Between is used with:', ['شيئين', 'ثلاثة', 'واحد'], 'شيئين', 'Between بين شيئين.']
-]),
-
-L(86, 'ظروف الكيفية', [
-  ['Quickly', 'بسرعة'], ['Slowly', 'ببطء'], ['Carefully', 'بحذر'], ['Loudly', 'بصوت عالٍ'],
-  ['Quietly', 'بهدوء'], ['Well', 'بشكل جيد'], ['Badly', 'بشكل سيئ'], ['Easily', 'بسهولة'],
-  ['Hard', 'بجد'], ['Fast', 'سريعاً']
-], [
-  ['هو يعمل بسرعة.', 'He works quickly.'],
-  ['هي تدرس بجد.', 'She studies hard.'],
-  ['اقرأ ببطء.', 'Read slowly.'],
-  ['تحدث بهدوء.', 'Speak quietly.'],
-  ['هو يتحدث الإنجليزية بشكل جيد.', 'He speaks English well.']
-], [
-  ['He runs ___.', ['quickly', 'quick', 'quickness'], 'quickly', 'Quickly = بسرعة.'],
-  ['She sings ___.', ['beautifully', 'beautiful', 'beauty'], 'beautifully', 'Beautifully = بشكل جميل.'],
-  ['"well" is the adverb of:', ['good', 'wellness', 'better'], 'good', 'Well ظرف good.'],
-  ['"slowly" means:', ['ببطء', 'بسرعة', 'بهدوء'], 'ببطء', 'Slowly = ببطء.']
-]),
-
-L(87, 'الفرق بين like و would like', [
-  ['Like', 'يحب (عام)'], ['Would like', 'يود (محدد)'], ['Love', 'يحب بشدة'], ['Enjoy', 'يستمتع'],
-  ['Prefer', 'يفضل'], ['Want', 'يريد'], ['Would prefer', 'يفضل (مهذب)'], ['Tea', 'شاي'],
-  ['Coffee', 'قهوة'], ['Juice', 'عصير']
-], [
-  ['أحب القهوة.', 'I like coffee.'],
-  ['أود قهوة.', 'I would like a coffee.'],
-  ['هل تود الجلوس؟', 'Would you like to sit?'],
-  ['أفضل الشاي.', 'I prefer tea.'],
-  ['أريد بعض الماء.', 'I want some water.']
-], [
-  ['I ___ some water now.', ['would like', 'like', 'love'], 'would like', 'Would like = يود (محدد).'],
-  ['I ___ tea very much.', ['like', 'would like', 'am like'], 'like', 'Like = يحب عام.'],
-  ['"Would like" is more:', ['مهذب', 'وقح', 'غاضب'], 'مهذب', 'Would like أكثر تهذيباً.'],
-  ['After "would like" we use:', ['to + V', 'V-ing', 'V + s'], 'to + V', 'Would like to + فعل.']
-]),
-
-L(88, 'too / very / really', [
-  ['Too', 'أكثر من اللازم'], ['Very', 'جداً'], ['Really', 'حقاً'], ['So', 'جداً / لذلك'],
-  ['Quite', 'إلى حد ما'], ['Enough', 'كفاية'], ['Much', 'كثير'], ['A little', 'قليلاً'],
-  ['Extremely', 'للغاية'], ['Fairly', 'إلى حد ما']
-], [
-  ['هذا كبير جداً.', 'This is too big.'],
-  ['أنا متعب جداً.', 'I am very tired.'],
-  ['الفيلم ممتع حقاً.', 'The movie is really interesting.'],
-  ['هذا صعب جداً.', 'This is so difficult.'],
-  ['هذا جيد بما يكفي.', 'This is good enough.']
-], [
-  ['The coffee is ___ hot to drink.', ['too', 'very', 'really'], 'too', 'Too + صفة = أكثر من اللازم.'],
-  ['I am ___ happy today.', ['very', 'too', 'enough'], 'very', 'Very = جداً (إيجابي).'],
-  ['"really" means:', ['حقاً', 'أيضاً', 'فقط'], 'حقاً', 'Really = حقاً.'],
-  ['Opposite of "too":', ['enough', 'very', 'much'], 'enough', 'Enough = كفاية.']
-]),
-
-L(89, 'مراجعة some / any / much / many', [
-  ['Some', 'بعض'], ['Any', 'أي'], ['Much', 'كثير (غير معدود)'], ['Many', 'كثير (معدود)'],
-  ['A lot of', 'الكثير من'], ['Few', 'قليل (معدود)'], ['Little', 'قليل (غير معدود)'],
-  ['All', 'كل'], ['None', 'لا شيء'], ['Enough', 'كفاية']
-], [
-  ['عندي بعض الماء.', 'I have some water.'],
-  ['ليس لدي أطفال.', 'I don’t have any children.'],
-  ['كم من الوقت؟', 'How much time?'],
-  ['كثير من الناس.', 'A lot of people.'],
-  ['قليل من المال.', 'A little money.']
-], [
-  ['I have ___ money.', ['some', 'many', 'a'], 'some', 'Some مع غير المعدود.'],
-  ['Do you have ___ brothers?', ['any', 'some', 'much'], 'any', 'Any في السؤال.'],
-  ['"few" is used with:', ['المعدود', 'غير المعدود', 'كلاهما'], 'المعدود', 'Few مع المعدود.'],
-  ['"a lot of" is used with:', ['الاثنين', 'المعدود فقط', 'غير المعدود فقط'], 'الاثنين', 'A lot of مع الاثنين.']
-]),
-
-L(90, 'الأفعال الناقصة: must / have to', [
-  ['Must', 'يجب'], ['Mustn’t', 'يجب ألا'], ['Have to', 'يجب (إلزام)'], ['Has to', 'يجب (مع مفرد)'],
-  ['Don’t have to', 'لا يجب (غير لازم)'], ['Should', 'ينبغي'], ['Shouldn’t', 'لا ينبغي'],
-  ['Need to', 'يحتاج أن'], ['Allowed', 'مسموح'], ['Forbidden', 'ممنوع']
-], [
-  ['يجب أن أذهب.', 'I must go.'],
-  ['لا يجب أن تدخن هنا.', 'You mustn’t smoke here.'],
-  ['عليّ العمل اليوم.', 'I have to work today.'],
-  ['هي عليها الدراسة.', 'She has to study.'],
-  ['يجب أن ترتاح.', 'You should rest.']
-], [
-  ['You ___ not smoke here.', ['must', 'have', 'should'], 'must', 'Must not = ممنوع.'],
-  ['She ___ to study today.', ['has', 'have', 'is'], 'has', 'Has to مع she.'],
-  ['"should" is used for:', ['النصيحة', 'الأمر القوي', 'الطلب'], 'النصيحة', 'Should للنصيحة.'],
-  ['"don’t have to" means:', ['غير لازم', 'ممنوع', 'يجب'], 'غير لازم', 'Don’t have to = غير لازم.']
-])
-
-);
-
-/* ===== الدروس 91 - 100 ===== */
-window.LESSONS_A1.push(
-
-L(91, 'مراجعة: الأزمنة الحاضرة', [
-  ['Simple present', 'المضارع البسيط'], ['Present continuous', 'المضارع المستمر'],
-  ['Always', 'دائماً'], ['Now', 'الآن'], ['Every day', 'كل يوم'], ['At the moment', 'في هذه اللحظة'],
-  ['Usually', 'عادةً'], ['Currently', 'حالياً'], ['Today', 'اليوم'], ['Tonight', 'الليلة']
-], [
-  ['أعمل كل يوم.', 'I work every day.'],
-  ['أنا أعمل الآن.', 'I am working now.'],
-  ['دائماً أشرب القهوة.', 'I always drink coffee.'],
-  ['أدرس الإنجليزية حالياً.', 'I am studying English currently.'],
-  ['هي تلعب التنس الآن.', 'She is playing tennis now.']
-], [
-  ['I ___ English every day.', ['study', 'am studying', 'studied'], 'study', 'عادة يومية = simple present.'],
-  ['She ___ TV now.', ['is watching', 'watches', 'watch'], 'is watching', 'الآن = present continuous.'],
-  ['Simple present is used for:', ['العادات', 'الآن', 'الماضي'], 'العادات', 'للعادات والروتين.'],
-  ['Present continuous is used for:', ['الآن', 'كل يوم', 'أمس'], 'الآن', 'للأحداث الحالية.']
-]),
-
-L(92, 'مراجعة: الماضي والمستقبل', [
-  ['Past simple', 'الماضي البسيط'], ['Was', 'كان'], ['Were', 'كانوا'], ['Went', 'ذهب'],
-  ['Going to', 'سوف'], ['Will', 'سوف'], ['Yesterday', 'أمس'], ['Tomorrow', 'غداً'],
-  ['Last week', 'الأسبوع الماضي'], ['Next week', 'الأسبوع القادم']
-], [
-  ['ذهبت أمس.', 'I went yesterday.'],
-  ['سأذهب غداً.', 'I will go tomorrow.'],
-  ['كنت طالباً.', 'I was a student.'],
-  ['سأدرس.', 'I am going to study.'],
-  ['الأسبوع الماضي زرت جدي.', 'Last week I visited my grandfather.']
-], [
-  ['I ___ to the market yesterday.', ['went', 'go', 'will go'], 'went', 'Yesterday = past simple.'],
-  ['I ___ travel tomorrow.', ['will', 'was', 'am'], 'will', 'Tomorrow = will + فعل.'],
-  ['Past of "is":', ['was', 'were', 'be'], 'was', 'Is → was.'],
-  ['Future of "I play":', ['I will play', 'I played', 'I play'], 'I will play', 'المستقبل: will + فعل.']
-]),
-
-L(93, 'مراجعة: تكوين الأسئلة', [
-  ['Do', 'هل (فعل)'], ['Does', 'هل (مع مفرد)'], ['Did', 'هل (ماضٍ)'], ['Am', 'هل أنا'],
-  ['Is', 'هل هو/هي'], ['Are', 'هل أنتم/هم'], ['Was', 'هل كان'], ['Were', 'هل كانوا'],
-  ['Wh-words', 'أدوات الاستفهام'], ['Auxiliary', 'فعل مساعد']
-], [
-  ['هل تعرف أحمد؟', 'Do you know Ahmed?'],
-  ['أين ذهبت؟', 'Where did you go?'],
-  ['متى ستأتي؟', 'When will you come?'],
-  ['لماذا تأخرت؟', 'Why were you late?'],
-  ['هل هي في المنزل؟', 'Is she at home?']
-], [
-  ['___ you like tea?', ['Do', 'Does', 'Did'], 'Do', 'مع you: Do.'],
-  ['___ she go yesterday?', ['Did', 'Does', 'Do'], 'Did', 'مع yesterday: Did.'],
-  ['Wh-questions start with:', ['أداة استفهام', 'فعل', 'اسم'], 'أداة استفهام', 'تبدأ بأداة استفهام.'],
-  ['Yes/No questions start with:', ['فعل مساعد', 'اسم', 'ظرف'], 'فعل مساعد', 'تبدأ بفعل مساعد.']
-]),
-
-L(94, 'الأرقام والكميات', [
-  ['One', 'واحد'], ['Ten', 'عشرة'], ['Twenty', 'عشرون'], ['Hundred', 'مئة'], ['Thousand', 'ألف'],
-  ['Half', 'نصف'], ['Quarter', 'ربع'], ['Double', 'ضعف'], ['Pair', 'زوج'],
-  ['Dozen', 'دستة']
-], [
-  ['مئة قلم.', 'One hundred pens.'],
-  ['ألف شخص.', 'One thousand people.'],
-  ['نصف الكعكة.', 'Half the cake.'],
-  ['كيلو تفاح.', 'A kilo of apples.'],
-  ['اشتريت دستة بيض.', 'I bought a dozen eggs.']
-], [
-  ['100 =', ['one hundred', 'one thousand', 'ten'], 'one hundred', '100 = one hundred.'],
-  ['1,000 =', ['one thousand', 'one hundred', 'one million'], 'one thousand', '1,000 = one thousand.'],
-  ['Half of 10 =', ['5', '2', '20'], '5', 'نصف العشرة خمسة.'],
-  ['A dozen =', ['12', '10', '20'], '12', 'الدستة 12.']
-]),
-
-L(95, 'ظروف الزمن والتعبيرات الزمنية', [
-  ['Today', 'اليوم'], ['Yesterday', 'أمس'], ['Tomorrow', 'غداً'], ['Now', 'الآن'], ['Then', 'ثم'],
-  ['Soon', 'قريباً'], ['Already', 'بالفعل'], ['Still', 'لا يزال'], ['Yet', 'بعد'],
-  ['Ever', 'أبداً (للسؤال)']
-], [
-  ['اليوم هو الاثنين.', 'Today is Monday.'],
-  ['أمس ذهبت إلى السوق.', 'Yesterday I went to the market.'],
-  ['غداً سأدرس.', 'Tomorrow I will study.'],
-  ['أنا مشغول الآن.', 'I am busy now.'],
-  ['هل انتهيت بعد؟', 'Have you finished yet?']
-], [
-  ['I saw him ___.', ['yesterday', 'tomorrow', 'now'], 'yesterday', 'Yesterday = أمس.'],
-  ['I will go ___.', ['tomorrow', 'yesterday', 'last week'], 'tomorrow', 'Tomorrow = غداً.'],
-  ['"soon" means:', ['قريباً', 'أمس', 'الآن'], 'قريباً', 'Soon = قريباً.'],
-  ['"already" means:', ['بالفعل', 'بعد', 'أبداً'], 'بالفعل', 'Already = بالفعل.']
-]),
-
-L(96, 'الروتين اليومي الموسع', [
-  ['Wake up', 'يستيقظ'], ['Brush', 'يفرش أسنانه'], ['Shower', 'يستحم'], ['Dress', 'يرتدي'],
-  ['Breakfast', 'إفطار'], ['Work', 'عمل'], ['Lunch', 'غداء'], ['Dinner', 'عشاء'],
-  ['Relax', 'يسترخي'], ['Sleep', 'ينام']
-], [
-  ['أستيقظ في السابعة.', 'I wake up at seven.'],
-  ['أستحم.', 'I take a shower.'],
-  ['أرتدي ملابسي.', 'I get dressed.'],
-  ['أتناول الإفطار.', 'I eat breakfast.'],
-  ['أذهب إلى العمل في الثامنة.', 'I go to work at eight.']
-], [
-  ['First, I ___ up at 7.', ['wake', 'woke', 'waking'], 'wake', 'Wake up = يستيقظ.'],
-  ['Then I eat ___.', ['breakfast', 'lunch', 'dinner'], 'breakfast', 'Breakfast = إفطار.'],
-  ['"relax" means:', ['يسترخي', 'يعمل', 'ينام'], 'يسترخي', 'Relax = يسترخي.'],
-  ['At night I ___.', ['sleep', 'wake', 'work'], 'sleep', 'Sleep = ينام.']
-]),
-
-L(97, 'أنشطة نهاية الأسبوع', [
-  ['Relax', 'يسترخي'], ['Visit', 'يزور'], ['Invite', 'يدعو'], ['Go out', 'يخرج'],
-  ['Cook', 'يطبخ'], ['Watch', 'يشاهد'], ['Play', 'يلعب'], ['Read', 'يقرأ'],
-  ['Rest', 'يرتاح'], ['Enjoy', 'يستمتع']
-], [
-  ['في عطلة نهاية الأسبوع أرتاح.', 'On the weekend, I relax.'],
-  ['أزور عائلتي.', 'I visit my family.'],
-  ['نشاهد فيلماً.', 'We watch a movie.'],
-  ['نطبخ معاً.', 'We cook together.'],
-  ['أستمتع بالوقت مع أصدقائي.', 'I enjoy time with my friends.']
-], [
-  ['I ___ my family on weekends.', ['visit', 'visits', 'visiting'], 'visit', 'مع I نستخدم الفعل الأساسي.'],
-  ['We ___ TV together.', ['watch', 'watches', 'watching'], 'watch', 'مع we نستخدم الفعل الأساسي.'],
-  ['"relax" means:', ['يسترخي', 'يعمل', 'يذهب'], 'يسترخي', 'Relax = يسترخي.'],
-  ['"go out" means:', ['يخرج', 'يدخل', 'ينام'], 'يخرج', 'Go out = يخرج.']
-]),
-
-L(98, 'عمل الخطط والترتيبات', [
-  ['Plan', 'خطة'], ['Arrange', 'يرتب'], ['Meet', 'يلتقي'], ['Shall', 'هل (للعرض)'],
-  ['Let’s', 'دعنا'], ['Would', 'هل (مهذب)'], ['Invite', 'يدعو'], ['Confirm', 'يؤكد'],
-  ['Cancel', 'يلغي'], ['Postpone', 'يؤجل']
-], [
-  ['دعنا نلتقي غداً.', 'Let’s meet tomorrow.'],
-  ['هل تود الذهاب؟', 'Would you like to go?'],
-  ['سنلتقي الساعة 5.', 'We will meet at 5.'],
-  ['ألغيت الموعد.', 'I canceled the appointment.'],
-  ['تم تأجيل الاجتماع.', 'The meeting was postponed.']
-], [
-  ['___ meet at 5 PM.', ['Let’s', 'Let', 'We'], 'Let’s', 'Let’s = دعنا.'],
-  ['"cancel" means:', ['يلغي', 'يؤكد', 'يؤجل'], 'يلغي', 'Cancel = يلغي.'],
-  ['"postpone" means:', ['يؤجل', 'يلغي', 'يؤكد'], 'يؤجل', 'Postpone = يؤجل.'],
-  ['"confirm" means:', ['يؤكد', 'يلغي', 'يدعو'], 'يؤكد', 'Confirm = يؤكد.']
-]),
-
-L(99, 'المحادثات الهاتفية', [
-  ['Call', 'مكالمة'], ['Ring', 'يرن'], ['Answer', 'يرد'], ['Hold on', 'انتظر'],
-  ['Hang up', 'يغلق الخط'], ['Message', 'رسالة'], ['Voicemail', 'بريد صوتي'], ['Dial', 'يتصل'],
-  ['Busy', 'مشغول'], ['Break up', 'ينقطع']
-], [
-  ['مرحباً، من معي؟', 'Hello, who is calling?'],
-  ['لحظة من فضلك.', 'Hold on, please.'],
-  ['سأعاود الاتصال.', 'I will call back.'],
-  ['الخط مشغول.', 'The line is busy.'],
-  ['سأترك رسالة.', 'I will leave a message.']
-], [
-  ['___ on, please.', ['Hold', 'Hang', 'Dial'], 'Hold', 'Hold on = انتظر.'],
-  ['"hang up" means:', ['يغلق الخط', 'يرد', 'يتصل'], 'يغلق الخط', 'Hang up = يغلق الخط.'],
-  ['"busy" here means:', ['مشغول', 'سعيد', 'جاهز'], 'مشغول', 'Busy = مشغول.'],
-  ['To make a call:', ['dial', 'hang up', 'hold'], 'dial', 'Dial = يتصل.']
-]),
-
-L(100, 'مراجعة نهائية شاملة', [
-  ['Hello', 'مرحباً'], ['Thank you', 'شكراً'], ['Please', 'من فضلك'], ['Family', 'عائلة'],
-  ['Food', 'طعام'], ['Work', 'عمل'], ['Time', 'وقت'], ['Happy', 'سعيد'],
-  ['Beautiful', 'جميل'], ['Goodbye', 'مع السلامة']
-], [
-  ['مرحباً، اسمي علي.', 'Hello, my name is Ali.'],
-  ['أنا من السودان وأعيش في الخرطوم.', 'I am from Sudan and I live in Khartoum.'],
-  ['أعمل في مكتب وأحب القراءة.', 'I work in an office and I love reading.'],
-  ['أستيقظ في السادسة كل صباح.', 'I wake up at six every morning.'],
-  ['مع السلامة، شكراً لك.', 'Goodbye, thank you.']
-], [
-  ['My name ___ Ahmed.', ['is', 'are', 'am'], 'is', 'My name is… صيغة ثابتة.'],
-  ['I ___ from Sudan.', ['am', 'is', 'are'], 'am', 'I am from… صيغة ثابتة.'],
-  ['I ___ reading.', ['love', 'loves', 'loving'], 'love', 'مع I نستخدم الفعل الأساسي.'],
-  ['How do you say "مع السلامة"?', ['Goodbye', 'Hello', 'Please'], 'Goodbye', 'Goodbye = مع السلامة.']
-])
-
-);
-
-/* ===== فحص السلامة ===== */
-(function validateA1() {
-  const lessons = window.LESSONS_A1;
-  const errors = [];
-
-  if (lessons.length !== 100) {
-    errors.push('عدد الدروس غير صحيح. المتوقع 100، الموجود ' + lessons.length);
-  }
-
-  lessons.forEach((lesson, index) => {
-    const expectedId = 'a1-' + String(index + 1).padStart(2, '0');
-
-    if (lesson.id !== expectedId) {
-      errors.push('معرّف غير صحيح: ' + lesson.id + ' (المتوقع ' + expectedId + ')');
-    }
-
-    if (!lesson.t || !Array.isArray(lesson.w) ||
-        !Array.isArray(lesson.s) || !Array.isArray(lesson.c)) {
-      errors.push('بنية غير صحيحة في الدرس: ' + lesson.id);
-    }
-
-    lesson.w.forEach(item => {
-      if (!Array.isArray(item) || item.length !== 2) {
-        errors.push('مفردة غير مكتملة في: ' + lesson.id);
-      }
-    });
-
-    lesson.s.forEach(item => {
-      if (!Array.isArray(item) || item.length !== 2) {
-        errors.push('جملة غير مكتملة في: ' + lesson.id);
-      }
-    });
-
-    lesson.c.forEach(item => {
-      if (
-        !Array.isArray(item) ||
-        item.length !== 4 ||
-        !Array.isArray(item[1]) ||
-        !item[1].includes(item[2])
-      ) {
-        errors.push('سؤال أو إجابة غير صحيحة في: ' + lesson.id);
-      }
-    });
-  });
-
-  if (errors.length) {
-    console.error('A1 validation errors:', errors);
-  } else {
-    console.log('A1 loaded successfully: 100 lessons.');
-  }
-})();
+/* ===== Helpers مختصرة ===== */
+const W  = (en, ar, ipa) => ({en, ar, ipa: ipa || ''});
+const S  = (ar, en) => ({ar, en});
+const M  = (q, o, a, e) => ({type:'mcq', q, options:o, answer:a, explanation:e});
+const F  = (q, a, h, e) => ({type:'fill', q, answer:a, hint:h, explanation:e});
+const O  = (words, a, e) => ({type:'order', words, answer:a, explanation:e});
+const T  = (from, to, q, a, e) => ({type:'translate', from, to, q, answer:a, explanation:e});
+const Mt = (pairs, e) => ({type:'match', pairs, explanation:e});
+
+window.LESSONS_A1 = [
+
+/* ═══════════════ الدروس 1-10 ═══════════════ */
+{id:'a1-01', unit:1, t:'التحيات والتعارف',
+ w:[W('Hello','مرحباً','/həˈləʊ/'),W('Hi','أهلاً','/haɪ/'),W('Good morning','صباح الخير','/ɡʊd ˈmɔːnɪŋ/'),W('Good evening','مساء الخير','/ɡʊd ˈiːvnɪŋ/'),W('Goodbye','مع السلامة','/ɡʊdˈbaɪ/'),W('Please','من فضلك','/pliːz/'),W('Thank you','شكراً','/θæŋk juː/'),W('You are welcome','العفو','/juː ɑːr ˈwelkəm/')],
+ s:[S('مرحباً، اسمي أحمد.','Hello, my name is Ahmed.'),S('صباح الخير، كيف حالك؟','Good morning, how are you?'),S('أنا بخير، شكراً.','I am fine, thank you.'),S('سعيد بلقائك.','Nice to meet you.')],
+ c:[M('What does Hello mean?',['مرحباً','وداعاً','شكراً'],'مرحباً','Hello تعني مرحباً.'),
+    M('How do you say صباح الخير?',['Good night','Good morning','Goodbye'],'Good morning','Good morning تعني صباح الخير.'),
+    F('___ name is Sara.','My','ضمير ملكية','نستخدم My قبل الاسم.'),
+    T('en','ar','You are welcome','العفو','هي الرد المهذب.'),
+    Mt([['Hello','مرحباً'],['Goodbye','مع السلامة'],['Please','من فضلك'],['Thank you','شكراً']],'مطابقة التحيات.')],
+ note:'تُستخدم Hello في أي وقت، وGood morning قبل الظهر.'},
+
+{id:'a1-02', unit:1, t:'تقديم نفسك',
+ w:[W('Name','اسم','/neɪm/'),W('Age','عمر','/eɪdʒ/'),W('Country','بلد','/ˈkʌntri/'),W('City','مدينة','/ˈsɪti/'),W('Student','طالب','/ˈstjuːdnt/'),W('Teacher','معلم','/ˈtiːtʃər/'),W('Live','يسكن','/lɪv/'),W('From','من','/frɒm/')],
+ s:[S('اسمي سارة.','My name is Sara.'),S('أنا من السودان.','I am from Sudan.'),S('أعيش في الخرطوم.','I live in Khartoum.'),S('عمري عشرون سنة.','I am twenty years old.')],
+ c:[F('My ___ is Ali.','name','اسم','Name تعني الاسم.'),
+    F('I am ___ Sudan.','from','حرف جر','from للبلد الأصلي.'),
+    M('I ___ in Nairobi.',['live','lives','living'],'live','مع I: live.'),
+    M('How old are you? asks about:',['العمر','الاسم','المدينة'],'العمر','سؤال عن العمر.'),
+    O(['from','I','am','Sudan'],'I am from Sudan','ترتيب الجملة.')],
+ dlg:[{speaker:'A',en:'Hi, I am Omar.',ar:'مرحباً، أنا عمر.'},{speaker:'B',en:'Nice to meet you. Where are you from?',ar:'سعيد بلقائك. من أين أنت؟'}]},
+
+{id:'a1-03', unit:1, t:'الضمائر وأفعال الكينونة',
+ w:[W('I','أنا','/aɪ/'),W('You','أنت','/juː/'),W('He','هو','/hiː/'),W('She','هي','/ʃiː/'),W('It','لغير العاقل','/ɪt/'),W('We','نحن','/wiː/'),W('They','هم','/ðeɪ/'),W('Are','يكونون','/ɑːr/')],
+ s:[S('أنا طالب.','I am a student.'),S('هي معلمة.','She is a teacher.'),S('نحن أصدقاء.','We are friends.'),S('هم في المنزل.','They are at home.')],
+ c:[F('I ___ happy.','am','فعل be مع I','am مع I.'),
+    F('She ___ a doctor.','is','فعل be مع she','is مع she.'),
+    F('They ___ students.','are','فعل be مع they','are مع they.'),
+    M('Which pronoun means نحن?',['We','They','You'],'We','We = نحن.'),
+    Mt([['I','am'],['He','is'],['She','is'],['They','are']],'ضمير + فعل be.')],
+ note:'am مع I فقط، is مع he/she/it، are مع you/we/they.'},
+
+{id:'a1-04', unit:1, t:'العائلة والأقارب',
+ w:[W('Family','عائلة','/ˈfæməli/'),W('Mother','أم','/ˈmʌðər/'),W('Father','أب','/ˈfɑːðər/'),W('Brother','أخ','/ˈbrʌðər/'),W('Sister','أخت','/ˈsɪstər/'),W('Son','ابن','/sʌn/'),W('Daughter','ابنة','/ˈdɔːtər/'),W('Parents','الوالدان','/ˈpeərənts/')],
+ s:[S('هذه عائلتي.','This is my family.'),S('أمي طبيبة.','My mother is a doctor.'),S('لدي أخ وأخت.','I have a brother and a sister.'),S('أبي يعمل في شركة.','My father works in a company.')],
+ c:[M('Mother means:',['أم','أخت','ابنة'],'أم','أم.'),
+    F('My father ___ kind.','is','فعل be','Father مفرد = is.'),
+    M('I have two ___.',['brothers','brother','brotheres'],'brothers','بعد two: جمع.'),
+    M('Parents means:',['الوالدان','الأصدقاء','الأطفال'],'الوالدان','الأب والأم.'),
+    Mt([['Mother','أم'],['Father','أب'],['Sister','أخت'],['Brother','أخ']],'أفراد العائلة.')]},
+
+{id:'a1-05', unit:1, t:'الأرقام والعمر',
+ w:[W('One','واحد','/wʌn/'),W('Two','اثنان','/tuː/'),W('Three','ثلاثة','/θriː/'),W('Four','أربعة','/fɔːr/'),W('Five','خمسة','/faɪv/'),W('Ten','عشرة','/ten/'),W('Twenty','عشرون','/ˈtwenti/'),W('Hundred','مئة','/ˈhʌndrəd/')],
+ s:[S('لدي ثلاثة كتب.','I have three books.'),S('أخي عمره عشر سنوات.','My brother is ten years old.'),S('أريد خمسة أقلام.','I want five pens.'),S('عمري خمسة وعشرون.','I am twenty-five years old.')],
+ c:[M('What is Five?',['خمسة','أربعة','عشرة'],'خمسة','5.'),
+    F('I have three ___.','books','جمع book','بعد three: جمع.'),
+    M('Twenty means:',['عشرون','اثنا عشر','مئة'],'عشرون','20.'),
+    T('ar','en','عمري عشر سنوات.','I am ten years old.','I am + عدد + years old.'),
+    O(['is','ten','my','brother'],'My brother is ten','ترتيب.')]},
+
+{id:'a1-06', unit:2, t:'الألوان والوصف',
+ w:[W('Red','أحمر','/red/'),W('Blue','أزرق','/bluː/'),W('Green','أخضر','/ɡriːn/'),W('Black','أسود','/blæk/'),W('White','أبيض','/waɪt/'),W('Yellow','أصفر','/ˈjeləʊ/'),W('Beautiful','جميل','/ˈbjuːtɪfl/'),W('Color','لون','/ˈkʌlər/')],
+ s:[S('السيارة حمراء.','The car is red.'),S('السماء زرقاء.','The sky is blue.'),S('هذا منزل جميل.','This is a beautiful house.'),S('ما لون حقيبتك؟','What color is your bag?')],
+ c:[F('The sky is usually ___.','blue','لون السماء','Blue = أزرق.'),
+    M('White means:',['أبيض','أسود','أصفر'],'أبيض','White.'),
+    F('This is ___ beautiful house.','a','أداة تنكير','a قبل ساكن.'),
+    M('What color is your bag? asks about:',['اللون','العمر','الاسم'],'اللون','سؤال عن اللون.'),
+    Mt([['Red','أحمر'],['Blue','أزرق'],['Green','أخضر'],['Yellow','أصفر']],'الألوان.')]},
+
+{id:'a1-07', unit:2, t:'الطعام والوجبات',
+ w:[W('Food','طعام','/fuːd/'),W('Bread','خبز','/bred/'),W('Rice','أرز','/raɪs/'),W('Meat','لحم','/miːt/'),W('Chicken','دجاج','/ˈtʃɪkɪn/'),W('Fish','سمك','/fɪʃ/'),W('Breakfast','إفطار','/ˈbrekfəst/'),W('Lunch','غداء','/lʌntʃ/')],
+ s:[S('أنا أحب الأرز.','I like rice.'),S('أتناول الإفطار صباحاً.','I eat breakfast in the morning.'),S('نحن نأكل الدجاج.','We eat chicken.'),S('أريد بعض الخبز.','I want some bread.')],
+ c:[M('Rice means:',['أرز','خبز','لحم'],'أرز','Rice.'),
+    F('I ___ chicken every week.','eat','فعل مع I','eat.'),
+    M('Breakfast means:',['إفطار','عشاء','غداء'],'إفطار','وجبة الصباح.'),
+    F('I want ___ bread.','some','كمية','some مع غير المعدود.'),
+    T('ar','en','أنا أحب الأرز.','I like rice.','I like + اسم.')]},
+
+{id:'a1-08', unit:2, t:'المشروبات والطلبات',
+ w:[W('Water','ماء','/ˈwɔːtər/'),W('Milk','حليب','/mɪlk/'),W('Tea','شاي','/tiː/'),W('Coffee','قهوة','/ˈkɒfi/'),W('Juice','عصير','/dʒuːs/'),W('Drink','يشرب','/drɪŋk/'),W('Glass','كوب','/ɡlɑːs/'),W('Bottle','زجاجة','/ˈbɒtl/')],
+ s:[S('أشرب الماء كل يوم.','I drink water every day.'),S('أريد كوباً من الشاي.','I want a cup of tea.'),S('هل تريد عصيراً؟','Would you like some juice?'),S('الزجاجة على الطاولة.','The bottle is on the table.')],
+ c:[M('Water means:',['ماء','حليب','عصير'],'ماء','ماء.'),
+    F('She ___ coffee every morning.','drinks','صيغة she','she + drinks.'),
+    F('I want a cup ___ tea.','of','حرف','a cup of tea.'),
+    M('Would you like some juice? is:',['عرض مهذب','وداع','سؤال عمر'],'عرض مهذب','عرض مهذب.'),
+    O(['want','I','of','a cup','coffee'],'I want a cup of coffee','ترتيب الطلب.')]},
+
+{id:'a1-09', unit:2, t:'أيام الأسبوع والوقت',
+ w:[W('Monday','الاثنين','/ˈmʌndeɪ/'),W('Tuesday','الثلاثاء','/ˈtjuːzdeɪ/'),W('Wednesday','الأربعاء','/ˈwenzdeɪ/'),W('Thursday','الخميس','/ˈθɜːzdeɪ/'),W('Friday','الجمعة','/ˈfraɪdeɪ/'),W('Saturday','السبت','/ˈsætədeɪ/'),W('Sunday','الأحد','/ˈsʌndeɪ/'),W('Today','اليوم','/təˈdeɪ/')],
+ s:[S('اليوم هو الاثنين.','Today is Monday.'),S('أعمل يوم الجمعة.','I work on Friday.'),S('غداً السبت.','Tomorrow is Saturday.'),S('أذهب للمدرسة كل يوم.','I go to school every day.')],
+ c:[M('Friday means:',['الجمعة','الأحد','الثلاثاء'],'الجمعة','Friday.'),
+    F('Today ___ Sunday.','is','فعل be','Today = is.'),
+    F('I work ___ Friday.','on','حرف جر','on + أيام.'),
+    M('Tomorrow means:',['غداً','أمس','اليوم'],'غداً','Tomorrow.'),
+    O(['is','Monday','today'],'Today is Monday','ترتيب.')]},
+
+{id:'a1-10', unit:2, t:'الوقت والروتين',
+ w:[W('Time','وقت','/taɪm/'),W('Hour','ساعة','/ˈaʊər/'),W('Minute','دقيقة','/ˈmɪnɪt/'),W('Morning','صباح','/ˈmɔːnɪŋ/'),W('Afternoon','بعد الظهر','/ˌɑːftərˈnuːn/'),W('Evening','مساء','/ˈiːvnɪŋ/'),W('Night','ليل','/naɪt/'),W('Early','مبكراً','/ˈɜːli/')],
+ s:[S('الساعة الثالثة.','It is three o’clock.'),S('أستيقظ في السادسة صباحاً.','I wake up at six in the morning.'),S('أذهب للعمل مبكراً.','I go to work early.'),S('أنام في العاشرة مساءً.','I go to sleep at ten in the evening.')],
+ c:[F('The class starts ___ nine.','at','حرف جر','at + ساعة.'),
+    M('Morning means:',['صباح','مساء','ليل'],'صباح','صباح.'),
+    F('I ___ up early.','wake','فعل مع I','wake up.'),
+    M('It is ten o’clock means:',['الساعة العاشرة','عشرة أيام','عشرة كتب'],'الساعة العاشرة','قراءة الساعة.'),
+    T('ar','en','أستيقظ في السادسة.','I wake up at six.','wake up at + ساعة.')]},
+
+/* ═══════════════ الدروس 11-20 ═══════════════ */
+{id:'a1-11', unit:3, t:'الملابس والمظهر',
+ w:[W('Shirt','قميص','/ʃɜːt/'),W('T-shirt','تي شيرت','/ˈtiː ʃɜːt/'),W('Trousers','بنطال','/ˈtraʊzəz/'),W('Shoes','حذاء','/ʃuːz/'),W('Dress','فستان','/dres/'),W('Jacket','سترة','/ˈdʒækɪt/'),W('Hat','قبعة','/hæt/'),W('Wear','يرتدي','/weər/')],
+ s:[S('أرتدي قميصاً أبيض.','I am wearing a white shirt.'),S('هي ترتدي فستاناً جميلاً.','She is wearing a beautiful dress.'),S('حذائي جديد.','My shoes are new.'),S('أحتاج سترة في الشتاء.','I need a jacket in winter.')],
+ c:[M('Shoes means:',['حذاء','قميص','قبعة'],'حذاء','حذاء.'),
+    F('She is ___ a red dress.','wearing','V-ing','is + V-ing.'),
+    M('My ___ are black.',['shoes','shirt','hat'],'shoes','are مع جمع.'),
+    M('What do you wear in winter?',['A jacket','A swimsuit','Sandals'],'A jacket','سترة للبرد.'),
+    Mt([['Shirt','قميص'],['Shoes','حذاء'],['Dress','فستان'],['Hat','قبعة']],'الملابس.')]},
+
+{id:'a1-12', unit:3, t:'أجزاء الجسم والصحة',
+ w:[W('Head','رأس','/hed/'),W('Face','وجه','/feɪs/'),W('Eye','عين','/aɪ/'),W('Ear','أذن','/ɪər/'),W('Nose','أنف','/nəʊz/'),W('Mouth','فم','/maʊθ/'),W('Hand','يد','/hænd/'),W('Foot','قدم','/fʊt/')],
+ s:[S('لدي عينان وأذنان.','I have two eyes and two ears.'),S('رأسي يؤلمني.','My head hurts.'),S('أغسل يدي قبل الطعام.','I wash my hands before eating.'),S('فمي صغير.','My mouth is small.')],
+ c:[M('We see with our ___.',['eyes','ears','hands'],'eyes','نرى بالعينين.'),
+    M('I hear with my ___.',['ears','nose','feet'],'ears','نسمع بالأذنين.'),
+    F('My stomach ___.','hurts','صيغة المفرد','stomach مفرد.'),
+    M('Hand means:',['يد','قدم','وجه'],'يد','يد.'),
+    Mt([['Eye','عين'],['Ear','أذن'],['Nose','أنف'],['Mouth','فم']],'أعضاء الوجه.')]},
+
+{id:'a1-13', unit:3, t:'الحيوانات والطبيعة',
+ w:[W('Cat','قطة','/kæt/'),W('Dog','كلب','/dɒɡ/'),W('Bird','طائر','/bɜːd/'),W('Fish','سمكة','/fɪʃ/'),W('Horse','حصان','/hɔːs/'),W('Elephant','فيل','/ˈelɪfənt/'),W('Lion','أسد','/ˈlaɪən/'),W('Forest','غابة','/ˈfɒrɪst/')],
+ s:[S('لدي قطة صغيرة.','I have a small cat.'),S('الأسد حيوان قوي.','The lion is a strong animal.'),S('الطيور تطير.','Birds fly in the sky.'),S('الفيل كبير جداً.','The elephant is very big.')],
+ c:[M('Which animal can fly?',['Bird','Fish','Cat'],'Bird','الطائر يطير.'),
+    F('The elephant is ___.','big','صفة','كبير.'),
+    M('A fish lives in ___.',['water','trees','houses'],'water','السمكة في الماء.'),
+    M('Forest means:',['غابة','بحر','مدينة'],'غابة','غابة.'),
+    Mt([['Cat','قطة'],['Dog','كلب'],['Lion','أسد'],['Elephant','فيل']],'الحيوانات.')]},
+
+{id:'a1-14', unit:3, t:'المنزل والغرف',
+ w:[W('House','منزل','/haʊs/'),W('Home','بيت','/həʊm/'),W('Kitchen','مطبخ','/ˈkɪtʃɪn/'),W('Bedroom','غرفة نوم','/ˈbedruːm/'),W('Bathroom','حمام','/ˈbɑːθruːm/'),W('Garden','حديقة','/ˈɡɑːdn/'),W('Door','باب','/dɔːr/'),W('Window','نافذة','/ˈwɪndəʊ/')],
+ s:[S('منزلي كبير.','My house is big.'),S('أمي في المطبخ.','My mother is in the kitchen.'),S('أنام في غرفة النوم.','I sleep in the bedroom.'),S('لدينا حديقة جميلة.','We have a beautiful garden.')],
+ c:[M('Where do you sleep?',['In the bedroom','In the kitchen','In the garden'],'In the bedroom','ننام في bedroom.'),
+    F('My mother is ___ the kitchen.','in','حرف جر داخلي','in = داخل.'),
+    M('Window means:',['نافذة','باب','سقف'],'نافذة','نافذة.'),
+    M('We cook food in the ___.',['kitchen','bedroom','bathroom'],'kitchen','نطبخ في المطبخ.'),
+    Mt([['Kitchen','مطبخ'],['Bedroom','نوم'],['Bathroom','حمام'],['Garden','حديقة']],'غرف المنزل.')]},
+
+{id:'a1-15', unit:3, t:'الأثاث والأشياء المنزلية',
+ w:[W('Table','طاولة','/ˈteɪbl/'),W('Chair','كرسي','/tʃeər/'),W('Bed','سرير','/bed/'),W('Sofa','أريكة','/ˈsəʊfə/'),W('Desk','مكتب','/desk/'),W('Lamp','مصباح','/læmp/'),W('Mirror','مرآة','/ˈmɪrər/'),W('Refrigerator','ثلاجة','/rɪˈfrɪdʒəreɪtər/')],
+ s:[S('الكتاب على الطاولة.','The book is on the table.'),S('أجلس على الكرسي.','I sit on the chair.'),S('الثلاجة في المطبخ.','The refrigerator is in the kitchen.'),S('مصباح بجانب السرير.','A lamp is next to the bed.')],
+ c:[M('We sit on a ___.',['chair','lamp','mirror'],'chair','كرسي.'),
+    M('The food is in the ___.',['refrigerator','bed','carpet'],'refrigerator','ثلاجة.'),
+    F('The book is ___ the table.','on','حرف جر','on = على.'),
+    M('Mirror means:',['مرآة','مصباح','خزانة'],'مرآة','مرآة.'),
+    O(['is','the lamp','next to','the bed'],'The lamp is next to the bed','ترتيب.')]},
+
+{id:'a1-16', unit:4, t:'الأماكن في المدينة',
+ w:[W('City','مدينة','/ˈsɪti/'),W('Street','شارع','/striːt/'),W('Hospital','مستشفى','/ˈhɒspɪtl/'),W('School','مدرسة','/skuːl/'),W('Bank','بنك','/bæŋk/'),W('Market','سوق','/ˈmɑːkɪt/'),W('Restaurant','مطعم','/ˈrestrɒnt/'),W('Park','حديقة عامة','/pɑːk/')],
+ s:[S('المستشفى قريب من منزلي.','The hospital is near my house.'),S('أذهب للسوق كل أسبوع.','I go to the market every week.'),S('المسجد بجانب المدرسة.','The mosque is next to the school.'),S('نأكل في المطعم.','We eat at the restaurant.')],
+ c:[M('Where can you buy medicine?',['Pharmacy','School','Park'],'Pharmacy','صيدلية.'),
+    M('We study at a ___.',['school','bank','restaurant'],'school','مدرسة.'),
+    F('The park is ___ my house.','near','قريب','near = قريب من.'),
+    M('Hospital means:',['مستشفى','سوق','مطعم'],'مستشفى','مستشفى.'),
+    Mt([['Bank','بنك'],['School','مدرسة'],['Hospital','مستشفى'],['Park','حديقة']],'أماكن.')]},
+
+{id:'a1-17', unit:4, t:'وسائل النقل والسفر',
+ w:[W('Car','سيارة','/kɑːr/'),W('Bus','حافلة','/bʌs/'),W('Train','قطار','/treɪn/'),W('Airplane','طائرة','/ˈeəpleɪn/'),W('Taxi','تاكسي','/ˈtæksi/'),W('Bicycle','دراجة','/ˈbaɪsɪkl/'),W('Airport','مطار','/ˈeəpɔːt/'),W('Ticket','تذكرة','/ˈtɪkɪt/')],
+ s:[S('أسافر بالطائرة.','I travel by airplane.'),S('أذهب للعمل بالحافلة.','I go to work by bus.'),S('أحتاج تذكرة قطار.','I need a train ticket.'),S('المطار بعيد.','The airport is far.')],
+ c:[F('I travel ___ airplane.','by','وسيلة نقل','by + وسيلة.'),
+    M('Where do airplanes arrive?',['Airport','School','Hospital'],'Airport','المطار.'),
+    M('I need a ___ to travel by train.',['ticket','window','chair'],'ticket','تذكرة.'),
+    M('Bicycle means:',['دراجة','قطار','سيارة'],'دراجة','دراجة.'),
+    Mt([['Car','سيارة'],['Bus','حافلة'],['Train','قطار'],['Airplane','طائرة']],'وسائل النقل.')]},
+
+{id:'a1-18', unit:4, t:'المهن والعمل',
+ w:[W('Doctor','طبيب','/ˈdɒktər/'),W('Teacher','معلم','/ˈtiːtʃər/'),W('Engineer','مهندس','/ˌendʒɪˈnɪər/'),W('Driver','سائق','/ˈdraɪvər/'),W('Nurse','ممرض','/nɜːs/'),W('Farmer','مزارع','/ˈfɑːmər/'),W('Chef','طاهٍ','/ʃef/'),W('Work','عمل','/wɜːk/')],
+ s:[S('أبي مهندس.','My father is an engineer.'),S('أمي معلمة.','My mother is a teacher.'),S('الطبيب يعمل بالمستشفى.','The doctor works in a hospital.'),S('أخي سائق.','My brother is a driver.')],
+ c:[M('A person who teaches is a ___.',['teacher','doctor','driver'],'teacher','معلم.'),
+    M('A doctor works in a ___.',['hospital','school','bank'],'hospital','مستشفى.'),
+    F('My father ___ an engineer.','is','فعل be','هو = is.'),
+    M('Farmer means:',['مزارع','شرطي','طاهٍ'],'مزارع','مزارع.'),
+    Mt([['Doctor','طبيب'],['Teacher','معلم'],['Engineer','مهندس'],['Chef','طاهٍ']],'المهن.')]},
+
+{id:'a1-19', unit:4, t:'الأفعال اليومية والروتين',
+ w:[W('Wake up','يستيقظ','/weɪk ʌp/'),W('Get up','ينهض','/ɡet ʌp/'),W('Wash','يغسل','/wɒʃ/'),W('Eat','يأكل','/iːt/'),W('Drink','يشرب','/drɪŋk/'),W('Go','يذهب','/ɡəʊ/'),W('Study','يدرس','/ˈstʌdi/'),W('Sleep','ينام','/sliːp/')],
+ s:[S('أستيقظ في السادسة.','I wake up at six.'),S('أغسل وجهي صباحاً.','I wash my face every morning.'),S('أذهب للعمل في الثامنة.','I go to work at eight.'),S('أعود للمنزل مساءً.','I come back home in the evening.')],
+ c:[F('I ___ up at seven.','wake','فعل مع I','wake.'),
+    F('He ___ to school every day.','goes','صيغة he','go + es.'),
+    M('Sleep means:',['ينام','يأكل','يستيقظ'],'ينام','ينام.'),
+    F('I ___ water every morning.','drink','فعل مع I','drink.'),
+    O(['up','I','at','wake','seven'],'I wake up at seven','ترتيب.')]},
+
+{id:'a1-20', unit:4, t:'المضارع البسيط والعادات',
+ w:[W('Always','دائماً','/ˈɔːlweɪz/'),W('Usually','عادةً','/ˈjuːʒuəli/'),W('Often','غالباً','/ˈɒfn/'),W('Sometimes','أحياناً','/ˈsʌmtaɪmz/'),W('Never','أبداً','/ˈnevər/'),W('Every day','كل يوم','/ˈevri deɪ/'),W('Like','يحب','/laɪk/'),W('Play','يلعب','/pleɪ/')],
+ s:[S('أنا أقرأ كل يوم.','I read every day.'),S('هي تشرب القهوة صباحاً.','She drinks coffee in the morning.'),S('نلعب كرة القدم الجمعة.','We play football on Friday.'),S('هو لا يعمل الأحد.','He does not work on Sunday.')],
+ c:[F('She ___ English every day.','studies','صيغة she','study → studies.'),
+    F('I ___ football on Friday.','play','فعل مع I','play.'),
+    M('Never means:',['أبداً','دائماً','غالباً'],'أبداً','أبداً.'),
+    F('He does not ___ coffee.','like','بعد does not','فعل أساسي.'),
+    O(['read','every day','I'],'I read every day','ترتيب.')],
+ note:'s مع he/she/it، الظروف قبل الفعل الأساسي.'},
+
+/* ═══════════════ الدروس 21-30 ═══════════════ */
+{id:'a1-21', unit:5, t:'تكوين الأسئلة الأساسية',
+ w:[W('What','ماذا','/wɒt/'),W('Where','أين','/weər/'),W('Who','من','/huː/'),W('When','متى','/wen/'),W('Why','لماذا','/waɪ/'),W('How','كيف','/haʊ/'),W('Which','أي','/wɪtʃ/'),W('Question','سؤال','/ˈkwestʃən/')],
+ s:[S('ما اسمك؟','What is your name?'),S('أين تعيش؟','Where do you live?'),S('من هذا؟','Who is this?'),S('كيف حالك؟','How are you?'),S('متى تبدأ المدرسة؟','When does school start?')],
+ c:[F('___ is your name?','What','أداة سؤال','What.'),
+    F('___ do you live?','Where','سؤال مكان','Where.'),
+    M('___ is your brother?',['Who','How','What'],'Who','Who للأشخاص.'),
+    M('___ are you late?',['Why','Where','Who'],'Why','Why للسبب.'),
+    Mt([['What','ماذا'],['Where','أين'],['Who','من'],['Why','لماذا']],'أدوات الاستفهام.')]},
+
+{id:'a1-22', unit:5, t:'النفي في اللغة الإنجليزية',
+ w:[W('Not','ليس','/nɒt/'),W('No','لا','/nəʊ/'),W('Never','أبداً','/ˈnevər/'),W('Nothing','لا شيء','/ˈnʌθɪŋ/'),W('Nobody','لا أحد','/ˈnəʊbədi/'),W('Cannot','لا يستطيع','/ˈkænɒt/'),W('Don’t','اختصار do not','/dəʊnt/'),W('Doesn’t','اختصار does not','/ˈdʌznt/')],
+ s:[S('أنا لا أحب القهوة.','I do not like coffee.'),S('هي لا تعمل الجمعة.','She does not work on Friday.'),S('نحن لا نعيش بلندن.','We do not live in London.'),S('هو لا يستطيع السباحة.','He cannot swim.')],
+ c:[F('I ___ like tea.','do not','نفي I','do not.'),
+    F('She ___ speak French.','does not','نفي she','does not.'),
+    F('He does not ___ football.','play','بعد does not','فعل أساسي.'),
+    M('Cannot means:',['لا يستطيع','يستطيع','يريد'],'لا يستطيع','عدم القدرة.'),
+    T('ar','en','أنا لا أحب القهوة.','I do not like coffee.','نفي: do not + فعل.')]},
+
+{id:'a1-23', unit:5, t:'الملكية والعلاقات',
+ w:[W('My','خاصتي','/maɪ/'),W('Your','خاصتك','/jɔːr/'),W('His','خاصته','/hɪz/'),W('Her','خاصتها','/hɜːr/'),W('Our','خاصتنا','/ˈaʊər/'),W('Their','خاصتهم','/ðeər/'),W('Mine','ملكي','/maɪn/'),W('Yours','ملكك','/jɔːrz/')],
+ s:[S('هذا كتابي.','This is my book.'),S('هذه سيارتها.','This is her car.'),S('منزله كبير.','His house is big.'),S('هذه مدرستنا.','This is our school.'),S('هذا القلم ملكي.','This pen is mine.')],
+ c:[F('This is ___ house.','my','ملكية I','my.'),
+    M('Ahmed loves ___ mother.',['his','her','their'],'his','أحمد = his.'),
+    F('This is ___ classroom.','our','ملكية we','our.'),
+    M('Mine means:',['ملكي','ملكك','ملكهم'],'ملكي','ملكي.'),
+    Mt([['My','خاصتي'],['Your','خاصتك'],['His','خاصته'],['Her','خاصتها']],'ضمائر الملكية.')]},
+
+{id:'a1-24', unit:5, t:'أسماء الإشارة والمكان',
+ w:[W('This','هذا','/ðɪs/'),W('That','ذلك','/ðæt/'),W('These','هؤلاء','/ðiːz/'),W('Those','أولئك','/ðəʊz/'),W('Here','هنا','/hɪər/'),W('There','هناك','/ðeər/'),W('Near','قريب','/nɪər/'),W('Far','بعيد','/fɑːr/')],
+ s:[S('هذا كتابي.','This is my book.'),S('تلك سيارة جميلة.','That is a beautiful car.'),S('هؤلاء أصدقائي.','These are my friends.'),S('المدرسة بجانب المسجد.','The school is next to the mosque.')],
+ c:[F('___ is my pen here.','This','مفرد قريب','This.'),
+    F('___ are my friends.','These','جمع قريب','These.'),
+    F('The bank is ___ the hospital and school.','between','بين شيئين','between.'),
+    M('Far means:',['بعيد','قريب','هنا'],'بعيد','بعيد.'),
+    Mt([['This','هذا'],['That','ذلك'],['These','هؤلاء'],['Those','أولئك']],'أسماء الإشارة.')]},
+
+{id:'a1-25', unit:5, t:'حروف الجر الأساسية',
+ w:[W('In','في','/ɪn/'),W('On','على','/ɒn/'),W('At','عند','/æt/'),W('Under','تحت','/ˈʌndər/'),W('Behind','خلف','/bɪˈhaɪnd/'),W('In front of','أمام','/ɪn frʌnt əv/'),W('Between','بين','/bɪˈtwiːn/'),W('Next to','بجانب','/nekst tuː/')],
+ s:[S('الكتاب في الحقيبة.','The book is in the bag.'),S('الهاتف على الطاولة.','The phone is on the table.'),S('القطة تحت الكرسي.','The cat is under the chair.'),S('السيارة أمام المنزل.','The car is in front of the house.')],
+ c:[F('The keys are ___ the table.','on','فوق','on.'),
+    F('The cat is ___ the chair.','under','تحت','under.'),
+    F('I am ___ school.','at','تعبير ثابت','at school.'),
+    F('The car is ___ the house.','in front of','أمام','in front of.'),
+    Mt([['In','في'],['On','على'],['Under','تحت'],['Behind','خلف']],'حروف المكان.')]},
+
+{id:'a1-26', unit:6, t:'الصفات ووصف الأشخاص',
+ w:[W('Tall','طويل','/tɔːl/'),W('Short','قصير','/ʃɔːt/'),W('Young','شاب','/jʌŋ/'),W('Old','كبير','/əʊld/'),W('Beautiful','جميل','/ˈbjuːtɪfl/'),W('Friendly','ودود','/ˈfrendli/'),W('Kind','لطيف','/kaɪnd/'),W('Smart','ذكي','/smɑːt/')],
+ s:[S('أخي طويل.','My brother is tall.'),S('صديقتي لطيفة.','My friend is kind.'),S('المعلم ذكي.','The teacher is smart.'),S('هذا الرجل ودود.','This man is friendly.')],
+ c:[M('A person who helps others is ___.',['kind','angry','lazy'],'kind','لطيف.'),
+    M('My brother is very ___. 190 cm.',['tall','short','small'],'tall','طويل.'),
+    M('Smart means:',['ذكي','حزين','غاضب'],'ذكي','ذكي.'),
+    M('The opposite of old is:',['young','strong','friendly'],'young','عكس old.'),
+    Mt([['Tall','طويل'],['Short','قصير'],['Kind','لطيف'],['Funny','مضحك']],'صفات.')]},
+
+{id:'a1-27', unit:6, t:'الطقس والفصول',
+ w:[W('Weather','طقس','/ˈweðər/'),W('Sunny','مشمس','/ˈsʌni/'),W('Rainy','ممطر','/ˈreɪni/'),W('Cloudy','غائم','/ˈklaʊdi/'),W('Windy','عاصف','/ˈwɪndi/'),W('Hot','حار','/hɒt/'),W('Cold','بارد','/kəʊld/'),W('Winter','الشتاء','/ˈwɪntər/')],
+ s:[S('الطقس مشمس اليوم.','The weather is sunny today.'),S('الجو بارد شتاءً.','The weather is cold in winter.'),S('أحب الصيف.','I like summer.'),S('إنها تمطر الآن.','It is raining now.')],
+ c:[M('It is ___ today. Take an umbrella.',['rainy','sunny','hot'],'rainy','ممطر.'),
+    M('Winter means:',['الشتاء','الصيف','الربيع'],'الشتاء','شتاء.'),
+    M('The opposite of hot is:',['cold','warm','sunny'],'cold','بارد.'),
+    M('The sky is cloudy. It is ___.',['cloudy','windy','hot'],'cloudy','غائم.'),
+    Mt([['Sunny','مشمس'],['Rainy','ممطر'],['Hot','حار'],['Cold','بارد']],'الطقس.')]},
+
+{id:'a1-28', unit:6, t:'في المطعم وطلب الطعام',
+ w:[W('Menu','قائمة','/ˈmenjuː/'),W('Waiter','نادل','/ˈweɪtər/'),W('Order','يطلب','/ˈɔːdər/'),W('Bill','فاتورة','/bɪl/'),W('Delicious','لذيذ','/dɪˈlɪʃəs/'),W('Hungry','جائع','/ˈhʌŋɡri/'),W('Thirsty','عطشان','/ˈθɜːsti/'),W('Table','طاولة','/ˈteɪbl/')],
+ s:[S('أريد القائمة من فضلك.','I would like the menu, please.'),S('هل يمكنني طلب الطعام؟','Can I order food?'),S('الطعام لذيذ.','The food is delicious.'),S('أريد الفاتورة.','I would like the bill, please.')],
+ c:[M('I am very ___. I need food.',['hungry','thirsty','sleepy'],'hungry','جائع.'),
+    F('Can I ___ a pizza?','order','بعد can','order.'),
+    M('The ___ brings food.',['waiter','doctor','driver'],'waiter','نادل.'),
+    M('I want the ___, please.',['bill','window','pencil'],'bill','فاتورة.'),
+    O(['would','I','the menu','like'],'I would like the menu','طلب مهذب.')]},
+
+{id:'a1-29', unit:6, t:'التسوق والمال والأسعار',
+ w:[W('Shop','متجر','/ʃɒp/'),W('Market','سوق','/ˈmɑːkɪt/'),W('Buy','يشتري','/baɪ/'),W('Sell','يبيع','/sel/'),W('Price','سعر','/praɪs/'),W('Cheap','رخيص','/tʃiːp/'),W('Expensive','غالي','/ɪkˈspensɪv/'),W('Cash','نقد','/kæʃ/')],
+ s:[S('كم سعر هذا القميص؟','How much is this shirt?'),S('أريد شراء حذاء.','I want to buy shoes.'),S('هذا الهاتف غالي.','This phone is expensive.'),S('هل تقبل النقد؟','Do you accept cash?')],
+ c:[M('How much means:',['بكم','أين','متى'],'بكم','السعر.'),
+    F('I want to ___ a phone.','buy','بعد to','buy.'),
+    M('The opposite of expensive:',['cheap','beautiful','strong'],'cheap','رخيص.'),
+    M('Do you accept ___?',['cash','weather','home'],'cash','نقد.'),
+    Mt([['Buy','يشتري'],['Sell','يبيع'],['Cheap','رخيص'],['Expensive','غالي']],'تسوق.')]},
+
+{id:'a1-30', unit:6, t:'الساعة والمواعيد',
+ w:[W('Clock','ساعة','/klɒk/'),W('Watch','ساعة يد','/wɒtʃ/'),W('Time','وقت','/taɪm/'),W('Early','مبكراً','/ˈɜːli/'),W('Late','متأخراً','/leɪt/'),W('Appointment','موعد','/əˈpɔɪntmənt/'),W('Today','اليوم','/təˈdeɪ/'),W('Tomorrow','غداً','/təˈmɒrəʊ/')],
+ s:[S('لدي موعد في العاشرة.','I have an appointment at ten.'),S('أنا متأخر خمس دقائق.','I am five minutes late.'),S('سأراك غداً.','I will see you tomorrow.'),S('أمس ذهبت للسوق.','Yesterday I went to the market.')],
+ c:[F('The meeting starts ___ eight.','at','ساعة','at.'),
+    M('Tomorrow means:',['غداً','أمس','اليوم'],'غداً','غداً.'),
+    M('I am five minutes ___.',['late','early','hungry'],'late','متأخر.'),
+    M('Weekend means:',['عطلة','بداية','منتصف'],'عطلة','عطلة.'),
+    T('ar','en','أنا متأخر خمس دقائق.','I am five minutes late.','تعبير التأخر.')]},
+
+/* ═══════════════ الدروس 31-40 ═══════════════ */
+{id:'a1-31', unit:7, t:'المضارع المستمر',
+ w:[W('Now','الآن','/naʊ/'),W('At the moment','في هذه اللحظة','/æt ðə ˈməʊmənt/'),W('Doing','يفعل','/ˈduːɪŋ/'),W('Watching','يشاهد','/ˈwɒtʃɪŋ/'),W('Playing','يلعب','/ˈpleɪɪŋ/'),W('Reading','يقرأ','/ˈriːdɪŋ/'),W('Writing','يكتب','/ˈraɪtɪŋ/'),W('Listening','يستمع','/ˈlɪsnɪŋ/')],
+ s:[S('أنا أقرأ الآن.','I am reading now.'),S('هي تشاهد التلفاز.','She is watching TV.'),S('هم يلعبون كرة القدم.','They are playing football.'),S('نحن ندرس الإنجليزية.','We are studying English.')],
+ c:[F('She ___ TV now.','is watching','is + V-ing','is + V-ing.'),
+    F('They ___ playing.','are','فعل be مع they','are.'),
+    F('I am ___ (study).','studying','V-ing','study + ing.'),
+    M('Present continuous describes:',['حدث الآن','عادة','حدث ماضٍ'],'حدث الآن','حدث آني.'),
+    O(['am','I','reading','now'],'I am reading now','ترتيب.')],
+ note:'التكوين: am/is/are + الفعل + ing.'},
+
+{id:'a1-32', unit:7, t:'القدرة can / can’t',
+ w:[W('Can','يستطيع','/kæn/'),W('Cannot','لا يستطيع','/ˈkænɒt/'),W('Swim','يسبح','/swɪm/'),W('Drive','يقود','/draɪv/'),W('Cook','يطبخ','/kʊk/'),W('Speak','يتحدث','/spiːk/'),W('Understand','يفهم','/ˌʌndəˈstænd/'),W('Help','يساعد','/help/')],
+ s:[S('أستطيع السباحة.','I can swim.'),S('لا أستطيع الطهي.','I cannot cook.'),S('هل تستطيع التحدث بالإنجليزية؟','Can you speak English?'),S('هي تستطيع القيادة.','She can drive.')],
+ c:[F('I ___ swim.','can','فعل قدرة','can.'),
+    F('She ___ speak French.','can','فعل قدرة','can.'),
+    M('Can you...? asks about:',['القدرة','الوقت','المكان'],'القدرة','القدرة.'),
+    M('After "can" we use:',['الفعل الأساسي','الفعل + ing','الفعل + s'],'الفعل الأساسي','فعل أساسي.'),
+    Mt([['Can','يستطيع'],['Cannot','لا يستطيع'],['Swim','يسبح'],['Drive','يقود']],'القدرة.')]},
+
+{id:'a1-33', unit:7, t:'الماضي البسيط: was / were',
+ w:[W('Was','كان','/wɒz/'),W('Were','كانوا','/wɜːr/'),W('Yesterday','أمس','/ˈjestədeɪ/'),W('Last night','الليلة الماضية','/lɑːst naɪt/'),W('Ago','منذ','/əˈɡəʊ/'),W('Tired','متعب','/ˈtaɪəd/'),W('Happy','سعيد','/ˈhæpi/'),W('Sad','حزين','/sæd/')],
+ s:[S('كنت في المنزل أمس.','I was at home yesterday.'),S('كان الجو بارداً.','The weather was cold.'),S('كنا في المدرسة.','We were at school.'),S('كانوا متعبين.','They were tired.')],
+ c:[F('I ___ at home yesterday.','was','ماضي is','was.'),
+    F('They ___ happy.','were','ماضي are','were.'),
+    M('Past of "am/is" is:',['was','were','been'],'was','was.'),
+    M('Past of "are" is:',['were','was','be'],'were','were.'),
+    T('ar','en','كنت في المنزل أمس.','I was at home yesterday.','was + مكان.')]},
+
+{id:'a1-34', unit:7, t:'الماضي البسيط: الأفعال المنتظمة',
+ w:[W('Played','لعب','/pleɪd/'),W('Worked','عمل','/wɜːkt/'),W('Studied','درس','/ˈstʌdid/'),W('Visited','زار','/ˈvɪzɪtɪd/'),W('Watched','شاهد','/wɒtʃt/'),W('Walked','مشى','/wɔːkt/'),W('Talked','تحدث','/tɔːkt/'),W('Last week','الأسبوع الماضي','/lɑːst wiːk/')],
+ s:[S('لعبت كرة القدم أمس.','I played football yesterday.'),S('زرت جدي الأسبوع الماضي.','I visited my grandfather last week.'),S('درست الإنجليزية أمس.','I studied English yesterday.'),S('عملت في المكتب.','I worked in the office.')],
+ c:[F('I ___ football yesterday.','played','ماضي play','play + ed.'),
+    F('She ___ TV last night.','watched','ماضي watch','watch + ed.'),
+    M('Past of "play" is:',['played','plaied','playd'],'played','+ ed.'),
+    M('Past of "study" is:',['studied','studyed','studed'],'studied','y → i + ed.'),
+    Mt([['Play','played'],['Work','worked'],['Study','studied'],['Watch','watched']],'ماضي منتظم.')]},
+
+{id:'a1-35', unit:8, t:'الماضي البسيط: الأفعال الشاذة',
+ w:[W('Went','ذهب','/went/'),W('Came','جاء','/keɪm/'),W('Saw','رأى','/sɔː/'),W('Ate','أكل','/eɪt/'),W('Drank','شرب','/dræŋk/'),W('Had','ملك','/hæd/'),W('Took','أخذ','/tʊk/'),W('Said','قال','/sed/')],
+ s:[S('ذهبت للسوق.','I went to the market.'),S('أكلت الطعام.','I ate the food.'),S('رأيت صديقي.','I saw my friend.'),S('أخذت الحافلة.','I took the bus.')],
+ c:[F('I ___ to school yesterday.','went','ماضي go','went.'),
+    M('She ___ a book yesterday.',['read','readed','reads'],'read','فعل شاذ.'),
+    M('Past of "go" is:',['went','goed','gone'],'went','went.'),
+    M('Past of "eat" is:',['ate','eated','eat'],'ate','ate.'),
+    Mt([['Go','went'],['Eat','ate'],['See','saw'],['Drink','drank']],'أفعال شاذة.')]},
+
+{id:'a1-36', unit:8, t:'المستقبل مع going to',
+ w:[W('Going to','سوف','/ˈɡəʊɪŋ tuː/'),W('Tomorrow','غداً','/təˈmɒrəʊ/'),W('Next week','الأسبوع القادم','/nekst wiːk/'),W('Soon','قريباً','/suːn/'),W('Plan','خطة','/plæn/'),W('Travel','يسافر','/ˈtrævl/'),W('Visit','يزور','/ˈvɪzɪt/'),W('Future','مستقبل','/ˈfjuːtʃər/')],
+ s:[S('سأسافر غداً.','I am going to travel tomorrow.'),S('هي ستدرس الليلة.','She is going to study tonight.'),S('سنزور جدتي.','We are going to visit my grandmother.'),S('هل ستأتي معنا؟','Are you going to come with us?')],
+ c:[F('I am ___ to travel.','going','be going to','going.'),
+    F('She ___ going to study.','is','فعل be مع she','is.'),
+    M('"be going to" expresses:',['خطة مستقبلية','حدث ماضٍ','عادة'],'خطة مستقبلية','خطة.'),
+    M('After going to we use:',['فعل أساسي','فعل + ing','فعل + ed'],'فعل أساسي','فعل أساسي.'),
+    O(['going','am','I','to','travel'],'I am going to travel','ترتيب.')]},
+
+{id:'a1-37', unit:8, t:'There is / There are',
+ w:[W('There is','يوجد (مفرد)','/ðeər ɪz/'),W('There are','يوجد (جمع)','/ðeər ɑːr/'),W('Some','بعض','/sʌm/'),W('Any','أي','/ˈeni/'),W('Many','كثير','/ˈmeni/'),W('A lot of','الكثير','/ə lɒt əv/'),W('People','أشخاص','/ˈpiːpl/'),W('Children','أطفال','/ˈtʃɪldrən/')],
+ s:[S('هناك كتاب على الطاولة.','There is a book on the table.'),S('هناك أطفال في الحديقة.','There are children in the garden.'),S('هل هناك مطعم قريب؟','Is there a restaurant near here?'),S('هناك كثير من الناس.','There are a lot of people.')],
+ c:[F('___ a book on the table.','There is','مفرد','There is.'),
+    F('___ many students.','There are','جمع','There are.'),
+    M('"There is" is used with:',['المفرد','الجمع','كلاهما'],'المفرد','مفرد.'),
+    M('"There are" is used with:',['الجمع','المفرد','لا شيء'],'الجمع','جمع.'),
+    O(['is','there','a book','on the table'],'There is a book on the table','ترتيب.')]},
+
+{id:'a1-38', unit:8, t:'Have got / Has got',
+ w:[W('Have got','لدي','/hæv ɡɒt/'),W('Has got','لديه','/hæz ɡɒt/'),W('Haven’t got','ليس لدي','/ˈhævnt ɡɒt/'),W('Hasn’t got','ليس لديه','/ˈhæznt ɡɒt/'),W('Pet','حيوان أليف','/pet/'),W('Brother','أخ','/ˈbrʌðər/'),W('Sister','أخت','/ˈsɪstər/'),W('Car','سيارة','/kɑːr/')],
+ s:[S('لدي أخ.','I have got a brother.'),S('لديها قطة.','She has got a cat.'),S('لدينا سيارة.','We have got a car.'),S('ليس لدي سيارة.','I haven’t got a car.')],
+ c:[F('I ___ a cat.','have got','مع I','have got.'),
+    F('She ___ long hair.','has got','مع she','has got.'),
+    M('"have got" means:',['لدي','أنا','ليست'],'لدي','ملكية.'),
+    M('Negative of "have got":',['haven’t got','don’t got','not got'],'haven’t got','نفي.'),
+    Mt([['I','have got'],['She','has got'],['They','have got'],['He','has got']],'مطابقة.')]},
+
+{id:'a1-39', unit:8, t:'أدوات التعريف a / an / the',
+ w:[W('A','قبل ساكن','/ə/'),W('An','قبل متحرك','/æn/'),W('The','التعريف','/ðə/'),W('Apple','تفاحة','/ˈæpl/'),W('Book','كتاب','/bʊk/'),W('Egg','بيضة','/eɡ/'),W('Hour','ساعة','/ˈaʊər/'),W('University','جامعة','/ˌjuːnɪˈvɜːsəti/')],
+ s:[S('أنا طالب.','I am a student.'),S('أريد تفاحة.','I want an apple.'),S('القمر مضيء.','The moon is bright.'),S('هذه ساعة.','This is an hour.')],
+ c:[F('I have ___ apple.','an','قبل متحرك','an.'),
+    F('She is ___ teacher.','a','قبل ساكن','a.'),
+    M('"university" takes "a" because:',['يبدأ بصوت ساكن','حرف متحرك','كلمة طويلة'],'يبدأ بصوت ساكن','صوت /juː/.'),
+    M('"hour" takes "an" because:',['h صامتة','كلمة قصيرة','جمع'],'h صامتة','h صامتة.'),
+    Mt([['Apple','an'],['Book','a'],['Egg','an'],['University','a']],'اختيار الأداة.')]},
+
+{id:'a1-40', unit:8, t:'صيغ الجمع',
+ w:[W('Books','كتب','/bʊks/'),W('Children','أطفال','/ˈtʃɪldrən/'),W('Women','نساء','/ˈwɪmɪn/'),W('Men','رجال','/men/'),W('Feet','أقدام','/fiːt/'),W('Teeth','أسنان','/tiːθ/'),W('People','أشخاص','/ˈpiːpl/'),W('Sheep','خراف','/ʃiːp/')],
+ s:[S('لدي ثلاثة كتب.','I have three books.'),S('الأطفال يلعبون.','The children are playing.'),S('النساء يعملن.','The women are working.'),S('أسنانك نظيفة.','Your teeth are clean.')],
+ c:[M('Plural of "child" is:',['children','childs','childes'],'children','جمع شاذ.'),
+    M('Plural of "foot" is:',['feet','foots','footes'],'feet','جمع شاذ.'),
+    M('Plural of "man" is:',['men','mans','menes'],'men','جمع شاذ.'),
+    M('Plural of "sheep" is:',['sheep','sheeps','sheepes'],'sheep','لا تتغير.'),
+    Mt([['Child','children'],['Foot','feet'],['Man','men'],['Woman','women']],'جمع شاذ.')]},
+
+/* ═══════════════ الدروس 41-50 ═══════════════ */
+{id:'a1-41', unit:9, t:'المعدود وغير المعدود',
+ w:[W('Some','بعض','/sʌm/'),W('Any','أي','/ˈeni/'),W('Much','كثير (غير معدود)','/mʌtʃ/'),W('Many','كثير (معدود)','/ˈmeni/'),W('A lot of','الكثير','/ə lɒt əv/'),W('Water','ماء','/ˈwɔːtər/'),W('Rice','أرز','/raɪs/'),W('Money','مال','/ˈmʌni/')],
+ s:[S('عندي بعض الماء.','I have some water.'),S('هل لديك أطفال؟','Do you have any children?'),S('ليس لدينا وقت كثير.','We don’t have much time.'),S('كم عدد الطلاب؟','How many students?')],
+ c:[F('I have ___ water.','some','إثبات','some.'),
+    F('Do you have ___ questions?','any','سؤال','any.'),
+    M('"much" is used with:',['غير المعدود','المعدود','الجمع'],'غير المعدود','غير معدود.'),
+    M('"many" is used with:',['المعدود','غير المعدود','المفرد'],'المعدود','معدود.'),
+    Mt([['Much','غير معدود'],['Many','معدود'],['Some','إثبات'],['Any','سؤال/نفي']],'كميات.')]},
+
+{id:'a1-42', unit:9, t:'ظروف التكرار',
+ w:[W('Always','دائماً','/ˈɔːlweɪz/'),W('Usually','عادةً','/ˈjuːʒuəli/'),W('Often','غالباً','/ˈɒfn/'),W('Sometimes','أحياناً','/ˈsʌmtaɪmz/'),W('Never','أبداً','/ˈnevər/'),W('Rarely','نادراً','/ˈreəli/'),W('Once','مرة','/wʌns/'),W('Twice','مرتين','/twaɪs/')],
+ s:[S('دائماً أستيقظ مبكراً.','I always wake up early.'),S('عادةً أشرب القهوة.','I usually drink coffee.'),S('أحياناً أذهب للسوق.','I sometimes go to the market.'),S('أذهب مرتين أسبوعياً.','I go twice a week.')],
+ c:[F('I ___ wake up early.','always','100%','always.'),
+    M('"never" means:',['أبداً','دائماً','غالباً'],'أبداً','never.'),
+    M('"always" means:',['دائماً','أبداً','أحياناً'],'دائماً','always.'),
+    M('Position of frequency adverb:',['قبل الفعل الأساسي','بعد الفعل','آخر الجملة'],'قبل الفعل الأساسي','قاعدة.'),
+    O(['never','I','coffee','drink'],'I never drink coffee','ترتيب.')]},
+
+{id:'a1-43', unit:9, t:'المقارنة (Comparatives)',
+ w:[W('Taller','أطول','/ˈtɔːlər/'),W('Shorter','أقصر','/ˈʃɔːtər/'),W('Older','أكبر','/ˈəʊldər/'),W('Younger','أصغر','/ˈjʌŋɡər/'),W('Bigger','أكبر حجماً','/ˈbɪɡər/'),W('Better','أفضل','/ˈbetər/'),W('Worse','أسوأ','/wɜːs/'),W('Than','من','/ðæn/')],
+ s:[S('أخي أطول مني.','My brother is taller than me.'),S('القاهرة أكبر من أسيوط.','Cairo is bigger than Asyut.'),S('هذه السيارة أفضل.','This car is better.'),S('هو أصغر من أخته.','He is younger than his sister.')],
+ c:[F('She is ___ than me.','taller','مقارنة tall','taller.'),
+    M('This is ___ than that.',['better','good','best'],'better','good → better.'),
+    M('Comparative of "big":',['bigger','biger','more big'],'bigger','bigger.'),
+    M('Comparative of "expensive":',['more expensive','expensiver','expensivest'],'more expensive','صفة طويلة.'),
+    Mt([['Good','better'],['Bad','worse'],['Big','bigger'],['Tall','taller']],'مقارنات.')]},
+
+{id:'a1-44', unit:9, t:'التفضيل (Superlatives)',
+ w:[W('The tallest','الأطول','/ðə ˈtɔːlɪst/'),W('The best','الأفضل','/ðə best/'),W('The biggest','الأكبر','/ðə ˈbɪɡɪst/'),W('The most beautiful','الأجمل','/ðə məʊst ˈbjuːtɪfl/'),W('The worst','الأسوأ','/ðə wɜːst/'),W('In the world','في العالم','/ɪn ðə wɜːld/'),W('The most','الأكثر','/ðə məʊst/'),W('The least','الأقل','/ðə liːst/')],
+ s:[S('هو الأطول في الصف.','He is the tallest in the class.'),S('هذه أفضل سيارة.','This is the best car.'),S('إنها أجمل مدينة.','It is the most beautiful city.'),S('هذا أسوأ فيلم.','This is the worst movie.')],
+ c:[F('She is ___ in the class.','the tallest','تفضيل','the + est.'),
+    M('Superlative of "good":',['the best','the goodest','better'],'the best','good → best.'),
+    M('Superlative with long adj:',['the most + adj','adj + est','more + adj'],'the most + adj','قاعدة.'),
+    M('"biggest" is superlative of:',['big','bigger','bigly'],'big','big.'),
+    Mt([['Good','the best'],['Bad','the worst'],['Big','the biggest'],['Tall','the tallest']],'تفضيل.')]},
+
+{id:'a1-45', unit:10, t:'صيغة الأمر (Imperatives)',
+ w:[W('Sit down','اجلس','/sɪt daʊn/'),W('Stand up','قف','/stænd ʌp/'),W('Open','افتح','/ˈəʊpən/'),W('Close','أغلق','/kləʊz/'),W('Don’t','لا','/dəʊnt/'),W('Please','من فضلك','/pliːz/'),W('Listen','استمع','/ˈlɪsn/'),W('Look','انظر','/lʊk/')],
+ s:[S('اجلس من فضلك.','Sit down, please.'),S('افتح الكتاب.','Open the book.'),S('لا تتأخر.','Don’t be late.'),S('انظر للسبورة.','Look at the board.')],
+ c:[F('___ the door.','Open','فعل أمر','open.'),
+    F('___ smoke here.','Don’t','نفي أمر','don’t.'),
+    M('Imperative of "come":',['Come','Comes','Coming'],'Come','أمر.'),
+    M('Imperatives are for:',['الأوامر','الماضي','المستقبل'],'الأوامر','أوامر.'),
+    T('ar','en','افتح الكتاب.','Open the book.','أمر.')]},
+
+{id:'a1-46', unit:10, t:'ضمائر المفعول',
+ w:[W('Me','إياي','/miː/'),W('You','إياك','/juː/'),W('Him','إياه','/hɪm/'),W('Her','إياها','/hɜːr/'),W('It','إياه','/ɪt/'),W('Us','إيانا','/ʌs/'),W('Them','إياهم','/ðem/'),W('Help','يساعد','/help/')],
+ s:[S('أحبك.','I love you.'),S('أعرفه.','I know him.'),S('ساعدهم.','Help them.'),S('شاهدتها.','I saw her.')],
+ c:[F('I love ___ (she).','her','مفعول she','her.'),
+    F('She helped ___ (I).','me','مفعول I','me.'),
+    M('Object of "he":',['him','he','his'],'him','him.'),
+    M('Object of "they":',['them','they','their'],'them','them.'),
+    Mt([['I','me'],['He','him'],['She','her'],['They','them']],'فاعل/مفعول.')]},
+
+{id:'a1-47', unit:10, t:'الملكية بـ ’s',
+ w:[W('Ahmed’s','خاص بأحمد','/ˈæhmedz/'),W('My brother’s','خاص بأخي','/maɪ ˈbrʌðərz/'),W('My mother’s','خاص بأمي','/maɪ ˈmʌðərz/'),W('Sara’s','خاص بسارة','/ˈsɑːrəz/'),W('House','منزل','/haʊs/'),W('Car','سيارة','/kɑːr/'),W('Book','كتاب','/bʊk/'),W('Friend','صديق','/frend/')],
+ s:[S('هذا كتاب أحمد.','This is Ahmed’s book.'),S('سيارة أمي جديدة.','My mother’s car is new.'),S('بيت سارة كبير.','Sara’s house is big.'),S('ما اسم صديقك؟','What is your friend’s name?')],
+ c:[F('This is ___ book.','Ahmed’s','ملكية','’s.'),
+    F('___ car is red.','Sara’s','ملكية','Sara’s.'),
+    M('Possessive ’s shows:',['الملكية','الجمع','الماضي'],'الملكية','ملكية.'),
+    M('"my brother’s car" means:',['سيارة أخي','أخي وسيارة','سيارة وأخ'],'سيارة أخي','ملكية.'),
+    Mt([['Sara','Sara’s'],['Ahmed','Ahmed’s'],['My mother','My mother’s'],['My brother','My brother’s']],'’s.')]},
+
+{id:'a1-48', unit:10, t:'أشهر السنة والتواريخ',
+ w:[W('January','يناير','/ˈdʒænjuəri/'),W('February','فبراير','/ˈfebruəri/'),W('March','مارس','/mɑːtʃ/'),W('April','أبريل','/ˈeɪprəl/'),W('May','مايو','/meɪ/'),W('June','يونيو','/dʒuːn/'),W('July','يوليو','/dʒʊˈlaɪ/'),W('December','ديسمبر','/dɪˈsembər/')],
+ s:[S('عيد ميلادي في مارس.','My birthday is in March.'),S('نذهب في يوليو.','We go in July.'),S('ما تاريخ اليوم؟','What is the date today?'),S('أعيادنا في ديسمبر.','Our holidays are in December.')],
+ c:[M('First month:',['January','February','December'],'January','يناير.'),
+    M('"March" is month number:',['3','5','1'],'3','مارس = 3.'),
+    F('We use ___ with months.','in','حرف جر','in.'),
+    M('December is month number:',['12','10','2'],'12','ديسمبر = 12.'),
+    Mt([['March','مارس'],['June','يونيو'],['September','سبتمبر'],['December','ديسمبر']],'أشهر.')]},
+
+{id:'a1-49', unit:10, t:'الأرقام الترتيبية',
+ w:[W('First','الأول','/fɜːst/'),W('Second','الثاني','/ˈsekənd/'),W('Third','الثالث','/θɜːd/'),W('Fourth','الرابع','/fɔːθ/'),W('Fifth','الخامس','/fɪfθ/'),W('Sixth','السادس','/sɪksθ/'),W('Ninth','التاسع','/naɪnθ/'),W('Tenth','العاشر','/tenθ/')],
+ s:[S('هو الأول في الفصل.','He is the first in the class.'),S('اليوم الثالث.','It is the third day.'),S('الشهر الخامس هو مايو.','The fifth month is May.'),S('هذا هو العاشر.','This is the tenth.')],
+ c:[M('Ordinal of "one":',['first','oneth','one'],'first','first.'),
+    M('"3rd" is:',['third','thirth','threeth'],'third','third.'),
+    M('"second" means:',['الثاني','الأول','الثالث'],'الثاني','2nd.'),
+    M('Ordinal of "five":',['fifth','fiveth','five'],'fifth','fifth.'),
+    Mt([['One','first'],['Two','second'],['Three','third'],['Five','fifth']],'ترتيبية.')]},
+
+{id:'a1-50', unit:10, t:'الساعة بالتفصيل',
+ w:[W('O’clock','تمام الساعة','/əˈklɒk/'),W('Half past','والنصف','/hɑːf pɑːst/'),W('Quarter past','والربع','/ˈkwɔːtər pɑːst/'),W('Quarter to','إلا ربعاً','/ˈkwɔːtər tuː/'),W('A.M.','صباحاً','/ˌeɪ ˈem/'),W('P.M.','مساءً','/ˌpiː ˈem/'),W('Noon','الظهر','/nuːn/'),W('Midnight','منتصف الليل','/ˈmɪdnaɪt/')],
+ s:[S('الساعة الثالثة تماماً.','It is three o’clock.'),S('الثالثة والنصف.','It is half past three.'),S('الثالثة والربع.','It is quarter past three.'),S('الرابعة إلا ربعاً.','It is quarter to four.')],
+ c:[M('Half past three =',['3:30','3:15','2:30'],'3:30','3:30.'),
+    M('Quarter to four =',['3:45','4:15','4:45'],'3:45','3:45.'),
+    M('12:00 PM is:',['noon','midnight','morning'],'noon','ظهر.'),
+    M('Quarter past two =',['2:15','2:45','1:45'],'2:15','2:15.'),
+    Mt([['3:00','three o’clock'],['3:15','quarter past three'],['3:30','half past three'],['3:45','quarter to four']],'قراءة الساعة.')]},
+
+/* ═══════════════ الدروس 51-60 ═══════════════ */
+{id:'a1-51', unit:11, t:'الأرقام الكبيرة والكميات',
+ w:[W('Hundred','مئة','/ˈhʌndrəd/'),W('Thousand','ألف','/ˈθaʊzənd/'),W('Million','مليون','/ˈmɪljən/'),W('Billion','مليار','/ˈbɪljən/'),W('Half','نصف','/hɑːf/'),W('Quarter','ربع','/ˈkwɔːtər/'),W('Pair','زوج','/peər/'),W('Dozen','دستة','/ˈdʌzn/')],
+ s:[S('مئة قلم.','One hundred pens.'),S('ألف شخص.','One thousand people.'),S('نصف الكعكة.','Half the cake.'),S('اشتريت دستة بيض.','I bought a dozen eggs.')],
+ c:[M('100 =',['one hundred','one thousand','ten'],'one hundred','100.'),
+    M('1,000 =',['one thousand','one hundred','one million'],'one thousand','1000.'),
+    M('Half of 10 =',['5','2','20'],'5','5.'),
+    M('A dozen =',['12','10','20'],'12','12.'),
+    Mt([['Hundred','100'],['Thousand','1000'],['Million','1,000,000'],['Dozen','12']],'أرقام.')]},
+
+{id:'a1-52', unit:11, t:'الاتجاهات',
+ w:[W('Left','يسار','/left/'),W('Right','يمين','/raɪt/'),W('Straight','مستقيم','/streɪt/'),W('Turn','انعطف','/tɜːn/'),W('Corner','زاوية','/ˈkɔːnər/'),W('Opposite','مقابل','/ˈɒpəzɪt/'),W('Near','قريب','/nɪər/'),W('Far','بعيد','/fɑːr/')],
+ s:[S('اذهب يميناً.','Go right.'),S('استمر مستقيماً.','Go straight.'),S('المستشفى على اليسار.','The hospital is on the left.'),S('انعطف عند الزاوية.','Turn at the corner.')],
+ c:[F('Turn ___ at the corner.','left','اتجاه','left.'),
+    F('Go ___ ahead.','straight','مستقيم','straight.'),
+    M('"opposite" means:',['مقابل','بجانب','خلف'],'مقابل','مقابل.'),
+    M('"near" means:',['قريب','بعيد','فوق'],'قريب','قريب.'),
+    Mt([['Left','يسار'],['Right','يمين'],['Straight','مستقيم'],['Turn','انعطف']],'اتجاهات.')]},
+
+{id:'a1-53', unit:11, t:'في الفندق',
+ w:[W('Hotel','فندق','/həʊˈtel/'),W('Room','غرفة','/ruːm/'),W('Key','مفتاح','/kiː/'),W('Check in','تسجيل الوصول','/tʃek ɪn/'),W('Check out','المغادرة','/tʃek aʊt/'),W('Reception','استقبال','/rɪˈsepʃn/'),W('Reservation','حجز','/ˌrezəˈveɪʃn/'),W('Breakfast','إفطار','/ˈbrekfəst/')],
+ s:[S('أريد غرفة مفردة.','I would like a single room.'),S('لدي حجز.','I have a reservation.'),S('المفتاح في الاستقبال.','The key is at reception.'),S('متى الإفطار؟','When is breakfast?')],
+ c:[M('"check in" means:',['تسجيل الوصول','المغادرة','حجز'],'تسجيل الوصول','دخول.'),
+    M('"reception" means:',['استقبال','غرفة','مفتاح'],'استقبال','استقبال.'),
+    M('A room for one:',['single room','double room','big room'],'single room','مفردة.'),
+    M('"reservation" means:',['حجز','فاتورة','مفتاح'],'حجز','حجز.'),
+    Mt([['Check in','دخول'],['Check out','خروج'],['Key','مفتاح'],['Breakfast','إفطار']],'فندق.')]},
+
+{id:'a1-54', unit:11, t:'عند الطبيب',
+ w:[W('Doctor','طبيب','/ˈdɒktər/'),W('Patient','مريض','/ˈpeɪʃnt/'),W('Headache','صداع','/ˈhedeɪk/'),W('Fever','حمى','/ˈfiːvər/'),W('Cough','سعال','/kɒf/'),W('Medicine','دواء','/ˈmedsn/'),W('Prescription','وصفة','/prɪˈskrɪpʃn/'),W('Healthy','صحي','/ˈhelθi/')],
+ s:[S('أشعر بالصداع.','I have a headache.'),S('لدي حمى.','I have a fever.'),S('أحتاج دواء.','I need medicine.'),S('اشرب الماء وارتاح.','Drink water and rest.')],
+ c:[F('I have a ___.','headache','صداع','headache.'),
+    M('"prescription" means:',['وصفة طبية','دواء','طبيب'],'وصفة طبية','وصفة.'),
+    M('A ___ examines patients.',['doctor','driver','teacher'],'doctor','طبيب.'),
+    M('"healthy" means:',['صحي','مريض','متعب'],'صحي','صحي.'),
+    Mt([['Headache','صداع'],['Fever','حمى'],['Cough','سعال'],['Medicine','دواء']],'صحة.')]},
+
+{id:'a1-55', unit:11, t:'في المطار',
+ w:[W('Airport','مطار','/ˈeəpɔːt/'),W('Passport','جواز','/ˈpɑːspɔːt/'),W('Luggage','أمتعة','/ˈlʌɡɪdʒ/'),W('Boarding pass','بطاقة صعود','/ˈbɔːdɪŋ pɑːs/'),W('Gate','بوابة','/ɡeɪt/'),W('Flight','رحلة','/flaɪt/'),W('Delay','تأخير','/dɪˈleɪ/'),W('Seat','مقعد','/siːt/')],
+ s:[S('أين البوابة؟','Where is the gate?'),S('هذه تذكرتي وجوازي.','This is my ticket and passport.'),S('الرحلة متأخرة.','The flight is delayed.'),S('أحتاج بطاقة الصعود.','I need a boarding pass.')],
+ c:[M('You need a ___ to travel abroad.',['passport','menu','bill'],'passport','جواز.'),
+    M('"luggage" means:',['أمتعة','طعام','تذكرة'],'أمتعة','أمتعة.'),
+    M('"delay" means:',['تأخير','وصول','مغادرة'],'تأخير','تأخير.'),
+    M('Board a plane at the ___.',['gate','kitchen','garden'],'gate','بوابة.'),
+    Mt([['Passport','جواز'],['Gate','بوابة'],['Flight','رحلة'],['Luggage','أمتعة']],'مطار.')]},
+
+{id:'a1-56', unit:12, t:'الإعجاب والتفضيل',
+ w:[W('Love','يحب بشدة','/lʌv/'),W('Like','يحب','/laɪk/'),W('Enjoy','يستمتع','/ɪnˈdʒɔɪ/'),W('Hate','يكره','/heɪt/'),W('Prefer','يفضل','/prɪˈfɜːr/'),W('Favourite','المفضل','/ˈfeɪvərɪt/'),W('Reading','القراءة','/ˈriːdɪŋ/'),W('Swimming','السباحة','/ˈswɪmɪŋ/')],
+ s:[S('أحب القراءة.','I love reading.'),S('أكره الرياضيات.','I hate math.'),S('أفضل الشاي.','I prefer tea.'),S('ما طعامك المفضل؟','What is your favourite food?')],
+ c:[M('After "love/like/hate" we use:',['V-ing','to + V','V + ed'],'V-ing','V-ing.'),
+    F('I enjoy ___.','reading','enjoy + V-ing','reading.'),
+    M('"prefer" means:',['يفضل','يكره','يحب'],'يفضل','يفضل.'),
+    M('"favourite" means:',['المفضل','المكروه','الممل'],'المفضل','مفضل.'),
+    Mt([['Love','يحب بشدة'],['Hate','يكره'],['Prefer','يفضل'],['Enjoy','يستمتع']],'تفضيلات.')]},
+
+{id:'a1-57', unit:12, t:'الهوايات ووقت الفراغ',
+ w:[W('Hobby','هواية','/ˈhɒbi/'),W('Reading','القراءة','/ˈriːdɪŋ/'),W('Writing','الكتابة','/ˈraɪtɪŋ/'),W('Drawing','الرسم','/ˈdrɔːɪŋ/'),W('Painting','التلوين','/ˈpeɪntɪŋ/'),W('Singing','الغناء','/ˈsɪŋɪŋ/'),W('Dancing','الرقص','/ˈdɑːnsɪŋ/'),W('Cooking','الطبخ','/ˈkʊkɪŋ/')],
+ s:[S('هوايتي القراءة.','My hobby is reading.'),S('أحب الرسم.','I like drawing.'),S('أطبخ في وقتي الحر.','I cook in my free time.'),S('ما هوايتك؟','What is your hobby?')],
+ c:[M('"hobby" means:',['هواية','عمل','طعام'],'هواية','هواية.'),
+    M('A person who paints likes:',['painting','cooking','singing'],'painting','رسم.'),
+    M('"dancing" means:',['الرقص','الغناء','السباحة'],'الرقص','رقص.'),
+    M('Free time activity:',['hobby','work','school'],'hobby','هواية.'),
+    Mt([['Reading','قراءة'],['Drawing','رسم'],['Singing','غناء'],['Cooking','طبخ']],'هوايات.')]},
+
+{id:'a1-58', unit:12, t:'الرياضة',
+ w:[W('Football','كرة القدم','/ˈfʊtbɔːl/'),W('Basketball','كرة السلة','/ˈbɑːskɪtbɔːl/'),W('Tennis','تنس','/ˈtenɪs/'),W('Swimming','سباحة','/ˈswɪmɪŋ/'),W('Running','جري','/ˈrʌnɪŋ/'),W('Team','فريق','/tiːm/'),W('Player','لاعب','/ˈpleɪər/'),W('Coach','مدرب','/kəʊtʃ/')],
+ s:[S('أحب كرة القدم.','I love football.'),S('هو لاعب ممتاز.','He is an excellent player.'),S('نلعب التنس.','We play tennis.'),S('المدرب في الملعب.','The coach is at the field.')],
+ c:[M('A person who plays sport:',['player','coach','referee'],'player','لاعب.'),
+    M('A group of players:',['team','match','ball'],'team','فريق.'),
+    M('"match" means:',['مباراة','مدرب','لاعب'],'مباراة','مباراة.'),
+    M('A person who trains players:',['coach','player','fan'],'coach','مدرب.'),
+    Mt([['Football','كرة قدم'],['Tennis','تنس'],['Team','فريق'],['Coach','مدرب']],'رياضة.')]},
+
+{id:'a1-59', unit:12, t:'التكنولوجيا والهواتف',
+ w:[W('Phone','هاتف','/fəʊn/'),W('Computer','حاسوب','/kəmˈpjuːtər/'),W('Internet','إنترنت','/ˈɪntənet/'),W('Email','بريد','/ˈiːmeɪl/'),W('Message','رسالة','/ˈmesɪdʒ/'),W('Call','مكالمة','/kɔːl/'),W('Screen','شاشة','/skriːn/'),W('Battery','بطارية','/ˈbætəri/')],
+ s:[S('هاتفي ميت.','My phone is dead.'),S('أحتاج الاتصال.','I need to call.'),S('الإنترنت بطيء.','The internet is slow.'),S('أحتاج شحن هاتفي.','I need to charge my phone.')],
+ c:[M('"battery" means:',['بطارية','شاشة','كاميرا'],'بطارية','بطارية.'),
+    M('To give power to a phone:',['charge','call','send'],'charge','شحن.'),
+    M('"screen" means:',['شاشة','بطارية','رسالة'],'شاشة','شاشة.'),
+    M('A written message online:',['email','battery','screen'],'email','بريد.'),
+    Mt([['Phone','هاتف'],['Internet','إنترنت'],['Email','بريد'],['Battery','بطارية']],'تكنولوجيا.')]},
+
+{id:'a1-60', unit:12, t:'الأفلام والترفيه',
+ w:[W('Movie','فيلم','/ˈmuːvi/'),W('Cinema','سينما','/ˈsɪnəmə/'),W('Theatre','مسرح','/ˈθɪətər/'),W('Actor','ممثل','/ˈæktər/'),W('Actress','ممثلة','/ˈæktrəs/'),W('Watch','يشاهد','/wɒtʃ/'),W('Funny','مضحك','/ˈfʌni/'),W('Boring','ممل','/ˈbɔːrɪŋ/')],
+ s:[S('أحب الأفلام.','I love movies.'),S('الفيلم ممتع.','The movie is interesting.'),S('دعنا نذهب للسينما.','Let’s go to the cinema.'),S('هذا ممل.','This is boring.')],
+ c:[M('We watch a movie at the ___.',['cinema','kitchen','market'],'cinema','سينما.'),
+    M('"boring" means:',['ممل','ممتع','مضحك'],'ممل','ممل.'),
+    M('A female actor:',['actress','actor','player'],'actress','ممثلة.'),
+    M('"interesting" means:',['مثير للاهتمام','ممل','غريب'],'مثير للاهتمام','مثير.'),
+    Mt([['Cinema','سينما'],['Actor','ممثل'],['Boring','ممل'],['Funny','مضحك']],'ترفيه.')]},
+
+/* ═══════════════ الدروس 61-70 ═══════════════ */
+{id:'a1-61', unit:13, t:'المشاعر والأحاسيس',
+ w:[W('Happy','سعيد','/ˈhæpi/'),W('Sad','حزين','/sæd/'),W('Angry','غاضب','/ˈæŋɡri/'),W('Tired','متعب','/ˈtaɪəd/'),W('Hungry','جائع','/ˈhʌŋɡri/'),W('Thirsty','عطشان','/ˈθɜːsti/'),W('Bored','مملول','/bɔːd/'),W('Afraid','خائف','/əˈfreɪd/')],
+ s:[S('أنا سعيد.','I am happy.'),S('هي حزينة.','She is sad.'),S('هم متعبون.','They are tired.'),S('لماذا أنت غاضب؟','Why are you angry?')],
+ c:[F('I feel ___.','sad','مشاعر','صفة بعد feel.'),
+    M('"afraid" means:',['خائف','سعيد','غاضب'],'خائف','خائف.'),
+    M('"excited" means:',['متحمس','متعب','حزين'],'متحمس','متحمس.'),
+    M('Opposite of happy:',['sad','glad','angry'],'sad','حزين.'),
+    Mt([['Happy','سعيد'],['Sad','حزين'],['Angry','غاضب'],['Tired','متعب']],'مشاعر.')]},
+
+{id:'a1-62', unit:13, t:'صفات الشخصية',
+ w:[W('Friendly','ودود','/ˈfrendli/'),W('Kind','لطيف','/kaɪnd/'),W('Funny','مضحك','/ˈfʌni/'),W('Smart','ذكي','/smɑːt/'),W('Shy','خجول','/ʃaɪ/'),W('Patient','صبور','/ˈpeɪʃnt/'),W('Generous','كريم','/ˈdʒenərəs/'),W('Honest','صادق','/ˈɒnɪst/')],
+ s:[S('صديقي ودود.','My friend is friendly.'),S('هي ذكية.','She is smart.'),S('معلمتي صبورة.','My teacher is patient.'),S('أخي كسول.','My brother is lazy.')],
+ c:[M('A person who tells the truth is ___.',['honest','lazy','shy'],'honest','صادق.'),
+    M('A person who shares:',['generous','lazy','shy'],'generous','كريم.'),
+    M('"patient" means:',['صبور','غاضب','ممل'],'صبور','صبور.'),
+    M('Opposite of hardworking:',['lazy','smart','kind'],'lazy','كسول.'),
+    Mt([['Honest','صادق'],['Generous','كريم'],['Patient','صبور'],['Shy','خجول']],'شخصية.')]},
+
+{id:'a1-63', unit:13, t:'وصف المظهر',
+ w:[W('Tall','طويل','/tɔːl/'),W('Short','قصير','/ʃɔːt/'),W('Thin','نحيف','/θɪn/'),W('Fat','سمين','/fæt/'),W('Young','شاب','/jʌŋ/'),W('Old','كبير','/əʊld/'),W('Handsome','وسيم','/ˈhænsəm/'),W('Curly hair','شعر مجعد','/ˈkɜːli heər/')],
+ s:[S('أخي طويل.','My brother is tall.'),S('صديقتي جميلة.','My friend is beautiful.'),S('شعري مجعد.','My hair is curly.'),S('هو وسيم.','He is handsome.')],
+ c:[F('My hair is ___.','curly','شعر مجعد','curly.'),
+    M('A man who looks good:',['handsome','beautiful','ugly'],'handsome','وسيم.'),
+    M('Opposite of thin:',['fat','tall','short'],'fat','سمين.'),
+    M('"short" means:',['قصير','طويل','نحيف'],'قصير','قصير.'),
+    Mt([['Tall','طويل'],['Short','قصير'],['Thin','نحيف'],['Handsome','وسيم']],'مظهر.')]},
+
+{id:'a1-64', unit:13, t:'وصف الأشياء',
+ w:[W('Big','كبير','/bɪɡ/'),W('Small','صغير','/smɔːl/'),W('New','جديد','/njuː/'),W('Old','قديم','/əʊld/'),W('Heavy','ثقيل','/ˈhevi/'),W('Light','خفيف','/laɪt/'),W('Expensive','غالي','/ɪkˈspensɪv/'),W('Cheap','رخيص','/tʃiːp/')],
+ s:[S('هذا كتاب جديد.','This is a new book.'),S('الحقيبة ثقيلة.','The bag is heavy.'),S('السيارة غالية.','The car is expensive.'),S('الهاتف خفيف.','The phone is light.')],
+ c:[F('The bag is very ___.','heavy','ثقيل','heavy.'),
+    M('Opposite of new:',['old','big','small'],'old','قديم.'),
+    M('"cheap" means:',['رخيص','غالي','ثقيل'],'رخيص','رخيص.'),
+    M('Opposite of beautiful:',['ugly','nice','good'],'ugly','قبيح.'),
+    Mt([['Big','كبير'],['Small','صغير'],['Heavy','ثقيل'],['Light','خفيف']],'صفات.')]},
+
+{id:'a1-65', unit:13, t:'وصف الأماكن',
+ w:[W('Busy','مزدحم','/ˈbɪzi/'),W('Quiet','هادئ','/ˈkwaɪət/'),W('Noisy','صاخب','/ˈnɔɪzi/'),W('Clean','نظيف','/kliːn/'),W('Dirty','متسخ','/ˈdɜːti/'),W('Crowded','مزدحم','/ˈkraʊdɪd/'),W('Modern','حديث','/ˈmɒdn/'),W('Old','قديم','/əʊld/')],
+ s:[S('المدينة مزدحمة.','The city is busy.'),S('الحديقة هادئة.','The park is quiet.'),S('الشارع نظيف.','The street is clean.'),S('المنزل حديث.','The house is modern.')],
+ c:[M('A place with many people:',['crowded','quiet','clean'],'crowded','مزدحم.'),
+    M('Opposite of noisy:',['quiet','busy','clean'],'quiet','هادئ.'),
+    M('"dirty" means:',['متسخ','نظيف','حديث'],'متسخ','متسخ.'),
+    M('Opposite of modern:',['old','new','clean'],'old','قديم.'),
+    Mt([['Busy','مزدحم'],['Quiet','هادئ'],['Clean','نظيف'],['Modern','حديث']],'أماكن.')]},
+
+{id:'a1-66', unit:14, t:'أدوات الربط',
+ w:[W('And','و','/ænd/'),W('But','لكن','/bʌt/'),W('Or','أو','/ɔːr/'),W('Because','لأن','/bɪˈkɒz/'),W('So','لذلك','/səʊ/'),W('Also','أيضاً','/ˈɔːlsəʊ/'),W('Although','رغم أن','/ɔːlˈðəʊ/'),W('If','إذا','/ɪf/')],
+ s:[S('أحب الشاي والقهوة.','I like tea and coffee.'),S('هو ذكي لكنه خجول.','He is smart but shy.'),S('أنا متعب لأنني عملت.','I am tired because I worked.'),S('إذا أمطرت سنبقى.','If it rains, we will stay.')],
+ c:[F('I am tired ___ I worked.','because','سبب','because.'),
+    F('He is smart ___ shy.','but','تناقض','but.'),
+    M('"so" means:',['لذلك','لأن','لكن'],'لذلك','so.'),
+    M('"although" means:',['رغم أن','بسبب','أيضاً'],'رغم أن','although.'),
+    Mt([['And','و'],['But','لكن'],['Because','لأن'],['So','لذلك']],'روابط.')]},
+
+{id:'a1-67', unit:14, t:'الطلبات المهذبة',
+ w:[W('Could you','هل يمكنك','/kʊd juː/'),W('Would you','هل تود','/wʊd juː/'),W('Can you','هل تستطيع','/kæn juː/'),W('Please','من فضلك','/pliːz/'),W('May I','هل يمكنني','/meɪ aɪ/'),W('Excuse me','عذراً','/ɪkˈskjuːz miː/'),W('Sorry','آسف','/ˈsɒri/'),W('Thank you','شكراً','/θæŋk juː/')],
+ s:[S('هل يمكنك مساعدتي؟','Could you help me?'),S('هل يمكنني الدخول؟','May I come in?'),S('من فضلك أعطني الماء.','Please give me water.'),S('عذراً أين الحمام؟','Excuse me, where is the bathroom?')],
+ c:[F('___ I come in?','May','طلب إذن','May I.'),
+    F('___ you help me, please?','Could','طلب مهذب','Could you.'),
+    M('Polite way to get attention:',['Excuse me','Hey','No'],'Excuse me','مهذب.'),
+    M('"Please" means:',['من فضلك','شكراً','عذراً'],'من فضلك','من فضلك.'),
+    Mt([['Could you','هل يمكنك'],['May I','هل يمكنني'],['Please','من فضلك'],['Excuse me','عذراً']],'مهذب.')]},
+
+{id:'a1-68', unit:14, t:'الدعوات والعروض',
+ w:[W('Would you like','هل تود','/wʊd juː laɪk/'),W('Let’s','دعنا','/lets/'),W('How about','ما رأيك','/haʊ əˈbaʊt/'),W('Invite','يدعو','/ɪnˈvaɪt/'),W('Party','حفلة','/ˈpɑːti/'),W('Free','متفرغ','/friː/'),W('Join','ينضم','/dʒɔɪn/'),W('Together','معاً','/təˈɡeðər/')],
+ s:[S('هل تود الحضور؟','Would you like to come?'),S('دعنا نذهب.','Let’s go.'),S('انضم إلينا.','Join us.'),S('أنا متفرغ غداً.','I am free tomorrow.')],
+ c:[F('___ go to the park.','Let’s','اقتراح','Let’s.'),
+    F('Would you like ___ come?','to','would like to','to.'),
+    M('"join" means:',['ينضم','يدعو','يقبل'],'ينضم','ينضم.'),
+    M('"free" means:',['متفرغ','مشغول','سعيد'],'متفرغ','متفرغ.'),
+    Mt([['Let’s','دعنا'],['Would you like','هل تود'],['Join','ينضم'],['Invite','يدعو']],'دعوات.')]},
+
+{id:'a1-69', unit:14, t:'الاعتذار',
+ w:[W('Sorry','آسف','/ˈsɒri/'),W('Apologize','يعتذر','/əˈpɒlədʒaɪz/'),W('Forgive me','سامحني','/fəˈɡɪv miː/'),W('My mistake','خطئي','/maɪ mɪˈsteɪk/'),W('No problem','لا مشكلة','/nəʊ ˈprɒbləm/'),W('It’s okay','لا بأس','/ɪts əʊˈkeɪ/'),W('Don’t worry','لا تقلق','/dəʊnt ˈwʌri/'),W('Fault','خطأ','/fɔːlt/')],
+ s:[S('أنا آسف.','I am sorry.'),S('أعتذر عن التأخير.','I apologize for being late.'),S('لا مشكلة.','No problem.'),S('هذا خطئي.','It’s my mistake.')],
+ c:[F('I ___ for being late.','apologize','اعتذار','apologize.'),
+    M('"No problem" means:',['لا مشكلة','شكراً','آسف'],'لا مشكلة','مشكلة.'),
+    M('Response to apology:',['It’s okay','Thank you','Hello'],'It’s okay','لا بأس.'),
+    M('"forgive me" means:',['سامحني','شكراً','من فضلك'],'سامحني','سامح.'),
+    Mt([['Sorry','آسف'],['Apologize','يعتذر'],['Don’t worry','لا تقلق'],['My mistake','خطئي']],'اعتذار.')]},
+
+{id:'a1-70', unit:14, t:'شراء الملابس',
+ w:[W('Size','مقاس','/saɪz/'),W('Small','صغير','/smɔːl/'),W('Medium','متوسط','/ˈmiːdiəm/'),W('Large','كبير','/lɑːdʒ/'),W('Try on','يقيس','/traɪ ɒn/'),W('Fitting room','غرفة قياس','/ˈfɪtɪŋ ruːm/'),W('Fit','يناسب','/fɪt/'),W('Style','نمط','/staɪl/')],
+ s:[S('ما مقاسك؟','What is your size?'),S('هل يمكنني تجربته؟','Can I try it on?'),S('هذا كبير جداً.','This is too big.'),S('أين غرفة القياس؟','Where is the fitting room?')],
+ c:[F('Can I ___ it on?','try','تجربة','try on.'),
+    F('What is your ___?','size','مقاس','size.'),
+    M('"It fits me" means:',['يناسبني','كبير','صغير'],'يناسبني','يناسب.'),
+    M('A room to try clothes:',['fitting room','bedroom','kitchen'],'fitting room','قياس.'),
+    Mt([['Small','صغير'],['Medium','متوسط'],['Large','كبير'],['Size','مقاس']],'مقاسات.')]},
+
+/* ═══════════════ الدروس 71-80 ═══════════════ */
+{id:'a1-71', unit:15, t:'المال والدفع',
+ w:[W('Pay','يدفع','/peɪ/'),W('Cash','نقد','/kæʃ/'),W('Credit card','بطاقة','/ˈkredɪt kɑːd/'),W('Change','الباقي','/tʃeɪndʒ/'),W('Receipt','إيصال','/rɪˈsiːt/'),W('Cost','تكلفة','/kɒst/'),W('Price','سعر','/praɪs/'),W('Discount','خصم','/ˈdɪskaʊnt/')],
+ s:[S('هل يمكنني الدفع بالبطاقة؟','Can I pay by card?'),S('أعطني الإيصال.','Give me the receipt.'),S('هل هناك خصم؟','Is there a discount?'),S('الإجمالي عشرة دولارات.','The total is ten dollars.')],
+ c:[F('Can I ___ by card?','pay','بعد can','pay.'),
+    M('"receipt" means:',['إيصال','سعر','خصم'],'إيصال','إيصال.'),
+    M('"discount" means:',['خصم','دفع','سعر'],'خصم','خصم.'),
+    M('"change" means:',['الباقي','تغيير','تبديل'],'الباقي','باقي.'),
+    Mt([['Pay','يدفع'],['Cash','نقد'],['Price','سعر'],['Discount','خصم']],'دفع.')]},
+
+{id:'a1-72', unit:15, t:'الطبخ والطعام',
+ w:[W('Cook','يطبخ','/kʊk/'),W('Boil','يغلي','/bɔɪl/'),W('Fry','يقلي','/fraɪ/'),W('Bake','يخبز','/beɪk/'),W('Cut','يقطع','/kʌt/'),W('Mix','يخلط','/mɪks/'),W('Add','يضيف','/æd/'),W('Recipe','وصفة','/ˈresəpi/')],
+ s:[S('أطبخ العشاء.','I cook dinner.'),S('أضف الملح.','Add salt.'),S('اخلط المكونات.','Mix the ingredients.'),S('هذا لذيذ.','This tastes delicious.')],
+ c:[F('___ salt to the soup.','Add','أضف','add.'),
+    M('"boil" means:',['يغلي','يقلي','يخبز'],'يغلي','يغلي.'),
+    M('"ingredient" means:',['مكون','وصفة','طبق'],'مكون','مكون.'),
+    M('To cook in an oven:',['bake','boil','fry'],'bake','يخبز.'),
+    Mt([['Boil','يغلي'],['Fry','يقلي'],['Bake','يخبز'],['Mix','يخلط']],'طبخ.')]},
+
+{id:'a1-73', unit:15, t:'العادات الصحية',
+ w:[W('Exercise','يمارس الرياضة','/ˈeksəsaɪz/'),W('Sleep','ينام','/sliːp/'),W('Walk','يمشي','/wɔːk/'),W('Rest','يرتاح','/rest/'),W('Smoke','يدخن','/sməʊk/'),W('Vegetables','خضروات','/ˈvedʒtəblz/'),W('Fruits','فواكه','/fruːts/'),W('Sugar','سكر','/ˈʃʊɡər/')],
+ s:[S('أنام ثماني ساعات.','I sleep eight hours.'),S('آكل الفواكه.','I eat fruits.'),S('أتمشى يومياً.','I walk every day.'),S('لا أدخن.','I don’t smoke.')],
+ c:[F('I ___ every day to stay fit.','exercise','رياضة','exercise.'),
+    M('Smoking is bad. Don’t ___.',['smoke','walk','rest'],'smoke','لا تدخن.'),
+    M('"vegetables" means:',['خضروات','فواكه','لحوم'],'خضروات','خضروات.'),
+    M('To stay healthy you should:',['sleep well','smoke','eat sugar'],'sleep well','نوم جيد.'),
+    Mt([['Exercise','رياضة'],['Sleep','نوم'],['Walk','مشي'],['Smoke','تدخين']],'عادات.')]},
+
+{id:'a1-74', unit:15, t:'المواد الدراسية',
+ w:[W('Math','رياضيات','/mæθ/'),W('Science','علوم','/ˈsaɪəns/'),W('English','الإنجليزية','/ˈɪŋɡlɪʃ/'),W('Arabic','العربية','/ˈærəbɪk/'),W('History','التاريخ','/ˈhɪstri/'),W('Geography','الجغرافيا','/dʒiˈɒɡrəfi/'),W('Art','الفن','/ɑːt/'),W('Music','الموسيقى','/ˈmjuːzɪk/')],
+ s:[S('أحب الرياضيات.','I like math.'),S('الإنجليزية مفيدة.','English is useful.'),S('التاريخ ممتع.','History is interesting.'),S('ما درسك المفضل؟','What is your favourite subject?')],
+ c:[M('We study numbers in ___.',['math','art','music'],'math','رياضيات.'),
+    M('"history" means:',['التاريخ','الجغرافيا','الفن'],'التاريخ','تاريخ.'),
+    M('We sing in ___ class.',['music','math','science'],'music','موسيقى.'),
+    M('"subject" means:',['مادة دراسية','مدرسة','كتاب'],'مادة دراسية','مادة.'),
+    Mt([['Math','رياضيات'],['History','تاريخ'],['Geography','جغرافيا'],['Music','موسيقى']],'مواد.')]},
+
+{id:'a1-75', unit:15, t:'العمل وجدول اليوم',
+ w:[W('Meeting','اجتماع','/ˈmiːtɪŋ/'),W('Boss','مدير','/bɒs/'),W('Colleague','زميل','/ˈkɒliːɡ/'),W('Office','مكتب','/ˈɒfɪs/'),W('Deadline','موعد نهائي','/ˈdedlaɪn/'),W('Project','مشروع','/ˈprɒdʒekt/'),W('Schedule','جدول','/ˈʃedjuːl/'),W('Report','تقرير','/rɪˈpɔːt/')],
+ s:[S('لدي اجتماع.','I have a meeting.'),S('المدير في المكتب.','The boss is in the office.'),S('أحتاج كتابة تقرير.','I need to write a report.'),S('الاجتماع الساعة الثالثة.','The meeting is at three.')],
+ c:[M('My ___ is at 10 AM.',['meeting','lunch','report'],'meeting','اجتماع.'),
+    M('A person you work with:',['colleague','boss','teacher'],'colleague','زميل.'),
+    M('"deadline" means:',['موعد نهائي','استراحة','مهمة'],'موعد نهائي','موعد.'),
+    M('"schedule" means:',['جدول','مكتب','تقرير'],'جدول','جدول.'),
+    Mt([['Meeting','اجتماع'],['Boss','مدير'],['Colleague','زميل'],['Task','مهمة']],'عمل.')]},
+
+{id:'a1-76', unit:16, t:'السفر والعطلات',
+ w:[W('Holiday','عطلة','/ˈhɒlɪdeɪ/'),W('Trip','رحلة','/trɪp/'),W('Tour','جولة','/tʊər/'),W('Guide','مرشد','/ɡaɪd/'),W('Sightseeing','مشاهدة معالم','/ˈsaɪtsiːɪŋ/'),W('Beach','شاطئ','/biːtʃ/'),W('Mountains','جبال','/ˈmaʊntɪnz/'),W('Souvenir','تذكار','/ˌsuːvəˈnɪər/')],
+ s:[S('أنا في عطلة.','I am on holiday.'),S('نذهب للشاطئ.','We go to the beach.'),S('هذه صورة تذكارية.','This is a souvenir photo.'),S('أين المرشد؟','Where is the tour guide?')],
+ c:[M('We swim at the ___.',['beach','mountains','office'],'beach','شاطئ.'),
+    M('"souvenir" means:',['تذكار','شاطئ','رحلة'],'تذكار','تذكار.'),
+    M('A person who shows tourists around:',['guide','boss','player'],'guide','مرشد.'),
+    M('"sightseeing" means:',['مشاهدة المعالم','النوم','الطبخ'],'مشاهدة المعالم','معالم.'),
+    Mt([['Holiday','عطلة'],['Trip','رحلة'],['Beach','شاطئ'],['Souvenir','تذكار']],'سفر.')]},
+
+{id:'a1-77', unit:16, t:'الطقس والنشرة الجوية',
+ w:[W('Forecast','توقعات','/ˈfɔːkɑːst/'),W('Degree','درجة','/dɪˈɡriː/'),W('Temperature','درجة حرارة','/ˈtemprətʃər/'),W('Rain','مطر','/reɪn/'),W('Snow','ثلج','/snəʊ/'),W('Sun','شمس','/sʌn/'),W('Wind','رياح','/wɪnd/'),W('Storm','عاصفة','/stɔːm/')],
+ s:[S('الجو حار اليوم.','The weather is hot today.'),S('ستمطر غداً.','It will rain tomorrow.'),S('درجة الحرارة ثلاثون.','The temperature is thirty degrees.'),S('هناك عاصفة قادمة.','There is a storm coming.')],
+ c:[M('The ___ will rain tomorrow.',['forecast','degree','sun'],'forecast','توقعات.'),
+    M('"temperature" means:',['درجة الحرارة','مطر','رياح'],'درجة الحرارة','حرارة.'),
+    M('Water falls as ___.',['rain','wind','sun'],'rain','مطر.'),
+    M('"storm" means:',['عاصفة','شمس','ثلج'],'عاصفة','عاصفة.'),
+    Mt([['Rain','مطر'],['Snow','ثلج'],['Wind','رياح'],['Storm','عاصفة']],'ظواهر.')]},
+
+{id:'a1-78', unit:16, t:'الاحتفالات والأعياد',
+ w:[W('Birthday','عيد ميلاد','/ˈbɜːθdeɪ/'),W('Wedding','زفاف','/ˈwedɪŋ/'),W('Party','حفلة','/ˈpɑːti/'),W('Cake','كعكة','/keɪk/'),W('Gift','هدية','/ɡɪft/'),W('Celebrate','يحتفل','/ˈselɪbreɪt/'),W('Guests','ضيوف','/ɡests/'),W('Invitation','دعوة','/ˌɪnvɪˈteɪʃn/')],
+ s:[S('عيد ميلادي اليوم.','My birthday is today.'),S('حفلة رائعة.','It is a great party.'),S('هذه هدية.','This is a gift.'),S('شكراً على الدعوة.','Thank you for the invitation.')],
+ c:[M('We celebrate a birthday with a ___.',['cake','book','car'],'cake','كعكة.'),
+    M('"gift" means:',['هدية','دعوة','كعكة'],'هدية','هدية.'),
+    M('"wedding" means:',['زفاف','عيد ميلاد','حفلة'],'زفاف','زفاف.'),
+    M('People who come to a party:',['guests','bosses','players'],'guests','ضيوف.'),
+    Mt([['Birthday','عيد ميلاد'],['Wedding','زفاف'],['Gift','هدية'],['Cake','كعكة']],'احتفالات.')]},
+
+{id:'a1-79', unit:16, t:'العائلة الممتدة والعلاقات',
+ w:[W('Grandfather','جد','/ˈɡrænfɑːðər/'),W('Grandmother','جدة','/ˈɡrænmʌðər/'),W('Uncle','عم/خال','/ˈʌŋkl/'),W('Aunt','عمة/خالة','/ɑːnt/'),W('Cousin','ابن عم','/ˈkʌzn/'),W('Nephew','ابن أخ','/ˈnefjuː/'),W('Niece','ابنة أخ','/niːs/'),W('Husband','زوج','/ˈhʌzbənd/')],
+ s:[S('جدي كبير السن.','My grandfather is old.'),S('عمي في السوق.','My uncle is at the market.'),S('ابن عمي طالب.','My cousin is a student.'),S('زوجها طبيب.','Her husband is a doctor.')],
+ c:[M('My father’s brother is my ___.',['uncle','cousin','nephew'],'uncle','عم.'),
+    M('My mother’s sister is my ___.',['aunt','uncle','niece'],'aunt','خالة.'),
+    M('A man who is married:',['husband','wife','cousin'],'husband','زوج.'),
+    M('"cousin" means:',['ابن عم/خال','جد','زوج'],'ابن عم/خال','ابن عم.'),
+    Mt([['Grandfather','جد'],['Grandmother','جدة'],['Uncle','عم'],['Aunt','خالة']],'عائلة.')]},
+
+{id:'a1-80', unit:16, t:'المعلومات الشخصية',
+ w:[W('Name','اسم','/neɪm/'),W('Age','عمر','/eɪdʒ/'),W('Address','عنوان','/əˈdres/'),W('Phone number','رقم الهاتف','/fəʊn ˈnʌmbər/'),W('Email','بريد','/ˈiːmeɪl/'),W('Nationality','جنسية','/ˌnæʃəˈnæləti/'),W('Single','أعزب','/ˈsɪŋɡl/'),W('Occupation','مهنة','/ˌɒkjuˈpeɪʃn/')],
+ s:[S('ما اسمك؟','What is your name?'),S('عمري 25 سنة.','I am 25 years old.'),S('أنا من السودان.','I am from Sudan.'),S('أنا طالب.','I am a student.')],
+ c:[F('What is your ___?','name','اسم','name.'),
+    M('My ___ is 20.',['age','name','address'],'age','عمر.'),
+    M('"occupation" means:',['مهنة','عمر','مدينة'],'مهنة','مهنة.'),
+    M('A person who is not married:',['single','married','old'],'single','أعزب.'),
+    Mt([['Name','اسم'],['Age','عمر'],['Address','عنوان'],['Occupation','مهنة']],'شخصية.')]},
+
+/* ═══════════════ الدروس 81-90 ═══════════════ */
+{id:'a1-81', unit:17, t:'الإجابات القصيرة',
+ w:[W('Yes','نعم','/jes/'),W('No','لا','/nəʊ/'),W('Do','فعل مساعد','/duː/'),W('Does','فعل مساعد','/dʌz/'),W('Am','أكون','/æm/'),W('Is','يكون','/ɪz/'),W('Are','يكونون','/ɑːr/'),W('Can','يستطيع','/kæn/')],
+ s:[S('هل تحب القهوة؟ نعم.','Do you like coffee? Yes, I do.'),S('هل هي معلمة؟ لا.','Is she a teacher? No, she isn’t.'),S('هل تستطيع السباحة؟ نعم.','Can you swim? Yes, I can.'),S('هل لديك سيارة؟ لا.','Do you have a car? No, I don’t.')],
+ c:[F('Do you like tea? ___, I do.','Yes','إثبات','yes.'),
+    F('Is he a doctor? No, he ___.','isn’t','نفي is','isn’t.'),
+    F('Can she swim? Yes, she ___.','can','إجابة قصيرة','can.'),
+    M('Short answers start with:',['Yes / No','What / Who','How / Why'],'Yes / No','نعم/لا.'),
+    Mt([['Do','Yes, I do'],['Is','Yes, he is'],['Can','Yes, I can'],['Are','Yes, they are']],'إجابات قصيرة.')]},
+
+{id:'a1-82', unit:17, t:'مراجعة أدوات الاستفهام',
+ w:[W('What','ماذا','/wɒt/'),W('Where','أين','/weər/'),W('Who','من','/huː/'),W('When','متى','/wen/'),W('Why','لماذا','/waɪ/'),W('How','كيف','/haʊ/'),W('How much','كم سعراً','/haʊ mʌtʃ/'),W('How many','كم عدداً','/haʊ ˈmeni/')],
+ s:[S('ما هذا؟','What is this?'),S('أين تعيش؟','Where do you live?'),S('كم عمرك؟','How old are you?'),S('لماذا أنت حزين؟','Why are you sad?')],
+ c:[F('___ is this? It is a book.','What','شيء','what.'),
+    F('___ do you live? In Cairo.','Where','مكان','where.'),
+    F('___ are you crying? Because I’m sad.','Why','سبب','why.'),
+    F('___ much is this bag?','How','سعر','How much.'),
+    Mt([['What','شيء'],['Where','مكان'],['Who','شخص'],['When','زمن']],'استفهام.')]},
+
+{id:'a1-83', unit:17, t:'أسئلة نعم/لا',
+ w:[W('Do','هل','/duː/'),W('Does','هل (she)','/dʌz/'),W('Is','هل هو/هي','/ɪz/'),W('Are','هل أنت/هم','/ɑːr/'),W('Can','هل يستطيع','/kæn/'),W('Have','هل يملك','/hæv/'),W('Will','هل سوف','/wɪl/'),W('Was','هل كان','/wɒz/')],
+ s:[S('هل تعرف أحمد؟','Do you know Ahmed?'),S('هل هي هنا؟','Is she here?'),S('هل تستطيع الطبخ؟','Can you cook?'),S('هل ستأتي غداً؟','Will you come tomorrow?')],
+ c:[F('___ you like tea?','Do','مع you','Do.'),
+    F('___ she like coffee?','Does','مع she','Does.'),
+    M('Yes/No questions begin with:',['فعل مساعد','اسم','ظرف'],'فعل مساعد','فعل مساعد.'),
+    F('___ you swim?','Can','قدرة','Can.'),
+    Mt([['Do','you/we/they'],['Does','he/she/it'],['Is','he/she/it'],['Are','you/we/they']],'مطابقة.')]},
+
+{id:'a1-84', unit:17, t:'حروف جر الزمن',
+ w:[W('In','في (شهر)','/ɪn/'),W('On','في (يوم)','/ɒn/'),W('At','في (ساعة)','/æt/'),W('Before','قبل','/bɪˈfɔːr/'),W('After','بعد','/ˈɑːftər/'),W('During','خلال','/ˈdjʊərɪŋ/'),W('Until','حتى','/ənˈtɪl/'),W('For','لمدة','/fɔːr/')],
+ s:[S('في الصباح.','In the morning.'),S('يوم الجمعة.','On Friday.'),S('الساعة الثالثة.','At three o’clock.'),S('بعد المدرسة.','After school.')],
+ c:[F('I will see you ___ Friday.','on','يوم','on.'),
+    F('We meet ___ 5 PM.','at','ساعة','at.'),
+    F('It is hot ___ summer.','in','فصل','in.'),
+    F('___ the meeting, we had lunch.','After','بعد','After.'),
+    Mt([['In','فصل'],['On','يوم'],['At','ساعة'],['After','بعد']],'زمن.')]},
+
+{id:'a1-85', unit:18, t:'مراجعة حروف جر المكان',
+ w:[W('In','في','/ɪn/'),W('On','على','/ɒn/'),W('At','عند','/æt/'),W('Under','تحت','/ˈʌndər/'),W('Behind','خلف','/bɪˈhaɪnd/'),W('In front of','أمام','/ɪn frʌnt əv/'),W('Between','بين','/bɪˈtwiːn/'),W('Near','قريب','/nɪər/')],
+ s:[S('الكتاب على الطاولة.','The book is on the table.'),S('القطة تحت الكرسي.','The cat is under the chair.'),S('أنا في المنزل.','I am at home.'),S('السيارة أمام المنزل.','The car is in front of the house.')],
+ c:[F('The pen is ___ the desk.','on','على','on.'),
+    F('I am ___ home.','at','ثابت','at home.'),
+    F('She is standing ___ the door.','behind','خلف','behind.'),
+    M('Between is used with:',['شيئين','ثلاثة','واحد'],'شيئين','اثنين.'),
+    Mt([['In','في'],['On','على'],['Under','تحت'],['Behind','خلف']],'مكان.')]},
+
+{id:'a1-86', unit:18, t:'ظروف الكيفية',
+ w:[W('Quickly','بسرعة','/ˈkwɪkli/'),W('Slowly','ببطء','/ˈsləʊli/'),W('Carefully','بحذر','/ˈkeəfəli/'),W('Loudly','بصوت عالٍ','/ˈlaʊdli/'),W('Quietly','بهدوء','/ˈkwaɪətli/'),W('Well','بشكل جيد','/wel/'),W('Badly','بشكل سيئ','/ˈbædli/'),W('Hard','بجد','/hɑːd/')],
+ s:[S('هو يعمل بسرعة.','He works quickly.'),S('هي تدرس بجد.','She studies hard.'),S('اقرأ ببطء.','Read slowly.'),S('تحدث بهدوء.','Speak quietly.')],
+ c:[F('He runs ___.','quickly','سرعة','quickly.'),
+    F('She sings ___.','beautifully','جمال','beautifully.'),
+    M('"well" is adverb of:',['good','wellness','better'],'good','good → well.'),
+    M('"slowly" means:',['ببطء','بسرعة','بهدوء'],'ببطء','ببطء.'),
+    Mt([['Quickly','بسرعة'],['Slowly','ببطء'],['Well','بجودة'],['Hard','بجد']],'كيفية.')]},
+
+{id:'a1-87', unit:18, t:'الفرق بين like و would like',
+ w:[W('Like','يحب','/laɪk/'),W('Would like','يود','/wʊd laɪk/'),W('Love','يحب بشدة','/lʌv/'),W('Enjoy','يستمتع','/ɪnˈdʒɔɪ/'),W('Prefer','يفضل','/prɪˈfɜːr/'),W('Want','يريد','/wɒnt/'),W('Tea','شاي','/tiː/'),W('Coffee','قهوة','/ˈkɒfi/')],
+ s:[S('أحب القهوة.','I like coffee.'),S('أود قهوة.','I would like a coffee.'),S('هل تود الجلوس؟','Would you like to sit?'),S('أفضل الشاي.','I prefer tea.')],
+ c:[F('I ___ some water now.','would like','طلب محدد','would like.'),
+    F('I ___ tea very much.','like','تفضيل عام','like.'),
+    M('"Would like" is more:',['مهذب','وقح','غاضب'],'مهذب','مهذب.'),
+    M('After "would like" we use:',['to + V','V-ing','V + s'],'to + V','to + فعل.'),
+    Mt([['Like','يحب عاماً'],['Would like','يود محدداً'],['Love','يحب بشدة'],['Prefer','يفضل']],'رغبة.')]},
+
+{id:'a1-88', unit:18, t:'too / very / really',
+ w:[W('Too','أكثر من اللازم','/tuː/'),W('Very','جداً','/ˈveri/'),W('Really','حقاً','/ˈrɪəli/'),W('So','جداً','/səʊ/'),W('Quite','إلى حد ما','/kwaɪt/'),W('Enough','كفاية','/ɪˈnʌf/'),W('Much','كثير','/mʌtʃ/'),W('A little','قليلاً','/ə ˈlɪtl/')],
+ s:[S('هذا كبير جداً.','This is too big.'),S('أنا متعب جداً.','I am very tired.'),S('الفيلم ممتع حقاً.','The movie is really interesting.'),S('هذا جيد بما يكفي.','This is good enough.')],
+ c:[F('The coffee is ___ hot to drink.','too','أكثر من اللازم','too.'),
+    F('I am ___ happy today.','very','جداً','very.'),
+    M('"really" means:',['حقاً','أيضاً','فقط'],'حقاً','حقاً.'),
+    M('Opposite of "too":',['enough','very','much'],'enough','كفاية.'),
+    Mt([['Too','أكثر من اللازم'],['Very','جداً'],['Really','حقاً'],['Enough','كفاية']],'توكيد.')]},
+
+{id:'a1-89', unit:18, t:'مراجعة some / any',
+ w:[W('Some','بعض','/sʌm/'),W('Any','أي','/ˈeni/'),W('Much','كثير','/mʌtʃ/'),W('Many','كثير','/ˈmeni/'),W('A lot of','الكثير','/ə lɒt əv/'),W('Few','قليل','/fjuː/'),W('Little','قليل','/ˈlɪtl/'),W('All','كل','/ɔːl/')],
+ s:[S('عندي بعض الماء.','I have some water.'),S('ليس لدي أطفال.','I don’t have any children.'),S('كم من الوقت؟','How much time?'),S('قليل من المال.','A little money.')],
+ c:[F('I have ___ money.','some','غير معدود','some.'),
+    F('Do you have ___ brothers?','any','سؤال','any.'),
+    M('"few" is used with:',['المعدود','غير المعدود','كلاهما'],'المعدود','معدود.'),
+    M('"a lot of" is used with:',['الاثنين','المعدود فقط','غير المعدود فقط'],'الاثنين','الاثنين.'),
+    Mt([['Much','غير معدود'],['Many','معدود'],['Few','قليل معدود'],['Little','قليل غير معدود']],'كميات.')]},
+
+{id:'a1-90', unit:18, t:'must / have to',
+ w:[W('Must','يجب','/mʌst/'),W('Mustn’t','ممنوع','/ˈmʌsnt/'),W('Have to','يجب','/hæv tuː/'),W('Has to','يجب (she)','/hæz tuː/'),W('Don’t have to','غير لازم','/dəʊnt hæv tuː/'),W('Should','ينبغي','/ʃʊd/'),W('Need to','يحتاج','/niːd tuː/'),W('Forbidden','ممنوع','/fəˈbɪdn/')],
+ s:[S('يجب أن أذهب.','I must go.'),S('لا يجب أن تدخن هنا.','You mustn’t smoke here.'),S('عليّ العمل اليوم.','I have to work today.'),S('يجب أن ترتاح.','You should rest.')],
+ c:[F('You ___ not smoke here.','must','منع','must not.'),
+    F('She ___ to study today.','has','she has to','has.'),
+    M('"should" is used for:',['النصيحة','الأمر القوي','الطلب'],'النصيحة','نصيحة.'),
+    M('"don’t have to" means:',['غير لازم','ممنوع','يجب'],'غير لازم','غير لازم.'),
+    Mt([['Must','يجب'],['Mustn’t','ممنوع'],['Should','ينبغي'],['Have to','عليّ']],'أفعال ناقصة.')]},
+
+/* ═══════════════ الدروس 91-100 ═══════════════ */
+{id:'a1-91', unit:19, t:'مراجعة: الأزمنة الحاضرة',
+ w:[W('Simple present','مضارع بسيط','/ˈsɪmpl ˈpreznt/'),W('Present continuous','مضارع مستمر','/ˈpreznt kənˈtɪnjuəs/'),W('Always','دائماً','/ˈɔːlweɪz/'),W('Now','الآن','/naʊ/'),W('Every day','كل يوم','/ˈevri deɪ/'),W('At the moment','الآن','/æt ðə ˈməʊmənt/'),W('Usually','عادةً','/ˈjuːʒuəli/'),W('Currently','حالياً','/ˈkʌrəntli/')],
+ s:[S('أعمل كل يوم.','I work every day.'),S('أنا أعمل الآن.','I am working now.'),S('دائماً أشرب القهوة.','I always drink coffee.'),S('هي تلعب التنس الآن.','She is playing tennis now.')],
+ c:[F('I ___ English every day.','study','عادة','study.'),
+    F('She ___ TV now.','is watching','الآن','is watching.'),
+    M('Simple present is used for:',['العادات','الآن','الماضي'],'العادات','عادات.'),
+    M('Present continuous is used for:',['الآن','كل يوم','أمس'],'الآن','الآن.'),
+    Mt([['Simple present','عادة'],['Present continuous','الآن'],['Always','دائماً'],['Now','الآن']],'أزمنة.')]},
+
+{id:'a1-92', unit:19, t:'مراجعة: الماضي والمستقبل',
+ w:[W('Past simple','ماضٍ بسيط','/pɑːst ˈsɪmpl/'),W('Was','كان','/wɒz/'),W('Were','كانوا','/wɜːr/'),W('Went','ذهب','/went/'),W('Going to','سوف','/ˈɡəʊɪŋ tuː/'),W('Will','سوف','/wɪl/'),W('Yesterday','أمس','/ˈjestədeɪ/'),W('Tomorrow','غداً','/təˈmɒrəʊ/')],
+ s:[S('ذهبت أمس.','I went yesterday.'),S('سأذهب غداً.','I will go tomorrow.'),S('كنت طالباً.','I was a student.'),S('سأدرس.','I am going to study.')],
+ c:[F('I ___ to the market yesterday.','went','ماضي','went.'),
+    F('I ___ travel tomorrow.','will','مستقبل','will.'),
+    M('Past of "is":',['was','were','be'],'was','was.'),
+    M('Future of "I play":',['I will play','I played','I play'],'I will play','will + فعل.'),
+    Mt([['Yesterday','ماضي'],['Tomorrow','مستقبل'],['Was','ماضي'],['Will','مستقبل']],'أزمنة.')]},
+
+{id:'a1-93', unit:19, t:'مراجعة: تكوين الأسئلة',
+ w:[W('Do','هل','/duː/'),W('Does','هل (she)','/dʌz/'),W('Did','هل (ماضٍ)','/dɪd/'),W('Is','هل','/ɪz/'),W('Are','هل','/ɑːr/'),W('Was','هل كان','/wɒz/'),W('Were','هل كانوا','/wɜːr/'),W('Auxiliary','فعل مساعد','/ɔːɡˈzɪliəri/')],
+ s:[S('هل تعرف أحمد؟','Do you know Ahmed?'),S('أين ذهبت؟','Where did you go?'),S('متى ستأتي؟','When will you come?'),S('هل هي في المنزل؟','Is she at home?')],
+ c:[F('___ you like tea?','Do','مع you','Do.'),
+    F('___ she go yesterday?','Did','ماضي','Did.'),
+    M('Wh-questions start with:',['أداة استفهام','فعل','اسم'],'أداة استفهام','wh.'),
+    M('Yes/No questions start with:',['فعل مساعد','اسم','ظرف'],'فعل مساعد','فعل مساعد.'),
+    Mt([['What','شيء'],['Where','مكان'],['When','زمن'],['Why','سبب']],'استفهام.')]},
+
+{id:'a1-94', unit:19, t:'مراجعة شاملة للأرقام',
+ w:[W('One hundred','مئة','/wʌn ˈhʌndrəd/'),W('One thousand','ألف','/wʌn ˈθaʊzənd/'),W('A million','مليون','/ə ˈmɪljən/'),W('Half','نصف','/hɑːf/'),W('A quarter','ربع','/ə ˈkwɔːtər/'),W('A pair','زوج','/ə peər/'),W('A dozen','دستة','/ə ˈdʌzn/'),W('A few','قليل','/ə fjuː/')],
+ s:[S('مئة ريال.','One hundred riyals.'),S('ألف كتاب.','One thousand books.'),S('ربع ساعة.','A quarter of an hour.'),S('زوج من الأحذية.','A pair of shoes.')],
+ c:[F('100 pens = ___ pens.','one hundred','100','100.'),
+    F('1,000 people = ___ people.','one thousand','1000','1000.'),
+    M('A quarter =',['25%','50%','10%'],'25%','ربع.'),
+    M('A dozen =',['12','10','20'],'12','12.'),
+    Mt([['Half','50%'],['A quarter','25%'],['A dozen','12'],['A pair','2']],'مقادير.')]},
+
+{id:'a1-95', unit:19, t:'ظروف الزمن',
+ w:[W('Today','اليوم','/təˈdeɪ/'),W('Yesterday','أمس','/ˈjestədeɪ/'),W('Tomorrow','غداً','/təˈmɒrəʊ/'),W('Now','الآن','/naʊ/'),W('Then','ثم','/ðen/'),W('Soon','قريباً','/suːn/'),W('Already','بالفعل','/ɔːlˈredi/'),W('Still','لا يزال','/stɪl/')],
+ s:[S('اليوم هو الاثنين.','Today is Monday.'),S('أمس ذهبت للسوق.','Yesterday I went to the market.'),S('غداً سأدرس.','Tomorrow I will study.'),S('أنا مشغول الآن.','I am busy now.')],
+ c:[F('I saw him ___.','yesterday','ماضٍ','yesterday.'),
+    F('I will go ___.','tomorrow','مستقبل','tomorrow.'),
+    M('"soon" means:',['قريباً','أمس','الآن'],'قريباً','soon.'),
+    M('"already" means:',['بالفعل','بعد','أبداً'],'بالفعل','already.'),
+    Mt([['Now','الآن'],['Soon','قريباً'],['Already','بالفعل'],['Yet','بعد']],'ظروف.')]},
+
+{id:'a1-96', unit:20, t:'الروتين اليومي الموسع',
+ w:[W('Wake up','يستيقظ','/weɪk ʌp/'),W('Brush','يفرش','/brʌʃ/'),W('Shower','يستحم','/ˈʃaʊər/'),W('Dress','يرتدي','/dres/'),W('Breakfast','إفطار','/ˈbrekfəst/'),W('Lunch','غداء','/lʌntʃ/'),W('Dinner','عشاء','/ˈdɪnər/'),W('Relax','يسترخي','/rɪˈlæks/')],
+ s:[S('أستيقظ في السابعة.','I wake up at seven.'),S('أستحم.','I take a shower.'),S('أتناول الإفطار.','I eat breakfast.'),S('أذهب للعمل في الثامنة.','I go to work at eight.')],
+ c:[F('First, I ___ up at 7.','wake','بداية','wake.'),
+    F('Then I eat ___.','breakfast','صباح','breakfast.'),
+    M('"relax" means:',['يسترخي','يعمل','ينام'],'يسترخي','relax.'),
+    M('At night I ___.',['sleep','wake','work'],'sleep','sleep.'),
+    O(['wake','I','at','up','seven'],'I wake up at seven','ترتيب.')]},
+
+{id:'a1-97', unit:20, t:'أنشطة نهاية الأسبوع',
+ w:[W('Relax','يسترخي','/rɪˈlæks/'),W('Visit','يزور','/ˈvɪzɪt/'),W('Invite','يدعو','/ɪnˈvaɪt/'),W('Go out','يخرج','/ɡəʊ aʊt/'),W('Cook','يطبخ','/kʊk/'),W('Watch','يشاهد','/wɒtʃ/'),W('Read','يقرأ','/riːd/'),W('Enjoy','يستمتع','/ɪnˈdʒɔɪ/')],
+ s:[S('في نهاية الأسبوع أرتاح.','On the weekend, I relax.'),S('أزور عائلتي.','I visit my family.'),S('نشاهد فيلماً.','We watch a movie.'),S('نطبخ معاً.','We cook together.')],
+ c:[F('I ___ my family on weekends.','visit','مع I','visit.'),
+    F('We ___ TV together.','watch','مع we','watch.'),
+    M('"relax" means:',['يسترخي','يعمل','يذهب'],'يسترخي','relax.'),
+    M('"go out" means:',['يخرج','يدخل','ينام'],'يخرج','go out.'),
+    Mt([['Visit','يزور'],['Cook','يطبخ'],['Watch','يشاهد'],['Relax','يسترخي']],'أنشطة.')]},
+
+{id:'a1-98', unit:20, t:'عمل الخطط والترتيبات',
+ w:[W('Plan','خطة','/plæn/'),W('Arrange','يرتب','/əˈreɪndʒ/'),W('Meet','يلتقي','/miːt/'),W('Let’s','دعنا','/lets/'),W('Would','هل (مهذب)','/wʊd/'),W('Invite','يدعو','/ɪnˈvaɪt/'),W('Confirm','يؤكد','/kənˈfɜːm/'),W('Cancel','يلغي','/ˈkænsl/')],
+ s:[S('دعنا نلتقي غداً.','Let’s meet tomorrow.'),S('هل تود الذهاب؟','Would you like to go?'),S('سنلتقي الساعة 5.','We will meet at 5.'),S('ألغيت الموعد.','I canceled the appointment.')],
+ c:[F('___ meet at 5 PM.','Let’s','اقتراح','Let’s.'),
+    M('"cancel" means:',['يلغي','يؤكد','يؤجل'],'يلغي','يلغي.'),
+    M('"postpone" means:',['يؤجل','يلغي','يؤكد'],'يؤجل','يؤجل.'),
+    M('"confirm" means:',['يؤكد','يلغي','يدعو'],'يؤكد','يؤكد.'),
+    Mt([['Cancel','يلغي'],['Postpone','يؤجل'],['Confirm','يؤكد'],['Arrange','يرتب']],'ترتيبات.')]},
+
+{id:'a1-99', unit:20, t:'المحادثات الهاتفية',
+ w:[W('Call','مكالمة','/kɔːl/'),W('Ring','يرن','/rɪŋ/'),W('Answer','يرد','/ˈɑːnsər/'),W('Hold on','انتظر','/həʊld ɒn/'),W('Hang up','يغلق','/hæŋ ʌp/'),W('Message','رسالة','/ˈmesɪdʒ/'),W('Voicemail','بريد صوتي','/ˈvɔɪsmeɪl/'),W('Busy','مشغول','/ˈbɪzi/')],
+ s:[S('لحظة من فضلك.','Hold on, please.'),S('سأعاود الاتصال.','I will call back.'),S('الخط مشغول.','The line is busy.'),S('سأترك رسالة.','I will leave a message.')],
+ c:[F('___ on, please.','Hold','انتظر','hold on.'),
+    M('"hang up" means:',['يغلق الخط','يرد','يتصل'],'يغلق الخط','يغلق.'),
+    M('"busy" means:',['مشغول','سعيد','جاهز'],'مشغول','مشغول.'),
+    M('To make a call:',['dial','hang up','hold'],'dial','اتصال.'),
+    Mt([['Hold on','انتظر'],['Hang up','أغلق'],['Call','مكالمة'],['Dial','يتصل']],'هاتف.')]},
+
+{id:'a1-100', unit:20, t:'مراجعة نهائية شاملة',
+ w:[W('Hello','مرحباً','/həˈləʊ/'),W('Thank you','شكراً','/ˈθæŋk juː/'),W('Please','من فضلك','/pliːz/'),W('Family','عائلة','/ˈfæməli/'),W('Food','طعام','/fuːd/'),W('Work','عمل','/wɜːk/'),W('Time','وقت','/taɪm/'),W('Happy','سعيد','/ˈhæpi/')],
+ s:[S('مرحباً اسمي علي.','Hello, my name is Ali.'),S('أنا من السودان.','I am from Sudan.'),S('أعمل في مكتب.','I work in an office.'),S('مع السلامة شكراً.','Goodbye, thank you.')],
+ c:[F('My name ___ Ahmed.','is','صيغة ثابتة','is.'),
+    F('I ___ from Sudan.','am','صيغة ثابتة','am.'),
+    F('I ___ reading.','love','مع I','love.'),
+    M('How do you say "مع السلامة"?',['Goodbye','Hello','Please'],'Goodbye','Goodbye.'),
+    T('ar','en','أنا من السودان.','I am from Sudan.','I am from + بلد.')]}
+
+];
+
+console.log('✅ a1.js loaded:', window.LESSONS_A1.length, 'lessons');
 
 })();
