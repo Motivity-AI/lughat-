@@ -1,5 +1,5 @@
 /* ============================================================================
- * lessons-a1.js — A1 Curriculum (100 lessons, enhanced v2)
+ * lessons-a1.js — A1 Curriculum (100 lessons, enhanced v3 — fixed)
  * Schema (JSDoc):
  *   @typedef {Object} Word
  *   @property {string} en
@@ -59,6 +59,9 @@
  *   @property {Question[]} c
  *   @property {Array<{speaker:string,en:string,ar:string}>} dialogue
  *   @property {string|null} grammarNote
+ *
+ * NOTE for the app: when checking typed answers, normalize apostrophes:
+ *   const norm = (s) => s.trim().toLowerCase().replace(/[’‘]/g, "'");
  * ========================================================================== */
 
 (function () {
@@ -147,7 +150,7 @@
       ], 'مطابقة التحيات الأكثر شيوعاً.')
     ], {
       cat: 'greetings',
-      g: 'to_be',
+      g: 'verb_to_be',
       can: ['يُحيّي باللغة الإنجليزية', 'يرد على Thank you', 'يقدم نفسه'],
       min: 8,
       note: 'تُستخدم Hello في أي وقت، وGood morning قبل الظهر فقط.'
@@ -535,7 +538,8 @@
       cat: 'home',
       g: 'prepositions_place',
       can: ['يسمّي غرف المنزل', 'يستخدم in للمكان'],
-      min: 10
+      min: 10,
+      note: 'House هو المبنى نفسه، أما Home فهو البيت بمعنى المكان الذي تعيش فيه (at home).'
     }),
 
     L(15, 'الأثاث والأشياء المنزلية', [
@@ -697,16 +701,16 @@
       ['أنا أقرأ كل يوم.', 'I read every day.'],
       ['هي تشرب القهوة صباحاً.', 'She drinks coffee in the morning.'],
       ['نحن نلعب كرة القدم يوم الجمعة.', 'We play football on Friday.'],
-      ['هو لا يعمل يوم الأحد.', 'He does not work on Sunday.']
+      ['هو يعمل يوم الأحد.', 'He works on Sunday.']
     ], [
       FILL('She ___ English every day.', 'studies', 'صيغة she من study',
         'مع she نضيف s، ويتحول study إلى studies.'),
       FILL('I ___ football on Friday.', 'play', 'فعل مع I',
         'مع I نستخدم play.'),
       ['Never means:', ['أبداً', 'دائماً', 'غالباً'], 'أبداً',
-        'Never تعني أبداً.'),
-      FILL('He does not ___ coffee.', 'like', 'بعد does not',
-        'بعد does not نستخدم الفعل بصيغته الأساسية.'],
+        'Never تعني أبداً.'],
+      FILL('He ___ coffee every morning.', 'likes', 'صيغة he من like',
+        'مع he نضيف s للفعل.'),
       ORDER(['read', 'every day', 'I'], 'I read every day',
         'ترتيب جملة العادة.')
     ], {
@@ -756,7 +760,8 @@
       ['Never', 'أبداً', '/ˈnevər/'], ['Nothing', 'لا شيء', '/ˈnʌθɪŋ/'],
       ['Nobody', 'لا أحد', '/ˈnəʊbədi/'], ['Do not', 'لا يفعل', '/duː nɒt/'],
       ['Does not', 'لا يفعل (مفرد)', '/dʌz nɒt/'], ['Cannot', 'لا يستطيع', '/ˈkænɒt/'],
-      ['Don’t', 'اختصار do not', '/dəʊnt/'], ['Doesn’t', 'اختصار does not', '/ˈdʌznt/']
+      ['Don’t', 'صيغة مختصرة من لا يفعل', '/dəʊnt/'],
+      ['Doesn’t', 'صيغة مختصرة من لا يفعل (مفرد)', '/ˈdʌznt/']
     ], [
       ['أنا لا أحب القهوة.', 'I do not like coffee.'],
       ['هي لا تعمل يوم الجمعة.', 'She does not work on Friday.'],
@@ -1007,12 +1012,12 @@
       ['أنا متأخر خمس دقائق.', 'I am five minutes late.'],
       ['سأراك غداً.', 'I will see you tomorrow.'],
       ['أذهب إلى العمل مبكراً.', 'I go to work early.'],
-      ['أمس ذهبت إلى السوق.', 'Yesterday, I went to the market.']
+      ['موعدي غداً.', 'My appointment is tomorrow.']
     ], [
       FILL('The meeting starts ___ eight.', 'at', 'حرف جر مع الساعة',
         'نستخدم at مع الساعة المحددة.'),
-      ['Tomorrow means:', ['غداً', 'أمس', 'اليوم'], 'غداً',
-        'Tomorrow تعني غداً.'],
+      ['Yesterday means:', ['أمس', 'غداً', 'اليوم'], 'أمس',
+        'Yesterday تعني أمس.'],
       ['I am five minutes ___.', ['late', 'early', 'hungry'], 'late',
         'Late تعني متأخر.'],
       ['Weekend means:', ['عطلة نهاية الأسبوع', 'بداية الأسبوع', 'منتصف اليوم'],
@@ -1021,7 +1026,7 @@
         'التعبير عن التأخر: be + عدد + minutes late.')
     ], {
       cat: 'time',
-      g: 'past_simple',
+      g: 'time_expressions',
       can: ['يتحدث عن المواعيد', 'يستخدم today/yesterday/tomorrow'],
       min: 12
     })
@@ -1102,7 +1107,8 @@
       ['كان الجو بارداً.', 'The weather was cold.'],
       ['كنا في المدرسة.', 'We were at school.'],
       ['كانوا متعبين.', 'They were tired.'],
-      ['أين كنت أمس؟', 'Where were you yesterday?']
+      ['أين كنت أمس؟', 'Where were you yesterday?'],
+      ['ولدت في عام 2000.', 'I was born in 2000.']
     ], [
       FILL('I ___ at home yesterday.', 'was', 'ماضي is مع I',
         'مع I نستخدم was.'),
@@ -1211,7 +1217,8 @@
       cat: 'grammar',
       g: 'future_going_to',
       can: ['يعبّر عن خطة مستقبلية'],
-      min: 12
+      min: 12,
+      note: 'Going to للخطط المقررة مسبقاً، وWill للقرارات اللحظية والوعود.'
     }),
 
     L(37, 'There is / There are', [
@@ -1267,8 +1274,9 @@
         'Have got تعني الملكية.'],
       ['Negative of "have got":', ['haven’t got', 'don’t got', 'not got'],
         'haven’t got', 'النفي: haven’t got.'],
-      MATCH([['I','have got'],['She','has got'],['They','have got'],['He','has got']],
-        'مطابقة الفاعل مع الفعل.')
+      MATCH([['I have got','لدي'],['She has got','لديها'],
+             ['I haven’t got','ليس لدي'],['She hasn’t got','ليس لديها']],
+        'مطابقة have got مع معناها.')
     ], {
       cat: 'grammar',
       g: 'have_got',
@@ -1286,7 +1294,7 @@
       ['أنا طالب.', 'I am a student.'],
       ['أريد تفاحة.', 'I want an apple.'],
       ['القمر مضيء.', 'The moon is bright.'],
-      ['هذه ساعة.', 'This is an hour.'],
+      ['انتظرت ساعة.', 'I waited for an hour.'],
       ['الجامعة قريبة.', 'The university is near.']
     ], [
       FILL('I have ___ apple.', 'an', 'قبل صوت متحرك',
@@ -1317,7 +1325,7 @@
       ['لدي ثلاثة كتب.', 'I have three books.'],
       ['الأطفال يلعبون.', 'The children are playing.'],
       ['النساء يعملن.', 'The women are working.'],
-      ['هناك أرجل كثيرة.', 'There are many feet.'],
+      ['قدماي متعبتان.', 'My feet are tired.'],
       ['أسنانك نظيفة.', 'Your teeth are clean.']
     ], [
       ['Plural of "child" is:', ['children', 'childs', 'childes'], 'children',
@@ -1530,7 +1538,7 @@
     }),
 
     L(47, 'الملكية بـ ’s', [
-      ['Ahmed’s', 'خاص بأحمد', '/ˈæhmedz/'],
+      ['Ahmed’s', 'خاص بأحمد', '/ˈɑːmedz/'],
       ['My brother’s', 'خاص بأخي', '/maɪ ˈbrʌðərz/'],
       ['My mother’s', 'خاص بأمي', '/maɪ ˈmʌðərz/'],
       ['Sara’s', 'خاص بسارة', '/ˈsɑːrəz/'],
@@ -1601,7 +1609,7 @@
     ], [
       ['هو الأول في الفصل.', 'He is the first in the class.'],
       ['اليوم الثالث من الأسبوع.', 'It is the third day of the week.'],
-      ['أخي الثاني.', 'My brother is the second.'],
+      ['هو الثاني في الصف.', 'He is the second in the class.'],
       ['الشهر الخامس هو مايو.', 'The fifth month is May.'],
       ['هذا هو العاشر.', 'This is the tenth.']
     ], [
@@ -1906,7 +1914,7 @@
       ['Camera', 'كاميرا', '/ˈkæmərə/'], ['Screen', 'شاشة', '/skriːn/'],
       ['Battery', 'بطارية', '/ˈbætəri/'], ['Charge', 'يشحن', '/tʃɑːdʒ/']
     ], [
-      ['هاتفي ميت (نفدت بطاريته).', 'My phone is dead.'],
+      ['نفدت بطارية هاتفي.', 'My phone battery is dead.'],
       ['أحتاج للاتصال.', 'I need to call.'],
       ['الإنترنت بطيء.', 'The internet is slow.'],
       ['أنا أرسل رسالة.', 'I am sending a message.'],
@@ -1971,7 +1979,7 @@
       ['أنا سعيد.', 'I am happy.'],
       ['هي حزينة.', 'She is sad.'],
       ['هم متعبون.', 'They are tired.'],
-      ['أشعر بالبرد.', 'I am cold.'],
+      ['أنا خائف.', 'I am afraid.'],
       ['لماذا أنت غاضب؟', 'Why are you angry?']
     ], [
       FILL('I feel ___.', 'sad', 'صفة مشاعر',
@@ -2456,7 +2464,7 @@
       ['هناك عاصفة قادمة.', 'There is a storm coming.'],
       ['الجو بارد في الشتاء.', 'The weather is cold in winter.']
     ], [
-      ['The ___ will rain tomorrow.', ['forecast', 'degree', 'sun'], 'forecast',
+      ['The ___ says it will rain tomorrow.', ['forecast', 'degree', 'sun'], 'forecast',
         'Forecast = توقعات الجو.'],
       ['"temperature" means:', ['درجة الحرارة', 'مطر', 'رياح'], 'درجة الحرارة',
         'Temperature = درجة الحرارة.'],
@@ -2477,7 +2485,7 @@
       ['Party', 'حفلة', '/ˈpɑːti/'], ['Cake', 'كعكة', '/keɪk/'],
       ['Gift', 'هدية', '/ɡɪft/'], ['Celebrate', 'يحتفل', '/ˈselɪbreɪt/'],
       ['Guests', 'ضيوف', '/ɡests/'], ['Invitation', 'دعوة', '/ˌɪnvɪˈteɪʃn/'],
-      ['Candle', 'شمعة', '/ˈkændl/'], ['Happy', 'سعيد', '/ˈhæpi/']
+      ['Candle', 'شمعة', '/ˈkændl/'], ['Balloon', 'بالون', '/bəˈluːn/']
     ], [
       ['عيد ميلادي اليوم.', 'My birthday is today.'],
       ['حفلة رائعة.', 'It is a great party.'],
@@ -2575,7 +2583,7 @@
       ['هل تستطيع السباحة؟ نعم، أستطيع.', 'Can you swim? Yes, I can.'],
       ['هل لديك سيارة؟ لا، ليس لدي.', 'Do you have a car? No, I don’t.']
     ], [
-      FILL('Do you like tea? ___, I do.', 'Yes', 'نفي أم إثبات؟',
+      FILL('Do you like tea? ___, I do.', 'Yes', 'إجابة إيجابية قصيرة',
         'إجابة إيجابية قصيرة.'),
       FILL('Is he a doctor? No, he ___.', 'isn’t', 'نفي is',
         'النفي مع is = isn’t.'),
@@ -2624,7 +2632,7 @@
     }),
 
     L(83, 'أسئلة نعم/لا', [
-      ['Do', 'هل (فعل)', '/duː/'], ['Does', 'هل (مع he/she/it)', '/dʌz/'],
+      ['Do', 'هل (فعل)', '/duː/'], ['Does', 'هل (للمفرد الغائب)', '/dʌz/'],
       ['Am', 'هل أنا', '/æm/'], ['Is', 'هل هو/هي', '/ɪz/'],
       ['Are', 'هل أنت/نحن/هم', '/ɑːr/'], ['Can', 'هل يستطيع', '/kæn/'],
       ['Have', 'هل يملك', '/hæv/'], ['Has', 'هل يملك (مفرد)', '/hæz/'],
@@ -2729,8 +2737,8 @@
     ], [
       FILL('He runs ___.', 'quickly', 'ظرف سرعة',
         'Quickly = بسرعة.'),
-      FILL('She sings ___.', 'beautifully', 'ظرف جمال',
-        'Beautifully = بشكل جميل.'),
+      FILL('She sings ___.', 'well', 'ظرف good',
+        'Well هو ظرف الكيفية من good.'),
       ['"well" is the adverb of:', ['good', 'wellness', 'better'], 'good',
         'Well ظرف good.'],
       ['"slowly" means:', ['ببطء', 'بسرعة', 'بهدوء'], 'ببطء',
@@ -2771,7 +2779,7 @@
         'أفعال الرغبة.')
     ], {
       cat: 'grammar',
-      g: 'modals',
+      g: 'would_like',
       can: ['يفرّق بين like وwould like'],
       min: 12
     }),
@@ -2992,15 +3000,15 @@
         '1,000 = one thousand.'),
       ['A quarter =', ['25%', '50%', '10%'], '25%',
         'الربع = 25%.'],
-      ['A dozen =', ['12', '10', '20'], '12',
-        'الدستة = 12.'],
+      ['A pair =', ['2', '12', '10'], '2',
+        'الزوج = 2.'],
       MATCH([['Half','50%'],['A quarter','25%'],['A dozen','12'],['A pair','2']],
         'المقادير.')
     ], {
       cat: 'numbers',
       can: ['يستخدم الأعداد والمقادير'],
       min: 10,
-      note: 'درس مراجعة بعد توحيد درسي 51 و94.'
+      note: 'مراجعة للأعداد الكبيرة والمقادير التي مرّت في الدرس 51.'
     }),
 
     L(95, 'ظروف الزمن والتعبيرات الزمنية', [
@@ -3078,8 +3086,8 @@
         'مع I نستخدم الفعل الأساسي.'),
       FILL('We ___ TV together.', 'watch', 'مع we',
         'مع we نستخدم الفعل الأساسي.'),
-      ['"relax" means:', ['يسترخي', 'يعمل', 'يذهب'], 'يسترخي',
-        'Relax = يسترخي.'],
+      ['"rest" means:', ['يرتاح', 'يعمل', 'يذهب'], 'يرتاح',
+        'Rest = يرتاح.'],
       ['"go out" means:', ['يخرج', 'يدخل', 'ينام'], 'يخرج',
         'Go out = يخرج.'],
       MATCH([['Visit','يزور'],['Cook','يطبخ'],['Watch','يشاهد'],['Relax','يسترخي']],
@@ -3186,18 +3194,30 @@
   );
 
   /* ---------------------------------------------------------------------
-   * Post-processing: shuffle options so correct answer is not always first
+   * Post-processing: seeded shuffle so the correct answer is not always
+   * in the same position (deterministic: same order on every load)
    * ------------------------------------------------------------------- */
+
+  function seededRandom(seed) {
+    let s = seed >>> 0;
+    return () => {
+      s = (s * 1664525 + 1013904223) % 4294967296;
+      return s / 4294967296;
+    };
+  }
 
   function shuffleOptions(lesson) {
     lesson.c.forEach((q, i) => {
       if (q.type !== 'mcq') return;
-      const seed = (Number(lesson.id.slice(-2)) * 7 + i * 13 + q.q.length);
-      const shift = seed % q.options.length;
-      const idx = q.options.indexOf(q.answer);
-      if (idx === -1) return;
-      const newOpts = [...q.options.slice(shift), ...q.options.slice(0, shift)];
-      q.options = newOpts;
+      const rand = seededRandom(
+        Number(lesson.id.slice(-2)) * 101 + i * 31 + q.q.length
+      );
+      const opts = [...q.options];
+      for (let k = opts.length - 1; k > 0; k--) {
+        const j = Math.floor(rand() * (k + 1));
+        [opts[k], opts[j]] = [opts[j], opts[k]];
+      }
+      q.options = opts;
     });
   }
 
@@ -3212,7 +3232,11 @@
     lesson.s.forEach(Object.freeze);
     lesson.c.forEach((q) => {
       if (q.options) Object.freeze(q.options);
-      if (q.pairs) q.pairs.forEach(Object.freeze);
+      if (q.words) Object.freeze(q.words);
+      if (q.pairs) {
+        q.pairs.forEach(Object.freeze);
+        Object.freeze(q.pairs);
+      }
       Object.freeze(q);
     });
     lesson.dialogue.forEach(Object.freeze);
