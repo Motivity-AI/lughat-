@@ -218,6 +218,52 @@ if (!fs.existsSync(registryPath)) {
   }
 }
 
+// Verify language-scoped learner storage, independent progress, and safe one-way migration.
+const learnerStorePath = path.join(root, "learner-store.js");
+if (!fs.existsSync(learnerStorePath)) {
+  fail("Missing learner-store.js");
+} else {
+  try {
+    const source = fs.readFileSync(learnerStorePath, "utf8");
+    new vm.Script(source, { filename: learnerStorePath });
+    const sandbox = { window: {} };
+    vm.runInNewContext(source, sandbox, { timeout: 2000, filename: learnerStorePath });
+    const store = sandbox.window.LUGHAT_LEARNER_STORE;
+    const values = new Map();
+    const storage = {
+      getItem(key) { return values.has(key) ? values.get(key) : null; },
+      setItem(key, value) { values.set(key, String(value)); }
+    };
+    store.write("en", { xp: 120, done: ["en-a1-001"] }, storage);
+    store.write("es", { xp: 15, done: ["es-a1-001"] }, storage);
+    const english = store.read("en", storage);
+    const spanish = store.read("es", storage);
+    if (english?.xp !== 120 || spanish?.xp !== 15 ||
+        english?.done?.[0] !== "en-a1-001" || spanish?.done?.[0] !== "es-a1-001") {
+      fail("Learner progress is not isolated by language");
+    }
+    const legacy = { v: 9, xp: 77, done: ["a1-001"], activeLv: "A1" };
+    storage.setItem("lughat_state_v9", JSON.stringify(legacy));
+    const migrated = store.migrate("it", "lughat_state_v9", storage);
+    if (!migrated.migrated || migrated.state?.xp !== 77 ||
+        !store.read("it", storage) || !storage.getItem("lughat_state_v9")) {
+      fail("Legacy learner progress migration failed or removed the original backup");
+    }
+    let badCodeRejected = false;
+    try { store.write("../en", { xp: 1 }, storage); } catch (_) { badCodeRejected = true; }
+    let badStateRejected = false;
+    try { store.write("de", [], storage); } catch (_) { badStateRejected = true; }
+    if (!badCodeRejected || !badStateRejected) fail("Learner store accepted invalid code or state");
+    storage.setItem(store.key("fr"), JSON.stringify({ app: "OTHER", version: 1, language: "fr", state: { xp: 9 } }));
+    if (store.read("fr", storage) !== null) fail("Learner store accepted a foreign or malformed envelope");
+  } catch (error) {
+    fail("Learner store runtime test failed: " + error.message);
+  }
+}
+if (!fs.readFileSync(indexPath, "utf8").includes('src="learner-store.js"')) {
+  fail("index.html does not load learner-store.js");
+}
+
 const swPath = path.join(root, "sw.js");
 if (fs.existsSync(swPath)) {
   const sw = fs.readFileSync(swPath, "utf8");
