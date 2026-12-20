@@ -201,6 +201,7 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="c1.js"></script>
 <script src="locale-core.js"></script>
 <script src="course-registry.js"></script>
+<script src="learner-store.js"></script>
 
 <script>
 /* ============================================================
@@ -334,10 +335,17 @@ const def=()=>({v:VER,xp:0,hearts:5,heartsAt:Date.now(),streak:0,lastDay:null,xp
 const LEGACY_STATE_KEYS=['lughat_state_v8','lughat_state_v7','lughat_state_v6'];
 function load(){
   try{
+    const scoped=window.LUGHAT_LEARNER_STORE?.read('en');
+    if(scoped)return sanitize(scoped);
     const current=localStorage.getItem(KEY);
     if(current){
       const parsed=JSON.parse(current);
-      return parsed&&typeof parsed==='object'?sanitize(parsed):def();
+      if(parsed&&typeof parsed==='object'){
+        const migrated=sanitize(parsed);
+        try{window.LUGHAT_LEARNER_STORE?.write('en',migrated)}catch(e){}
+        return migrated;
+      }
+      return def();
     }
     for(const oldKey of LEGACY_STATE_KEYS){
       const raw=localStorage.getItem(oldKey);
@@ -346,6 +354,7 @@ function load(){
       if(!parsed||typeof parsed!=='object')continue;
       const migrated=sanitize(parsed);
       try{localStorage.setItem(KEY,JSON.stringify(migrated))}catch(e){}
+      try{window.LUGHAT_LEARNER_STORE?.write('en',migrated)}catch(e){}
       return migrated;
     }
     return def();
@@ -372,6 +381,7 @@ let S=load();
 let CLOUD=null,ct=0,cloudOn=false,installPrompt=null;
 const save=()=>{
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  try{window.LUGHAT_LEARNER_STORE?.write('en',S)}catch(e){}
   if(CLOUD){clearTimeout(ct);ct=setTimeout(()=>CLOUD.set({json:JSON.stringify(S),xp:S.xp}).catch(()=>{}),2000)}
 };
 async function initCloud(){
