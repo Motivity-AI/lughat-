@@ -117,6 +117,27 @@ try {
   fail(`Could not validate language catalogue: ${error.message}`);
 }
 
+// The locale runtime must stay syntax-valid and cover every registered language.
+const localePath = path.join(root, "locale-core.js");
+if (!fs.existsSync(localePath)) {
+  fail("Missing locale-core.js");
+} else {
+  const localeSource = fs.readFileSync(localePath, "utf8");
+  try {
+    new vm.Script(localeSource, { filename: localePath });
+    const window = {};
+    vm.runInNewContext(localeSource, { window }, { timeout: 2000, filename: localePath });
+    const supported = new Set(window.LUGHAT_LOCALE_CORE?.supportedCodes || []);
+    let catalogue = {};
+    try { catalogue = JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8")); } catch (_) {}
+    for (const language of catalogue.languages || []) {
+      if (!supported.has(language.code)) fail(`Locale runtime is missing language code: ${language.code}`);
+    }
+  } catch (error) {
+    fail(`Invalid locale-core.js: ${error.message}`);
+  }
+}
+
 const swPath = path.join(root, "sw.js");
 if (fs.existsSync(swPath)) {
   const sw = fs.readFileSync(swPath, "utf8");
