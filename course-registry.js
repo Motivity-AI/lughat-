@@ -3,6 +3,9 @@
   const LEVELS = Object.freeze(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
   let cataloguePromise = null;
   const loaded = new Map();
+  // Legacy course files register into LESSONS_<LEVEL>. Serialize script injection
+  // and restore the previous global after capturing the language-specific array.
+  let scriptQueue = Promise.resolve();
 
   function validCatalogue(data) {
     if (!data || !Array.isArray(data.languages)) throw new Error('Invalid language catalogue');
@@ -68,20 +71,39 @@
     }
     const doc = options && options.document || root.document;
     if (!doc || !doc.createElement) throw new Error('Script loading is unavailable');
-    const promise = new Promise((resolveLoad, rejectLoad) => {
+    const promise = scriptQueue.then(() => new Promise((resolveLoad, rejectLoad) => {
+      const globalKey = 'LESSONS_' + String(level).toUpperCase();
+      const hadPrevious = Object.prototype.hasOwnProperty.call(root, globalKey);
+      const previous = root[globalKey];
       const script = doc.createElement('script');
+      let settled = false;
+      function restore() {
+        if (hadPrevious) root[globalKey] = previous;
+        else delete root[globalKey];
+      }
       script.src = './' + file;
       script.async = true;
       script.onload = () => {
-        const lessons = root['LESSONS_' + String(level).toUpperCase()];
+        if (settled) return;
+        settled = true;
+        const lessons = root[globalKey];
+        restore();
         if (!Array.isArray(lessons)) rejectLoad(new Error('Course file did not register lessons'));
         else resolveLoad(lessons);
       };
-      script.onerror = () => rejectLoad(new Error('Could not load course file'));
+      script.onerror = () => {
+        if (settled) return;
+        settled = true;
+        restore();
+        rejectLoad(new Error('Could not load course file'));
+      };
       (doc.head || doc.body).appendChild(script);
-    }).catch(error => { loaded.delete(key); throw error; });
-    loaded.set(key, promise);
-    return promise;
+    }));
+    // Keep the queue alive after a failed load so later language requests can proceed.
+    scriptQueue = promise.then(() => undefined, () => undefined);
+    const guarded = promise.catch(error => { loaded.delete(key); throw error; });
+    loaded.set(key, guarded);
+    return guarded;
   }
   root.LUGHAT_COURSE_REGISTRY = Object.freeze({ levels: LEVELS, loadCatalogue, language, available, resolve, loadCourse });
 })(window);
