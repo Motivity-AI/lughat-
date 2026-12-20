@@ -117,6 +117,23 @@ try {
   fail(`Could not validate language catalogue: ${error.message}`);
 }
 
+// Parse inline application scripts and enforce the learner backup contract.
+const indexPath = path.join(root, "index.html");
+if (!fs.existsSync(indexPath)) {
+  fail("Missing index.html");
+} else {
+  const html = fs.readFileSync(indexPath, "utf8");
+  const inlineScripts = [...html.matchAll(/<script(?![^>]*\\bsrc=)[^>]*>([\\s\\S]*?)<\\/script>/gi)];
+  for (const [index, match] of inlineScripts.entries()) {
+    if (!match[1].trim()) continue;
+    try { new vm.Script(match[1], { filename: `index.html inline script ${index + 1}` }); }
+    catch (error) { fail(`Syntax error in index.html inline script ${index + 1}: ${error.message}`); }
+  }
+  for (const required of ["backupVersion:1", "app:'LUGHAT_GLOBAL'", "incoming.done.every", "نسخة احتياطية"]) {
+    if (!html.includes(required)) fail(`Learner backup safety feature missing: ${required}`);
+  }
+}
+
 // The locale runtime must stay syntax-valid and cover every registered language.
 const localePath = path.join(root, "locale-core.js");
 if (!fs.existsSync(localePath)) {
