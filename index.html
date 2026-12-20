@@ -328,7 +328,27 @@ const IPA_MAP=(()=>{const map={};ALL.forEach(L=>{if(L._rich&&L._rich.ipa)Object.
 const KEY='lughat_state_v9', VER=9, HEART_MS=20*60*1000, GOAL=50, SESSION_KEY='lughat_session';
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const def=()=>({v:VER,xp:0,hearts:5,heartsAt:Date.now(),streak:0,lastDay:null,xpDay:{d:today(),v:0},xpHistory:{},done:[],mistakes:[],srs:{},_paid:{},activeLv:'A1',recLv:null,theme:'auto',voice:'',pron:PRON[0],sound:true,certs:{},name:'',chat:[{r:'bot',t:'اكتب جملة إنجليزية وسأراجع بنيتها.'}]});
-function load(){try{const o=JSON.parse(localStorage.getItem(KEY)||'null');return o&&typeof o==='object'?sanitize(o):def()}catch(e){return def()}}
+// Restore older local progress keys without deleting or overwriting the source backup.
+const LEGACY_STATE_KEYS=['lughat_state_v8','lughat_state_v7','lughat_state_v6'];
+function load(){
+  try{
+    const current=localStorage.getItem(KEY);
+    if(current){
+      const parsed=JSON.parse(current);
+      return parsed&&typeof parsed==='object'?sanitize(parsed):def();
+    }
+    for(const oldKey of LEGACY_STATE_KEYS){
+      const raw=localStorage.getItem(oldKey);
+      if(!raw)continue;
+      const parsed=JSON.parse(raw);
+      if(!parsed||typeof parsed!=='object')continue;
+      const migrated=sanitize(parsed);
+      try{localStorage.setItem(KEY,JSON.stringify(migrated))}catch(e){}
+      return migrated;
+    }
+    return def();
+  }catch(e){return def()}
+}
 function sanitize(o){
   const d=def(), s={...d,...o,v:VER};
   s.xp=Math.max(0,+s.xp||0);
