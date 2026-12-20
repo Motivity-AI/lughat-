@@ -123,7 +123,7 @@ if (!fs.existsSync(indexPath)) {
   fail("Missing index.html");
 } else {
   const html = fs.readFileSync(indexPath, "utf8");
-  const inlineScripts = [...html.matchAll(/<script(?![^>]*\\bsrc=)[^>]*>([\\s\\S]*?)<\\/script>/gi)];
+  const inlineScripts = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
   for (const [index, match] of inlineScripts.entries()) {
     if (!match[1].trim()) continue;
     try { new vm.Script(match[1], { filename: `index.html inline script ${index + 1}` }); }
