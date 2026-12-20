@@ -6,6 +6,8 @@
 <title>لغات | Languages</title>
 <meta name="theme-color" content="#1F5FBF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1726" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="./manifest.webmanifest">
+
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -197,6 +199,7 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="b1.js"></script>
 <script src="b2.js"></script>
 <script src="c1.js"></script>
+<script src="locale-core.js"></script>
 
 <script>
 /* ============================================================
@@ -326,7 +329,27 @@ const IPA_MAP=(()=>{const map={};ALL.forEach(L=>{if(L._rich&&L._rich.ipa)Object.
 const KEY='lughat_state_v9', VER=9, HEART_MS=20*60*1000, GOAL=50, SESSION_KEY='lughat_session';
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const def=()=>({v:VER,xp:0,hearts:5,heartsAt:Date.now(),streak:0,lastDay:null,xpDay:{d:today(),v:0},xpHistory:{},done:[],mistakes:[],srs:{},_paid:{},activeLv:'A1',recLv:null,theme:'auto',voice:'',pron:PRON[0],sound:true,certs:{},name:'',chat:[{r:'bot',t:'اكتب جملة إنجليزية وسأراجع بنيتها.'}]});
-function load(){try{const o=JSON.parse(localStorage.getItem(KEY)||'null');return o&&typeof o==='object'?sanitize(o):def()}catch(e){return def()}}
+// Restore older local progress keys without deleting or overwriting the source backup.
+const LEGACY_STATE_KEYS=['lughat_state_v8','lughat_state_v7','lughat_state_v6'];
+function load(){
+  try{
+    const current=localStorage.getItem(KEY);
+    if(current){
+      const parsed=JSON.parse(current);
+      return parsed&&typeof parsed==='object'?sanitize(parsed):def();
+    }
+    for(const oldKey of LEGACY_STATE_KEYS){
+      const raw=localStorage.getItem(oldKey);
+      if(!raw)continue;
+      const parsed=JSON.parse(raw);
+      if(!parsed||typeof parsed!=='object')continue;
+      const migrated=sanitize(parsed);
+      try{localStorage.setItem(KEY,JSON.stringify(migrated))}catch(e){}
+      return migrated;
+    }
+    return def();
+  }catch(e){return def()}
+}
 function sanitize(o){
   const d=def(), s={...d,...o,v:VER};
   s.xp=Math.max(0,+s.xp||0);
@@ -394,12 +417,12 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 let VOICE=null;
 function pickVoice(){
   if(!('speechSynthesis' in window))return;
-  const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));
+  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,'en'):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
   VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang==='en-US')||v[0]||null;
 }
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
-  const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));
+  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,'en'):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
   if(v.length<2)return '';
   return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)}</option>`).join('')}</select>`;
 }
@@ -408,10 +431,10 @@ function speak(t,r=.95){
   const url=(window.AUDIO||{})[t];
   if(url&&/^https:/.test(url)){try{const a=new Audio(url);a.playbackRate=r<.8?.75:1;a.play();return}catch(e){}}
   if(!('speechSynthesis' in window))return;
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get('en').speech:'en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
 }
 const spk=t=>`<span class="spk-wrap"><button class="spk" data-a="say" data-v="${esc(t)}" aria-label="استمع">🔊</button><button class="spk slow" data-a="say" data-v="${esc(t)}" data-r=".68" aria-label="استمع ببطء">🐢</button></span>`;
-const words=s=>String(s||'').toLowerCase().replace(/[^a-z0-9'\s]/g,' ').split(/\s+/).filter(Boolean);
+const words=s=>window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.tokenize(s):String(s||'').toLowerCase().replace(/[^a-z0-9'\\s]/g,' ').split(/\\s+/).filter(Boolean);
 function lev(a,b){
   const m=[...Array(a.length+1)].map((_,i)=>[i,...Array(b.length).fill(0)]);
   for(let j=1;j<=b.length;j++)m[0][j]=j;
@@ -689,7 +712,7 @@ function mic(scope,target){
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(!SR){pr={scope,err:'المتصفح لا يدعم التعرف على الصوت. جرّب Chrome أو Edge.'};return render()}
   if(rec){try{rec.stop()}catch(e){}rec=null;pr=null;return render()}
-  const r=new SR();rec=r;r.lang='en-US';r.interimResults=false;
+  const r=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.createRecognition(SR,'en'):new SR();rec=r;if(!window.LUGHAT_LOCALE_CORE){r.lang='en-US';r.interimResults=false;}
   pr={scope,wait:true};
   r.onresult=e=>{
     const c=compare(target,e.results[0][0].transcript);
@@ -1080,10 +1103,20 @@ const A={
   viewcert(v){certLv=v;view='cert';render()},
   print(){if(typeof window.print!=='function'){alert('الطباعة غير مدعومة.');return}setTimeout(()=>{try{window.print()}catch(e){alert('تعذر فتح نافذة الطباعة. جرّب Ctrl+P.')}},80)},
   export(){
+    const backup={
+      app:'LUGHAT_GLOBAL',
+      backupVersion:1,
+      exportedAt:new Date().toISOString(),
+      stateVersion:VER,
+      state:S
+    };
+    const blob=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);
     const a=document.createElement('a');
-    a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:'application/json'}));
-    a.download='lughat-progress.json';a.click();
-    setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+    a.href=url;
+    a.download='lughat-global-backup-'+new Date().toISOString().slice(0,10)+'.json';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1500);
   },
   resume(){
     const s=loadSession();if(!s)return;
@@ -1120,9 +1153,29 @@ document.addEventListener('change',e=>{
   if(e.target.id==='pt'){S.pron=e.target.value.slice(0,200);pr=null;save();render()}
   if(e.target.id==='vs'){S.voice=e.target.value;pickVoice();save();speak('Hello, how are you?')}
   if(e.target.id==='imp'){
-    const f=e.target.files[0];if(!f||f.size>1e6)return;
+    const f=e.target.files&&e.target.files[0];
+    if(!f)return;
+    if(f.size>1e6){msg='حجم النسخة الاحتياطية أكبر من الحد المسموح (1 ميغابايت).';render();e.target.value='';return}
     const r=new FileReader();
-    r.onload=()=>{try{S=sanitize(JSON.parse(r.result));save();msg='تم استيراد التقدم.'}catch(x){msg='ملف غير صالح.'}render()};
+    r.onload=()=>{
+      try{
+        const payload=JSON.parse(String(r.result||''));
+        const incoming=payload&&payload.app==='LUGHAT_GLOBAL'&&payload.backupVersion===1?payload.state:payload;
+        if(!incoming||typeof incoming!=='object'||Array.isArray(incoming)||
+          !Number.isFinite(Number(incoming.xp))||!Array.isArray(incoming.done)||
+          !incoming.done.every(id=>typeof id==='string')||
+          (incoming.mistakes!==undefined&&!Array.isArray(incoming.mistakes))||
+          (incoming.srs!==undefined&&(!incoming.srs||typeof incoming.srs!=='object'||Array.isArray(incoming.srs)))){
+          throw new Error('invalid backup structure');
+        }
+        if(!confirm('سيتم استبدال تقدم هذا الجهاز بالتقدم الموجود في النسخة الاحتياطية. هل تريد المتابعة؟'))return;
+        const restored=sanitize(incoming);
+        S=restored;save();msg='تم استيراد التقدم والتحقق من سلامة البيانات بنجاح.';
+      }catch(x){msg='تعذر استيراد الملف: النسخة غير صالحة أو تالفة.'}
+      render();
+      e.target.value='';
+    };
+    r.onerror=()=>{msg='تعذرت قراءة الملف.';render();e.target.value=''};
     r.readAsText(f);
   }
 });
@@ -1210,48 +1263,13 @@ setInterval(()=>{
 },1000);
 
 /* ============================================================
-   PWA — Manifest + Service Worker
+   PWA — ملف manifest وService Worker حقيقيان على نفس النطاق
    ============================================================ */
-try{
-  const iconSvg=LOGO_SVG.replace(/viewBox="0 0 64 64"/,'viewBox="0 0 64 64" width="192" height="192"');
-  const icon='data:image/svg+xml,'+encodeURIComponent(iconSvg);
-  const manifest={
-    name:'لغات | Languages',short_name:'لغات',start_url:'.',display:'standalone',
-    background_color:'#F3F6FB',theme_color:'#1F5FBF',
-    icons:[
-      {src:icon,sizes:'192x192',type:'image/svg+xml',purpose:'any maskable'},
-      {src:icon,sizes:'512x512',type:'image/svg+xml',purpose:'any maskable'}
-    ]
-  };
-  const link=document.createElement('link');
-  link.rel='manifest';
-  link.href='data:application/json,'+encodeURIComponent(JSON.stringify(manifest));
-  document.head.appendChild(link);
-}catch(e){console.warn('manifest setup failed',e)}
-
-if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
-  const swCode=`
-    const CACHE='lughat-v2';
-    self.addEventListener('install',e=>self.skipWaiting());
-    self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
-    self.addEventListener('fetch',e=>{
-      if(e.request.method!=='GET')return;
-      e.respondWith(
-        caches.match(e.request).then(r=>r||fetch(e.request).then(resp=>{
-          if(resp.ok&&e.request.url.startsWith(location.origin)){
-            const copy=resp.clone();
-            caches.open(CACHE).then(c=>c.put(e.request,copy));
-          }
-          return resp;
-        }).catch(()=>caches.match(e.request)))
-      );
-    });
-  `;
-  try{
-    const blob=new Blob([swCode],{type:'application/javascript'});
-    const url=URL.createObjectURL(blob);
-    navigator.serviceWorker.register(url).catch(()=>{});
-  }catch(e){}
+if('serviceWorker' in navigator && location.protocol === 'https:'){
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('./sw.js',{scope:'./'})
+      .catch(err=>console.warn('تعذر تفعيل وضع عدم الاتصال:',err));
+  });
 }
 </script>
 </body>

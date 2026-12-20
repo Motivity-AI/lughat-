@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "platform": "LUGHAT GLOBAL",
+  "baseLanguage": "en",
+  "interfaceLanguage": "ar",
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "speechLocale": "en-US",
+      "direction": "ltr",
+      "status": "available",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ]
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "speechLocale": "es-ES",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": []
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "speechLocale": "it-IT",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": []
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "speechLocale": "de-DE",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": []
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "speechLocale": "fr-FR",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": []
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "nativeName": "Türkçe",
+      "speechLocale": "tr-TR",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": []
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "speechLocale": "ar-SA",
+      "direction": "rtl",
+      "status": "planned",
+      "levels": []
+    }
+  ],
+  "courseContract": {
+    "lessonId": "{language}-{level}-{number}",
+    "lessonFields": {
+      "id": "string",
+      "t": "string",
+      "w": "array of [targetWord, supportTranslation] pairs",
+      "s": "array of [supportSentence, targetSentence] pairs",
+      "c": "array of [question, options, answer, explanation] tuples"
+    },
+    "requiredLevels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ],
+    "minimumLessonsPerLevel": 100,
+    "translationPolicy": "Use native, context-aware translations; do not machine-translate examples without editorial review.",
+    "statusPolicy": "Only mark a language available after its course files, speech locale, placement test, and regression checks are complete."
+  }
+}

@@ -1,0 +1,197 @@
+#!/usr/bin/env node
+/**
+ * LUGHAT GLOBAL repository checks.
+ * Run: node scripts/validate-courses.mjs
+ */
+import fs from "node:fs";
+import vm from "node:vm";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const levels = ["a1", "a2", "b1", "b2", "c1"];
+const failures = [];
+const report = [];
+const ids = new Set();
+
+function fail(message) { failures.push(message); }
+function validPair(value) {
+  return Array.isArray(value) && value.length >= 2 &&
+    typeof value[0] === "string" && value[0].trim() &&
+    typeof value[1] === "string" && value[1].trim();
+}
+
+for (const level of levels) {
+  const file = path.join(root, level + ".js");
+  if (!fs.existsSync(file)) { fail(`Missing course file: ${level}.js`); continue; }
+  const source = fs.readFileSync(file, "utf8");
+  try { new vm.Script(source, { filename: file }); }
+  catch (error) { fail(`Syntax error in ${level}.js: ${error.message}`); continue; }
+
+  const window = {};
+  try { vm.runInNewContext(source, { window, console }, { timeout: 5000, filename: file }); }
+  catch (error) { fail(`Execution error in ${level}.js: ${error.message}`); continue; }
+
+  const key = "LESSONS_" + level.toUpperCase();
+  const lessons = window[key];
+  if (!Array.isArray(lessons)) { fail(`${level}.js does not expose window.${key}`); continue; }
+  let malformed = 0;
+  for (const [index, lesson] of lessons.entries()) {
+    if (!lesson || typeof lesson.id !== "string" || !lesson.id.trim() ||
+        typeof lesson.t !== "string" || !lesson.t.trim()) {
+      malformed++; fail(`${key} lesson ${index + 1}: missing id/title`); continue;
+    }
+    if (ids.has(lesson.id)) fail(`Duplicate lesson ID: ${lesson.id}`);
+    if (!lesson.id.startsWith(level + "-")) fail(`${key} lesson ${index + 1}: ID must start with ${level}-`);
+    ids.add(lesson.id);
+    for (const field of ["w", "s", "c"]) {
+      if (lesson[field] !== undefined && !Array.isArray(lesson[field])) {
+        malformed++; fail(`${lesson.id}: ${field} must be an array`);
+      }
+    }
+    for (const pair of lesson.w || []) if (!validPair(pair)) {
+      malformed++; fail(`${lesson.id}: malformed vocabulary pair`);
+    }
+    for (const pair of lesson.s || []) if (!validPair(pair)) {
+      malformed++; fail(`${lesson.id}: malformed sentence pair`);
+    }
+    for (const q of lesson.c || []) {
+      if (!Array.isArray(q) || q.length < 3 || typeof q[0] !== "string" ||
+          !Array.isArray(q[1]) || !q[1].length || !q[1].includes(q[2])) {
+        malformed++; fail(`${lesson.id}: malformed multiple-choice question`);
+      }
+    }
+    if (!(lesson.w?.length || lesson.s?.length || lesson.c?.length)) {
+      malformed++; fail(`${lesson.id}: lesson has no exercises`);
+    }
+  }
+  if (lessons.length < 100) fail(`${key}: expected at least 100 lessons, found ${lessons.length}`);
+  report.push({ level: level.toUpperCase(), lessons: lessons.length, malformed });
+}
+
+for (const file of ["manifest.webmanifest", "languages.json"]) {
+  try { JSON.parse(fs.readFileSync(path.join(root, file), "utf8")); }
+  catch (error) { fail(`Invalid JSON in ${file}: ${error.message}`); }
+}
+
+// Enforce the published course catalogue: no language is marked available without
+// a complete, validated course, and planned languages must remain inaccessible.
+try {
+  const catalogue = JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8"));
+  if (!Array.isArray(catalogue.languages)) fail("languages.json: languages must be an array");
+  const codes = new Set();
+  const levelFiles = new Map(levels.map(level => [level.toUpperCase(), level + ".js"]));
+  for (const language of catalogue.languages || []) {
+    if (!language || typeof language.code !== "string" || !/^[a-z]{2,3}$/.test(language.code)) {
+      fail("languages.json: invalid language code");
+      continue;
+    }
+    if (codes.has(language.code)) fail(`languages.json: duplicate language code ${language.code}`);
+    codes.add(language.code);
+    if (!language.name || !language.nativeName || !language.speechLocale) {
+      fail(`${language.code}: missing language name or speech locale`);
+    }
+    if (!["ltr", "rtl"].includes(language.direction)) {
+      fail(`${language.code}: direction must be ltr or rtl`);
+    }
+    if (!["available", "planned"].includes(language.status)) {
+      fail(`${language.code}: unsupported status ${language.status}`);
+    }
+    if (language.status === "planned" && (language.levels || []).length) {
+      fail(`${language.code}: planned language cannot expose course levels`);
+    }
+    if (language.status === "available") {
+      if (!Array.isArray(language.levels) || !language.levels.length) {
+        fail(`${language.code}: available language has no levels`);
+      }
+      for (const level of language.levels || []) {
+        const file = language.code === "en" ? levelFiles.get(level) : null;
+        if (!file || !fs.existsSync(path.join(root, file))) {
+          fail(`${language.code}: available level ${level} has no validated course file`);
+        }
+      }
+    }
+  }
+  if (!codes.has(catalogue.baseLanguage)) fail("languages.json: baseLanguage is not registered");
+} catch (error) {
+  fail(`Could not validate language catalogue: ${error.message}`);
+}
+
+// Parse inline application scripts and enforce the learner backup contract.
+const indexPath = path.join(root, "index.html");
+if (!fs.existsSync(indexPath)) {
+  fail("Missing index.html");
+} else {
+  const html = fs.readFileSync(indexPath, "utf8");
+  const inlineScripts = [...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)];
+  for (const [index, match] of inlineScripts.entries()) {
+    if (!match[1].trim()) continue;
+    try { new vm.Script(match[1], { filename: `index.html inline script ${index + 1}` }); }
+    catch (error) { fail(`Syntax error in index.html inline script ${index + 1}: ${error.message}`); }
+  }
+  for (const required of ["backupVersion:1", "app:'LUGHAT_GLOBAL'", "incoming.done.every", "lughat-global-backup-"]) {
+    if (!html.includes(required)) fail(`Learner backup safety feature missing: ${required}`);
+  }
+}
+
+// The locale runtime must stay syntax-valid and cover every registered language.
+const localePath = path.join(root, "locale-core.js");
+if (!fs.existsSync(localePath)) {
+  fail("Missing locale-core.js");
+} else {
+  const localeSource = fs.readFileSync(localePath, "utf8");
+  try {
+    new vm.Script(localeSource, { filename: localePath });
+    const window = {};
+    vm.runInNewContext(localeSource, { window }, { timeout: 2000, filename: localePath });
+    const core = window.LUGHAT_LOCALE_CORE;
+    const supported = new Set(core?.supportedCodes || []);
+    if (!core || core.get("es").speech !== "es-ES" || core.get("ar").direction !== "rtl") {
+      fail("Locale runtime returned incorrect language metadata");
+    }
+    const accented = core.tokenize("¿Cómo estás? café déjà-vu Straße");
+    if (!["cómo", "estás", "café", "déjà", "vu", "straße"].every(word => accented.includes(word))) {
+      fail("Locale tokenizer does not preserve accented and non-English letters");
+    }
+    const voice = core.getVoices({ getVoices: () => [
+      { lang: "en-US", name: "English" }, { lang: "es-ES", name: "Spanish" }
+    ] }, "es");
+    if (voice.length !== 1 || voice[0].name !== "Spanish") {
+      fail("Locale voice selection does not filter by language");
+    }
+    class MockRecognition {}
+    const recognition = core.createRecognition(MockRecognition, "it");
+    if (!recognition || recognition.lang !== "it-IT" || recognition.interimResults !== false) {
+      fail("Locale speech recognition setup is incorrect");
+    }
+    let catalogue = {};
+    try { catalogue = JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8")); } catch (_) {}
+    for (const language of catalogue.languages || []) {
+      if (!supported.has(language.code)) fail(`Locale runtime is missing language code: ${language.code}`);
+    }
+  } catch (error) {
+    fail(`Invalid locale-core.js: ${error.message}`);
+  }
+}
+
+const swPath = path.join(root, "sw.js");
+if (fs.existsSync(swPath)) {
+  const sw = fs.readFileSync(swPath, "utf8");
+  for (const match of sw.matchAll(/['"]\.\/(.*?)['"]/g)) {
+    const asset = match[1];
+    if (asset && !asset.includes("${") && !fs.existsSync(path.join(root, asset))) {
+      fail(`Service worker references missing asset: ./${asset}`);
+    }
+  }
+}
+
+console.log("LUGHAT GLOBAL course validation");
+for (const row of report) console.log(`- ${row.level}: ${row.lessons} lessons; ${row.malformed} malformed`);
+console.log(`- Unique lesson IDs checked: ${ids.size}`);
+if (failures.length) {
+  console.error("\nFAILED");
+  failures.forEach(message => console.error("• " + message));
+  process.exitCode = 1;
+} else {
+  console.log("\nPASS — no structural or syntax issues detected.");
+}
