@@ -42,6 +42,7 @@ for (const level of levels) {
       malformed++; fail(`${key} lesson ${index + 1}: missing id/title`); continue;
     }
     if (ids.has(lesson.id)) fail(`Duplicate lesson ID: ${lesson.id}`);
+    if (!lesson.id.startsWith(level + "-")) fail(`${key} lesson ${index + 1}: ID must start with ${level}-`);
     ids.add(lesson.id);
     for (const field of ["w", "s", "c"]) {
       if (lesson[field] !== undefined && !Array.isArray(lesson[field])) {
@@ -64,12 +65,56 @@ for (const level of levels) {
       malformed++; fail(`${lesson.id}: lesson has no exercises`);
     }
   }
+  if (lessons.length < 100) fail(`${key}: expected at least 100 lessons, found ${lessons.length}`);
   report.push({ level: level.toUpperCase(), lessons: lessons.length, malformed });
 }
 
 for (const file of ["manifest.webmanifest", "languages.json"]) {
   try { JSON.parse(fs.readFileSync(path.join(root, file), "utf8")); }
   catch (error) { fail(`Invalid JSON in ${file}: ${error.message}`); }
+}
+
+// Enforce the published course catalogue: no language is marked available without
+// a complete, validated course, and planned languages must remain inaccessible.
+try {
+  const catalogue = JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8"));
+  if (!Array.isArray(catalogue.languages)) fail("languages.json: languages must be an array");
+  const codes = new Set();
+  const levelFiles = new Map(levels.map(level => [level.toUpperCase(), level + ".js"]));
+  for (const language of catalogue.languages || []) {
+    if (!language || typeof language.code !== "string" || !/^[a-z]{2,3}$/.test(language.code)) {
+      fail("languages.json: invalid language code");
+      continue;
+    }
+    if (codes.has(language.code)) fail(`languages.json: duplicate language code ${language.code}`);
+    codes.add(language.code);
+    if (!language.name || !language.nativeName || !language.speechLocale) {
+      fail(`${language.code}: missing language name or speech locale`);
+    }
+    if (!["ltr", "rtl"].includes(language.direction)) {
+      fail(`${language.code}: direction must be ltr or rtl`);
+    }
+    if (!["available", "planned"].includes(language.status)) {
+      fail(`${language.code}: unsupported status ${language.status}`);
+    }
+    if (language.status === "planned" && (language.levels || []).length) {
+      fail(`${language.code}: planned language cannot expose course levels`);
+    }
+    if (language.status === "available") {
+      if (!Array.isArray(language.levels) || !language.levels.length) {
+        fail(`${language.code}: available language has no levels`);
+      }
+      for (const level of language.levels || []) {
+        const file = language.code === "en" ? levelFiles.get(level) : null;
+        if (!file || !fs.existsSync(path.join(root, file))) {
+          fail(`${language.code}: available level ${level} has no validated course file`);
+        }
+      }
+    }
+  }
+  if (!codes.has(catalogue.baseLanguage)) fail("languages.json: baseLanguage is not registered");
+} catch (error) {
+  fail(`Could not validate language catalogue: ${error.message}`);
 }
 
 const swPath = path.join(root, "sw.js");
