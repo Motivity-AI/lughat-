@@ -129,7 +129,7 @@ if (!fs.existsSync(indexPath)) {
     try { new vm.Script(match[1], { filename: `index.html inline script ${index + 1}` }); }
     catch (error) { fail(`Syntax error in index.html inline script ${index + 1}: ${error.message}`); }
   }
-  for (const required of ["backupVersion:1", "app:'LUGHAT_GLOBAL'", "incoming.done.every", "نسخة احتياطية"]) {
+  for (const required of ["backupVersion:1", "app:'LUGHAT_GLOBAL'", "incoming.done.every", "lughat-global-backup-"]) {
     if (!html.includes(required)) fail(`Learner backup safety feature missing: ${required}`);
   }
 }
