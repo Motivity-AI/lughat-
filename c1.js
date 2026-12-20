@@ -440,7 +440,7 @@ L(26, 'حقوق الإنسان', [
 L(27, 'الأخلاق والقيم', [
   ['Ethics', 'أخلاق'], ['Morality', 'أخلاقيات'], ['Integrity', 'استقامة'], ['Virtue', 'فضيلة'],
   ['Principle', 'مبدأ'], ['Dilemma', 'معضلة'], ['Conscience', 'ضمير'], ['Accountability', 'مساءلة'],
-  ['Integrity', 'نزاهة'], ['Justice', 'عدالة']
+  ['Honesty', 'أمانة'], ['Justice', 'عدالة']
 ], [
   ['النزاهة مهمة.', 'Integrity is important.'],
   ['أواجه معضلة أخلاقية.', 'I face a moral dilemma.'],
@@ -1079,7 +1079,7 @@ L(66, 'اللغة والتواصل', [
 
 L(67, 'السفر والاستكشاف', [
   ['Expedition', 'بعثة'], ['Itinerary', 'خطة رحلة'], ['Voyage', 'رحلة بحرية'], ['Pilgrimage', 'حج'],
-  ['Expedition', 'رحلة استكشافية'], ['Backpacking', 'سفر بالحقيبة'], ['Souvenir', 'تذكار'], ['Destination', 'وجهة'],
+  ['Exploration', 'استكشاف'], ['Backpacking', 'سفر بالحقيبة'], ['Souvenir', 'تذكار'], ['Destination', 'وجهة'],
   ['Hospitality', 'ضيافة'], ['Immersion', 'انغماس']
 ], [
   ['البعثة انطلقت.', 'The expedition set off.'],
