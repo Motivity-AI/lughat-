@@ -264,6 +264,47 @@ try {
   fail("Language-isolated course loader regression test failed: " + error.message);
 }
 
+
+
+// Exercise the reusable CEFR placement engine with independent course data.
+const placementPath = path.join(root, "placement-engine.js");
+if (!fs.existsSync(placementPath)) {
+  fail("Missing placement-engine.js");
+} else {
+  try {
+    const source = fs.readFileSync(placementPath, "utf8");
+    new vm.Script(source, { filename: placementPath });
+    const sandbox = { window: {} };
+    vm.runInNewContext(source, sandbox, { timeout: 2000, filename: placementPath });
+    const engine = sandbox.window.LUGHAT_PLACEMENT_ENGINE;
+    const groups = {};
+    for (const level of ["A1", "A2", "B1", "B2", "C1"]) {
+      groups[level] = [{ id: "es-" + level.toLowerCase() + "-001", c: [
+        ["Question " + level + " one?", ["yes", "no"], "yes", "Explanation"],
+        ["Question " + level + " two?", ["up", "down"], "up", ""]
+      ] }];
+    }
+    const questions = engine.create(groups, { perLevel: 2 });
+    if (questions.length !== 10 || questions[0].level !== "A1" || questions[8].level !== "C1") {
+      fail("Placement engine did not build a balanced CEFR assessment");
+    }
+    const answers = questions.map(q => q.level === "A1" || q.level === "A2" ? q.answer : "incorrect");
+    const result = engine.grade(questions, answers);
+    if (result.correct !== 4 || result.total !== 10 || result.recommendation !== "A2") {
+      fail("Placement engine produced an incorrect CEFR recommendation");
+    }
+    let malformedRejected = false;
+    try { engine.create({ A1: [{ id: "bad", c: [["broken", ["x"], "missing"]] }] }); }
+    catch (_) { malformedRejected = true; }
+    if (!malformedRejected) fail("Placement engine accepted a course without valid questions");
+    let mismatchedRejected = false;
+    try { engine.grade(questions, answers.slice(1)); } catch (_) { mismatchedRejected = true; }
+    if (!mismatchedRejected) fail("Placement engine accepted an incomplete answer set");
+  } catch (error) {
+    fail("Placement engine runtime test failed: " + error.message);
+  }
+}
+
 // Verify language-scoped learner storage, independent progress, and safe one-way migration.
 const learnerStorePath = path.join(root, "learner-store.js");
 if (!fs.existsSync(learnerStorePath)) {
