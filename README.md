@@ -79,3 +79,5 @@ python3 -m http.server 8000
 ## سياسة التطوير
 
 يتم التطوير على فروع مستقلة ومراجعة التغييرات قبل دمجها في `main`. يجب الحفاظ على معرّفات الدروس وتوافق بيانات التقدم قدر الإمكان، مع اختبار الاستيراد والتصدير والتقدم المحفوظ عند كل تغيير يمس نموذج البيانات.
+
+The runtime registry validates catalogue structure and course-file mappings before exposing a language or loading a course. Planned languages remain unavailable until their course assets are published and validated.
