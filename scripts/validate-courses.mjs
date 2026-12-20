@@ -117,7 +117,7 @@ try {
         }
         seenLevels.add(normalized);
         const file = mappings[normalized];
-        if (typeof file !== "string" || !/^[a-z0-9-]+\\.js$/.test(file) || !fs.existsSync(path.join(root, file))) {
+        if (typeof file !== "string" || !/^[a-z0-9-]+\.js$/.test(file) || !fs.existsSync(path.join(root, file))) {
           fail(`${language.code}: available level ${normalized} has no safe, existing course file`);
           continue;
         }
