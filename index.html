@@ -92,6 +92,7 @@ button:disabled{cursor:not-allowed}
 .act.lucky{background:linear-gradient(135deg,var(--sun),#e0912a);border-color:#c47d1e;color:#fff}
 .act:disabled{opacity:.5}
 .card{background:var(--s);border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:16px}
+.language-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.language-option{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;text-align:start;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:9px 10px;font-weight:700}.language-option.active{border-color:var(--pri);background:var(--prit);color:var(--pri)}.language-option:disabled{opacity:.62}.language-option .language-names{display:flex;flex-direction:column;min-width:0}.language-option small{font-size:11px;color:var(--mute);font-weight:600}.language-status{font-size:10px;white-space:nowrap;color:var(--mute);background:var(--s);border-radius:99px;padding:3px 7px}@media(min-width:480px){.language-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .card h3{margin:0 0 10px;font-size:17px}
 .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;margin-bottom:6px}
 .mbar,.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
@@ -763,6 +764,14 @@ function optsHtml(list){
 }
 function ipaFor(word){return IPA_MAP[word]||''}
 
+let LANGUAGE_CATALOGUE=null;
+function languagePicker(){
+  if(!LANGUAGE_CATALOGUE)return '<div class="card"><h3>🌍 تعلّم لغات العالم</h3><p style="color:var(--mute);margin:0">جارٍ تحميل قائمة اللغات...</p></div>';
+  return '<section class="card" aria-labelledby="languageHeading"><h3 id="languageHeading">🌍 تعلّم لغات العالم</h3><p style="color:var(--mute);font-size:12px;margin:0 0 10px">اختر من المناهج المنشورة. اللغات قيد الإعداد ستُفتح بعد اكتمال المحتوى والاختبارات.</p><div class="language-grid">'+LANGUAGE_CATALOGUE.languages.map(item=>{
+    const ready=item.status==='available',selected=ready&&item.code==='en';
+    return '<button class="language-option '+(selected?'active':'')+'" '+(ready?'data-a="language" data-v="'+esc(item.code)+'"':'disabled')+(selected?' aria-current="true"':'')+'><span class="language-names"><span>'+esc(item.nativeName||item.name)+'</span><small>'+esc(item.name)+'</small></span><span class="language-status">'+(ready?'متاحة':'قريباً')+'</span></button>';
+  }).join('')+'</div></section>';
+}
 function vHome(){
   regen();
   const lvl=ALL.filter(l=>l.lv===S.activeLv),done=S.done.length;
@@ -813,6 +822,7 @@ function vHome(){
     </div>
   </div>
   ${msg?`<div class="note">${esc(msg)}</div>`:''}
+  ${languagePicker()}
   <div class="toolbar">
     <button class="act pri" data-a="place">🎯 تحديد المستوى</button>
     <button class="act ${due?'pri':''}" ${due?'data-a="srs"':'disabled'}>🧠 مراجعة (${due})</button>
@@ -1074,6 +1084,12 @@ const A={
     document.documentElement.dataset.theme=n;S.theme=n;save();
   },
   sound(){S.sound=!S.sound;save();AUDIO_CTX.click();render()},
+  language(v){
+    const item=LANGUAGE_CATALOGUE&&LUGHAT_COURSE_REGISTRY.language(LANGUAGE_CATALOGUE,v);
+    if(!item||item.status!=='available'){msg='هذا المنهج لم يُنشر بعد.';render();return}
+    if(item.code!=='en'){msg='هذا المسار لم يكتمل ربطه بمحرك التعلم بعد.';render();return}
+    msg='أنت تتعلم الإنجليزية حالياً.';render();
+  },
   lv(v){S.activeLv=v;save();render()},
   start(v){const L=ALL.find(l=>l.id===v);if(L)begin(L,buildSteps(L))},
   review(){
@@ -1264,6 +1280,7 @@ window.addEventListener('beforeinstallprompt',e=>{
   if(view==='home')render();
 });
 render();
+LUGHAT_COURSE_REGISTRY.loadCatalogue().then(data=>{LANGUAGE_CATALOGUE=data;if(view==='home')render()}).catch(error=>{console.warn('تعذر تحميل سجل اللغات:',error);LANGUAGE_CATALOGUE={languages:[{code:'en',name:'English',nativeName:'English',status:'available'}]};if(view==='home')render()});
 initCloud();
 
 setInterval(()=>{
