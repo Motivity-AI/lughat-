@@ -1,6 +1,5 @@
 (function (root) {
   'use strict';
-
   const LEVELS = Object.freeze(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
   let cataloguePromise = null;
   const loaded = new Map();
@@ -9,27 +8,19 @@
     if (!data || !Array.isArray(data.languages)) throw new Error('Invalid language catalogue');
     const codes = new Set();
     data.languages.forEach(language => {
-      if (!language || !/^[a-z]{2,3}$/.test(language.code || '') || codes.has(language.code)) {
-        throw new Error('Invalid or duplicate language code');
-      }
+      if (!language || !/^[a-z]{2,3}$/.test(language.code || '') || codes.has(language.code)) throw new Error('Invalid or duplicate language code');
       codes.add(language.code);
       if (!['available', 'planned'].includes(language.status)) throw new Error('Invalid language status');
       if (!['ltr', 'rtl'].includes(language.direction)) throw new Error('Invalid text direction');
       if (!Array.isArray(language.levels)) throw new Error('Language levels must be an array');
-      if (language.status === 'planned' && (language.levels.length || language.courseFiles)) {
-        throw new Error('Planned languages cannot expose course files');
-      }
+      if (language.status === 'planned' && (language.levels.length || language.courseFiles)) throw new Error('Planned languages cannot expose course files');
       if (language.status === 'available') {
         if (!language.courseFiles || !language.levels.length) throw new Error('Available language is missing course files');
         language.levels.forEach(level => {
           const file = language.courseFiles[level];
-          if (!LEVELS.includes(level) || typeof file !== 'string' || !/^[a-z0-9-]+\\.js$/.test(file)) {
-            throw new Error('Invalid course file mapping');
-          }
+          if (!LEVELS.includes(level) || typeof file !== 'string' || !/^[a-z0-9-]+\.js$/.test(file)) throw new Error('Invalid course file mapping');
         });
-        if (Object.keys(language.courseFiles).length !== language.levels.length) {
-          throw new Error('Course file mappings must match published levels');
-        }
+        if (Object.keys(language.courseFiles).length !== language.levels.length) throw new Error('Course file mappings must match published levels');
       }
     });
     if (!codes.has(data.baseLanguage)) throw new Error('Base language is not registered');
@@ -44,31 +35,26 @@
       .then(response => {
         if (!response || !response.ok) throw new Error('Could not load language catalogue');
         return response.json();
-      })
-      .then(validCatalogue)
-      .catch(error => { cataloguePromise = null; throw error; });
+      }).then(validCatalogue).catch(error => { cataloguePromise = null; throw error; });
     return cataloguePromise;
   }
-
   function language(data, code) {
     validCatalogue(data);
     return data.languages.find(item => item.code === String(code || '').toLowerCase()) || null;
   }
-
   function available(data) {
     validCatalogue(data);
-    return data.languages.filter(item => item.status === 'available')
-      .map(item => ({ code: item.code, name: item.name, nativeName: item.nativeName,
-        direction: item.direction, speechLocale: item.speechLocale, levels: item.levels.slice() }));
+    return data.languages.filter(item => item.status === 'available').map(item => ({
+      code: item.code, name: item.name, nativeName: item.nativeName,
+      direction: item.direction, speechLocale: item.speechLocale, levels: item.levels.slice()
+    }));
   }
-
   function resolve(data, code, level) {
     const item = language(data, code);
     const normalized = String(level || '').toUpperCase();
     if (!item || item.status !== 'available' || !item.levels.includes(normalized)) return null;
     return item.courseFiles[normalized] || null;
   }
-
   async function loadCourse(code, level, options) {
     const data = await loadCatalogue(options);
     const file = resolve(data, code, level);
@@ -97,8 +83,5 @@
     loaded.set(key, promise);
     return promise;
   }
-
-  root.LUGHAT_COURSE_REGISTRY = Object.freeze({
-    levels: LEVELS, loadCatalogue, language, available, resolve, loadCourse
-  });
+  root.LUGHAT_COURSE_REGISTRY = Object.freeze({ levels: LEVELS, loadCatalogue, language, available, resolve, loadCourse });
 })(window);
