@@ -954,10 +954,15 @@ function vPlace(){
   const total=PLACEMENT.length;
   if(place.done){
     const lv=S.recLv,pct=Math.round(place.score/total*100);
+    const detail=place.levelResult?ORD.map(level=>{
+      const r=place.levelResult.byLevel[level];
+      return r?`<span>${level}: ${r.correct}/${r.total}</span>`:'';
+    }).filter(Boolean).join(' · '):'';
     return `<div class="res"><div class="em">🎯</div>
       <h1>مستواك المرشح: ${esc(LV[lv])}</h1>
       <p style="color:var(--mute)">${place.score} من ${total} إجابة صحيحة (${pct}%)</p>
       <div class="rs"><div><b>${place.score}</b>صحيحة</div><div><b>${total-place.score}</b>خاطئة</div><div><b>${pct}%</b>النسبة</div></div>
+      ${detail?`<p style="color:var(--mute);font-size:12px">نتيجة كل مستوى: ${detail}</p>`:''}
       <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button>
     </div>`;
   }
@@ -1109,15 +1114,28 @@ const A={
     begin(L,buildSteps(L));
   },
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
-  place(){place={i:0,score:0,done:false};sel=null;view='place';render()},
+  place(){
+    place={i:0,score:0,done:false,answers:[],questions:PLACEMENT.map((q,i)=>({...q,level:ORD[Math.floor(i/5)]}))};
+    sel=null;view='place';render();
+  },
   pickp(v){sel=PLACEMENT[place.i].o[+v];render()},
   pnext(){
+    if(sel===null)return;
+    place.answers.push(sel);
     if(sel===PLACEMENT[place.i].a)place.score++;
     sel=null;
     if(place.i+1<PLACEMENT.length)place.i++;
     else{
       place.done=true;
-      S.recLv=ORD[Math.min(4,Math.floor(place.score/5))];
+      if(window.LUGHAT_PLACEMENT_ENGINE){
+        try{
+          place.levelResult=window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers);
+          S.recLv=place.levelResult.recommendation;
+        }catch(error){
+          console.warn('تعذر تحليل نتائج تحديد المستوى:',error);
+          S.recLv=ORD[Math.min(4,Math.floor(place.score/5))];
+        }
+      }else S.recLv=ORD[Math.min(4,Math.floor(place.score/5))];
       S.activeLv=S.recLv;
       addXP(place.score*6);
     }
