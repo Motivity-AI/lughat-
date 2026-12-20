@@ -23,10 +23,13 @@
         if (!language.courseFiles || !language.levels.length) throw new Error('Available language is missing course files');
         language.levels.forEach(level => {
           const file = language.courseFiles[level];
-          if (!LEVELS.includes(level) || typeof file !== 'string' || !/^[a-z0-9-]+\.js$/.test(file)) {
+          if (!LEVELS.includes(level) || typeof file !== 'string' || !/^[a-z0-9-]+\\.js$/.test(file)) {
             throw new Error('Invalid course file mapping');
           }
         });
+        if (Object.keys(language.courseFiles).length !== language.levels.length) {
+          throw new Error('Course file mappings must match published levels');
+        }
       }
     });
     if (!codes.has(data.baseLanguage)) throw new Error('Base language is not registered');
@@ -48,10 +51,12 @@
   }
 
   function language(data, code) {
+    validCatalogue(data);
     return data.languages.find(item => item.code === String(code || '').toLowerCase()) || null;
   }
 
   function available(data) {
+    validCatalogue(data);
     return data.languages.filter(item => item.status === 'available')
       .map(item => ({ code: item.code, name: item.name, nativeName: item.nativeName,
         direction: item.direction, speechLocale: item.speechLocale, levels: item.levels.slice() }));
