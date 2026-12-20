@@ -182,7 +182,7 @@ if (!fs.existsSync(registryPath)) {
   try {
     const registrySource = fs.readFileSync(registryPath, "utf8");
     new vm.Script(registrySource, { filename: registryPath });
-    const sandbox = { window: { fetch: async () => ({
+    const sandbox = { window: { LESSONS_A1: [{ id: 'en-a1-test' }], fetch: async () => ({
       ok: true, json: async () => JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8"))
     }) } };
     vm.runInNewContext(registrySource, sandbox, { timeout: 2000, filename: registryPath });
@@ -201,6 +201,18 @@ if (!fs.existsSync(registryPath)) {
         registry.available(catalogue)[0].code !== "en") {
       fail("Course registry available-language list is incorrect");
     }
+    const loadedEnglish = await registry.loadCourse("en", "A1");
+    if (loadedEnglish !== sandbox.window.LESSONS_A1 || loadedEnglish[0].id !== "en-a1-test") {
+      fail("Course registry did not reuse the existing English lesson payload");
+    }
+    let plannedRejected = false;
+    try { await registry.loadCourse("es", "A1"); } catch (error) { plannedRejected = true; }
+    if (!plannedRejected) fail("Course registry allowed loading a planned language");
+    let malformedRejected = false;
+    try {
+      registry.available({ languages: [{ code: "en", status: "available", levels: ["A1"] }], baseLanguage: "en" });
+    } catch (error) { malformedRejected = true; }
+    if (!malformedRejected) fail("Course registry accepted a malformed catalogue");
   } catch (error) {
     fail("Course registry runtime test failed: " + error.message);
   }
