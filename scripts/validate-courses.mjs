@@ -65,7 +65,7 @@ for (const level of levels) {
       malformed++; fail(`${lesson.id}: lesson has no exercises`);
     }
   }
-  if (lessons.length < 100) fail(`${key}: expected at least 100 lessons, found ${lessons.length}`);
+  if (lessons.length !== 100) fail(`${key}: expected exactly 100 lessons, found ${lessons.length}`);
   report.push({ level: level.toUpperCase(), lessons: lessons.length, malformed });
 }
 
@@ -104,10 +104,37 @@ try {
       if (!Array.isArray(language.levels) || !language.levels.length) {
         fail(`${language.code}: available language has no levels`);
       }
+      const seenLevels = new Set();
+      const mappings = language.courseFiles && typeof language.courseFiles === "object" ? language.courseFiles : {};
+      if (Object.keys(mappings).length !== (language.levels || []).length) {
+        fail(`${language.code}: course-file mappings must match the published levels`);
+      }
       for (const level of language.levels || []) {
-        const file = language.code === "en" ? levelFiles.get(level) : null;
-        if (!file || !fs.existsSync(path.join(root, file))) {
-          fail(`${language.code}: available level ${level} has no validated course file`);
+        const normalized = String(level).toUpperCase();
+        if (!["A1", "A2", "B1", "B2", "C1", "C2"].includes(normalized) || seenLevels.has(normalized)) {
+          fail(`${language.code}: invalid or duplicate published level ${level}`);
+          continue;
+        }
+        seenLevels.add(normalized);
+        const file = mappings[normalized];
+        if (typeof file !== "string" || !/^[a-z0-9-]+\\.js$/.test(file) || !fs.existsSync(path.join(root, file))) {
+          fail(`${language.code}: available level ${normalized} has no safe, existing course file`);
+          continue;
+        }
+        try {
+          const courseSource = fs.readFileSync(path.join(root, file), "utf8");
+          new vm.Script(courseSource, { filename: file });
+          const courseWindow = {};
+          vm.runInNewContext(courseSource, { window: courseWindow, console }, { timeout: 5000, filename: file });
+          const payload = courseWindow["LESSONS_" + normalized];
+          if (!Array.isArray(payload) || payload.length !== 100) {
+            fail(`${language.code} ${normalized}: published course must contain exactly 100 lessons`);
+          }
+          if (language.code === "en" && file !== levelFiles.get(normalized)) {
+            fail(`English ${normalized}: legacy course mapping changed unexpectedly`);
+          }
+        } catch (error) {
+          fail(`${language.code} ${normalized}: course file validation failed: ${error.message}`);
         }
       }
     }
