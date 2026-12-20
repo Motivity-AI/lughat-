@@ -199,6 +199,7 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="b1.js"></script>
 <script src="b2.js"></script>
 <script src="c1.js"></script>
+<script src="locale-core.js"></script>
 
 <script>
 /* ============================================================
@@ -416,12 +417,12 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 let VOICE=null;
 function pickVoice(){
   if(!('speechSynthesis' in window))return;
-  const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));
+  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,'en'):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
   VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang==='en-US')||v[0]||null;
 }
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
-  const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));
+  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,'en'):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
   if(v.length<2)return '';
   return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)}</option>`).join('')}</select>`;
 }
@@ -430,10 +431,10 @@ function speak(t,r=.95){
   const url=(window.AUDIO||{})[t];
   if(url&&/^https:/.test(url)){try{const a=new Audio(url);a.playbackRate=r<.8?.75:1;a.play();return}catch(e){}}
   if(!('speechSynthesis' in window))return;
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get('en').speech:'en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
 }
 const spk=t=>`<span class="spk-wrap"><button class="spk" data-a="say" data-v="${esc(t)}" aria-label="استمع">🔊</button><button class="spk slow" data-a="say" data-v="${esc(t)}" data-r=".68" aria-label="استمع ببطء">🐢</button></span>`;
-const words=s=>String(s||'').toLowerCase().replace(/[^a-z0-9'\s]/g,' ').split(/\s+/).filter(Boolean);
+const words=s=>window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.tokenize(s):String(s||'').toLowerCase().replace(/[^a-z0-9'\\s]/g,' ').split(/\\s+/).filter(Boolean);
 function lev(a,b){
   const m=[...Array(a.length+1)].map((_,i)=>[i,...Array(b.length).fill(0)]);
   for(let j=1;j<=b.length;j++)m[0][j]=j;
@@ -711,7 +712,7 @@ function mic(scope,target){
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(!SR){pr={scope,err:'المتصفح لا يدعم التعرف على الصوت. جرّب Chrome أو Edge.'};return render()}
   if(rec){try{rec.stop()}catch(e){}rec=null;pr=null;return render()}
-  const r=new SR();rec=r;r.lang='en-US';r.interimResults=false;
+  const r=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.createRecognition(SR,'en'):new SR();rec=r;if(!window.LUGHAT_LOCALE_CORE){r.lang='en-US';r.interimResults=false;}
   pr={scope,wait:true};
   r.onresult=e=>{
     const c=compare(target,e.results[0][0].transcript);
