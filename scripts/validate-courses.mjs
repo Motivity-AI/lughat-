@@ -305,6 +305,23 @@ if (!fs.existsSync(placementPath)) {
   }
 }
 
+// Ensure the existing learner-facing placement flow is wired to the CEFR engine.
+try {
+  const appSource = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  for (const required of [
+    "place.answers.push(sel)",
+    "window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers)",
+    "place.levelResult.byLevel"
+  ]) {
+    if (!appSource.includes(required)) fail("Placement UI integration is missing: " + required);
+  }
+  if (!appSource.includes("level:ORD[Math.floor(i/5)]")) {
+    fail("Placement UI does not map its five-question groups to CEFR levels");
+  }
+} catch (error) {
+  fail("Could not verify placement UI integration: " + error.message);
+}
+
 // Verify language-scoped learner storage, independent progress, and safe one-way migration.
 const learnerStorePath = path.join(root, "learner-store.js");
 if (!fs.existsSync(learnerStorePath)) {
