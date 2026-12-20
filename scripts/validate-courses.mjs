@@ -182,9 +182,9 @@ if (!fs.existsSync(registryPath)) {
   try {
     const registrySource = fs.readFileSync(registryPath, "utf8");
     new vm.Script(registrySource, { filename: registryPath });
-    const sandbox = { window: {}, fetch: async () => ({
+    const sandbox = { window: { fetch: async () => ({
       ok: true, json: async () => JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8"))
-    }) };
+    }) } };
     vm.runInNewContext(registrySource, sandbox, { timeout: 2000, filename: registryPath });
     const registry = sandbox.window.LUGHAT_COURSE_REGISTRY;
     const catalogue = await registry.loadCatalogue();
