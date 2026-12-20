@@ -218,6 +218,52 @@ if (!fs.existsSync(registryPath)) {
   }
 }
 
+
+
+// Regression test: legacy lesson scripts share a global name per CEFR level.
+// Loading two languages must capture each payload separately and restore the
+// previously registered global so existing English screens are not disturbed.
+try {
+  const source = fs.readFileSync(path.join(root, "course-registry.js"), "utf8");
+  const data = {
+    baseLanguage: "en",
+    languages: [
+      { code: "en", name: "English", nativeName: "English", speechLocale: "en-US", direction: "ltr", status: "available", levels: ["A1"], courseFiles: { A1: "en-a1.js" } },
+      { code: "es", name: "Spanish", nativeName: "Español", speechLocale: "es-ES", direction: "ltr", status: "available", levels: ["A1"], courseFiles: { A1: "es-a1.js" } },
+      { code: "it", name: "Italian", nativeName: "Italiano", speechLocale: "it-IT", direction: "ltr", status: "available", levels: ["A1"], courseFiles: { A1: "it-a1.js" } }
+    ]
+  };
+  const rootWindow = {
+    LESSONS_A1: [{ id: "en-a1-original" }],
+    fetch: async () => ({ ok: true, json: async () => data })
+  };
+  const scripts = {
+    "./es-a1.js": [{ id: "es-a1-001" }],
+    "./it-a1.js": [{ id: "it-a1-001" }]
+  };
+  const doc = {
+    createElement() { return {}; },
+    head: { appendChild(script) {
+      rootWindow.LESSONS_A1 = scripts[script.src];
+      queueMicrotask(() => script.onload());
+    } }
+  };
+  vm.runInNewContext(source, { window: rootWindow });
+  const registry = rootWindow.LUGHAT_COURSE_REGISTRY;
+  const [spanish, italian] = await Promise.all([
+    registry.loadCourse("es", "A1", { document: doc }),
+    registry.loadCourse("it", "A1", { document: doc })
+  ]);
+  if (spanish?.[0]?.id !== "es-a1-001" || italian?.[0]?.id !== "it-a1-001") {
+    fail("Concurrent language loads returned the wrong lesson payload");
+  }
+  if (rootWindow.LESSONS_A1?.[0]?.id !== "en-a1-original") {
+    fail("Loading another language overwrote the existing English lesson global");
+  }
+} catch (error) {
+  fail("Language-isolated course loader regression test failed: " + error.message);
+}
+
 // Verify language-scoped learner storage, independent progress, and safe one-way migration.
 const learnerStorePath = path.join(root, "learner-store.js");
 if (!fs.existsSync(learnerStorePath)) {
