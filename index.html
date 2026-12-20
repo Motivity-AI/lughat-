@@ -1103,10 +1103,20 @@ const A={
   viewcert(v){certLv=v;view='cert';render()},
   print(){if(typeof window.print!=='function'){alert('الطباعة غير مدعومة.');return}setTimeout(()=>{try{window.print()}catch(e){alert('تعذر فتح نافذة الطباعة. جرّب Ctrl+P.')}},80)},
   export(){
+    const backup={
+      app:'LUGHAT_GLOBAL',
+      backupVersion:1,
+      exportedAt:new Date().toISOString(),
+      stateVersion:VER,
+      state:S
+    };
+    const blob=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);
     const a=document.createElement('a');
-    a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:'application/json'}));
-    a.download='lughat-progress.json';a.click();
-    setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+    a.href=url;
+    a.download='lughat-global-backup-'+new Date().toISOString().slice(0,10)+'.json';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1500);
   },
   resume(){
     const s=loadSession();if(!s)return;
@@ -1143,9 +1153,29 @@ document.addEventListener('change',e=>{
   if(e.target.id==='pt'){S.pron=e.target.value.slice(0,200);pr=null;save();render()}
   if(e.target.id==='vs'){S.voice=e.target.value;pickVoice();save();speak('Hello, how are you?')}
   if(e.target.id==='imp'){
-    const f=e.target.files[0];if(!f||f.size>1e6)return;
+    const f=e.target.files&&e.target.files[0];
+    if(!f)return;
+    if(f.size>1e6){msg='حجم النسخة الاحتياطية أكبر من الحد المسموح (1 ميغابايت).';render();e.target.value='';return}
     const r=new FileReader();
-    r.onload=()=>{try{S=sanitize(JSON.parse(r.result));save();msg='تم استيراد التقدم.'}catch(x){msg='ملف غير صالح.'}render()};
+    r.onload=()=>{
+      try{
+        const payload=JSON.parse(String(r.result||''));
+        const incoming=payload&&payload.app==='LUGHAT_GLOBAL'&&payload.backupVersion===1?payload.state:payload;
+        if(!incoming||typeof incoming!=='object'||Array.isArray(incoming)||
+          !Number.isFinite(Number(incoming.xp))||!Array.isArray(incoming.done)||
+          !incoming.done.every(id=>typeof id==='string')||
+          (incoming.mistakes!==undefined&&!Array.isArray(incoming.mistakes))||
+          (incoming.srs!==undefined&&(!incoming.srs||typeof incoming.srs!=='object'||Array.isArray(incoming.srs)))){
+          throw new Error('invalid backup structure');
+        }
+        if(!confirm('سيتم استبدال تقدم هذا الجهاز بالتقدم الموجود في النسخة الاحتياطية. هل تريد المتابعة؟'))return;
+        const restored=sanitize(incoming);
+        S=restored;save();msg='تم استيراد التقدم والتحقق من سلامة البيانات بنجاح.';
+      }catch(x){msg='تعذر استيراد الملف: النسخة غير صالحة أو تالفة.'}
+      render();
+      e.target.value='';
+    };
+    r.onerror=()=>{msg='تعذرت قراءة الملف.';render();e.target.value=''};
     r.readAsText(f);
   }
 });
