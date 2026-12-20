@@ -21,7 +21,7 @@ An interactive language-learning platform, starting with English for Arabic spea
 |---|---|
 | `index.html` | واجهة التطبيق ومحرك التعلم |
 | `a1.js` – `c1.js` | محتوى مستويات اللغة الإنجليزية |
-| `languages.json` | سجل اللغات والبيانات المحلية وخارطة الإتاحة |
+| `languages.json` | سجل اللغات والبيانات المحلية وخارطة الإتاحة |\n| `course-registry.js` | محرك التحقق من إتاحة المناهج وتحميل ملفاتها |\n| `COURSE_ENGINE.md` | عقد محرك المناهج وشروط نشر لغة جديدة |
 | `COURSE_AUTHORING.md` | معيار إعداد المناهج واختبار جودتها |
 | `scripts/validate-courses.mjs` | فاحص بنية الدروس والملفات |
 | `manifest.webmanifest` | تعريف التطبيق القابل للتثبيت |
@@ -40,7 +40,7 @@ An interactive language-learning platform, starting with English for Arabic spea
 node scripts/validate-courses.mjs
 ```
 
-ويعمل الفاحص تلقائياً عبر GitHub Actions عند الدفع أو فتح طلب دمج. يتحقق من سلامة صياغة ملفات الدروس، وجود بنية التمارين، عدم تكرار معرّفات الدروس، وصحة ملفات JSON وموارد وضع عدم الاتصال.
+ويعمل الفاحص تلقائياً عبر GitHub Actions عند الدفع أو فتح طلب دمج. يتحقق من سلامة صياغة ملفات الدروس، وجود بنية التمارين، عدم تكرار معرّفات الدروس، وصحة ملفات JSON وموارد وضع عدم الاتصال. كما يختبر محرك سجل اللغات، وإتاحة المناهج المنشورة، ورفض تحميل اللغات المخطط لها أو بيانات السجل غير الصالحة.
 
 ## التشغيل المحلي
 
@@ -79,3 +79,5 @@ python3 -m http.server 8000
 ## سياسة التطوير
 
 يتم التطوير على فروع مستقلة ومراجعة التغييرات قبل دمجها في `main`. يجب الحفاظ على معرّفات الدروس وتوافق بيانات التقدم قدر الإمكان، مع اختبار الاستيراد والتصدير والتقدم المحفوظ عند كل تغيير يمس نموذج البيانات.
+
+The runtime registry validates catalogue structure and course-file mappings before exposing a language or loading a course. Planned languages remain unavailable until their course assets are published and validated.

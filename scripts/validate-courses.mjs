@@ -174,6 +174,50 @@ if (!fs.existsSync(localePath)) {
   }
 }
 
+// Exercise the runtime course registry, including access control for planned languages.
+const registryPath = path.join(root, "course-registry.js");
+if (!fs.existsSync(registryPath)) {
+  fail("Missing course-registry.js");
+} else {
+  try {
+    const registrySource = fs.readFileSync(registryPath, "utf8");
+    new vm.Script(registrySource, { filename: registryPath });
+    const sandbox = { window: { LESSONS_A1: [{ id: 'en-a1-test' }], fetch: async () => ({
+      ok: true, json: async () => JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8"))
+    }) } };
+    vm.runInNewContext(registrySource, sandbox, { timeout: 2000, filename: registryPath });
+    const registry = sandbox.window.LUGHAT_COURSE_REGISTRY;
+    const catalogue = await registry.loadCatalogue();
+    if (registry.resolve(catalogue, "en", "A1") !== "a1.js" ||
+        registry.resolve(catalogue, "en", "C1") !== "c1.js") {
+      fail("Course registry does not resolve published English courses");
+    }
+    for (const code of ["es", "it", "de", "fr", "tr", "ar"]) {
+      if (registry.resolve(catalogue, code, "A1") !== null) {
+        fail("Course registry exposed a planned language: " + code);
+      }
+    }
+    if (registry.available(catalogue).length !== 1 ||
+        registry.available(catalogue)[0].code !== "en") {
+      fail("Course registry available-language list is incorrect");
+    }
+    const loadedEnglish = await registry.loadCourse("en", "A1");
+    if (loadedEnglish !== sandbox.window.LESSONS_A1 || loadedEnglish[0].id !== "en-a1-test") {
+      fail("Course registry did not reuse the existing English lesson payload");
+    }
+    let plannedRejected = false;
+    try { await registry.loadCourse("es", "A1"); } catch (error) { plannedRejected = true; }
+    if (!plannedRejected) fail("Course registry allowed loading a planned language");
+    let malformedRejected = false;
+    try {
+      registry.available({ languages: [{ code: "en", status: "available", levels: ["A1"] }], baseLanguage: "en" });
+    } catch (error) { malformedRejected = true; }
+    if (!malformedRejected) fail("Course registry accepted a malformed catalogue");
+  } catch (error) {
+    fail("Course registry runtime test failed: " + error.message);
+  }
+}
+
 const swPath = path.join(root, "sw.js");
 if (fs.existsSync(swPath)) {
   const sw = fs.readFileSync(swPath, "utf8");
