@@ -127,7 +127,26 @@ if (!fs.existsSync(localePath)) {
     new vm.Script(localeSource, { filename: localePath });
     const window = {};
     vm.runInNewContext(localeSource, { window }, { timeout: 2000, filename: localePath });
-    const supported = new Set(window.LUGHAT_LOCALE_CORE?.supportedCodes || []);
+    const core = window.LUGHAT_LOCALE_CORE;
+    const supported = new Set(core?.supportedCodes || []);
+    if (!core || core.get("es").speech !== "es-ES" || core.get("ar").direction !== "rtl") {
+      fail("Locale runtime returned incorrect language metadata");
+    }
+    const accented = core.tokenize("¿Cómo estás? café déjà-vu Straße");
+    if (!["cómo", "estás", "café", "déjà", "vu", "straße"].every(word => accented.includes(word))) {
+      fail("Locale tokenizer does not preserve accented and non-English letters");
+    }
+    const voice = core.getVoices({ getVoices: () => [
+      { lang: "en-US", name: "English" }, { lang: "es-ES", name: "Spanish" }
+    ] }, "es");
+    if (voice.length !== 1 || voice[0].name !== "Spanish") {
+      fail("Locale voice selection does not filter by language");
+    }
+    class MockRecognition {}
+    const recognition = core.createRecognition(MockRecognition, "it");
+    if (!recognition || recognition.lang !== "it-IT" || recognition.interimResults !== false) {
+      fail("Locale speech recognition setup is incorrect");
+    }
     let catalogue = {};
     try { catalogue = JSON.parse(fs.readFileSync(path.join(root, "languages.json"), "utf8")); } catch (_) {}
     for (const language of catalogue.languages || []) {
