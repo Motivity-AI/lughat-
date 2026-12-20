@@ -27,11 +27,11 @@
   function tokenize(value) {
     const input = String(value == null ? '' : value).toLocaleLowerCase();
     try {
-      return input.replace(/[^\\p{L}\\p{N}'’\\s]/gu, ' ')
-        .split(/\\s+/).filter(Boolean);
+      return input.replace(/[^\p{L}\p{N}'’\s]/gu, ' ')
+        .split(/\s+/).filter(Boolean);
     } catch (_) {
-      return input.replace(/[^a-z0-9'\\s]/g, ' ')
-        .split(/\\s+/).filter(Boolean);
+      return input.replace(/[^a-z0-9'\s]/g, ' ')
+        .split(/\s+/).filter(Boolean);
     }
   }
 
