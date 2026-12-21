@@ -221,4 +221,46 @@ const placementResult = placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(italianPla
 assert.equal(placementResult.recommendation, 'C1');
 assert.equal(placementResult.passedLevels, 5);
 
-console.log('Multilingual runtime integration, Italian A1–C1 course-session acceptance, publication guard and 50-question placement sampling passed.');
+
+// Exercise the real course registry and its serialized dynamic script loader.
+const dynamicWindow = {};
+const dynamicDocument = {
+  createElement: () => ({}),
+  head: {
+    appendChild(script) {
+      const filename = String(script.src).replace(/^\.\//, '');
+      const lessonSource = fs.readFileSync(new URL('../' + filename, import.meta.url), 'utf8');
+      vm.runInNewContext(lessonSource, { window: dynamicWindow }, { timeout: 5000 });
+      script.onload();
+    }
+  }
+};
+dynamicWindow.document = dynamicDocument;
+const dynamicRegistryWindow = dynamicWindow;
+vm.runInNewContext(registrySource, { window: dynamicRegistryWindow }, { timeout: 3000 });
+const dynamicRegistry = dynamicRegistryWindow.LUGHAT_COURSE_REGISTRY;
+const dynamicCatalogue = JSON.parse(JSON.stringify(catalogue));
+const dynamicItalian = dynamicCatalogue.languages.find(item => item.code === 'it');
+dynamicItalian.status = 'available';
+dynamicItalian.levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
+dynamicItalian.courseFiles = {
+  A1: 'it-a1.js', A2: 'it-a2.js', B1: 'it-b1.js', B2: 'it-b2.js', C1: 'it-c1.js'
+};
+await dynamicRegistry.loadCatalogue({
+  fetch: async () => ({ ok: true, json: async () => dynamicCatalogue })
+});
+const dynamicSessionAdapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
+  registry: dynamicRegistry,
+  store: isolatedStore,
+  locale: localeCore
+});
+const dynamicPreparedItalian = await dynamicSessionAdapter.prepare('it', dynamicCatalogue);
+assert.deepEqual(dynamicPreparedItalian.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of dynamicPreparedItalian.levels) {
+  assert.equal(dynamicPreparedItalian.courses[level].length, 100, 'Dynamic loader must load all 100 Italian ' + level + ' lessons');
+  assert.equal(dynamicPreparedItalian.courses[level][0].id, 'it-' + level.toLowerCase() + '-001');
+  assert.equal(dynamicPreparedItalian.courses[level][99].id, 'it-' + level.toLowerCase() + '-100');
+}
+assert.equal(dynamicPreparedItalian.courses.C1[99].id, 'it-c1-100');
+
+console.log('Multilingual runtime integration, Italian A1–C1 dynamic loading, progress resume, transactional activation and 50-question placement passed.');
