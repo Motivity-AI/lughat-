@@ -1540,7 +1540,7 @@ L(93, 'التعبير عن التعاطف', [
 ], [
   ['I’m sorry to ___ that.', ['hear', 'heard', 'hearing'], 'hear', 'I’m sorry to hear.'],
   ['I know how you ___.', ['feel', 'feels', 'felt'], 'feel', 'How you feel.'],
-  ['"empathy" means:', ['تعاطف', 'مواساة', 'رحمة'], 'تعاطف', 'تعاطف.'],
+  ['In interpersonal communication, “empathy” means:', ['تعاطف', 'مواساة', 'رحمة'], 'تعاطف', 'تعاطف.'],
   ['"condolences" means:', ['تعازٍ', 'تهانٍ', 'تحيات'], 'تعازٍ', 'تعازٍ.']
 ]),
 
