@@ -3,7 +3,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
 const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-const inline = [...html.matchAll(/<script>([\\s\\S]*?)<\\/script>/gi)].at(-1)?.[1];
+const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/gi)].at(-1)?.[1];
 assert.ok(inline, 'application inline script must exist');
 new vm.Script(inline, { filename: 'index.html:inline-script' });
 
