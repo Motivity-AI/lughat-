@@ -951,7 +951,7 @@ function vLesson(){
 }
 
 function vPlace(){
-  const total=PLACEMENT.length;
+  const total=place.questions.length;
   if(place.done){
     const lv=S.recLv,pct=Math.round(place.score/total*100);
     const detail=place.levelResult?ORD.map(level=>{
@@ -966,7 +966,7 @@ function vPlace(){
       <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button>
     </div>`;
   }
-  const q=PLACEMENT[place.i];
+  const q=place.questions[place.i];
   return `<div class="lt">
       <button class="x" data-a="home" aria-label="خروج">✕</button>
       <div class="bar"><i style="width:${place.i/total*100}%"></i></div>
@@ -1115,16 +1115,26 @@ const A={
   },
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
-    place={i:0,score:0,done:false,answers:[],questions:PLACEMENT.map((q,i)=>({...q,level:ORD[Math.floor(i/5)]}))};
+    let questions=PLACEMENT.map((q,i)=>({q:q.q,o:q.o,a:q.a,level:ORD[Math.floor(i/5)]}));
+    if(window.LUGHAT_PLACEMENT_ENGINE){
+      try{
+        const groups=Object.fromEntries(ORD.map(level=>[level,ALL.filter(item=>item.lv===level)]));
+        questions=window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:5})
+          .map(item=>({q:item.q,o:item.options,a:item.answer,level:item.level,lessonId:item.lessonId}));
+      }catch(error){
+        console.warn('تعذر بناء اختبار المنهج؛ سيتم استخدام الاختبار الاحتياطي:',error);
+      }
+    }
+    place={i:0,score:0,done:false,answers:[],questions};
     sel=null;view='place';render();
   },
-  pickp(v){sel=PLACEMENT[place.i].o[+v];render()},
+  pickp(v){sel=place.questions[place.i].o[+v];render()},
   pnext(){
     if(sel===null)return;
     place.answers.push(sel);
-    if(sel===PLACEMENT[place.i].a)place.score++;
+    if(sel===place.questions[place.i].a)place.score++;
     sel=null;
-    if(place.i+1<PLACEMENT.length)place.i++;
+    if(place.i+1<place.questions.length)place.i++;
     else{
       place.done=true;
       if(window.LUGHAT_PLACEMENT_ENGINE){
