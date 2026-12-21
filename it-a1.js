@@ -416,5 +416,138 @@ L(30, 'In città: chiedere informazioni — طلب المعلومات في ال�
  ['«Il semaforo» è…',['إشارة المرور','المحطة','الجسر'],'إشارة المرور','Semaforo تعني إشارة المرور.'],
  ['«Come arrivo alla stazione?» chiede…',['كيف أصل إلى المحطة؟','كم سعر التذكرة؟','أين تسكن؟'],'كيف أصل إلى المحطة؟','Come arrivo a…? تُستخدم للسؤال عن طريق الوصول إلى مكان.']
 ])
+
+,
+L(31, 'Al mercato: frutta e verdura — في السوق: الفاكهة والخضروات', [
+ ['la mela','التفاحة'],['la banana','الموزة'],['l’arancia','البرتقالة'],['il pomodoro','الطماطم'],['la patata','البطاطس'],['la carota','الجزر'],['un chilo','كيلوغرام واحد'],['fresco','طازج']
+], [
+ ['Vorrei un chilo di mele, per favore.','أود كيلوغراماً من التفاح، من فضلك.'],
+ ['Queste arance sono molto fresche.','هذه البرتقالات طازجة جداً.'],
+ ['Quanto costano i pomodori?','كم سعر الطماطم؟'],
+ ['Compro patate e carote per la cena.','أشتري البطاطس والجزر للعشاء.']
+], [
+ ['«La mela» significa…',['التفاحة','البرتقالة','الجزرة'],'التفاحة','Mela تعني تفاحة.'],
+ ['Come chiedi «كيلوغرام من التفاح»?',['Un chilo di mele','Una mela di chilo','Un chilo mele'],'Un chilo di mele','نستخدم di بعد chilo قبل اسم المنتج.'],
+ ['«Fresco» significa…',['طازج','مغلق','مالح'],'طازج','Fresco تعني طازج، وتتغير حسب جنس وعدد الاسم.'],
+ ['Quale parola indica «البطاطس»?',['le patate','le carote','le arance'],'le patate','Patate هي جمع patata وتعني البطاطس.']
+]),
+L(32, 'Vestiti e accessori — الملابس والإكسسوارات', [
+ ['la camicia','القميص'],['i pantaloni','السروال'],['la gonna','التنورة'],['le scarpe','الأحذية'],['la giacca','السترة'],['il cappello','القبعة'],['la taglia','المقاس'],['provare','يجرّب']
+], [
+ ['Cerco una camicia bianca.','أبحث عن قميص أبيض.'],
+ ['Posso provare queste scarpe?','هل يمكنني تجربة هذه الأحذية؟'],
+ ['Che taglia porta?','ما المقاس الذي ترتديه؟'],
+ ['La giacca è troppo grande.','السترة كبيرة جداً.']
+], [
+ ['«Le scarpe» significa…',['الأحذية','القبعات','القمصان'],'الأحذية','Scarpe هي جمع scarpa وتعني الأحذية.'],
+ ['Come chiedi «هل يمكنني تجربة هذه؟»?',['Posso provare queste?','Posso comprare ieri?','Dove sono queste?'],'Posso provare queste?','Posso provare تعني هل يمكنني أن أجرّب؟'],
+ ['«La taglia» è…',['المقاس','السعر','اللون'],'المقاس','Taglia تعني مقاس الملابس أو الأحذية.'],
+ ['«Troppo grande» significa…',['كبير جداً','صغير جداً','جديد تماماً'],'كبير جداً','Troppo تعني أكثر من اللازم، وgrande تعني كبير.']
+]),
+L(33, 'La giornata e gli impegni — اليوم والالتزامات', [
+ ['l’appuntamento','الموعد'],['la mattina','الصباح'],['il pomeriggio','بعد الظهر'],['la sera','المساء'],['presto','مبكراً'],['tardi','متأخراً'],['occupato','مشغول'],['avere tempo','لديه وقت']
+], [
+ ['Ho un appuntamento alle dieci.','لدي موعد في العاشرة.'],
+ ['La mattina lavoro e il pomeriggio studio.','أعمل صباحاً وأدرس بعد الظهر.'],
+ ['Oggi sono molto occupata.','أنا مشغولة جداً اليوم.'],
+ ['Hai tempo per un caffè stasera?','هل لديك وقت لشرب قهوة هذا المساء؟']
+], [
+ ['«L’appuntamento» significa…',['الموعد','العطلة','المفتاح'],'الموعد','Appuntamento تعني موعداً محدداً.'],
+ ['«Presto» significa…',['مبكراً','متأخراً','دائماً'],'مبكراً','Presto تعني مبكراً أو قريباً بحسب السياق.'],
+ ['Come dici «لدي وقت»?',['Ho tempo','Sono tempo','Faccio tempo'],'Ho tempo','الفعل avere يُستخدم في التعبير ho tempo.'],
+ ['«Il pomeriggio» è…',['بعد الظهر','الصباح','منتصف الليل'],'بعد الظهر','Pomeriggio هو فترة ما بعد الظهر.']
+]),
+L(34, 'In cucina: utensili e ricette — في المطبخ: الأدوات والوصفات', [
+ ['la pentola','القدر'],['la padella','المقلاة'],['il coltello','السكين'],['il cucchiaio','الملعقة'],['il forno','الفرن'],['tagliare','يقطع'],['mescolare','يخلط'],['bollire','يغلي']
+], [
+ ['Taglio le verdure con un coltello.','أقطع الخضروات بسكين.'],
+ ['La pasta cuoce nella pentola.','تُطهى المعكرونة في القدر.'],
+ ['Mescola gli ingredienti in una ciotola.','اخلط المكونات في وعاء.'],
+ ['Il forno è già caldo.','الفرن ساخن بالفعل.']
+], [
+ ['«La padella» è…',['المقلاة','القدر','الملعقة'],'المقلاة','Padella تعني مقلاة.'],
+ ['Quale verbo significa «يقطع»?',['tagliare','bollire','mescolare'],'tagliare','Tagliare تعني يقطع.'],
+ ['«Il forno» significa…',['الفرن','الثلاجة','الحوض'],'الفرن','Forno هو الفرن.'],
+ ['«Bollire» significa…',['يغلي','يخبز','يخلط'],'يغلي','Bollire تعني يغلي أو يسلق.']
+]),
+L(35, 'In viaggio: aeroporto e bagagli — في السفر: المطار والأمتعة', [
+ ['l’aeroporto','المطار'],['il volo','الرحلة الجوية'],['il bagaglio','الأمتعة'],['la valigia','الحقيبة'],['il passaporto','جواز السفر'],['il gate','بوابة الصعود'],['il ritardo','التأخير'],['decollare','يقلع']
+], [
+ ['Il volo per Roma parte alle otto.','تغادر الرحلة إلى روما في الثامنة.'],
+ ['Dove si trova il gate numero cinque?','أين توجد بوابة الصعود رقم خمسة؟'],
+ ['La mia valigia è molto pesante.','حقيبتي ثقيلة جداً.'],
+ ['Il volo ha un ritardo di trenta minuti.','الرحلة متأخرة ثلاثين دقيقة.']
+], [
+ ['«L’aeroporto» significa…',['المطار','الميناء','المحطة'],'المطار','Aeroporto تعني المطار.'],
+ ['«La valigia» è…',['الحقيبة','التذكرة','البوابة'],'الحقيبة','Valigia تعني حقيبة السفر.'],
+ ['«Il ritardo» significa…',['التأخير','الوصول','الإقلاع'],'التأخير','Ritardo يعني التأخير.'],
+ ['Quale verbo significa «يقلع»?',['decollare','atterrare','aspettare'],'decollare','Decollare هو فعل إقلاع الطائرة.']
+]),
+L(36, 'In albergo: servizi e problemi — في الفندق: الخدمات والمشكلات', [
+ ['l’ascensore','المصعد'],['il piano','الطابق'],['la connessione Wi-Fi','اتصال واي فاي'],['l’asciugamano','المنشفة'],['la doccia','الدش'],['funzionare','يعمل'],['cambiare','يغيّر'],['il problema','المشكلة']
+], [
+ ['La nostra camera è al secondo piano.','غرفتنا في الطابق الثاني.'],
+ ['Il Wi-Fi non funziona.','الواي فاي لا يعمل.'],
+ ['Potete cambiare gli asciugamani, per favore?','هل يمكنكم تغيير المناشف من فضلكم؟'],
+ ['C’è un problema con la doccia.','هناك مشكلة في الدش.']
+], [
+ ['«L’ascensore» è…',['المصعد','السلم','المفتاح'],'المصعد','Ascensore تعني المصعد.'],
+ ['«Non funziona» significa…',['لا يعمل','يعمل جيداً','مفتوح'],'لا يعمل','Funzionare تعني يعمل؛ ومع non تصبح لا يعمل.'],
+ ['Come chiedi di cambiare gli asciugamani?',['Potete cambiare gli asciugamani?','Dove comprate gli asciugamani?','Gli asciugamani sono miei?'],'Potete cambiare gli asciugamani?','Potete تعني هل يمكنكم، وتُستخدم للطلب المهذب.'],
+ ['«Il problema» significa…',['المشكلة','الخدمة','الغرفة'],'المشكلة','Problema تعني مشكلة، وهي اسم مذكر في الإيطالية.']
+]),
+L(37, 'La salute: dal medico — الصحة: عند الطبيب', [
+ ['la visita','الفحص / الزيارة الطبية'],['il dolore','الألم'],['la schiena','الظهر'],['lo stomaco','المعدة'],['la tosse','السعال'],['respirare','يتنفس'],['riposare','يرتاح'],['migliorare','يتحسن']
+], [
+ ['Ho dolore alla schiena.','أشعر بألم في الظهر.'],
+ ['Da ieri ho la tosse.','أعاني من السعال منذ أمس.'],
+ ['Il medico mi consiglia di riposare.','ينصحني الطبيب بالراحة.'],
+ ['Oggi mi sento meglio e sto migliorando.','أشعر بتحسن اليوم وأتعافى.']
+], [
+ ['«La schiena» significa…',['الظهر','المعدة','الرأس'],'الظهر','Schiena تعني الظهر.'],
+ ['«La tosse» è…',['السعال','الحمّى','الألم'],'السعال','Tosse تعني السعال.'],
+ ['Quale verbo significa «يتنفس»?',['respirare','riposare','ricordare'],'respirare','Respirare تعني يتنفس.'],
+ ['«Riposare» significa…',['يرتاح','يركض','يستيقظ'],'يرتاح','Riposare تعني يرتاح أو يستريح.']
+]),
+L(38, 'Gli animali e la natura — الحيوانات والطبيعة', [
+ ['il cane','الكلب'],['il gatto','القط'],['l’uccello','الطائر'],['il cavallo','الحصان'],['l’albero','الشجرة'],['il fiore','الزهرة'],['il mare','البحر'],['la montagna','الجبل']
+], [
+ ['Il cane corre nel giardino.','يركض الكلب في الحديقة.'],
+ ['Ci sono molti alberi nel parco.','توجد أشجار كثيرة في الحديقة.'],
+ ['Il mare è calmo oggi.','البحر هادئ اليوم.'],
+ ['In montagna vediamo un cavallo.','نرى حصاناً في الجبل.']
+], [
+ ['«L’uccello» significa…',['الطائر','الحصان','القط'],'الطائر','Uccello تعني طائراً.'],
+ ['«Il fiore» è…',['الزهرة','الشجرة','البحر'],'الزهرة','Fiore تعني زهرة.'],
+ ['«La montagna» significa…',['الجبل','النهر','الغابة'],'الجبل','Montagna تعني الجبل.'],
+ ['Quale animale è «il gatto»?',['القط','الكلب','الحصان'],'القط','Gatto تعني القط.']
+]),
+L(39, 'La casa e il quartiere — المنزل والحي', [
+ ['il vicino','الجار'],['il quartiere','الحي'],['il balcone','الشرفة'],['il giardino','الحديقة المنزلية'],['il rumore','الضجيج'],['tranquillo','هادئ'],['abitare','يسكن'],['condividere','يشارك']
+], [
+ ['Abito in un quartiere tranquillo.','أسكن في حي هادئ.'],
+ ['La vicina ha un bel giardino.','لدى الجارة حديقة جميلة.'],
+ ['Il balcone dà sulla strada.','تطل الشرفة على الشارع.'],
+ ['Condivido l’appartamento con un amico.','أتشارك الشقة مع صديق.']
+], [
+ ['«Il quartiere» significa…',['الحي','الطابق','المطبخ'],'الحي','Quartiere تعني الحي أو المنطقة السكنية.'],
+ ['«Tranquillo» significa…',['هادئ','مزدحم','صاخب'],'هادئ','Tranquillo تعني هادئ.'],
+ ['«Il balcone» è…',['الشرفة','الحديقة','النافذة'],'الشرفة','Balcone تعني الشرفة.'],
+ ['Quale verbo significa «يشارك»?',['condividere','abitare','rumore'],'condividere','Condividere تعني يشارك أو يتقاسم.']
+]),
+L(40, 'Ripasso A1: presentarsi e raccontare — مراجعة A1: التعريف بالنفس وسرد المعلومات', [
+ ['la nazionalità','الجنسية'],['la lingua','اللغة'],['il paese','البلد'],['la città','المدينة'],['il motivo','السبب'],['perché','لأن / لماذا'],['anche','أيضاً'],['insieme','معاً']
+], [
+ ['Mi chiamo Lina e sono sudanese.','اسمي لينا وأنا سودانية.'],
+ ['Parlo arabo e studio italiano.','أتحدث العربية وأدرس الإيطالية.'],
+ ['Abito a Dubai perché lavoro qui.','أسكن في دبي لأنني أعمل هنا.'],
+ ['Studio ogni giorno per parlare meglio.','أدرس كل يوم لكي أتحدث بصورة أفضل.']
+], [
+ ['«La lingua» significa…',['اللغة','الجنسية','المدينة'],'اللغة','Lingua تعني اللغة.'],
+ ['«Sono sudanese» indica…',['الجنسية','العمر','المهنة'],'الجنسية','Sudanese تصف الجنسية أو الانتماء إلى السودان.'],
+ ['«Perché» può significare…',['لأن / لماذا','غداً','دائماً'],'لأن / لماذا','Perché تُستخدم للسؤال عن السبب أو لتقديمه.'],
+ ['Quale frase significa «أتحدث العربية»?',['Parlo arabo','Studio arabo domani','Abito arabo'],'Parlo arabo','Parlo هو تصريف parlare مع io، ويعني أتحدث.']
+])
+
 );
 })();
