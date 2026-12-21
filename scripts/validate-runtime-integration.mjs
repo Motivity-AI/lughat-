@@ -79,15 +79,20 @@ assert.equal(italianC1Lessons.length, 100, 'Italian C1 must contain exactly one 
 assert.equal(italianC1Lessons[0].id, 'it-c1-001');
 assert.equal(italianC1Lessons[99].id, 'it-c1-100');
 
-// The real public catalogue must keep Italian unavailable until every required
-// level is ready. A staged catalogue is used only to test the session contract.
+// The public catalogue now exposes Italian only after the full A1–C1
+// curriculum and runtime acceptance suite have passed.
 const catalogue = JSON.parse(fs.readFileSync(new URL('../languages.json', import.meta.url), 'utf8'));
 const registrySource = fs.readFileSync(new URL('../course-registry.js', import.meta.url), 'utf8');
 const registryWindow = {};
 vm.runInNewContext(registrySource, { window: registryWindow }, { timeout: 3000 });
 const courseRegistry = registryWindow.LUGHAT_COURSE_REGISTRY;
-assert.equal(courseRegistry.language(catalogue, 'it').status, 'planned');
-assert.equal(courseRegistry.resolve(catalogue, 'it', 'A1'), null);
+const publishedItalian = courseRegistry.language(catalogue, 'it');
+assert.equal(publishedItalian.status, 'available');
+assert.deepEqual(publishedItalian.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of publishedItalian.levels) {
+  assert.equal(courseRegistry.resolve(catalogue, 'it', level), 'it-' + level.toLowerCase() + '.js');
+}
+assert.ok(courseRegistry.available(catalogue).some(item => item.code === 'it'));
 const stagedCatalogue = JSON.parse(JSON.stringify(catalogue));
 const stagedItalian = stagedCatalogue.languages.find(item => item.code === 'it');
 stagedItalian.status = 'available';
