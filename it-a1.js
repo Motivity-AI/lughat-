@@ -285,5 +285,136 @@ L(20, 'Hobby e tempo libero — الهوايات ووقت الفراغ', [
   ['«Nuotare» significa…',['يسبح','يمشي','يطبخ'],'يسبح','Nuotare تعني السباحة.'],
   ['«Nel tempo libero» significa…',['في وقت الفراغ','في الصباح','في العمل'],'في وقت الفراغ','Tempo libero هو وقت الفراغ.']
 ])
+,
+L(21, 'Al ristorante — في المطعم', [
+ ['il menù','قائمة الطعام'],['il cameriere','النادل'],['il tavolo','الطاولة'],['il piatto','الطبق'],['l’antipasto','المقبلات'],['il primo','الطبق الأول'],['il dolce','الحلوى'],['prenotare','يحجز']
+], [
+ ['Abbiamo prenotato un tavolo per due.','حجزنا طاولة لشخصين.'],
+ ['Il menù, per favore.','قائمة الطعام من فضلك.'],
+ ['Come primo prendo la pasta.','سأطلب المعكرونة طبقاً أولاً.'],
+ ['Il dolce della casa è molto buono.','حلوى المطعم الخاصة لذيذة جداً.']
+], [
+ ['«Il menù» è…',['قائمة الطعام','الحساب','المطبخ'],'قائمة الطعام','Menù هي قائمة الأطعمة والمشروبات.'],
+ ['Come chiedi un tavolo per due?',['Un tavolo per due, per favore','Due tavoli per uno','Il tavolo è due'],'Un tavolo per due, per favore','Un tavolo per due تعني طاولة لشخصين.'],
+ ['«Il dolce» significa…',['الحلوى','المشروب','الخبز'],'الحلوى','Dolce تعني الحلوى أو الطبق الحلو.'],
+ ['Quale verbo significa «يحجز»?',['prenotare','mangiare','pagare'],'prenotare','Prenotare هو فعل يحجز.']
+]),
+L(22, 'Albergo e alloggio — الفندق والإقامة', [
+ ['l’albergo','الفندق'],['la camera','الغرفة'],['la prenotazione','الحجز'],['la reception','الاستقبال'],['la chiave','المفتاح'],['la colazione inclusa','الإفطار مشمول'],['il passaporto','جواز السفر'],['libero','متاح']
+], [
+ ['Ho una prenotazione a nome Ali.','لدي حجز باسم علي.'],
+ ['La camera è al terzo piano.','الغرفة في الطابق الثالث.'],
+ ['La colazione è inclusa nel prezzo?','هل الإفطار مشمول في السعر؟'],
+ ['Avete una camera libera per stasera?','هل لديكم غرفة متاحة لهذه الليلة؟']
+], [
+ ['«La reception» è…',['الاستقبال','المطعم','المحطة'],'الاستقبال','Reception هي مكتب الاستقبال في الفندق.'],
+ ['Come dici «لدي حجز»?',['Ho una prenotazione','Sono una prenotazione','Faccio prenotazione'],'Ho una prenotazione','Ho una prenotazione تعني لدي حجز.'],
+ ['«Libero» in questo contesto significa…',['متاح','مغلق','غالي'],'متاح','Camera libera تعني غرفة شاغرة أو متاحة.'],
+ ['«Il passaporto» è…',['جواز السفر','المفتاح','الحقيبة'],'جواز السفر','Passaporto هو جواز السفر.']
+]),
+L(23, 'Salute e farmacia — الصحة والصيدلية', [
+ ['la farmacia','الصيدلية'],['il medico','الطبيب'],['la medicina','الدواء'],['la testa','الرأس'],['il mal di testa','الصداع'],['la febbre','الحمّى'],['stanco','متعب'],['aiutare','يساعد']
+], [
+ ['Dov’è la farmacia più vicina?','أين أقرب صيدلية؟'],
+ ['Ho mal di testa.','أعاني من صداع.'],
+ ['Mi sento stanco oggi.','أشعر بالتعب اليوم.'],
+ ['Devo parlare con un medico.','يجب أن أتحدث مع طبيب.']
+], [
+ ['«Ho mal di testa» significa…',['أعاني من صداع','لدي حجز','أشعر بالجوع'],'أعاني من صداع','Mal di testa تعبير إيطالي عن الصداع.'],
+ ['«La febbre» è…',['الحمّى','السعال','الحساسية'],'الحمّى','Febbre تعني الحمّى أو ارتفاع الحرارة.'],
+ ['Come chiedi «أين أقرب صيدلية؟»?',['Dov’è la farmacia più vicina?','Quanto costa la farmacia?','Chi lavora in farmacia?'],'Dov’è la farmacia più vicina?','Più vicina تعني الأقرب في صيغة المؤنث.'],
+ ['«Il medico» significa…',['الطبيب','المريض','الصيدلي'],'الطبيب','Medico تعني الطبيب.']
+]),
+L(24, 'Lavoro e professioni — العمل والمهن', [
+ ['il lavoro','العمل'],['l’ufficio','المكتب'],['il collega','الزميل'],['l’insegnante','المعلم'],['l’ingegnere','المهندس'],['il cliente','العميل'],['lavorare','يعمل'],['cercare lavoro','يبحث عن عمل']
+], [
+ ['Lavoro in un ufficio a Dubai.','أعمل في مكتب في دبي.'],
+ ['La mia collega parla italiano.','زميلتي تتحدث الإيطالية.'],
+ ['Mio fratello è ingegnere.','أخي مهندس.'],
+ ['Cerco un lavoro part-time.','أبحث عن عمل بدوام جزئي.']
+], [
+ ['«L’ufficio» significa…',['المكتب','المصنع','المتجر'],'المكتب','Ufficio هو المكتب أو مقر العمل الإداري.'],
+ ['«L’ingegnere» è…',['المهندس','المعلم','العميل'],'المهندس','Ingegnere تعني مهندساً.'],
+ ['Quale frase significa «أبحث عن عمل»?',['Cerco lavoro','Lavoro domani','Ho un collega'],'Cerco lavoro','Cercare lavoro تعني البحث عن عمل.'],
+ ['«Il collega» è…',['الزميل','المدير','الزبون'],'الزميل','Collega تعني زميل العمل.']
+]),
+L(25, 'La scuola e lo studio — المدرسة والدراسة', [
+ ['la scuola','المدرسة'],['l’università','الجامعة'],['la lezione','الدرس'],['il quaderno','الدفتر'],['la penna','القلم'],['il compito','الواجب'],['imparare','يتعلم'],['spiegare','يشرح']
+], [
+ ['Studio italiano all’università.','أدرس الإيطالية في الجامعة.'],
+ ['La lezione comincia alle nove.','يبدأ الدرس في التاسعة.'],
+ ['Scrivo la risposta sul quaderno.','أكتب الإجابة في الدفتر.'],
+ ['L’insegnante spiega la grammatica.','يشرح المعلم القواعد.']
+], [
+ ['«Il quaderno» significa…',['الدفتر','الكتاب','القلم'],'الدفتر','Quaderno هو دفتر الكتابة.'],
+ ['Quale verbo significa «يتعلم»?',['imparare','spiegare','dimenticare'],'imparare','Imparare يعني يتعلم.'],
+ ['«La lezione» è…',['الدرس','الاستراحة','الامتحان'],'الدرس','Lezione تعني الدرس أو الحصة.'],
+ ['Completa: «Io ___ italiano».',['studio','studia','studiamo'],'studio','مع io يكون تصريف studiare هو studio.']
+]),
+L(26, 'La casa: oggetti e faccende — أدوات المنزل والأعمال المنزلية', [
+ ['il frigorifero','الثلاجة'],['la lavatrice','الغسالة'],['il letto','السرير'],['la sedia','الكرسي'],['pulire','ينظف'],['lavare','يغسل'],['cucinare','يطبخ'],['riordinare','يرتب']
+], [
+ ['Il frigorifero è in cucina.','الثلاجة في المطبخ.'],
+ ['Devo pulire la casa oggi.','يجب أن أنظف المنزل اليوم.'],
+ ['La lavatrice è nuova.','الغسالة جديدة.'],
+ ['Riordino la camera ogni sabato.','أرتب الغرفة كل يوم سبت.']
+], [
+ ['«Il frigorifero» è…',['الثلاجة','الغسالة','الفرن'],'الثلاجة','Frigorifero تعني الثلاجة.'],
+ ['Quale verbo significa «ينظف»?',['pulire','dormire','partire'],'pulire','Pulire يعني ينظف.'],
+ ['«La sedia» significa…',['الكرسي','السرير','النافذة'],'الكرسي','Sedia تعني كرسي.'],
+ ['«Riordinare» significa…',['يرتب','يشتري','يطبخ'],'يرتب','Riordinare يعني يعيد ترتيب الأشياء أو ينظمها.']
+]),
+L(27, 'Telefonare e comunicare — الاتصال والتواصل', [
+ ['il telefono','الهاتف'],['il cellulare','الهاتف المحمول'],['il numero','الرقم'],['chiamare','يتصل / ينادي'],['rispondere','يرد'],['il messaggio','الرسالة'],['mandare','يرسل'],['ascoltare','يستمع']
+], [
+ ['Qual è il tuo numero di telefono?','ما رقم هاتفك؟'],
+ ['Ti chiamo più tardi.','سأتصل بك لاحقاً.'],
+ ['Mando un messaggio a mia madre.','أرسل رسالة إلى أمي.'],
+ ['Puoi rispondere al telefono?','هل يمكنك الرد على الهاتف؟']
+], [
+ ['«Il cellulare» significa…',['الهاتف المحمول','الحاسوب','التلفاز'],'الهاتف المحمول','Cellulare تعني الهاتف المحمول.'],
+ ['Come dici «أرسل رسالة»?',['Mando un messaggio','Ascolto un messaggio','Rispondo un numero'],'Mando un messaggio','Mandare un messaggio تعني إرسال رسالة.'],
+ ['«Rispondere» significa…',['يرد','يتصل','ينتظر'],'يرد','Rispondere تعني يجيب أو يرد.'],
+ ['«Più tardi» significa…',['لاحقاً','الآن','أمس'],'لاحقاً','Più tardi تعني في وقت لاحق.']
+]),
+L(28, 'Inviti e programmi — الدعوات والخطط', [
+ ['l’invito','الدعوة'],['la festa','الحفلة'],['il compleanno','عيد الميلاد'],['insieme','معاً'],['venire','يأتي'],['accettare','يقبل'],['rifiutare','يرفض'],['magari','ربما / يا ليت']
+], [
+ ['Vuoi venire alla festa sabato?','هل تريد أن تأتي إلى الحفلة يوم السبت؟'],
+ ['Grazie per l’invito!','شكراً على الدعوة!'],
+ ['Sì, volentieri.','نعم، بكل سرور.'],
+ ['Mi dispiace, non posso venire.','آسف، لا أستطيع الحضور.']
+], [
+ ['«L’invito» significa…',['الدعوة','الهدية','الموعد'],'الدعوة','Invito تعني دعوة.'],
+ ['Quale risposta accetta un invito?',['Sì, volentieri','Non posso','Non lo so'],'Sì, volentieri','Sì, volentieri تعني نعم، بكل سرور.'],
+ ['«Insieme» significa…',['معاً','وحدي','غداً'],'معاً','Insieme تعني معاً.'],
+ ['«Non posso venire» significa…',['لا أستطيع الحضور','سآتي بالتأكيد','أريد الدعوة'],'لا أستطيع الحضور','Non posso تعني لا أستطيع، وvenire تعني يأتي.']
+]),
+L(29, 'Emozioni e stati d’animo — المشاعر والحالات', [
+ ['felice','سعيد'],['triste','حزين'],['contento','مسرور'],['arrabbiato','غاضب'],['preoccupato','قلق'],['annoiato','يشعر بالملل'],['avere paura','يخاف'],['essere stanco','يكون متعباً']
+], [
+ ['Oggi sono molto felice.','أنا سعيد جداً اليوم.'],
+ ['Sei preoccupato per l’esame?','هل أنت قلق بشأن الامتحان؟'],
+ ['Mia sorella è un po’ triste.','أختي حزينة قليلاً.'],
+ ['I bambini sono contenti.','الأطفال مسرورون.']
+], [
+ ['«Felice» significa…',['سعيد','غاضب','متعب'],'سعيد','Felice تعني سعيد.'],
+ ['Qual è il contrario di «triste»?',['felice','annoiato','preoccupato'],'felice','Felice تعني سعيد، وهي عكس triste.'],
+ ['«Avere paura» significa…',['يخاف','يضحك','ينام'],'يخاف','Avere paura تعني يشعر بالخوف.'],
+ ['Completa: «Io sono ___».',['stanco','stanchi','stanche'],'stanco','المتحدث المفرد المذكر يقول sono stanco؛ والمؤنث stanca.']
+]),
+L(30, 'In città: chiedere informazioni — طلب المعلومات في المدينة', [
+ ['scusi','عذراً (بصيغة رسمية)'],['come arrivo a…?','كيف أصل إلى…؟'],['lontano','بعيد'],['attraversare','يعبر'],['il semaforo','إشارة المرور'],['l’incrocio','التقاطع'],['girare','ينعطف'],['seguire','يتبع']
+], [
+ ['Scusi, come arrivo alla stazione?','عذراً، كيف أصل إلى المحطة؟'],
+ ['Attraversi la strada al semaforo.','اعبر الشارع عند إشارة المرور.'],
+ ['Giri a destra al prossimo incrocio.','انعطف يميناً عند التقاطع القادم.'],
+ ['Segua questa strada per cinque minuti.','اتبع هذا الطريق لمدة خمس دقائق.']
+], [
+ ['«Lontano» significa…',['بعيد','قريب','مفتوح'],'بعيد','Lontano تعني بعيد، وعكسها vicino.'],
+ ['Come dici «انعطف يميناً»?',['Giri a destra','Vada a sinistra','Attraversi la strada'],'Giri a destra','Girare a destra تعني الانعطاف يميناً.'],
+ ['«Il semaforo» è…',['إشارة المرور','المحطة','الجسر'],'إشارة المرور','Semaforo تعني إشارة المرور.'],
+ ['«Come arrivo alla stazione?» chiede…',['كيف أصل إلى المحطة؟','كم سعر التذكرة؟','أين تسكن؟'],'كيف أصل إلى المحطة؟','Come arrivo a…? تُستخدم للسؤال عن طريق الوصول إلى مكان.']
+])
 );
 })();
