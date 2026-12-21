@@ -466,7 +466,7 @@ L(28, 'الأسماء المركبة والصفات المركبة', [
   ['هو منفتح.', 'He is open-minded.']
 ], [
   ['He is a ___ artist.', ['well-known', 'well known', 'wellknown'], 'well-known', 'صفة مركبة بشرطة.'],
-  ['She is ___.', ['hard-working', 'hard working', 'hardworking'], 'hard-working', 'بشرطة.'],
+  ['Despite a demanding schedule, she is consistently ___ and completes every task on time.', ['hard-working', 'hard working', 'hardworking'], 'hard-working', 'بشرطة.'],
   ['"narrow-minded" means:', ['ضيق الأفق', 'منفتح', 'هادئ'], 'ضيق الأفق', 'ضيق الأفق.'],
   ['"state-of-the-art" means:', ['عصري', 'قديم', 'حديث نسبياً'], 'عصري', 'عصري.']
 ]),
@@ -550,7 +550,7 @@ L(33, 'مفردات: الاقتصاد والأعمال', [
   ['نصدر النفط.', 'We export oil.'],
   ['العرض والطلب مهمان.', 'Supply and demand are important.']
 ], [
-  ['___ is high.', ['Inflation', 'Export', 'Supply'], 'Inflation', 'التضخم.'],
+  ['When the cost of food and housing rises across the economy, ___ is high.', ['Inflation', 'Export', 'Supply'], 'Inflation', 'التضخم.'],
   ['We ___ oil.', ['export', 'import', 'demand'], 'export', 'نصدر.'],
   ['"recession" means:', ['كساد', 'نمو', 'تضخم'], 'كساد', 'كساد.'],
   ['"demand" means:', ['طلب', 'عرض', 'سوق'], 'طلب', 'طلب.']
@@ -614,7 +614,7 @@ L(37, 'مفردات: العلاقات الدولية', [
   ['المفاوضات مستمرة.', 'Negotiations are ongoing.'],
   ['العلاقات الثنائية قوية.', 'Bilateral relations are strong.']
 ], [
-  ['___ is important.', ['Diplomacy', 'Embassy', 'Sanction'], 'Diplomacy', 'الدبلوماسية.'],
+  ['The two governments used ___ to negotiate a peaceful settlement.', ['Diplomacy', 'Embassy', 'Sanction'], 'Diplomacy', 'الدبلوماسية.'],
   ['___ solved the conflict.', ['Mediation', 'Negotiation', 'Conflict'], 'Mediation', 'الوساطة.'],
   ['"sanction" means:', ['عقوبة', 'تحالف', 'معاهدة'], 'عقوبة', 'عقوبة.'],
   ['"alliance" means:', ['تحالف', 'صراع', 'وساطة'], 'تحالف', 'تحالف.']
@@ -647,7 +647,7 @@ L(39, 'مفردات: الصحة العامة', [
   ['التشخيص مبكر.', 'The diagnosis is early.']
 ], [
   ['The ___ spread.', ['epidemic', 'vaccine', 'treatment'], 'epidemic', 'الوباء.'],
-  ['___ is important.', ['Vaccine', 'Epidemic', 'Outbreak'], 'Vaccine', 'اللقاح.'],
+  ['A ___ helps the immune system recognise a disease before exposure.', ['Vaccine', 'Epidemic', 'Outbreak'], 'Vaccine', 'اللقاح.'],
   ['"immunity" means:', ['مناعة', 'لقاح', 'وباء'], 'مناعة', 'مناعة.'],
   ['"quarantine" means:', ['حجر صحي', 'علاج', 'تشخيص'], 'حجر صحي', 'حجر صحي.']
 ]),
@@ -679,7 +679,7 @@ L(41, 'مفردات: التكنولوجيا المتقدمة', [
   ['الواقع الافتراضي ممتع.', 'Virtual reality is fun.']
 ], [
   ['___ is developing.', ['AI', 'Encryption', 'Cloud'], 'AI', 'الذكاء الاصطناعي.'],
-  ['___ is important for security.', ['Encryption', 'AI', 'Blockchain'], 'Encryption', 'التشفير.'],
+  ['Banks rely on ___ to keep digital transactions confidential.', ['Encryption', 'AI', 'Blockchain'], 'Encryption', 'التشفير.'],
   ['"blockchain" means:', ['بلوك تشين', 'تشفير', 'أتمتة'], 'بلوك تشين', 'بلوك تشين.'],
   ['"automation" means:', ['أتمتة', 'خوارزمية', 'تعلم آلي'], 'أتمتة', 'أتمتة.']
 ]),
@@ -695,7 +695,7 @@ L(42, 'مفردات: وسائل التواصل الاجتماعي', [
   ['الخصوصية مهمة.', 'Privacy is important.']
 ], [
   ['The video went ___.', ['viral', 'engagement', 'troll'], 'viral', 'فيروسي.'],
-  ['___ is high.', ['Engagement', 'Privacy', 'Viral'], 'Engagement', 'تفاعل.'],
+  ['The campaign\'s high ___ shows that users are commenting on and sharing its posts.', ['Engagement', 'Privacy', 'Viral'], 'Engagement', 'تفاعل.'],
   ['"misinformation" means:', ['معلومات مضللة', 'أخبار صحيحة', 'تفاعل'], 'معلومات مضللة', 'معلومات مضللة.'],
   ['"content creator" means:', ['صانع محتوى', 'مؤثر', 'متصيد'], 'صانع محتوى', 'صانع محتوى.']
 ]),
@@ -710,8 +710,8 @@ L(43, 'مفردات: الإعلام والصحافة', [
   ['التحيز مشكلة.', 'Bias is a problem.'],
   ['الرقابة خطيرة.', 'Censorship is dangerous.']
 ], [
-  ['___ is important.', ['Journalism', 'Bias', 'Censorship'], 'Journalism', 'الصحافة.'],
-  ['___ is a problem.', ['Bias', 'Editorial', 'Source'], 'Bias', 'التحيز.'],
+  ['Accurate ___ gives citizens reliable information about public affairs.', ['Journalism', 'Bias', 'Censorship'], 'Journalism', 'الصحافة.'],
+  ['When a report presents only one side of a dispute, it may show ___.', ['Bias', 'Editorial', 'Source'], 'Bias', 'التحيز.'],
   ['"propaganda" means:', ['دعاية', 'صحافة', 'رقابة'], 'دعاية', 'دعاية.'],
   ['"leak" means:', ['تسريب', 'سبق', 'مصدر'], 'تسريب', 'تسريب.']
 ]),
@@ -727,7 +727,7 @@ L(44, 'مفردات: الفنون والثقافة', [
   ['الأداء مبهر.', 'The performance is stunning.']
 ], [
   ['___ art is beautiful.', ['Abstract', 'Realism', 'Cubism'], 'Abstract', 'تجريدي.'],
-  ['The ___ is interesting.', ['exhibit', 'curator', 'performance'], 'exhibit', 'المعرض.'],
+  ['Visitors gathered around the new ___ of contemporary photography at the museum.', ['exhibit', 'curator', 'performance'], 'exhibit', 'المعرض.'],
   ['"contemporary" means:', ['معاصر', 'قديم', 'تجريدي'], 'معاصر', 'معاصر.'],
   ['"curator" means:', ['قيّم', 'فنان', 'زائر'], 'قيّم', 'قيّم.']
 ]),
@@ -742,8 +742,8 @@ L(45, 'مفردات: الأدب', [
   ['الاستعارة قوية.', 'The metaphor is strong.'],
   ['النوع الأدبي رائع.', 'The genre is great.']
 ], [
-  ['The ___ is brave.', ['protagonist', 'antagonist', 'critique'], 'protagonist', 'البطل.'],
-  ['The ___ is strong.', ['metaphor', 'genre', 'narrative'], 'metaphor', 'الاستعارة.'],
+  ['The ___ faces the central conflict and drives the story forward.', ['protagonist', 'antagonist', 'critique'], 'protagonist', 'البطل.'],
+  ['Calling time a thief is a ___ that compares two unlike things.', ['metaphor', 'genre', 'narrative'], 'metaphor', 'الاستعارة.'],
   ['"irony" means:', ['سخرية', 'نقد', 'رمزية'], 'سخرية', 'سخرية.'],
   ['"satire" means:', ['هجاء', 'سخرية', 'نقد'], 'هجاء', 'هجاء.']
 ]),
@@ -758,7 +758,7 @@ L(46, 'مفردات: الفلسفة والأخلاق', [
   ['الضمير يرشدنا.', 'Conscience guides us.'],
   ['القرار عقلاني.', 'The decision is rational.']
 ], [
-  ['___ is important.', ['Ethics', 'Morality', 'Virtue'], 'Ethics', 'الأخلاق.'],
+  ['Medical researchers must follow professional ___ when working with human participants.', ['Ethics', 'Morality', 'Virtue'], 'Ethics', 'الأخلاق.'],
   ['I face a moral ___.', ['dilemma', 'principle', 'conscience'], 'dilemma', 'معضلة.'],
   ['"virtue" means:', ['فضيلة', 'مبدأ', 'عدالة'], 'فضيلة', 'فضيلة.'],
   ['"rational" means:', ['عقلاني', 'عاطفي', 'أخلاقي'], 'عقلاني', 'عقلاني.']
@@ -775,7 +775,7 @@ L(47, 'مفردات: علم النفس', [
   ['العلاج النفسي مهم.', 'Therapy is important.']
 ], [
   ['His ___ is strange.', ['behaviour', 'cognition', 'trauma'], 'behaviour', 'سلوك.'],
-  ['___ is strong.', ['Motivation', 'Bias', 'Emotion'], 'Motivation', 'دافع.'],
+  ['Clear goals and meaningful feedback can strengthen an employee\'s ___.', ['Motivation', 'Bias', 'Emotion'], 'Motivation', 'دافع.'],
   ['"trauma" means:', ['صدمة', 'علاج', 'دافع'], 'صدمة', 'صدمة.'],
   ['"cognition" means:', ['إدراك', 'سلوك', 'عاطفة'], 'إدراك', 'إدراك.']
 ]),
@@ -806,8 +806,8 @@ L(49, 'مفردات: البيئة والاستدامة', [
   ['حفظ البيئة ضروري.', 'Conservation is essential.'],
   ['تغير المناخ مشكلة.', 'Climate change is a problem.']
 ], [
-  ['___ is important.', ['Sustainability', 'Emission', 'Pollution'], 'Sustainability', 'الاستدامة.'],
-  ['___ is essential.', ['Conservation', 'Emission', 'Deforestation'], 'Conservation', 'حفظ.'],
+  ['A business that reduces waste and protects resources is investing in environmental ___.', ['Sustainability', 'Emission', 'Pollution'], 'Sustainability', 'الاستدامة.'],
+  ['Protecting endangered habitats requires long-term ___ efforts.', ['Conservation', 'Emission', 'Deforestation'], 'Conservation', 'حفظ.'],
   ['"biodiversity" means:', ['تنوع حيوي', 'تلوث', 'استدامة'], 'تنوع حيوي', 'تنوع حيوي.'],
   ['"ecosystem" means:', ['نظام بيئي', 'بيئة', 'تنوع'], 'نظام بيئي', 'نظام بيئي.']
 ]),
@@ -860,7 +860,7 @@ L(52, 'مفردات: الهجرة والتنوع', [
   ['التنوع قوة.', 'Diversity is a strength.'],
   ['التسامح مهم.', 'Tolerance is important.']
 ], [
-  ['___ is increasing.', ['Migration', 'Diversity', 'Tolerance'], 'Migration', 'الهجرة.'],
+  ['Conflict and economic pressure can lead to increased ___ across borders.', ['Migration', 'Diversity', 'Tolerance'], 'Migration', 'الهجرة.'],
   ['___ need help.', ['Refugees', 'Immigrants', 'Assimilation'], 'Refugees', 'اللاجئون.'],
   ['"diversity" means:', ['تنوع', 'اندماج', 'لجوء'], 'تنوع', 'تنوع.'],
   ['"asylum" means:', ['لجوء', 'هجرة', 'تمييز'], 'لجوء', 'لجوء.']
@@ -876,7 +876,7 @@ L(53, 'مفردات: التنمية والمساعدات', [
   ['البنية التحتية تحتاج تحسيناً.', 'Infrastructure needs improvement.'],
   ['التمكين مهم.', 'Empowerment is important.']
 ], [
-  ['___ is important.', ['Development', 'Aid', 'Famine'], 'Development', 'التنمية.'],
+  ['Investment in infrastructure and education can support sustainable ___.', ['Development', 'Aid', 'Famine'], 'Development', 'التنمية.'],
   ['___ needs improvement.', ['Infrastructure', 'Aid', 'Empowerment'], 'Infrastructure', 'البنية التحتية.'],
   ['"famine" means:', ['مجاعة', 'فقر', 'مساعدات'], 'مجاعة', 'مجاعة.'],
   ['"literacy" means:', ['معرفة القراءة', 'رفاهية', 'تمكين'], 'معرفة القراءة', 'معرفة القراءة.']
@@ -892,8 +892,8 @@ L(54, 'مفردات: المدينة والعمران', [
   ['المساحات الخضراء مهمة.', 'Green spaces are important.'],
   ['المدينة الذكية مستقبل.', 'Smart cities are the future.']
 ], [
-  ['___ is increasing.', ['Urbanisation', 'Housing', 'Congestion'], 'Urbanisation', 'التحضر.'],
-  ['___ is a problem.', ['Congestion', 'Housing', 'Metropolis'], 'Congestion', 'الازدحام.'],
+  ['As people move from rural areas into cities, ___ is increasing.', ['Urbanisation', 'Housing', 'Congestion'], 'Urbanisation', 'التحضر.'],
+  ['Too many vehicles on the roads can cause severe traffic ___.', ['Congestion', 'Housing', 'Metropolis'], 'Congestion', 'الازدحام.'],
   ['"infrastructure" means:', ['بنية تحتية', 'إسكان', 'نقل'], 'بنية تحتية', 'بنية تحتية.'],
   ['"metropolis" means:', ['مدينة كبرى', 'ضاحية', 'مدينة ذكية'], 'مدينة كبرى', 'مدينة كبرى.']
 ]),
@@ -941,7 +941,7 @@ L(57, 'مفردات: الرياضة والمنافسة', [
   ['إنجاز عظيم.', 'A great achievement.']
 ], [
   ['The team ___.', ['qualified', 'eliminated', 'refereed'], 'qualified', 'تأهل.'],
-  ['___ is important.', ['Sponsorship', 'Referee', 'Spectator'], 'Sponsorship', 'الرعاية.'],
+  ['The sports club secured corporate ___ to fund its youth programme.', ['Sponsorship', 'Referee', 'Spectator'], 'Sponsorship', 'الرعاية.'],
   ['"eliminate" means:', ['يستبعد', 'يتأهل', 'يفوز'], 'يستبعد', 'يستبعد.'],
   ['"endorsement" means:', ['تأييد', 'رعاية', 'أداء'], 'تأييد', 'تأييد.']
 ]),
@@ -956,8 +956,8 @@ L(58, 'مفردات: الفنون الأدائية', [
   ['البروفة غداً.', 'The rehearsal is tomorrow.'],
   ['تصفيق حاد.', 'Heavy applause.']
 ], [
-  ['The ___ is playing.', ['orchestra', 'composer', 'stage'], 'orchestra', 'الأوركسترا.'],
-  ['The ___ is tomorrow.', ['rehearsal', 'applause', 'stage'], 'rehearsal', 'البروفة.'],
+  ['The ___ performed the symphony under the direction of a guest conductor.', ['orchestra', 'composer', 'stage'], 'orchestra', 'الأوركسترا.'],
+  ['The cast has one final ___ tomorrow before opening night.', ['rehearsal', 'applause', 'stage'], 'rehearsal', 'البروفة.'],
   ['"composer" means:', ['ملحن', 'قائد', 'مؤلف'], 'ملحن', 'ملحن.'],
   ['"audition" means:', ['اختبار أداء', 'بروفة', 'تصفيق'], 'اختبار أداء', 'اختبار أداء.']
 ]),
@@ -989,7 +989,7 @@ L(60, 'مفردات: البحث العلمي', [
   ['النشر العلمي مهم.', 'Scientific publication is important.']
 ], [
   ['I am conducting ___.', ['research', 'analysis', 'data'], 'research', 'بحث.'],
-  ['The ___ is rigorous.', ['methodology', 'citation', 'data'], 'methodology', 'المنهجية.'],
+  ['The paper explains its research ___ so that the study can be evaluated and repeated.', ['methodology', 'citation', 'data'], 'methodology', 'المنهجية.'],
   ['"hypothesis" means:', ['فرضية', 'تجربة', 'بيانات'], 'فرضية', 'فرضية.'],
   ['"citation" means:', ['اقتباس', 'نشر', 'تحليل'], 'اقتباس', 'اقتباس.']
 ])
@@ -1009,8 +1009,8 @@ L(61, 'مفردات: الإدارة والقيادة', [
   ['الإدارة فعّالة.', 'Management is efficient.'],
   ['الشفافية ضرورية.', 'Transparency is essential.']
 ], [
-  ['___ is important.', ['Leadership', 'Strategy', 'Efficiency'], 'Leadership', 'القيادة.'],
-  ['The ___ is clear.', ['strategy', 'accountability', 'vision'], 'strategy', 'الاستراتيجية.'],
+  ['During a crisis, effective ___ helps a team make clear decisions.', ['Leadership', 'Strategy', 'Efficiency'], 'Leadership', 'القيادة.'],
+  ['The company shared a clear growth ___ with employees and investors.', ['strategy', 'accountability', 'vision'], 'strategy', 'الاستراتيجية.'],
   ['"delegate" means:', ['يفوض', 'يقود', 'يحفز'], 'يفوض', 'يفوض.'],
   ['"accountability" means:', ['مساءلة', 'شفافية', 'كفاءة'], 'مساءلة', 'مساءلة.']
 ]),
@@ -1042,7 +1042,7 @@ L(63, 'مفردات: إدارة المشاريع', [
   ['نحتاج إلى إنهاء المشروع.', 'We need to wrap up the project.']
 ], [
   ['The project reached a ___.', ['milestone', 'scope', 'budget'], 'milestone', 'مرحلة.'],
-  ['The ___ is limited.', ['budget', 'scope', 'risk'], 'budget', 'الميزانية.'],
+  ['The project cannot proceed because its approved ___ is limited.', ['budget', 'scope', 'risk'], 'budget', 'الميزانية.'],
   ['"stakeholder" means:', ['صاحب مصلحة', 'مدير', 'عميل'], 'صاحب مصلحة', 'صاحب مصلحة.'],
   ['"deliverable" means:', ['مخرج', 'جدول', 'موارد'], 'مخرج', 'مخرج.']
 ]),
@@ -1138,7 +1138,7 @@ L(69, 'مفردات: الخطابة والعرض', [
   ['تدرب على العرض.', 'Rehearse the pitch.']
 ], [
   ['Public ___ is a skill.', ['speaking', 'audience', 'structure'], 'speaking', 'الخطابة.'],
-  ['___ is important.', ['Body language', 'Slide', 'Rehearse'], 'Body language', 'لغة الجسد.'],
+  ['During an interview, open ___ can communicate confidence and attentiveness.', ['Body language', 'Slide', 'Rehearse'], 'Body language', 'لغة الجسد.'],
   ['"audience" means:', ['جمهور', 'خطابة', 'عرض'], 'جمهور', 'جمهور.'],
   ['"engage" means:', ['يجذب', 'يقنع', 'يتدرب'], 'يجذب', 'يجذب.']
 ]),
@@ -1154,7 +1154,7 @@ L(70, 'مفردات: الكتابة الأكاديمية', [
   ['الاقتباس ضروري.', 'Citation is essential.']
 ], [
   ['I am writing an ___.', ['essay', 'argument', 'citation'], 'essay', 'مقال.'],
-  ['The ___ is strong.', ['argument', 'essay', 'citation'], 'argument', 'حجة.'],
+  ['The essay presents a well-supported ___ for reforming the policy.', ['argument', 'essay', 'citation'], 'argument', 'حجة.'],
   ['"plagiarism" means:', ['انتحال', 'اقتباس', 'إعادة صياغة'], 'انتحال', 'انتحال.'],
   ['"paraphrase" means:', ['إعادة صياغة', 'اقتباس', 'نقد'], 'إعادة صياغة', 'إعادة صياغة.']
 ])
@@ -1320,8 +1320,8 @@ L(80, 'الكتابة الإبداعية', [
   ['الموضوع عميق.', 'The theme is deep.'],
   ['نبرة القصة حزينة.', 'The tone of the story is sad.']
 ], [
-  ['___ is important.', ['Narrative', 'Imagery', 'Tone'], 'Narrative', 'السرد.'],
-  ['The ___ is deep.', ['theme', 'metaphor', 'tone'], 'theme', 'الموضوع.'],
+  ['The writer uses a compelling ___ to connect the characters and events.', ['Narrative', 'Imagery', 'Tone'], 'Narrative', 'السرد.'],
+  ['Although the novel explores several topics, its central ___ is forgiveness.', ['theme', 'metaphor', 'tone'], 'theme', 'الموضوع.'],
   ['"simile" means:', ['تشبيه', 'استعارة', 'تجسيد'], 'تشبيه', 'تشبيه.'],
   ['"personification" means:', ['تجسيد', 'تشبيه', 'صور'], 'تجسيد', 'تجسيد.']
 ])
@@ -1389,7 +1389,7 @@ L(84, 'العمل الجماعي', [
   ['دوري في الفريق.', 'My role in the team.'],
   ['نحتاج إلى توافق.', 'We need a consensus.']
 ], [
-  ['___ is important.', ['Teamwork', 'Role', 'Consensus'], 'Teamwork', 'العمل الجماعي.'],
+  ['The complex project succeeded because of close ___ across departments.', ['Teamwork', 'Role', 'Consensus'], 'Teamwork', 'العمل الجماعي.'],
   ['We ___ on the project.', ['collaborate', 'contribute', 'delegate'], 'collaborate', 'نتعاون.'],
   ['"synergy" means:', ['تآزر', 'تعاون', 'تنسيق'], 'تآزر', 'تآزر.'],
   ['"consensus" means:', ['توافق', 'تعاون', 'تنسيق'], 'توافق', 'توافق.']
@@ -1437,7 +1437,7 @@ L(87, 'الابتكار والإبداع', [
   ['نطور نموذجاً أولياً.', 'We are developing a prototype.'],
   ['الفكرة أصلية.', 'The idea is original.']
 ], [
-  ['___ is important.', ['Innovation', 'Prototype', 'Idea'], 'Innovation', 'الابتكار.'],
+  ['The company invests in research to encourage ___ and develop new products.', ['Innovation', 'Prototype', 'Idea'], 'Innovation', 'الابتكار.'],
   ['We are developing a ___.', ['prototype', 'breakthrough', 'novel'], 'prototype', 'نموذج أولي.'],
   ['"breakthrough" means:', ['اختراق', 'ابتكار', 'إبداع'], 'اختراق', 'اختراق.'],
   ['"novel" means:', ['جديد', 'أصلي', 'قديم'], 'جديد', 'جديد.']
@@ -1506,7 +1506,7 @@ L(91, 'المواقف الاجتماعية', [
   ['الحديث الجانبي مفيد.', 'Small talk is useful.'],
   ['الموقف كان محرجاً.', 'The situation was awkward.']
 ], [
-  ['___ is important.', ['Etiquette', 'Politeness', 'Small talk'], 'Etiquette', 'آداب.'],
+  ['Professional ___ includes punctuality, respectful language and appropriate behaviour.', ['Etiquette', 'Politeness', 'Small talk'], 'Etiquette', 'آداب.'],
   ['The situation was ___.', ['awkward', 'reserved', 'diplomatic'], 'awkward', 'محرج.'],
   ['"culture shock" means:', ['صدمة ثقافية', 'آداب', 'لباقة'], 'صدمة ثقافية', 'صدمة ثقافية.'],
   ['"small talk" means:', ['حديث جانبي', 'محادثة رسمية', 'خطاب'], 'حديث جانبي', 'حديث جانبي.']
@@ -1571,7 +1571,7 @@ L(95, 'الوصف الأدبي', [
   ['الكتابة دقيقة.', 'The writing is precise.']
 ], [
   ['The description is ___.', ['vivid', 'precise', 'detailed'], 'vivid', 'حيوي.'],
-  ['The ___ is vivid.', ['imagery', 'metaphor', 'atmospheric'], 'imagery', 'صور.'],
+  ['The poet uses vivid ___ to help readers picture the storm.', ['imagery', 'metaphor', 'atmospheric'], 'imagery', 'صور.'],
   ['"evocative" means:', ['مثير للذكريات', 'دقيق', 'حيوي'], 'مثير للذكريات', 'مثير للذكريات.'],
   ['"sensory" means:', ['حسي', 'دقيق', 'حيوي'], 'حسي', 'حسي.']
 ]),
@@ -1587,7 +1587,7 @@ L(96, 'النقد الأدبي', [
   ['السياق مهم.', 'Context is important.']
 ], [
   ['Literary ___ is useful.', ['analysis', 'interpretation', 'context'], 'analysis', 'تحليل.'],
-  ['___ is important.', ['Context', 'Critique', 'Tone'], 'Context', 'السياق.'],
+  ['To interpret the speaker\'s remark accurately, readers must consider its historical ___.', ['Context', 'Critique', 'Tone'], 'Context', 'السياق.'],
   ['"interpretation" means:', ['تفسير', 'تحليل', 'نقد'], 'تفسير', 'تفسير.'],
   ['"narrative voice" means:', ['صوت سردي', 'أسلوب', 'نبرة'], 'صوت سردي', 'صوت سردي.']
 ]),
@@ -1619,7 +1619,7 @@ L(98, 'المراجعة: مفردات متقدمة', [
   ['المرونة ضرورية.', 'Resilience is essential.'],
   ['الشمول مهم.', 'Inclusion is important.']
 ], [
-  ['___ is important.', ['Sustainability', 'Innovation', 'Inclusion'], 'Sustainability', 'الاستدامة.'],
+  ['The final review asks which principle protects resources for future generations: ___.', ['Sustainability', 'Innovation', 'Inclusion'], 'Sustainability', 'الاستدامة.'],
   ['___ is key to success.', ['Innovation', 'Resilience', 'Diversity'], 'Innovation', 'الابتكار.'],
   ['"accountability" means:', ['مساءلة', 'شفافية', 'تمكين'], 'مساءلة', 'مساءلة.'],
   ['"inclusion" means:', ['شمول', 'تنوع', 'تمكين'], 'شمول', 'شمول.']
