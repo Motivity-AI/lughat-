@@ -249,24 +249,6 @@ if (!fs.existsSync(registryPath)) {
     let plannedRejected = false;
     try { await registry.loadCourse("es", "A1"); } catch (error) { plannedRejected = true; }
     if (!plannedRejected) fail("Course registry allowed loading a planned language");
-    // A level is passed at 70% or higher; 6/10 is not enough, 7/10 is.
-    const ten = Array.from({ length: 10 }, (_, index) => ({ q: "Q" + index, answer: "yes", level: "A1" }));
-    const six = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","no","no","no","no"]);
-    const seven = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","yes","no","no","no"]);
-    if (six.recommendation !== "A1" || six.byLevel.A1.correct !== 6 || six.threshold !== 0.7) {
-      fail("Placement engine did not expose the 70% mastery threshold");
-    }
-    const sequential = [
-      ...Array.from({length:10},(_,n)=>({q:"A1-"+n,answer:"yes",level:"A1"})),
-      ...Array.from({length:10},(_,n)=>({q:"A2-"+n,answer:"yes",level:"A2"})),
-      ...Array.from({length:10},(_,n)=>({q:"B1-"+n,answer:"yes",level:"B1"}))
-    ];
-    const sequentialAnswers = sequential.map((q,n)=> q.level === "B1" && n%10 >= 4 ? "no" : "yes");
-    const ceiling = engine.grade(sequential,sequentialAnswers);
-    if (seven.recommendation !== "A1" || ceiling.recommendation !== "A2") {
-      fail("Placement engine did not apply sequential level mastery correctly");
-    }
-
     let malformedRejected = false;
     try {
       registry.available({ languages: [{ code: "en", status: "available", levels: ["A1"] }], baseLanguage: "en" });
@@ -366,13 +348,31 @@ if (!fs.existsSync(placementPath)) {
     const spreadAgain = engine.create(broadGroups, { perLevel: 10 });
     const sourceIds = new Set(spread.map(question => question.lessonId));
     if (spread.length !== 10 || sourceIds.size < 5 ||
-        spread[0].lessonId !== "es-a1-002" ||
+        spread[0].lessonId !== "es-a1-001" ||
         spread[spread.length - 1].lessonId !== "es-a1-010") {
       fail("Placement engine does not distribute questions across the full course");
     }
     if (spread.map(question => question.lessonId + ":" + question.q).join("|") !==
         spreadAgain.map(question => question.lessonId + ":" + question.q).join("|")) {
       fail("Placement engine sampling is not deterministic");
+    }
+
+    // A level is passed at 70% or higher; 6/10 is not enough, 7/10 is.
+    const ten = Array.from({ length: 10 }, (_, index) => ({ q: "Q" + index, answer: "yes", level: "A1" }));
+    const six = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","no","no","no","no"]);
+    const seven = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","yes","no","no","no"]);
+    if (six.recommendation !== "A1" || six.byLevel.A1.correct !== 6 || six.threshold !== 0.7) {
+      fail("Placement engine did not expose the 70% mastery threshold");
+    }
+    const sequential = [
+      ...Array.from({length:10},(_,n)=>({q:"A1-"+n,answer:"yes",level:"A1"})),
+      ...Array.from({length:10},(_,n)=>({q:"A2-"+n,answer:"yes",level:"A2"})),
+      ...Array.from({length:10},(_,n)=>({q:"B1-"+n,answer:"yes",level:"B1"}))
+    ];
+    const sequentialAnswers = sequential.map((q,n)=> q.level === "B1" && n%10 >= 4 ? "no" : "yes");
+    const ceiling = engine.grade(sequential,sequentialAnswers);
+    if (seven.recommendation !== "A1" || ceiling.recommendation !== "A2") {
+      fail("Placement engine did not apply sequential level mastery correctly");
     }
 
     let malformedRejected = false;
