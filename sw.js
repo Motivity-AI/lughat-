@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'lughat-app-v13';
+const CACHE_NAME = 'lughat-app-v14';
 const APP_SHELL = [
   './',
   './index.html',
@@ -10,6 +10,11 @@ const APP_SHELL = [
   './b1.js',
   './b2.js',
   './c1.js',
+  './it-a1.js',
+  './it-a2.js',
+  './it-b1.js',
+  './it-b2.js',
+  './it-c1.js',
   './locale-core.js',
   './course-registry.js',
   './learner-store.js',
