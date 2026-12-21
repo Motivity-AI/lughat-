@@ -320,14 +320,27 @@ function validLesson(L){
   if(!ok) console.warn('درس غير صالح تم تجاهله:', L&&L.id);
   return !!ok;
 }
-const seen=new Set();
-const ALL=ORD.flatMap(lv=>{
+let seen=new Set();
+let ALL=ORD.flatMap(lv=>{
   const src=sourceOf(lv);
   return src.filter(validLesson).filter(L=>!seen.has(L.id)&&seen.add(L.id))
     .map((L,i)=>({...L,lv,n:i+1,w:(L.w||[]).map(p=>[String(p[0]).trim(),String(p[1]).trim()])}));
 });
-const WORDS=ALL.flatMap(L=>L.w||[]);
-const IPA_MAP=(()=>{const map={};ALL.forEach(L=>{if(L._rich&&L._rich.ipa)Object.assign(map,L._rich.ipa)});return map})();
+let WORDS=ALL.flatMap(L=>L.w||[]);
+let IPA_MAP=(()=>{const map={};ALL.forEach(L=>{if(L._rich&&L._rich.ipa)Object.assign(map,L._rich.ipa)});return map})();
+let ACTIVE_LANGUAGE='en';
+let LANGUAGE_RUNTIME=null;
+function installCourseSession(session){
+  const nextSeen=new Set();
+  const nextAll=session.levels.flatMap(level=>(session.courses[level]||[]).map(adaptLesson).filter(validLesson).filter(item=>!nextSeen.has(item.id)&&nextSeen.add(item.id)).map((item,i)=>({...item,lv:level,n:i+1,w:(item.w||[]).map(pair=>[String(pair[0]).trim(),String(pair[1]).trim()])})));
+  if(!nextAll.length)throw new Error('The selected language has no valid lessons');
+  seen=nextSeen;ALL=nextAll;WORDS=ALL.flatMap(item=>item.w||[]);
+  IPA_MAP=(()=>{const map={};ALL.forEach(item=>{if(item._rich&&item._rich.ipa)Object.assign(map,item._rich.ipa)});return map})();
+  ACTIVE_LANGUAGE=session.code;
+  document.documentElement.lang=session.code;
+  document.documentElement.dir=session.direction||'ltr';
+  if('speechSynthesis' in window){speechSynthesis.cancel();pickVoice();}
+}
 
 /* ============================================================
    الحالة والتخزين
@@ -384,14 +397,15 @@ function sanitize(o){
 let S=load();
 let CLOUD=null,ct=0,cloudOn=false,installPrompt=null;
 const save=()=>{
-  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
-  try{window.LUGHAT_LEARNER_STORE?.write('en',S)}catch(e){}
-  if(CLOUD){clearTimeout(ct);ct=setTimeout(()=>CLOUD.set({json:JSON.stringify(S),xp:S.xp}).catch(()=>{}),2000)}
+  if(ACTIVE_LANGUAGE==='en')try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  try{window.LUGHAT_LEARNER_STORE?.write(ACTIVE_LANGUAGE,S)}catch(e){}
+  if(CLOUD&&ACTIVE_LANGUAGE==='en'){clearTimeout(ct);ct=setTimeout(()=>CLOUD.set({json:JSON.stringify(S),xp:S.xp}).catch(()=>{}),2000)}
 };
 async function initCloud(){
   try{
     const Y=window.SYNC;if(!Y)return;
     const d=await Y.load();
+    if(ACTIVE_LANGUAGE!=='en')return;
     if(d&&d.xp>S.xp){S=sanitize(d);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
     CLOUD={set:async o=>Y.save(JSON.parse(o.json))};cloudOn=true;save();
     if(view==='home'&&!rec)render();
@@ -432,8 +446,10 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 let VOICE=null;
 function pickVoice(){
   if(!('speechSynthesis' in window))return;
-  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,'en'):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
-  VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang==='en-US')||v[0]||null;
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  const prefix=locale.split('-')[0].toLowerCase();
+  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,ACTIVE_LANGUAGE):speechSynthesis.getVoices().filter(x=>String(x.lang||'').toLowerCase().startsWith(prefix)));
+  VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang===locale)||v[0]||null;
 }
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
@@ -446,7 +462,7 @@ function speak(t,r=.95){
   const url=(window.AUDIO||{})[t];
   if(url&&/^https:/.test(url)){try{const a=new Audio(url);a.playbackRate=r<.8?.75:1;a.play();return}catch(e){}}
   if(!('speechSynthesis' in window))return;
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get('en').speech:'en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
 }
 const spk=t=>`<span class="spk-wrap"><button class="spk" data-a="say" data-v="${esc(t)}" aria-label="استمع">🔊</button><button class="spk slow" data-a="say" data-v="${esc(t)}" data-r=".68" aria-label="استمع ببطء">🐢</button></span>`;
 const words=s=>window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.tokenize(s):String(s||'').toLowerCase().replace(/[^a-z0-9'\\s]/g,' ').split(/\\s+/).filter(Boolean);
@@ -771,7 +787,7 @@ let LANGUAGE_CATALOGUE=null;
 function languagePicker(){
   if(!LANGUAGE_CATALOGUE)return '<div class="card"><h3>🌍 تعلّم لغات العالم</h3><p style="color:var(--mute);margin:0">جارٍ تحميل قائمة اللغات...</p></div>';
   return '<section class="card" aria-labelledby="languageHeading"><h3 id="languageHeading">🌍 تعلّم لغات العالم</h3><p style="color:var(--mute);font-size:12px;margin:0 0 10px">اختر من المناهج المنشورة. اللغات قيد الإعداد ستُفتح بعد اكتمال المحتوى والاختبارات.</p><div class="language-grid">'+LANGUAGE_CATALOGUE.languages.map(item=>{
-    const ready=item.status==='available',selected=ready&&item.code==='en';
+    const ready=item.status==='available',selected=ready&&item.code===ACTIVE_LANGUAGE;
     return '<button class="language-option '+(selected?'active':'')+'" '+(ready?'data-a="language" data-v="'+esc(item.code)+'"':'disabled')+(selected?' aria-current="true"':'')+'><span class="language-names"><span>'+esc(item.nativeName||item.name)+'</span><small>'+esc(item.name)+'</small></span><span class="language-status">'+(ready?'متاحة':'قريباً')+'</span></button>';
   }).join('')+'</div></section>';
 }
@@ -1106,11 +1122,24 @@ const A={
     document.documentElement.dataset.theme=n;S.theme=n;save();
   },
   sound(){S.sound=!S.sound;save();AUDIO_CTX.click();render()},
-  language(v){
+  async language(v){
     const item=LANGUAGE_CATALOGUE&&LUGHAT_COURSE_REGISTRY.language(LANGUAGE_CATALOGUE,v);
     if(!item||item.status!=='available'){msg='هذا المنهج لم يُنشر بعد.';render();return}
-    if(item.code!=='en'){msg='هذا المسار لم يكتمل ربطه بمحرك التعلم بعد.';render();return}
-    msg='أنت تتعلم الإنجليزية حالياً.';render();
+    if(item.code===ACTIVE_LANGUAGE){msg='أنت تستخدم هذا المنهج بالفعل.';render();return}
+    if(!LANGUAGE_RUNTIME){msg='محرك تبديل المناهج غير جاهز بعد.';render();return}
+    if(view==='lesson'||view==='place'){msg='أنهِ النشاط الحالي أو عُد للرئيسية قبل تبديل اللغة.';render();return}
+    msg='جارٍ تحميل المنهج وحفظ تقدمك...';render();
+    try{
+      const result=await LANGUAGE_RUNTIME.switchTo(item.code);
+      if(result.status==='superseded')return;
+      if(ACTIVE_LANGUAGE!==item.code)throw new Error('Language activation did not commit');
+      try{localStorage.removeItem(SESSION_KEY)}catch(e){}
+      S=result.session.progress?sanitize(result.session.progress):def();
+      if(!result.session.progress)S.activeLv=result.session.levels[0];
+      if(!result.session.levels.includes(S.activeLv))S.activeLv=result.session.levels[0];
+      if('speechSynthesis' in window)pickVoice();
+      save();msg='تم تفعيل منهج '+(item.nativeName||item.name)+' بنجاح.';view='home';render();
+    }catch(error){console.error('Language switch failed:',error);msg='تعذر تحميل المنهج. بقيت بياناتك ولغتك السابقة كما هي.';render();}
   },
   lv(v){S.activeLv=v;save();render()},
   start(v){const L=ALL.find(l=>l.id===v);if(L)begin(L,buildSteps(L))},
@@ -1325,7 +1354,7 @@ window.addEventListener('beforeinstallprompt',e=>{
   if(view==='home')render();
 });
 render();
-LUGHAT_COURSE_REGISTRY.loadCatalogue().then(data=>{LANGUAGE_CATALOGUE=data;if(view==='home')render()}).catch(error=>{console.warn('تعذر تحميل سجل اللغات:',error);LANGUAGE_CATALOGUE={languages:[{code:'en',name:'English',nativeName:'English',status:'available'}]};if(view==='home')render()});
+LUGHAT_COURSE_REGISTRY.loadCatalogue().then(data=>{LANGUAGE_CATALOGUE=data;LANGUAGE_RUNTIME=window.LUGHAT_LANGUAGE_RUNTIME.create({session:window.LUGHAT_COURSE_SESSION.create(),catalogue:async()=>LANGUAGE_CATALOGUE,apply:(prepared)=>{installCourseSession(prepared);}});if(view==='home')render()}).catch(error=>{console.warn('تعذر تحميل سجل اللغات:',error);LANGUAGE_CATALOGUE={languages:[{code:'en',name:'English',nativeName:'English',status:'available'}]};if(view==='home')render()});
 initCloud();
 
 setInterval(()=>{
