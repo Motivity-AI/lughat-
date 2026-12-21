@@ -315,6 +315,108 @@ L(30, 'Proyecto A1: mi vida y mis planes — مشروع A1: حياتي وخطط�
   ['«Por la tarde» تعني…',['بعد الظهر','في الصباح','في منتصف الليل'],'بعد الظهر','Por la tarde تستخدم لفترة بعد الظهر.'],
   ['«El sábado voy al centro» تعني…',['يوم السبت أذهب إلى وسط المدينة','يوم الأحد أعمل في المكتب','غداً أعود إلى المنزل'],'يوم السبت أذهب إلى وسط المدينة','Voy هو تصريف ir مع yo، وal centro تعني إلى وسط المدينة.']
 ])
+,
+
+L(31, 'El aula y el aprendizaje — الصف والتعلم', [
+  ['el aula','الصف الدراسي'], ['el cuaderno','الدفتر'], ['el lápiz','قلم الرصاص'], ['la pizarra','السبورة'], ['la pregunta','السؤال'], ['la respuesta','الإجابة'], ['la tarea','الواجب'], ['el examen','الاختبار']
+], [
+  ['El profesor escribe una palabra en la pizarra.','يكتب المعلم كلمة على السبورة.'], ['Tengo un cuaderno nuevo.','لدي دفتر جديد.'], ['La tarea es fácil.','الواجب سهل.'], ['¿Puedes repetir la pregunta?','هل يمكنك إعادة السؤال؟']
+], [
+  ['«La pizarra» تعني…',['السبورة','الدفتر','القلم'],'السبورة','Pizarra هي السبورة التي يكتب عليها المعلم.'],
+  ['«El examen» تعني…',['الاختبار','الواجب','الإجابة'],'الاختبار','Examen هو الاختبار أو الامتحان.'],
+  ['«La respuesta» تعني…',['الإجابة','السؤال','الصف'],'الإجابة','Respuesta هي الإجابة، أما pregunta فهي السؤال.'],
+  ['«La tarea» تعني…',['الواجب','السبورة','الكتاب'],'الواجب','Tarea تعني الواجب أو المهمة الدراسية.']
+]),
+L(32, 'La frecuencia y los hábitos — التكرار والعادات', [
+  ['siempre','دائماً'], ['a menudo','غالباً'], ['a veces','أحياناً'], ['casi nunca','نادراً جداً'], ['nunca','أبداً'], ['temprano','مبكراً'], ['tarde','متأخراً / بعد الظهر'], ['después','بعد ذلك']
+], [
+  ['Siempre desayuno en casa.','أتناول الإفطار دائماً في المنزل.'], ['A menudo camino al trabajo.','غالباً أمشي إلى العمل.'], ['A veces estudio por la noche.','أحياناً أدرس في الليل.'], ['Nunca llego tarde a clase.','لا أتأخر أبداً عن الصف.']
+], [
+  ['«Siempre» تعني…',['دائماً','أحياناً','أبداً'],'دائماً','Siempre تدل على التكرار الدائم.'],
+  ['«A veces» تعني…',['أحياناً','غالباً','مبكراً'],'أحياناً','A veces تعني في بعض الأوقات.'],
+  ['«Nunca» تعني…',['أبداً','دائماً','بعد ذلك'],'أبداً','Nunca تنفي حدوث الفعل في أي وقت.'],
+  ['«Temprano» تعني…',['مبكراً','متأخراً','نادراً'],'مبكراً','Temprano تعني في وقت مبكر.']
+]),
+L(33, 'Los alimentos y las cantidades — الأطعمة والكميات', [
+  ['el arroz','الأرز'], ['las verduras','الخضروات'], ['la carne','اللحم'], ['el pescado','السمك'], ['un kilo de','كيلوغرام من'], ['un litro de','لتر من'], ['una botella de','زجاجة من'], ['un paquete de','عبوة من']
+], [
+  ['Quiero un kilo de arroz.','أريد كيلوغراماً من الأرز.'], ['Compramos verduras frescas.','نشتري خضروات طازجة.'], ['Necesito una botella de agua.','أحتاج إلى زجاجة ماء.'], ['¿Tiene un paquete de café?','هل لديك عبوة قهوة؟']
+], [
+  ['«Un kilo de arroz» تعني…',['كيلوغرام من الأرز','لتر من الأرز','زجاجة أرز'],'كيلوغرام من الأرز','Kilo وحدة وزن وتأتي بعدها de ثم اسم المادة.'],
+  ['«Las verduras» تعني…',['الخضروات','الفواكه','اللحوم'],'الخضروات','Verduras تعني الخضروات.'],
+  ['«Un litro de leche» تعني…',['لتر من الحليب','كيلوغرام من الحليب','زجاجة ماء'],'لتر من الحليب','Litro وحدة قياس حجم.'],
+  ['«El pescado» تعني…',['السمك','اللحم','الأرز'],'السمك','Pescado هو السمك كطعام.']
+]),
+L(34, 'Los servicios del barrio — خدمات الحي', [
+  ['la farmacia','الصيدلية'], ['el supermercado','السوبرماركت'], ['la biblioteca','المكتبة'], ['la oficina de correos','مكتب البريد'], ['la peluquería','صالون الحلاقة'], ['el parque','الحديقة'], ['cerca','قريب'], ['lejos','بعيد']
+], [
+  ['La farmacia está cerca del supermercado.','الصيدلية قريبة من السوبرماركت.'], ['Leo en la biblioteca los sábados.','أقرأ في المكتبة أيام السبت.'], ['La oficina de correos está lejos.','مكتب البريد بعيد.'], ['Los niños juegan en el parque.','الأطفال يلعبون في الحديقة.']
+], [
+  ['«La farmacia» تعني…',['الصيدلية','المكتبة','الحديقة'],'الصيدلية','Farmacia هي الصيدلية.'],
+  ['«Lejos» تعني…',['بعيد','قريب','مفتوح'],'بعيد','Lejos عكس cerca.'],
+  ['«La oficina de correos» هي…',['مكتب البريد','المستشفى','المتجر'],'مكتب البريد','Correos تعني البريد، والعبارة هي مكتب البريد.'],
+  ['«Cerca del supermercado» تعني…',['بالقرب من السوبرماركت','داخل السوبرماركت','بعيداً عن السوبرماركت'],'بالقرب من السوبرماركت','Cerca de تعني بالقرب من، وdel اختصار de + el.']
+]),
+L(35, 'El teléfono y la comunicación digital — الهاتف والتواصل الرقمي', [
+  ['el teléfono móvil','الهاتف المحمول'], ['llamar','يتصل'], ['enviar','يرسل'], ['el mensaje','الرسالة'], ['el correo electrónico','البريد الإلكتروني'], ['la pantalla','الشاشة'], ['la contraseña','كلمة المرور'], ['cargar el teléfono','يشحن الهاتف']
+], [
+  ['Te envío un mensaje ahora.','سأرسل لك رسالة الآن.'], ['Mi teléfono móvil está en la mesa.','هاتفي المحمول على الطاولة.'], ['Necesito cargar el teléfono.','أحتاج إلى شحن الهاتف.'], ['¿Puedes llamar a Ana?','هل يمكنك الاتصال بآنا؟']
+], [
+  ['«Enviar» تعني…',['يرسل','يتصل','يشحن'],'يرسل','Enviar هو الفعل الذي يعني يرسل.'],
+  ['«La contraseña» تعني…',['كلمة المرور','الشاشة','الرسالة'],'كلمة المرور','Contraseña هي كلمة المرور المستخدمة للدخول.'],
+  ['«Cargar el teléfono» تعني…',['يشحن الهاتف','يطفئ الهاتف','يشتري الهاتف'],'يشحن الهاتف','Cargar تعني يشحن عند الحديث عن بطارية الهاتف.'],
+  ['«El correo electrónico» هو…',['البريد الإلكتروني','البريد الورقي فقط','رقم الهاتف'],'البريد الإلكتروني','Correo electrónico هو البريد عبر الإنترنت.']
+]),
+L(36, 'Las emociones y los estados — المشاعر والحالات', [
+  ['contento','سعيد (مذكر)'], ['contenta','سعيدة (مؤنث)'], ['triste','حزين'], ['preocupado','قلق'], ['ocupado','مشغول'], ['libre','متفرغ / حر'], ['tranquilo','هادئ'], ['nervioso','متوتر']
+], [
+  ['Estoy contenta porque hoy es viernes.','أنا سعيدة لأن اليوم الجمعة.'], ['Mi hermano está ocupado ahora.','أخي مشغول الآن.'], ['¿Estás preocupado por el examen?','هل أنت قلق بشأن الاختبار؟'], ['Estamos tranquilos en casa.','نحن هادئون في المنزل.']
+], [
+  ['«Estoy contento» تعني…',['أنا سعيد','أنا مشغول','أنا مريض'],'أنا سعيد','Contento صفة تصف شعور المتحدث المذكر.'],
+  ['«Ocupado» تعني…',['مشغول','متفرغ','حزين'],'مشغول','Ocupado تعني أن الشخص لديه ما يشغله.'],
+  ['«Triste» تعني…',['حزين','سعيد','هادئ'],'حزين','Triste تعني حزين وتستخدم للمذكر والمؤنث.'],
+  ['اختر: Mi hermana está ___.',['contenta','contento','contentos'],'contenta','الصفة تطابق hermana وهي مؤنث مفرد.']
+]),
+L(37, 'Las tareas de casa — الأعمال المنزلية', [
+  ['limpiar','ينظف'], ['cocinar','يطبخ'], ['lavar','يغسل'], ['ordenar','يرتب'], ['abrir','يفتح'], ['cerrar','يغلق'], ['sacar la basura','يخرج القمامة'], ['poner la mesa','يجهز المائدة']
+], [
+  ['Limpio mi habitación los sábados.','أنظف غرفتي أيام السبت.'], ['Mi padre cocina la cena.','أبي يطبخ العشاء.'], ['¿Puedes poner la mesa?','هل يمكنك تجهيز المائدة؟'], ['Cerramos la puerta por la noche.','نغلق الباب في الليل.']
+], [
+  ['«Limpiar» تعني…',['ينظف','يطبخ','يغسل'],'ينظف','Limpiar هو الفعل الذي يعني التنظيف.'],
+  ['«Sacar la basura» تعني…',['يخرج القمامة','يغسل الملابس','يرتب الغرفة'],'يخرج القمامة','Sacar تعني يخرج، وbasura تعني القمامة.'],
+  ['«Poner la mesa» تعني…',['يجهز المائدة','يغلق النافذة','ينظف الأرض'],'يجهز المائدة','التعبير يعني وضع الأطباق والأدوات استعداداً للطعام.'],
+  ['«Abrir» هو عكس…',['cerrar','lavar','cocinar'],'cerrar','Abrir تعني يفتح، وعكسها cerrar أي يغلق.']
+]),
+L(38, 'Demostrativos y objetos cotidianos — أسماء الإشارة والأشياء اليومية', [
+  ['este','هذا (مذكر)'], ['esta','هذه (مؤنث)'], ['estos','هؤلاء / هذه (جمع مذكر)'], ['estas','هذه (جمع مؤنث)'], ['eso','ذلك / هذا الشيء'], ['la llave','المفتاح'], ['la mochila','الحقيبة المدرسية'], ['el reloj','الساعة']
+], [
+  ['Este libro es interesante.','هذا الكتاب مثير للاهتمام.'], ['Esta mochila es nueva.','هذه الحقيبة جديدة.'], ['¿Cuánto cuestan estos zapatos?','كم سعر هذه الأحذية؟'], ['Estas llaves son de mi madre.','هذه المفاتيح تخص أمي.']
+], [
+  ['«Esta» تستخدم مع اسم…',['مؤنث مفرد','مذكر مفرد','مذكر جمع'],'مؤنث مفرد','Esta اسم إشارة مؤنث مفرد.'],
+  ['اختر: ___ reloj es nuevo.',['Este','Esta','Estas'],'Este','Reloj اسم مذكر مفرد، لذلك نستخدم este.'],
+  ['«La llave» تعني…',['المفتاح','الحقيبة','الساعة'],'المفتاح','Llave هي المفتاح.'],
+  ['«Estos zapatos» تعني…',['هذه الأحذية','هذا الحذاء','هذه الحقيبة'],'هذه الأحذية','Estos تستخدم مع اسم مذكر جمع مثل zapatos.']
+]),
+L(39, 'La ropa según el tiempo — الملابس بحسب الطقس', [
+  ['el abrigo','المعطف'], ['el paraguas','المظلة'], ['la camiseta','القميص الخفيف'], ['los calcetines','الجوارب'], ['las botas','الأحذية الطويلة'], ['ponerse','يرتدي'], ['quitarse','يخلع'], ['porque','لأن']
+], [
+  ['Me pongo el abrigo porque hace frío.','أرتدي المعطف لأن الجو بارد.'], ['Lleva un paraguas porque llueve.','يحمل مظلة لأن المطر يهطل.'], ['Me quito las botas en casa.','أخلع الحذاء الطويل في المنزل.'], ['En verano usamos camisetas ligeras.','في الصيف نرتدي قمصاناً خفيفة.']
+], [
+  ['«El abrigo» تعني…',['المعطف','المظلة','الجوارب'],'المعطف','Abrigo هو المعطف الذي يلبس في البرد.'],
+  ['«Ponerse» تعني…',['يرتدي','يخلع','يغسل'],'يرتدي','Ponerse يستخدم للتعبير عن ارتداء الملابس.'],
+  ['«Me quito las botas» تعني…',['أخلع الحذاء الطويل','أرتدي المعطف','أشتري الجوارب'],'أخلع الحذاء الطويل','Quitarse يعني خلع ما يرتديه الشخص.'],
+  ['«El paraguas» هو…',['المظلة','المعطف','القميص'],'المظلة','Paraguas هي المظلة التي تحمي من المطر.']
+]),
+L(40, 'Proyecto A1: comunicarme en situaciones cotidianas — مشروع A1: التواصل في المواقف اليومية', [
+  ['resolver una situación','يحل موقفاً'], ['pedir información','يطلب معلومات'], ['explicar una necesidad','يوضح حاجة'], ['describir una rutina','يصف روتيناً'], ['hacer una compra','يقوم بعملية شراء'], ['dar una dirección','يعطي عنواناً'], ['expresar una emoción','يعبر عن شعور'], ['mantener una conversación','يحافظ على محادثة']
+], [
+  ['Buenos días, necesito una botella de agua y un kilo de arroz.','صباح الخير، أحتاج إلى زجاجة ماء وكيلوغرام من الأرز.'], ['La farmacia está cerca del parque, a la derecha.','الصيدلية قريبة من الحديقة، إلى اليمين.'], ['Estoy un poco cansado, pero quiero estudiar español.','أنا متعب قليلاً، لكنني أريد دراسة الإسبانية.'], ['Gracias por la información. ¡Hasta luego!','شكراً على المعلومات. أراك لاحقاً!']
+], [
+  ['ما العبارة المناسبة لطلب معلومات؟',['¿Puede ayudarme, por favor?','Tengo una camisa azul','Son las tres'],'¿Puede ayudarme, por favor?','هذه صيغة مهذبة لطلب المساعدة أو المعلومات.'],
+  ['«Un kilo de arroz» تستخدم عند…',['شراء كمية من الطعام','السؤال عن الوقت','وصف المشاعر'],'شراء كمية من الطعام','Kilo وحدة وزن تستخدم عند التسوق.'],
+  ['«A la derecha» تعني…',['إلى اليمين','إلى اليسار','إلى الأمام'],'إلى اليمين','Derecha تعني اليمين.'],
+  ['أي عبارة تنهي المحادثة بأدب؟',['Gracias por la información. ¡Hasta luego!','¿Cuánto cuesta?','Estoy en casa.'],'Gracias por la información. ¡Hasta luego!','الشكر ثم الوداع طريقة مناسبة لإنهاء محادثة يومية.']
+])
 
 );
 })();
