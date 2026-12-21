@@ -590,12 +590,12 @@ L(57, 'Describir personalidad y comportamiento — وصف الشخصية وال�
   ['«Comportarse» تعني…',['يتصرف','يقرر','يتذكر'],'يتصرف','Comportarse تشير إلى طريقة سلوك الشخص.']
 ]),
 L(58, 'Costumbres y normas sociales — العادات والقواعد الاجتماعية', [
-  ['la costumbre local','العادة المحلية'], ['ser puntual','يكون دقيقاً في المواعيد'], ['dar la mano','يص握افح'], ['saludar con un beso','يحيي بقبلة'], ['quitarse los zapatos','يخلع الحذاء'], ['la norma social','القاعدة الاجتماعية'], ['respetar','يحترم'], ['acostumbrarse','يعتاد']
+  ['la costumbre local','العادة المحلية'], ['ser puntual','يكون دقيقاً في المواعيد'], ['dar la mano','يصافح'], ['saludar con un beso','يحيي بقبلة'], ['quitarse los zapatos','يخلع الحذاء'], ['la norma social','القاعدة الاجتماعية'], ['respetar','يحترم'], ['acostumbrarse','يعتاد']
 ], [
   ['En algunas culturas es importante ser puntual.','في بعض الثقافات من المهم الالتزام بالمواعيد.'], ['En mi familia solemos saludar con un abrazo.','في أسرتي نعتاد التحية بالعناق.'], ['Es necesario respetar las normas locales.','من الضروري احترام القواعد المحلية.'], ['Me estoy acostumbrando a las costumbres de aquí.','أنا أعتاد على عادات هذا المكان.']
 ], [
   ['«Ser puntual» تعني…',['يلتزم بالمواعيد','يصل متأخراً','يتحدث بسرعة'],'يلتزم بالمواعيد','Puntual تعني دقيقاً في الوقت.'],
-  ['«Dar la mano» تعني…',['يص握افح','يعطي هدية','يمد يده لالتقاط شيء'],'يص握افح','Dar la mano تعبير يعني المصافحة.'],
+  ['«Dar la mano» تعني…',['يصافح','يعطي هدية','يمد يده لالتقاط شيء'],'يصافح','Dar la mano تعبير يعني المصافحة.'],
   ['«Respetar» تعني…',['يحترم','يتجاهل','يغير'],'يحترم','Respetar تعني إظهار الاحترام للقواعد أو الأشخاص.'],
   ['«La norma social» تعني…',['القاعدة الاجتماعية','العادة الشخصية فقط','القانون التجاري'],'القاعدة الاجتماعية','Norma social هي قاعدة سلوك متعارف عليها في المجتمع.']
 ]),
