@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "LUGHAT GLOBAL Curriculum Framework",
+  "alignment": "CEFR-informed learning outcomes; internal placement estimates are not formal CEFR certification.",
+  "principles": [
+    "Teach communicative ability, not isolated grammar rules.",
+    "Every lesson must have one observable outcome and a realistic context.",
+    "Progress from recognition to controlled production and then independent use.",
+    "Recycle vocabulary through spaced retrieval without copying identical assessment items.",
+    "Balance listening, speaking, reading and writing across each level.",
+    "Use inclusive, culturally varied contexts and avoid unexplained idioms."
+  ],
+  "lessonStandard": {
+    "requiredComponents": [
+      "learningOutcome",
+      "context",
+      "explicitInstruction",
+      "examples",
+      "guidedPractice",
+      "independentProduction",
+      "retrievalReview",
+      "feedback"
+    ],
+    "minimumVocabulary": 5,
+    "minimumContextualExamples": 3,
+    "minimumPracticeItems": 4,
+    "practiceVariety": [
+      "recognition",
+      "meaningInContext",
+      "formOrGrammar",
+      "productiveUse"
+    ],
+    "assessmentRules": [
+      "one clearly defensible answer",
+      "plausible distractors",
+      "explanation for the correct answer",
+      "avoid repeated generic sentence frames",
+      "do not test untaught material"
+    ]
+  },
+  "levels": [
+    {
+      "level": "A1",
+      "canDo": [
+        "Introduce oneself and exchange basic personal information.",
+        "Understand familiar words and simple phrases when spoken clearly.",
+        "Read short notices, labels and simple messages.",
+        "Write basic sentences and complete simple forms."
+      ],
+      "languageFocus": [
+        "alphabet and sound-letter awareness",
+        "be and have",
+        "present simple",
+        "basic questions and negation",
+        "articles and singular/plural",
+        "basic prepositions"
+      ],
+      "vocabularyDomains": [
+        "personal information",
+        "family",
+        "home",
+        "food",
+        "time",
+        "daily routines",
+        "places",
+        "shopping"
+      ]
+    },
+    {
+      "level": "A2",
+      "canDo": [
+        "Handle routine exchanges about familiar needs and activities.",
+        "Describe background, surroundings and recent experiences in simple terms.",
+        "Understand short texts and common everyday information.",
+        "Write connected simple sentences about familiar topics."
+      ],
+      "languageFocus": [
+        "past simple and past continuous",
+        "future plans and predictions",
+        "comparatives and superlatives",
+        "modals for advice and possibility",
+        "countable and uncountable nouns",
+        "gerunds and infinitives"
+      ],
+      "vocabularyDomains": [
+        "travel",
+        "health",
+        "work",
+        "education",
+        "services",
+        "weather",
+        "hobbies",
+        "transport"
+      ]
+    },
+    {
+      "level": "B1",
+      "canDo": [
+        "Manage most situations likely to arise while travelling or living independently.",
+        "Describe experiences, events, hopes and plans with reasons.",
+        "Understand the main points of clear standard input on familiar matters.",
+        "Write straightforward connected text and explain an opinion."
+      ],
+      "languageFocus": [
+        "perfect and continuous aspect",
+        "conditionals",
+        "reported speech",
+        "passives",
+        "relative clauses",
+        "discourse markers",
+        "verb patterns"
+      ],
+      "vocabularyDomains": [
+        "society",
+        "media",
+        "technology",
+        "environment",
+        "employment",
+        "culture",
+        "relationships",
+        "public services"
+      ]
+    },
+    {
+      "level": "B2",
+      "canDo": [
+        "Interact with fluency and spontaneity in sustained discussion.",
+        "Explain and defend viewpoints with supporting arguments.",
+        "Understand the main ideas of complex texts on concrete and abstract topics.",
+        "Produce clear detailed writing with coherent structure and appropriate register."
+      ],
+      "languageFocus": [
+        "complex clause structures",
+        "advanced modality",
+        "inversion and emphasis",
+        "hedging and stance",
+        "collocation and phrasal verbs",
+        "argument structure",
+        "register control"
+      ],
+      "vocabularyDomains": [
+        "business",
+        "policy",
+        "science",
+        "economics",
+        "leadership",
+        "journalism",
+        "sustainability",
+        "academic communication"
+      ]
+    },
+    {
+      "level": "C1",
+      "canDo": [
+        "Understand demanding extended texts and implicit meaning.",
+        "Express ideas fluently and flexibly for social, academic and professional purposes.",
+        "Use language effectively with control of organisation, cohesion and register.",
+        "Produce well-structured detailed texts on complex subjects."
+      ],
+      "languageFocus": [
+        "nuanced modality and stance",
+        "rhetorical organisation",
+        "idiomatic and collocational precision",
+        "cohesion and information structure",
+        "pragmatics and politeness",
+        "synthesis and paraphrase",
+        "critical evaluation"
+      ],
+      "vocabularyDomains": [
+        "research",
+        "ethics",
+        "governance",
+        "technology and society",
+        "law",
+        "international relations",
+        "advanced professional communication",
+        "literary and critical discourse"
+      ]
+    }
+  ],
+  "skills": {
+    "listening": "Recognise gist, detail, speaker intention and discourse cues at the level-appropriate pace.",
+    "speaking": "Build intelligible, relevant responses; develop fluency, interaction and pronunciation.",
+    "reading": "Use skimming, scanning, inference and close reading on level-appropriate texts.",
+    "writing": "Develop accurate sentences, coherent paragraphs, register and revision strategies."
+  }
+}
