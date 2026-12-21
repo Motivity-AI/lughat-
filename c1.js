@@ -735,7 +735,7 @@ L(45, 'الأمن السيبراني', [
   ['الثغرة خطيرة.', 'The vulnerability is serious.'],
   ['التهديدات تتزايد.', 'Threats are increasing.']
 ], [
-  ['For an inclusive school, ___ is a priority.', ['Cybersecurity', 'Malware', 'Phishing'], 'Cybersecurity', 'أمن سيبراني.'],
+  ['In an inclusive school, ___ is a priority.', ['Cybersecurity', 'Malware', 'Phishing'], 'Cybersecurity', 'أمن سيبراني.'],
   ['Banks use end-to-end ___ to protect confidential customer transactions.', ['Encryption', 'Phishing', 'Threat'], 'Encryption', 'تشفير.'],
   ['"vulnerability" means:', ['ثغرة', 'تهديد', 'اختراق'], 'ثغرة', 'ثغرة.'],
   ['"phishing" means:', ['تصيد', 'تشفير', 'مصادقة'], 'تصيد', 'تصيد.']
@@ -1381,7 +1381,7 @@ L(85, 'البلاغة والتأثير', [
   ['العاطفة تؤثر.', 'Pathos influences.']
 ], [
   ['___ is the art of persuasion.', ['Rhetoric', 'Ethos', 'Logos'], 'Rhetoric', 'بلاغة.'],
-  ['For a sustainable development strategy, ___ is fundamental.', ['Ethos', 'Pathos', 'Irony'], 'Ethos', 'مصداقية.'],
+  ['In classical rhetoric, ___ establishes a speaker’s credibility:', ['Ethos', 'Pathos', 'Irony'], 'Ethos', 'مصداقية.'],
   ['"pathos" means:', ['عاطفة', 'منطق', 'مصداقية'], 'عاطفة', 'عاطفة.'],
   ['"understatement" means:', ['تهوين', 'سخرية', 'تكرار'], 'تهوين', 'تهوين.']
 ]),
