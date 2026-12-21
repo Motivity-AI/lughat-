@@ -154,5 +154,136 @@ L(10, 'La routine quotidiana — الروتين اليومي والمضارع', 
   ['Quale espressione indica la colazione?', ['fare colazione', 'fare dormire', 'fare stazione'], 'fare colazione', 'Fare colazione تعني يتناول الإفطار.'],
   ['Completa: «Luca ___ alle undici».', ['dorme', 'dormi', 'dormo'], 'dorme', 'مع Luca (هو) نستخدم dorme من dormire.']
 ])
+,
+L(11, 'La casa e le stanze — المنزل والغرف', [
+  ['la casa','المنزل'], ['la cucina','المطبخ'], ['il bagno','الحمّام'], ['la camera da letto','غرفة النوم'], ['il soggiorno','غرفة المعيشة'], ['la porta','الباب'], ['la finestra','النافذة'], ['il tavolo','الطاولة']
+], [
+  ['La cucina è piccola ma luminosa.','المطبخ صغير لكنه مضيء.'],
+  ['La mia camera ha una grande finestra.','غرفة نومي بها نافذة كبيرة.'],
+  ['Il bagno è vicino alla camera.','الحمّام قريب من الغرفة.'],
+  ['Nel soggiorno c’è un divano.','توجد أريكة في غرفة المعيشة.']
+], [
+  ['Dove si cucina?',['In cucina','In bagno','In camera'],'In cucina','Cucina هي المطبخ، وفيه نُعد الطعام.'],
+  ['«La finestra» significa…',['النافذة','الباب','الطاولة'],'النافذة','Finestra تعني نافذة.'],
+  ['Completa: «Apro ___ porta».',['la','il','lo'],'la','Porta اسم مؤنث، لذلك نقول la porta.'],
+  ['«La camera da letto» è…',['غرفة النوم','غرفة المعيشة','المطبخ'],'غرفة النوم','Camera da letto تعني غرفة النوم.']
+]),
+L(12, 'La città e i negozi — المدينة والمتاجر', [
+  ['il supermercato','السوبرماركت'], ['il negozio','المتجر'], ['il mercato','السوق'], ['la banca','البنك'], ['l’ospedale','المستشفى'], ['l’ufficio postale','مكتب البريد'], ['il parco','الحديقة'], ['il centro','وسط المدينة']
+], [
+  ['Compro il pane al supermercato.','أشتري الخبز من السوبرماركت.'],
+  ['La banca è in centro.','البنك في وسط المدينة.'],
+  ['Il parco è aperto oggi.','الحديقة مفتوحة اليوم.'],
+  ['Dov’è l’ufficio postale?','أين مكتب البريد؟']
+], [
+  ['Dove compri il pane?',['Al supermercato','All’ospedale','In banca'],'Al supermercato','Il supermercato هو السوبرماركت.'],
+  ['«L’ospedale» significa…',['المستشفى','المتجر','الحديقة'],'المستشفى','Ospedale تعني المستشفى.'],
+  ['Quale parola indica «وسط المدينة»?',['il centro','il mercato','il parco'],'il centro','Centro تعني المركز أو وسط المدينة.'],
+  ['«Il negozio» è…',['المتجر','مكتب البريد','البنك'],'المتجر','Negozio تعني متجر.']
+]),
+L(13, 'Giorni, mesi e date — الأيام والشهور والتواريخ', [
+  ['lunedì','الاثنين'], ['martedì','الثلاثاء'], ['mercoledì','الأربعاء'], ['giovedì','الخميس'], ['venerdì','الجمعة'], ['sabato','السبت'], ['domenica','الأحد'], ['il mese','الشهر']
+], [
+  ['Oggi è lunedì.','اليوم الاثنين.'],
+  ['Il corso inizia a settembre.','تبدأ الدورة في سبتمبر.'],
+  ['La riunione è venerdì mattina.','الاجتماع صباح الجمعة.'],
+  ['Il mio compleanno è il cinque maggio.','عيد ميلادي في الخامس من مايو.']
+], [
+  ['Qual è il giorno dopo martedì?',['mercoledì','lunedì','venerdì'],'mercoledì','Mercoledì هو الأربعاء، ويأتي بعد martedì.'],
+  ['«Domenica» significa…',['الأحد','السبت','الخميس'],'الأحد','Domenica هو يوم الأحد.'],
+  ['Completa: «Oggi ___ venerdì».',['è','sono','ho'],'è','نستخدم è للمفرد: Oggi è venerdì.'],
+  ['«Il mese» significa…',['الشهر','الأسبوع','السنة'],'الشهر','Mese تعني الشهر.']
+]),
+L(14, 'L’ora e gli orari — الساعة والمواعيد', [
+  ['che ore sono?','كم الساعة؟'], ['è l’una','الساعة الواحدة'], ['sono le due','الساعة الثانية'], ['mezzogiorno','الظهر'], ['mezzanotte','منتصف الليل'], ['e mezzo','والنصف'], ['un quarto','ربع ساعة'], ['in punto','تماماً']
+], [
+  ['Che ore sono? Sono le otto.','كم الساعة؟ إنها الثامنة.'],
+  ['La lezione comincia alle nove e mezza.','يبدأ الدرس في التاسعة والنصف.'],
+  ['Pranzo a mezzogiorno.','أتناول الغداء عند الظهر.'],
+  ['Il treno parte alle sei in punto.','ينطلق القطار في السادسة تماماً.']
+], [
+  ['Come chiedi l’ora?',['Che ore sono?','Quanto anni hai?','Dove vai?'],'Che ore sono?','Che ore sono? هي الصيغة الشائعة للسؤال عن الوقت.'],
+  ['«Mezzanotte» indica…',['منتصف الليل','الظهر','الصباح'],'منتصف الليل','Mezzanotte تعني منتصف الليل.'],
+  ['«Sono le tre» significa…',['الساعة الثالثة','الساعة الواحدة','الساعة الخامسة'],'الساعة الثالثة','Sono le tre تعني إنها الثالثة.'],
+  ['«In punto» significa…',['تماماً','تقريباً','متأخراً'],'تماماً','In punto تُستخدم للدلالة على الوقت المحدد تماماً.']
+]),
+L(15, 'La famiglia e le persone — وصف الأشخاص والعائلة', [
+  ['alto','طويل القامة'], ['basso','قصير القامة'], ['giovane','شاب'], ['anziano','مسن'], ['simpatico','ودود / لطيف'], ['gentile','مهذب'], ['capelli','شعر'], ['occhi','عيون']
+], [
+  ['Mio fratello è alto e sportivo.','أخي طويل القامة ورياضي.'],
+  ['Mia nonna ha i capelli bianchi.','جدتي شعرها أبيض.'],
+  ['La nuova collega è molto gentile.','الزميلة الجديدة مهذبة جداً.'],
+  ['Ha gli occhi verdi.','لديه/لديها عينان خضراوان.']
+], [
+  ['«Alto» descrive una persona…',['طويلة القامة','قصيرة القامة','متعبة'],'طويلة القامة','Alto تعني طويل القامة.'],
+  ['«Capelli» significa…',['الشعر','العينان','اليدان'],'الشعر','Capelli تعني شعر الرأس.'],
+  ['Qual è il contrario di «giovane»?',['anziano','alto','gentile'],'anziano','Anziano تعني مسن، وهي تقابل giovane في هذا السياق.'],
+  ['«Gentile» descrive una persona…',['مهذبة','غاضبة','جائعة'],'مهذبة','Gentile تعني لطيفاً أو مهذباً.']
+]),
+L(16, 'Vestiti e colori — الملابس والألوان', [
+  ['la camicia','القميص'], ['i pantaloni','السروال'], ['la giacca','السترة'], ['le scarpe','الأحذية'], ['il vestito','الفستان / اللباس'], ['rosso','أحمر'], ['blu','أزرق'], ['nero','أسود']
+], [
+  ['Oggi indosso una camicia bianca.','أرتدي اليوم قميصاً أبيض.'],
+  ['Le scarpe sono nere.','الأحذية سوداء.'],
+  ['Preferisco la giacca blu.','أفضل السترة الزرقاء.'],
+  ['Questo vestito è rosso.','هذا الفستان أحمر.']
+], [
+  ['«Le scarpe» significa…',['الأحذية','القمصان','القبعات'],'الأحذية','Scarpe هي جمع scarpa وتعني الأحذية.'],
+  ['Quale colore significa «أزرق»?',['blu','rosso','nero'],'blu','Blu هو اللون الأزرق.'],
+  ['Completa: «Una ___ bianca».',['camicia','pantaloni','scarpe'],'camicia','Camicia مؤنث مفرد، وتناسبها una.'],
+  ['«Nero» significa…',['أسود','أبيض','أحمر'],'أسود','Nero هو اللون الأسود للمذكر المفرد.']
+]),
+L(17, 'Fare acquisti — التسوق والشراء', [
+  ['quanto costa?','كم سعره؟'], ['il prezzo','السعر'], ['costare','يكلّف'], ['comprare','يشتري'], ['pagare','يدفع'], ['contanti','نقداً'], ['la carta','البطاقة'], ['lo sconto','الخصم']
+], [
+  ['Quanto costa questa borsa?','كم سعر هذه الحقيبة؟'],
+  ['Pago con la carta, grazie.','سأدفع بالبطاقة، شكراً.'],
+  ['C’è uno sconto su questo prodotto?','هل يوجد خصم على هذا المنتج؟'],
+  ['Compro due bottiglie d’acqua.','أشتري زجاجتي ماء.']
+], [
+  ['«Il prezzo» significa…',['السعر','الحجم','اللون'],'السعر','Prezzo تعني السعر.'],
+  ['Come dici «أدفع نقداً»?',['Pago in contanti','Pago la strada','Compro contanti'],'Pago in contanti','In contanti تعني نقداً.'],
+  ['«Lo sconto» è…',['الخصم','الإيصال','المتجر'],'الخصم','Sconto تعني خصماً أو تخفيضاً.'],
+  ['Quale verbo significa «يشتري»?',['comprare','pagare','costare'],'comprare','Comprare هو فعل يشتري.']
+]),
+L(18, 'Trasporti e viaggi — المواصلات والسفر', [
+  ['il treno','القطار'], ['l’autobus','الحافلة'], ['la metropolitana','المترو'], ['il biglietto','التذكرة'], ['la fermata','الموقف'], ['partire','يغادر'], ['arrivare','يصل'], ['il viaggio','الرحلة']
+], [
+  ['Prendo l’autobus per andare al lavoro.','أستقل الحافلة للذهاب إلى العمل.'],
+  ['Il treno arriva alle dieci.','يصل القطار في العاشرة.'],
+  ['Dov’è la fermata della metropolitana?','أين محطة المترو؟'],
+  ['Devo comprare un biglietto.','يجب أن أشتري تذكرة.']
+], [
+  ['«Il treno» significa…',['القطار','الحافلة','السيارة'],'القطار','Treno تعني القطار.'],
+  ['«La fermata» è…',['الموقف','التذكرة','المطار'],'الموقف','Fermata تعني موقف الحافلة أو محطة التوقف.'],
+  ['Quale verbo significa «يصل»?',['arrivare','partire','comprare'],'arrivare','Arrivare تعني يصل، وpartire تعني يغادر.'],
+  ['«Il biglietto» significa…',['التذكرة','الرحلة','الشارع'],'التذكرة','Biglietto تعني تذكرة.']
+]),
+L(19, 'Tempo atmosferico e stagioni — الطقس والفصول', [
+  ['il tempo','الطقس'], ['il sole','الشمس'], ['la pioggia','المطر'], ['il vento','الرياح'], ['fa caldo','الجو حار'], ['fa freddo','الجو بارد'], ['la primavera','الربيع'], ['l’inverno','الشتاء']
+], [
+  ['Oggi fa molto caldo.','الجو حار جداً اليوم.'],
+  ['In inverno fa freddo.','يكون الجو بارداً في الشتاء.'],
+  ['Domani c’è il sole.','ستكون الشمس مشرقة غداً.'],
+  ['Prendo l’ombrello perché piove.','آخذ المظلة لأن المطر يهطل.']
+], [
+  ['«Fa freddo» significa…',['الجو بارد','الجو حار','الجو مشمس'],'الجو بارد','Fa freddo تعني أن الطقس بارد.'],
+  ['«La pioggia» significa…',['المطر','الرياح','الشمس'],'المطر','Pioggia تعني المطر.'],
+  ['Quale stagione viene dopo l’inverno?',['la primavera','l’estate','l’autunno'],'la primavera','Primavera هو فصل الربيع ويأتي بعد الشتاء.'],
+  ['«C’è il sole» indica…',['الشمس مشرقة','هناك مطر','الجو عاصف'],'الشمس مشرقة','Sole تعني الشمس، والتعبير c’è il sole يصف الجو المشمس.']
+]),
+L(20, 'Hobby e tempo libero — الهوايات ووقت الفراغ', [
+  ['leggere','يقرأ'], ['ascoltare musica','يستمع إلى الموسيقى'], ['guardare un film','يشاهد فيلماً'], ['giocare','يلعب'], ['nuotare','يسبح'], ['cucinare','يطبخ'], ['camminare','يمشي'], ['nel tempo libero','في وقت الفراغ']
+], [
+  ['Nel tempo libero leggo un libro.','أقرأ كتاباً في وقت فراغي.'],
+  ['Mi piace ascoltare musica italiana.','أحب الاستماع إلى الموسيقى الإيطالية.'],
+  ['Il sabato gioco a calcio con gli amici.','ألعب كرة القدم مع الأصدقاء يوم السبت.'],
+  ['A mia sorella piace nuotare.','أختي تحب السباحة.']
+], [
+  ['«Leggere» significa…',['يقرأ','يكتب','يسبح'],'يقرأ','Leggere هو فعل يقرأ.'],
+  ['Come dici «أحب الموسيقى»?',['Mi piace la musica','Sono la musica','Ho musica'],'Mi piace la musica','Mi piace تعني يعجبني أو أحب.'],
+  ['«Nuotare» significa…',['يسبح','يمشي','يطبخ'],'يسبح','Nuotare تعني السباحة.'],
+  ['«Nel tempo libero» significa…',['في وقت الفراغ','في الصباح','في العمل'],'في وقت الفراغ','Tempo libero هو وقت الفراغ.']
+])
 );
 })();
