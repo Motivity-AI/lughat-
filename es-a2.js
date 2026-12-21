@@ -721,6 +721,108 @@ L(70, 'Proyecto A2: describir cambios y resolver gestiones — مشروع A2: و
   ['«Solicitaré una reparación» تعني…',['سأطلب إصلاحاً','طلبت إصلاحاً','أطلب إصلاحاً عادةً'],'سأطلب إصلاحاً','Solicitaré هي صيغة المستقبل من solicitar.'],
   ['«Llegar a una solución» تعني…',['يتوصل إلى حل','يبدأ مشكلة','يؤجل القرار'],'يتوصل إلى حل','Llegar a una solución تعبير يعني الوصول إلى حل.']
 ])
+,
+
+L(71, 'Perífrasis verbales: acabar de, volver a y seguir — تراكيب فعلية شائعة', [
+  ['acabar de hacer','انتهى للتو من فعل'], ['volver a intentar','يحاول مرة أخرى'], ['seguir trabajando','يواصل العمل'], ['dejar de fumar','يتوقف عن التدخين'], ['empezar a estudiar','يبدأ الدراسة'], ['ponerse a limpiar','يشرع في التنظيف'], ['la acción repetida','الفعل المتكرر'], ['la acción reciente','الفعل الحديث']
+], [
+  ['Acabo de llegar a casa.','وصلت إلى المنزل للتو.'], ['Voy a volver a intentarlo mañana.','سأحاول مرة أخرى غداً.'], ['Sigue trabajando aunque está cansado.','يواصل العمل رغم أنه متعب.'], ['Ha dejado de fumar este año.','توقف عن التدخين هذا العام.']
+], [
+  ['«Acabar de + infinitivo» تعني…',['فعل الشيء للتو','الاستمرار في الفعل','التوقف عن الفعل'],'فعل الشيء للتو','Acabar de تصف حدثاً وقع قبل لحظات.'],
+  ['«Volver a intentar» تعني…',['يحاول مرة أخرى','يتوقف عن المحاولة','يحاول للمرة الأولى'],'يحاول مرة أخرى','Volver a تعني تكرار الفعل.'],
+  ['«Seguir trabajando» تعني…',['يواصل العمل','يبدأ العمل','ينهي العمل'],'يواصل العمل','Seguir + gerundio تعبر عن استمرار النشاط.'],
+  ['«Dejar de fumar» تعني…',['يتوقف عن التدخين','يبدأ التدخين','يدخن أحياناً'],'يتوقف عن التدخين','Dejar de + infinitivo تعني التوقف عن ممارسة الفعل.']
+]),
+L(72, 'Ser y estar: diferencias de significado — فروق المعنى بين Ser وEstar', [
+  ['ser listo','يكون ذكياً'], ['estar listo','يكون مستعداً'], ['ser aburrido','يكون مملاً'], ['estar aburrido','يشعر بالملل'], ['ser bueno','يكون جيداً'], ['estar bueno','يكون لذيذاً / بصحة جيدة'], ['ser verde','يكون أخضر اللون'], ['estar verde','يكون غير ناضج']
+], [
+  ['Mi hermano es muy listo.','أخي ذكي جداً.'], ['¿Estás listo para salir?','هل أنت مستعد للخروج؟'], ['La película es aburrida.','الفيلم ممل.'], ['Estoy aburrido porque no hay nada que hacer.','أشعر بالملل لأنه لا يوجد ما أفعله.']
+], [
+  ['«Es listo» تعني…',['هو ذكي','هو مستعد الآن','هو متعب'],'هو ذكي','Ser listo يصف الذكاء، بينما estar listo تعني الاستعداد.'],
+  ['«Estoy listo» تعني…',['أنا مستعد','أنا ذكي','أنا مريض'],'أنا مستعد','Estar listo يصف حالة الاستعداد.'],
+  ['«La película es aburrida» تعني…',['الفيلم ممل','أنا أشعر بالملل','الفيلم ممتع'],'الفيلم ممل','Ser aburrido يصف الشيء بأنه يسبب الملل.'],
+  ['«Estoy aburrido» تعني…',['أشعر بالملل','أنا شخص ممل دائماً','الفيلم ممل'],'أشعر بالملل','Estar aburrido يصف شعور الشخص الحالي.']
+]),
+L(73, 'Adverbios de modo — ظروف الطريقة', [
+  ['cuidadosamente','بعناية'], ['rápidamente','بسرعة'], ['lentamente','ببطء'], ['claramente','بوضوح'], ['fácilmente','بسهولة'], ['correctamente','بشكل صحيح'], ['amablemente','بلطف'], ['la manera','الطريقة']
+], [
+  ['Lee las instrucciones cuidadosamente.','اقرأ التعليمات بعناية.'], ['El tren avanza rápidamente.','يتحرك القطار بسرعة.'], ['Explicó el problema claramente.','شرح المشكلة بوضوح.'], ['Puedes resolverlo fácilmente.','يمكنك حلها بسهولة.']
+], [
+  ['«Cuidadosamente» تعني…',['بعناية','بسرعة','بصعوبة'],'بعناية','ظرف الطريقة يوضح كيف يتم الفعل.'],
+  ['«Rápidamente» تعني…',['بسرعة','ببطء','بوضوح'],'بسرعة','Rápidamente مشتقة من rápido وتعني بسرعة.'],
+  ['«Correctamente» تعني…',['بشكل صحيح','بشكل عشوائي','بصوت مرتفع'],'بشكل صحيح','Correctamente تصف تنفيذ الفعل بطريقة صحيحة.'],
+  ['«La manera» تعني…',['الطريقة','النتيجة','السرعة'],'الطريقة','Manera هي الطريقة أو الأسلوب.']
+]),
+L(74, 'Obligaciones y ausencia de necesidad — الالتزام وعدم الضرورة', [
+  ['tener que','يجب أن'], ['hay que','من الضروري أن'], ['deber','ينبغي أن'], ['no hace falta','ليس من الضروري'], ['no es necesario','لا حاجة إلى'], ['estar obligado a','يكون ملزماً بـ'], ['la obligación','الالتزام'], ['la responsabilidad','المسؤولية']
+], [
+  ['Tenemos que entregar el proyecto el viernes.','يجب أن نسلم المشروع يوم الجمعة.'], ['Hay que llevar el documento de identidad.','من الضروري إحضار وثيقة الهوية.'], ['No hace falta reservar una mesa.','ليس من الضروري حجز طاولة.'], ['No es necesario llegar tan temprano.','لا حاجة إلى الوصول مبكراً جداً.']
+], [
+  ['«Hay que» تعبر عن…',['ضرورة عامة','رغبة شخصية فقط','حدث ماضٍ'],'ضرورة عامة','Hay que تستخدم للتعبير عن ضرورة عامة دون تحديد الفاعل.'],
+  ['«No hace falta» تعني…',['ليس من الضروري','من الضروري جداً','ممنوع'],'ليس من الضروري','Hace falta تعني يلزم، ونفيها يعني عدم الحاجة.'],
+  ['«Estar obligado a» تعني…',['يكون ملزماً بـ','يكون قادراً على','يرغب في'],'يكون ملزماً بـ','Obligado تعني ملزم أو مجبر.'],
+  ['«La responsabilidad» تعني…',['المسؤولية','الحرية','الفرصة'],'المسؤولية','Responsabilidad هي الواجب أو الالتزام تجاه أمر ما.']
+]),
+L(75, 'Hablar de noticias y medios — الحديث عن الأخبار ووسائل الإعلام', [
+  ['la noticia','الخبر'], ['el titular','العنوان الرئيسي'], ['la fuente','المصدر'], ['el periódico','الصحيفة'], ['la entrevista','المقابلة'], ['la actualidad','الأحداث الجارية'], ['publicar un artículo','ينشر مقالاً'], ['según el informe','وفقاً للتقرير']
+], [
+  ['He leído una noticia interesante esta mañana.','قرأت خبراً ممتعاً هذا الصباح.'], ['El titular no explica todos los detalles.','العنوان الرئيسي لا يشرح كل التفاصيل.'], ['Según el informe, la situación está mejorando.','وفقاً للتقرير، الوضع يتحسن.'], ['La periodista publicó una entrevista ayer.','نشرت الصحفية مقابلة أمس.']
+], [
+  ['«El titular» يعني…',['العنوان الرئيسي','المصدر','المقابلة'],'العنوان الرئيسي','Titular هو عنوان الخبر أو المقال.'],
+  ['«La fuente» تعني…',['المصدر','الصحيفة','النتيجة'],'المصدر','Fuente هي الجهة أو المرجع الذي جاءت منه المعلومة.'],
+  ['«Según el informe» تعني…',['وفقاً للتقرير','قبل التقرير','بعد المقابلة'],'وفقاً للتقرير','Según تعني بحسب أو وفقاً لـ.'],
+  ['«La actualidad» تعني…',['الأحداث الجارية','التاريخ القديم','الخيال'],'الأحداث الجارية','Actualidad تشير إلى الأمور والأخبار الحالية.']
+]),
+L(76, 'Verificar información y expresar dudas — التحقق من المعلومات والتعبير عن الشك', [
+  ['comprobar','يتحقق'], ['estar seguro de','يكون متأكداً من'], ['tener dudas','تساوره شكوك'], ['parece que','يبدو أن'], ['no estoy convencido','لست مقتنعاً'], ['la fuente fiable','المصدر الموثوق'], ['la información falsa','المعلومة الزائفة'], ['confirmar un dato','يؤكد معلومة']
+], [
+  ['Quiero comprobar si la información es correcta.','أريد التحقق مما إذا كانت المعلومة صحيحة.'], ['No estoy seguro de que sea la dirección correcta.','لست متأكداً من أن هذا هو العنوان الصحيح.'], ['Parece que el evento empieza más tarde.','يبدو أن الفعالية تبدأ في وقت لاحق.'], ['Es importante consultar una fuente fiable.','من المهم الرجوع إلى مصدر موثوق.']
+], [
+  ['«Comprobar» تعني…',['يتحقق','يخمن','يتجاهل'],'يتحقق','Comprobar تعني فحص صحة معلومة أو شيء.'],
+  ['«No estoy convencido» تعني…',['لست مقتنعاً','أنا متأكد','أنا موافق تماماً'],'لست مقتنعاً','Convencido تعني مقتنع.'],
+  ['«La fuente fiable» تعني…',['المصدر الموثوق','المصدر المجهول','المصدر القديم'],'المصدر الموثوق','Fiable تعني يمكن الاعتماد عليه.'],
+  ['«Parece que» تعني…',['يبدو أن','من المؤكد أن','من المستحيل أن'],'يبدو أن','Parece que تقدم انطباعاً أو احتمالاً.']
+]),
+L(77, 'Expresar planes alternativos — التعبير عن خطط بديلة', [
+  ['en caso de que','في حال أن'], ['si no funciona','إذا لم ينجح'], ['como alternativa','كبديل'], ['tener un plan B','يكون لديه خطة بديلة'], ['cambiar de idea','يغير رأيه'], ['buscar otra opción','يبحث عن خيار آخر'], ['la alternativa disponible','البديل المتاح'], ['por si acaso','تحسباً']
+], [
+  ['Lleva dinero en efectivo por si acaso.','احمل نقوداً نقدية تحسباً لأي طارئ.'], ['Si no funciona el tren, iremos en autobús.','إذا لم يعمل القطار، سنذهب بالحافلة.'], ['Como alternativa, podemos reservar otro hotel.','كبديل، يمكننا حجز فندق آخر.'], ['Tengo un plan B en caso de retraso.','لدي خطة بديلة في حال التأخير.']
+], [
+  ['«Por si acaso» تعني…',['تحسباً','بالتأكيد','في النهاية'],'تحسباً','Por si acaso تستخدم لاتخاذ احتياط لاحتمال حدوث شيء.'],
+  ['«Como alternativa» تعني…',['كبديل','بسبب ذلك','في البداية'],'كبديل','Alternativa تشير إلى خيار آخر.'],
+  ['«Cambiar de idea» تعني…',['يغير رأيه','يؤكد رأيه','ينسى موعده'],'يغير رأيه','Idea تعني فكرة أو رأي.'],
+  ['«Tener un plan B» تعني…',['لديه خطة بديلة','ليس لديه خطة','ألغى الخطة'],'لديه خطة بديلة','Plan B هو خيار احتياطي عند فشل الخطة الأولى.']
+]),
+L(78, 'Describir objetos y materiales — وصف الأشياء والمواد', [
+  ['de madera','من الخشب'], ['de metal','من المعدن'], ['de plástico','من البلاستيك'], ['de cristal','من الزجاج'], ['resistente','متين'], ['frágil','قابل للكسر'], ['ligero','خفيف الوزن'], ['pesado','ثقيل']
+], [
+  ['La mesa está hecha de madera.','الطاولة مصنوعة من الخشب.'], ['Este vaso es de cristal y es frágil.','هذا الكوب من الزجاج وهو قابل للكسر.'], ['La maleta es ligera y resistente.','الحقيبة خفيفة ومتينة.'], ['La puerta es de metal y bastante pesada.','الباب من المعدن وثقيل إلى حد كبير.']
+], [
+  ['«De madera» تعني…',['من الخشب','من المعدن','من الزجاج'],'من الخشب','Madera هي الخشب.'],
+  ['«Frágil» تعني…',['قابل للكسر','متين','ثقيل'],'قابل للكسر','Frágil تصف شيئاً سهل الكسر أو التلف.'],
+  ['«Ligero» تعني…',['خفيف الوزن','ثقيل','صلب جداً'],'خفيف الوزن','Ligero عكس pesado.'],
+  ['«Resistente» تعني…',['متين','هش','شفاف'],'متين','Resistente يصف شيئاً يتحمل الاستخدام أو الضغط.']
+]),
+L(79, 'Organizar un proyecto en equipo — تنظيم مشروع ضمن فريق', [
+  ['repartir tareas','يوزع المهام'], ['establecer un plazo','يحدد موعداً نهائياً'], ['hacer un seguimiento','يتابع التقدم'], ['compartir responsabilidades','يتشارك المسؤوليات'], ['el avance','التقدم'], ['el objetivo común','الهدف المشترك'], ['la reunión de seguimiento','اجتماع المتابعة'], ['cumplir el plazo','يلتزم بالموعد النهائي']
+], [
+  ['Vamos a repartir las tareas entre todos.','سنوزع المهام على الجميع.'], ['Tenemos que establecer un plazo realista.','علينا تحديد موعد نهائي واقعي.'], ['Hacemos una reunión de seguimiento cada semana.','نعقد اجتماع متابعة كل أسبوع.'], ['El equipo cumplió el plazo y alcanzó el objetivo.','التزم الفريق بالموعد وحقق الهدف.']
+], [
+  ['«Repartir tareas» تعني…',['يوزع المهام','يؤجل العمل','يلغي المشروع'],'يوزع المهام','Repartir تعني تقسيم شيء بين عدة أشخاص.'],
+  ['«Hacer un seguimiento» تعني…',['يتابع التقدم','يبدأ مشروعاً','ينهي الاجتماع'],'يتابع التقدم','Seguimiento هو متابعة سير العمل.'],
+  ['«El objetivo común» يعني…',['الهدف المشترك','المهمة الفردية','الموعد النهائي'],'الهدف المشترك','Común تعني مشتركاً بين عدة أشخاص.'],
+  ['«Cumplir el plazo» تعني…',['يلتزم بالموعد النهائي','يغير الموعد','يتأخر عن الموعد'],'يلتزم بالموعد النهائي','Cumplir تعني الوفاء بالموعد أو الالتزام به.']
+]),
+L(80, 'Proyecto A2: explicar, verificar y organizar — مشروع A2: الشرح والتحقق والتنظيم', [
+  ['presentar información','يعرض معلومات'], ['verificar una fuente','يتحقق من مصدر'], ['explicar una diferencia','يشرح اختلافاً'], ['organizar un proyecto','ينظم مشروعاً'], ['repartir responsabilidades','يوزع المسؤوليات'], ['prever un problema','يتوقع مشكلة'], ['proponer una alternativa','يقترح بديلاً'], ['evaluar el resultado','يقيّم النتيجة']
+], [
+  ['Primero verificamos la información y después presentamos el informe.','نتحقق أولاً من المعلومات ثم نقدم التقرير.'], ['Aunque tuvimos dificultades, cumplimos el plazo.','رغم أننا واجهنا صعوبات، التزمنا بالموعد النهائي.'], ['Si surge un problema, tenemos una alternativa preparada.','إذا ظهرت مشكلة، لدينا بديل جاهز.'], ['Al final evaluamos el resultado y compartimos lo aprendido.','في النهاية نقيّم النتيجة ونتشارك ما تعلمناه.']
+], [
+  ['«Verificar una fuente» تعني…',['يتحقق من مصدر','ينشر خبراً','يكتب عنواناً'],'يتحقق من مصدر','Verificar تعني التأكد من صحة المصدر.'],
+  ['«Aunque tuvimos dificultades» تعني…',['رغم أننا واجهنا صعوبات','لأننا لم نواجه صعوبات','قبل أن نبدأ'],'رغم أننا واجهنا صعوبات','Aunque تقدم فكرة متعارضة مع النتيجة اللاحقة.'],
+  ['«Surge un problema» تعني…',['تظهر مشكلة','تختفي المشكلة','نحل المشكلة'],'تظهر مشكلة','Surgir تعني الظهور أو الحدوث.'],
+  ['«Evaluar el resultado» تعني…',['يقيّم النتيجة','يؤجل النتيجة','يخفي النتيجة'],'يقيّم النتيجة','Evaluar تعني تقدير جودة أو أثر شيء.']
+])
 
 );
 })();
