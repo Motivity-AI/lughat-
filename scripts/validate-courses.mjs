@@ -334,6 +334,29 @@ if (!fs.existsSync(placementPath)) {
     if (result.correct !== 4 || result.total !== 10 || result.recommendation !== "A2") {
       fail("Placement engine produced an incorrect CEFR recommendation");
     }
+
+    // Regression: placement sampling must cover the full course, not only the
+    // first few lessons. The same input must produce the same assessment.
+    const broadGroups = { A1: Array.from({ length: 10 }, (_, index) => ({
+      id: "es-a1-" + String(index + 1).padStart(3, "0"),
+      c: [
+        ["Question " + index + "a?", ["yes", "no"], "yes", "Explanation"],
+        ["Question " + index + "b?", ["up", "down"], "up", "Explanation"]
+      ]
+    })) };
+    const spread = engine.create(broadGroups, { perLevel: 5 });
+    const spreadAgain = engine.create(broadGroups, { perLevel: 5 });
+    const sourceIds = new Set(spread.map(question => question.lessonId));
+    if (spread.length !== 5 || sourceIds.size < 5 ||
+        spread[0].lessonId !== "es-a1-001" ||
+        spread[spread.length - 1].lessonId !== "es-a1-010") {
+      fail("Placement engine does not distribute questions across the full course");
+    }
+    if (spread.map(question => question.lessonId + ":" + question.q).join("|") !==
+        spreadAgain.map(question => question.lessonId + ":" + question.q).join("|")) {
+      fail("Placement engine sampling is not deterministic");
+    }
+
     let malformedRejected = false;
     try { engine.create({ A1: [{ id: "bad", c: [["broken", ["x"], "missing"]] }] }); }
     catch (_) { malformedRejected = true; }
