@@ -17,7 +17,12 @@ for (const token of [
   "if(ACTIVE_LANGUAGE!=='en')return;",
   "result.status==='superseded'",
   'installCourseSession(prepared)',
-  "item.code===ACTIVE_LANGUAGE"
+  "item.code===ACTIVE_LANGUAGE",
+  'const nextWords=nextAll.flatMap',
+  'const nextIpa=(()=>',
+  'rootElement.lang=session.code',
+  'seen=nextSeen;ALL=nextAll;WORDS=nextWords;IPA_MAP=nextIpa;ACTIVE_LANGUAGE=session.code',
+  "try{speechSynthesis.cancel();pickVoice()}catch(error)"
 ]) {
   assert.ok(inline.includes(token), 'missing multilingual runtime invariant: ' + token);
 }
