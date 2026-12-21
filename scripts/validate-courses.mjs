@@ -71,8 +71,8 @@ for (const level of levels) {
     if (!Array.isArray(lesson.s) || lesson.s.length < 3) {
       malformed++; fail(`${lesson.id}: expected at least three example sentences`);
     }
-    if (!Array.isArray(lesson.c) || lesson.c.length < 3) {
-      malformed++; fail(`${lesson.id}: expected at least three practice questions`);
+    if (!Array.isArray(lesson.c) || lesson.c.length < 4) {
+      malformed++; fail(`${lesson.id}: expected at least four practice questions`);
     }
     const vocabulary = (lesson.w || []).map(pair => String(pair?.[0] || "").trim().toLocaleLowerCase());
     if (new Set(vocabulary).size !== vocabulary.length) {
