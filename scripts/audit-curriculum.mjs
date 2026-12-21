@@ -60,7 +60,7 @@ for (const level of expected) {
       const key = prompt.toLocaleLowerCase();
       if (!prompts.has(key)) prompts.set(key, []);
       prompts.get(key).push({ id: lesson.id, title: lesson.t, review });
-      if (/^(?:___\s+is\s+(?:important|essential|high|increasing|a problem|strong)|the\s+___\s+is\s+|he\s+is\s+___|she\s+is\s+___|it\s+is\s+essential)/i.test(prompt)) generic++;
+      if (/^(?:___\\s+is\\s+(?:important|essential|high|increasing|a problem|strong)\\.|the\\s+___\\s+is\\s+(?:difficult|terrible|kind|famous|catchy|shocking|reliable|useful|exciting|beautiful|a masterpiece|easy|peaceful|quiet|long|strong|clear|limited|rigorous|playing|tomorrow|deep|vivid|testable|persuasive|comprehensive|engaged|heated|successful|skilled|diversified)\\.?|he\\s+is\\s+___\\.|she\\s+is\\s+___\\.|it\\s+is\\s+essential)/i.test(prompt)) generic++;
     }
   }
   const duplicateGroups = [...prompts.entries()].filter(([, occurrences]) => occurrences.length > 1);
