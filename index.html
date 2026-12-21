@@ -339,7 +339,6 @@ function installCourseSession(session){
   ACTIVE_LANGUAGE=session.code;
   document.documentElement.lang=session.code;
   document.documentElement.dir=session.direction||'ltr';
-  if(session.levels.includes(S.activeLv)===false)S.activeLv=session.levels[0];
   if('speechSynthesis' in window){speechSynthesis.cancel();pickVoice();}
 }
 
@@ -406,6 +405,7 @@ async function initCloud(){
   try{
     const Y=window.SYNC;if(!Y)return;
     const d=await Y.load();
+    if(ACTIVE_LANGUAGE!=='en')return;
     if(d&&d.xp>S.xp){S=sanitize(d);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
     CLOUD={set:async o=>Y.save(JSON.parse(o.json))};cloudOn=true;save();
     if(view==='home'&&!rec)render();
@@ -446,8 +446,10 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 let VOICE=null;
 function pickVoice(){
   if(!('speechSynthesis' in window))return;
-  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,ACTIVE_LANGUAGE):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
-  VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang==='en-US')||v[0]||null;
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  const prefix=locale.split('-')[0].toLowerCase();
+  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,ACTIVE_LANGUAGE):speechSynthesis.getVoices().filter(x=>String(x.lang||'').toLowerCase().startsWith(prefix)));
+  VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang===locale)||v[0]||null;
 }
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
@@ -1131,6 +1133,7 @@ const A={
       const result=await LANGUAGE_RUNTIME.switchTo(item.code);
       if(result.status==='superseded')return;
       if(ACTIVE_LANGUAGE!==item.code)throw new Error('Language activation did not commit');
+      try{localStorage.removeItem(SESSION_KEY)}catch(e){}
       S=result.session.progress?sanitize(result.session.progress):def();
       if(!result.session.progress)S.activeLv=result.session.levels[0];
       if(!result.session.levels.includes(S.activeLv))S.activeLv=result.session.levels[0];
