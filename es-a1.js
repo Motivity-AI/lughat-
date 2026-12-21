@@ -723,6 +723,108 @@ L(70, 'Proyecto A1: viajar y resolver situaciones — مشروع A1: السفر 
   ['«¿Cómo llego allí?» تعني…',['كيف أصل إلى هناك؟','متى أصل؟','كم السعر؟'],'كيف أصل إلى هناك؟','Cómo تسأل عن الطريقة، وllego تعني أصل.'],
   ['ما العبارة المناسبة لشكر المساعدة؟',['Muchas gracias por ayudarme','¿Cuánto cuesta?','Estoy aburrido'],'Muchas gracias por ayudarme','هذه عبارة مباشرة ومهذبة للشكر على المساعدة.']
 ])
+,
+
+L(71, 'Estar + gerundio: acciones de ahora — الأفعال المستمرة الآن', [
+  ['estoy hablando','أنا أتحدث الآن'], ['estás leyendo','أنت تقرأ الآن'], ['está comiendo','هو يأكل الآن'], ['estamos trabajando','نحن نعمل الآن'], ['están estudiando','هم يدرسون الآن'], ['ahora mismo','في هذه اللحظة'], ['en este momento','في هذا الوقت'], ['todavía','ما زال']
+], [
+  ['Estoy aprendiendo español ahora mismo.','أنا أتعلم الإسبانية في هذه اللحظة.'], ['Mi madre está cocinando en la cocina.','أمي تطبخ في المطبخ الآن.'], ['Estamos esperando el autobús.','نحن ننتظر الحافلة.'], ['Los niños están jugando en el parque.','الأطفال يلعبون في الحديقة الآن.']
+], [
+  ['«Estoy hablando» تعني…',['أنا أتحدث الآن','أنا أتحدث كل يوم','سأتحدث غداً'],'أنا أتحدث الآن','Estar + gerundio يصف فعلاً يحدث في الوقت الحالي.'],
+  ['«Ahora mismo» تعني…',['في هذه اللحظة','غداً','أمس'],'في هذه اللحظة','Ahora mismo تشير إلى الوقت الحالي مباشرة.'],
+  ['اختر: Ellos ___ español.',['están estudiando','está estudiando','estoy estudiando'],'están estudiando','مع ellos نستخدم están ثم صيغة gerundio.'],
+  ['«Todavía» تعني…',['ما زال','أبداً','أخيراً'],'ما زال','Todavía تشير إلى استمرار الحالة أو الفعل.']
+]),
+L(72, 'Verbos útiles: venir, salir y poner — أفعال مفيدة: يأتي ويخرج ويضع', [
+  ['venir','يأتي'], ['salir','يخرج'], ['poner','يضع'], ['vengo','آتي'], ['salgo','أخرج'], ['pongo','أضع'], ['la mesa','الطاولة'], ['la chaqueta','السترة']
+], [
+  ['Vengo a tu casa después del trabajo.','آتي إلى منزلك بعد العمل.'], ['Salgo de casa a las siete.','أخرج من المنزل في السابعة.'], ['Pongo las llaves en la mesa.','أضع المفاتيح على الطاولة.'], ['Me pongo la chaqueta porque hace frío.','أرتدي السترة لأن الجو بارد.']
+], [
+  ['«Vengo» تعني…',['آتي','أخرج','أضع'],'آتي','Vengo هو تصريف venir مع yo.'],
+  ['«Salgo de casa» تعني…',['أخرج من المنزل','أعود إلى المنزل','أنظف المنزل'],'أخرج من المنزل','Salgo هو تصريف salir مع yo.'],
+  ['«Pongo las llaves» تعني…',['أضع المفاتيح','أبحث عن المفاتيح','أشتري المفاتيح'],'أضع المفاتيح','Pongo هو تصريف poner مع yo.'],
+  ['«Me pongo la chaqueta» تعني…',['أرتدي السترة','أخلع السترة','أغسل السترة'],'أرتدي السترة','Ponerse تعني ارتداء الملابس.']
+]),
+L(73, 'La tecnología y el internet — التقنية والإنترنت', [
+  ['el ordenador','الحاسوب'], ['el portátil','الحاسوب المحمول'], ['internet','الإنترنت'], ['la página web','صفحة الويب'], ['buscar información','يبحث عن معلومات'], ['descargar','ينزّل'], ['la aplicación','التطبيق'], ['la conexión','الاتصال']
+], [
+  ['Uso el ordenador para estudiar.','أستخدم الحاسوب للدراسة.'], ['La conexión a internet es lenta.','اتصال الإنترنت بطيء.'], ['Descargo una aplicación en el móvil.','أنزّل تطبيقاً على الهاتف.'], ['Busco información para mi trabajo.','أبحث عن معلومات لعملي.']
+], [
+  ['«El portátil» يعني…',['الحاسوب المحمول','الهاتف الثابت','التلفاز'],'الحاسوب المحمول','Portátil هو الحاسوب الذي يمكن حمله بسهولة.'],
+  ['«Descargar» تعني…',['ينزّل','يرسل','يطبع'],'ينزّل','Descargar تعني تنزيل ملف أو تطبيق.'],
+  ['«La conexión» تعني…',['الاتصال','الشاشة','كلمة المرور'],'الاتصال','Conexión تشير إلى الاتصال بالشبكة أو الإنترنت.'],
+  ['«Buscar información» تعني…',['يبحث عن معلومات','يحذف ملفاً','يشاهد فيلماً'],'يبحث عن معلومات','Buscar تعني يبحث عن شيء.']
+]),
+L(74, 'La música y la cultura — الموسيقى والثقافة', [
+  ['la canción','الأغنية'], ['el cantante','المغني'], ['el concierto','الحفل الموسيقي'], ['el instrumento','الآلة الموسيقية'], ['el cine','السينما'], ['la película','الفيلم'], ['el teatro','المسرح'], ['la entrada','التذكرة']
+], [
+  ['Escucho una canción española.','أستمع إلى أغنية إسبانية.'], ['El concierto empieza a las ocho.','يبدأ الحفل الموسيقي في الثامنة.'], ['La película es muy divertida.','الفيلم ممتع جداً.'], ['Compramos dos entradas para el teatro.','اشترينا تذكرتين للمسرح.']
+], [
+  ['«El concierto» يعني…',['الحفل الموسيقي','الفيلم','الكتاب'],'الحفل الموسيقي','Concierto هو عرض موسيقي مباشر.'],
+  ['«La canción» تعني…',['الأغنية','الآلة','المسرح'],'الأغنية','Canción هي الأغنية.'],
+  ['«El teatro» يعني…',['المسرح','السينما','المتحف'],'المسرح','Teatro هو المسرح.'],
+  ['«El cantante» هو…',['المغني','المشاهد','الممثل'],'المغني','Cantante هو الشخص الذي يغني.']
+]),
+L(75, 'Alojarse y reservar — الإقامة والحجز', [
+  ['alojarse','يقيم'], ['reservar una habitación','يحجز غرفة'], ['la habitación doble','غرفة مزدوجة'], ['la habitación individual','غرفة فردية'], ['la fecha de entrada','تاريخ الوصول'], ['la fecha de salida','تاريخ المغادرة'], ['el ascensor','المصعد'], ['el desayuno incluido','الإفطار مشمول']
+], [
+  ['Quiero reservar una habitación doble.','أريد حجز غرفة مزدوجة.'], ['La fecha de entrada es el lunes.','تاريخ الوصول يوم الاثنين.'], ['¿Dónde está el ascensor?','أين المصعد؟'], ['¿Tiene el desayuno incluido?','هل الإفطار مشمول؟']
+], [
+  ['«Habitación doble» تعني…',['غرفة مزدوجة','غرفة فردية','غرفة صغيرة'],'غرفة مزدوجة','Doble تعني مزدوج أو لشخصين.'],
+  ['«La fecha de salida» تعني…',['تاريخ المغادرة','تاريخ الوصول','تاريخ الحجز'],'تاريخ المغادرة','Salida هي المغادرة، وentrada هي الوصول.'],
+  ['«El ascensor» يعني…',['المصعد','السلم','الممر'],'المصعد','Ascensor هو المصعد.'],
+  ['«Desayuno incluido» تعني…',['الإفطار مشمول','الإفطار غير متاح','العشاء مشمول'],'الإفطار مشمول','Incluido تعني مشمولاً ضمن الخدمة أو السعر.']
+]),
+L(76, 'Pedir información en la ciudad — طلب المعلومات في المدينة', [
+  ['¿cómo puedo llegar?','كيف يمكنني الوصول؟'], ['¿está muy lejos?','هل هو بعيد جداً؟'], ['la parada','الموقف'], ['la línea','الخط'], ['el centro histórico','وسط المدينة التاريخي'], ['la entrada principal','المدخل الرئيسي'], ['gratuito','مجاني'], ['abierto','مفتوح']
+], [
+  ['¿Cómo puedo llegar al centro histórico?','كيف يمكنني الوصول إلى وسط المدينة التاريخي؟'], ['La parada está delante del hotel.','الموقف أمام الفندق.'], ['El museo está abierto hoy.','المتحف مفتوح اليوم.'], ['La entrada principal es gratuita.','المدخل الرئيسي مجاني.']
+], [
+  ['«La parada» في المواصلات تعني…',['الموقف','التذكرة','الخط'],'الموقف','Parada هي موقف الحافلة أو وسيلة النقل.'],
+  ['«¿Está muy lejos?» تعني…',['هل هو بعيد جداً؟','هل هو مفتوح؟','كم سعره؟'],'هل هو بعيد جداً؟','Lejos تعني بعيداً.'],
+  ['«Gratuito» تعني…',['مجاني','مغلق','مزدحم'],'مجاني','Gratuito تعني دون مقابل مالي.'],
+  ['«La entrada principal» تعني…',['المدخل الرئيسي','المخرج الخلفي','الموقف القريب'],'المدخل الرئيسي','Principal تعني رئيسي أو أساسي.']
+]),
+L(77, 'Preferencias de comida y alergias — تفضيلات الطعام والحساسية', [
+  ['soy alérgico a','لدي حساسية من (مذكر)'], ['soy alérgica a','لدي حساسية من (مؤنث)'], ['sin azúcar','بدون سكر'], ['sin leche','بدون حليب'], ['vegetariano','نباتي'], ['picante','حار'], ['suave','خفيف / غير حار'], ['los frutos secos','المكسرات']
+], [
+  ['Soy alérgica a los frutos secos.','لدي حساسية من المكسرات.'], ['Quiero un café sin azúcar.','أريد قهوة بدون سكر.'], ['¿Este plato es vegetariano?','هل هذا الطبق نباتي؟'], ['Prefiero la comida suave, no picante.','أفضل الطعام الخفيف غير الحار.']
+], [
+  ['«Sin leche» تعني…',['بدون حليب','مع الحليب','حليب ساخن'],'بدون حليب','Sin تعني بدون.'],
+  ['«Picante» تصف طعاماً…',['حاراً','حلواً','بارداً'],'حاراً','Picante تعني حاراً من حيث التوابل.'],
+  ['«Vegetariano» تعني…',['نباتي','مالح','مشوي'],'نباتي','Vegetariano يصف الطعام الذي لا يحتوي على لحوم.'],
+  ['«Los frutos secos» تعني…',['المكسرات','الفواكه الطازجة','الخضروات'],'المكسرات','Frutos secos تعني المكسرات مثل اللوز والجوز.']
+]),
+L(78, 'Ordenar el tiempo y las actividades — ترتيب الوقت والأنشطة', [
+  ['antes de','قبل'], ['después de','بعد'], ['durante','أثناء'], ['por fin','أخيراً / في النهاية'], ['al principio','في البداية'], ['más tarde','لاحقاً'], ['esta semana','هذا الأسبوع'], ['la próxima semana','الأسبوع القادم']
+], [
+  ['Antes de trabajar, desayuno.','قبل العمل أتناول الإفطار.'], ['Después de clase voy a la biblioteca.','بعد الدرس أذهب إلى المكتبة.'], ['Durante el viaje escucho música.','أثناء الرحلة أستمع إلى الموسيقى.'], ['La próxima semana visitamos a nuestros amigos.','الأسبوع القادم نزور أصدقاءنا.']
+], [
+  ['«Antes de» تعني…',['قبل','بعد','أثناء'],'قبل','Antes de تستخدم لتحديد ما يحدث قبل حدث آخر.'],
+  ['«Durante» تعني…',['أثناء','قبل','لاحقاً'],'أثناء','Durante تحدد الفترة التي يحدث فيها شيء.'],
+  ['«Al principio» تعني…',['في البداية','في النهاية','الأسبوع القادم'],'في البداية','Principio تعني البداية.'],
+  ['«La próxima semana» تعني…',['الأسبوع القادم','هذا الأسبوع','الأسبوع الماضي'],'الأسبوع القادم','Próxima تعني القادم أو التالي.']
+]),
+L(79, 'Hacer una receta sencilla — إعداد وصفة بسيطة', [
+  ['primero','أولاً'], ['añadir','يضيف'], ['después','بعد ذلك'], ['mezclar bien','يخلط جيداً'], ['calentar','يسخن'], ['servir','يقدم الطعام'], ['listo','جاهز'], ['¡buen provecho!','بالهناء والشفاء']
+], [
+  ['Primero, corta las verduras.','أولاً، قطّع الخضروات.'], ['Añade un poco de sal.','أضف قليلاً من الملح.'], ['Mezcla bien y calienta la sopa.','اخلط جيداً وسخّن الحساء.'], ['La comida está lista. ¡Buen provecho!','الطعام جاهز. بالهناء والشفاء!']
+], [
+  ['«Añadir» تعني…',['يضيف','يقطع','يقدم'],'يضيف','Añadir تعني إضافة شيء إلى شيء آخر.'],
+  ['«Calentar» تعني…',['يسخن','يبرد','يغسل'],'يسخن','Calentar هو جعل الطعام أو الشراب ساخناً.'],
+  ['«Servir» تعني في الطعام…',['يقدم الطعام','يشتري الطعام','يقطع الطعام'],'يقدم الطعام','Servir تعني تقديم الطعام للآخرين.'],
+  ['«¡Buen provecho!» تقال…',['قبل أو أثناء تناول الطعام','عند المغادرة فقط','عند الاستيقاظ'],'قبل أو أثناء تناول الطعام','عبارة ودية تتمنى للآخرين وجبة شهية.']
+]),
+L(80, 'Proyecto A1: resolver una jornada de viaje — مشروع A1: إدارة يوم سفر', [
+  ['consultar el horario','يراجع جدول المواعيد'], ['hacer el registro','ينهي إجراءات التسجيل'], ['encontrar la puerta','يعثر على البوابة'], ['pedir indicaciones','يطلب الاتجاهات'], ['elegir un restaurante','يختار مطعماً'], ['explicar una alergia','يوضح حساسية'], ['confirmar la hora','يؤكد الوقت'], ['agradecer y despedirse','يشكر ويودع']
+], [
+  ['Consulto el horario y confirmo la hora de salida.','أراجع جدول المواعيد وأؤكد وقت المغادرة.'], ['En el aeropuerto encuentro la puerta de embarque.','في المطار أعثر على بوابة الصعود.'], ['En el restaurante explico que soy alérgico a los frutos secos.','في المطعم أوضح أن لدي حساسية من المكسرات.'], ['Pido indicaciones, doy las gracias y continúo mi viaje.','أطلب الاتجاهات وأشكر وأواصل رحلتي.']
+], [
+  ['«Consultar el horario» تعني…',['يراجع جدول المواعيد','يحجز غرفة','يطلب الطعام'],'يراجع جدول المواعيد','Consultar تعني يراجع أو يستعلم.'],
+  ['«La puerta de embarque» هي…',['بوابة الصعود','بوابة الفندق','باب القطار'],'بوابة الصعود','هي البوابة المخصصة للصعود إلى الطائرة.'],
+  ['«Soy alérgico a los frutos secos» تعني…',['لدي حساسية من المكسرات','أحب المكسرات','أشتري المكسرات'],'لدي حساسية من المكسرات','Alérgico a تعني لديه حساسية من شيء.'],
+  ['ما الترتيب الأنسب لإنهاء التفاعل؟',['pedir indicaciones, agradecer y despedirse','despedirse, pedir ayuda y saludar','comprar, dormir y estudiar'],'pedir indicaciones, agradecer y despedirse','الترتيب المنطقي هو طلب المعلومة ثم الشكر ثم الوداع.']
+])
 
 );
 })();
