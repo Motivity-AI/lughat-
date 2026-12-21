@@ -1664,7 +1664,7 @@ L(97, 'أنشطة نهاية الأسبوع', [
 ], [
   ['I ___ my family on weekends.', ['visit', 'visits', 'visiting'], 'visit', 'مع I نستخدم الفعل الأساسي.'],
   ['We ___ TV together.', ['watch', 'watches', 'watching'], 'watch', 'مع we نستخدم الفعل الأساسي.'],
-  ['In a weekend plan, “relax” means:',, 'يعمل', 'يذهب'], 'يسترخي', 'Relax = يسترخي.'],
+  ['In a weekend plan, “relax” means:', ['يسترخي', 'يعمل', 'ينام'], 'يسترخي', 'Relax = يسترخي.'],
   ['"go out" means:', ['يخرج', 'يدخل', 'ينام'], 'يخرج', 'Go out = يخرج.']
 ]),
 
