@@ -432,6 +432,52 @@ if (!fs.readFileSync(indexPath, "utf8").includes('src="learner-store.js"')) {
   fail("index.html does not load learner-store.js");
 }
 
+
+/* Verify the language-session adapter loads only published courses and restores scoped progress. */
+const sessionPath = path.join(root, "course-session.js");
+if (!fs.existsSync(sessionPath)) {
+  fail("Missing course-session.js");
+} else {
+  try {
+    const source = fs.readFileSync(sessionPath, "utf8");
+    new vm.Script(source, { filename: sessionPath });
+    const loaded = [];
+    const saved = new Map([["es", { xp: 42, done: ["es-a1-001"] }]]);
+    const registry = {
+      language(catalogue, code) { return catalogue.languages.find(item => item.code === code) || null; },
+      async loadCourse(code, level) { loaded.push(code + ":" + level); return [{ id: code + "-" + level.toLowerCase() + "-001" }]; }
+    };
+    const store = {
+      read(code) { return saved.get(code) || null; },
+      write(code, state) { saved.set(code, state); return state; }
+    };
+    const locale = { get(code) { return { speech: ({ es: "es-ES", it: "it-IT" })[code] || "en-US" }; } };
+    const sandbox = { window: {}, Promise, Map, Object, Array, JSON, Error, String };
+    vm.runInNewContext(source, sandbox, { timeout: 2000, filename: sessionPath });
+    const manager = sandbox.window.LUGHAT_COURSE_SESSION.create({ registry, store, locale });
+    const catalogue = { languages: [
+      { code: "es", name: "Spanish", nativeName: "Español", status: "available", direction: "ltr", levels: ["A1", "A2"] },
+      { code: "it", name: "Italian", nativeName: "Italiano", status: "planned", direction: "ltr", levels: [] }
+    ] };
+    const session = await manager.prepare("es", catalogue);
+    if (session.code !== "es" || session.speech !== "es-ES" ||
+        session.progress?.xp !== 42 || session.levels.length !== 2 ||
+        Object.keys(session.courses).length !== 2 || loaded.join("|") !== "es:A1|es:A2") {
+      fail("Multilingual session did not load course, locale, and scoped progress correctly");
+    }
+    manager.persist(session, { xp: 50, done: [] });
+    if (saved.get("es")?.xp !== 50) fail("Multilingual session did not persist to the active language namespace");
+    let plannedRejected = false;
+    try { await manager.prepare("it", catalogue); } catch (_) { plannedRejected = true; }
+    if (!plannedRejected || loaded.includes("it:A1")) fail("Multilingual session exposed a planned language");
+  } catch (error) {
+    fail("Multilingual session runtime test failed: " + error.message);
+  }
+}
+if (!fs.readFileSync(indexPath, "utf8").includes('src="course-session.js"')) {
+  fail("index.html does not load course-session.js");
+}
+
 const swPath = path.join(root, "sw.js");
 if (fs.existsSync(swPath)) {
   const sw = fs.readFileSync(swPath, "utf8");
