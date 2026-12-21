@@ -958,13 +958,13 @@ function vPlace(){
     const lv=S.recLv,pct=Math.round(place.score/total*100);
     const detail=place.levelResult?ORD.map(level=>{
       const r=place.levelResult.byLevel[level];
-      return r?`<span>${level}: ${r.correct}/${r.total}</span>`:'';
+      return r?`<span>${level}: ${r.correct}/${r.total} (${Math.round(r.correct/r.total*100)}%)</span>`:'';
     }).filter(Boolean).join(' · '):'';
     return `<div class="res"><div class="em">🎯</div>
       <h1>مستواك المرشح: ${esc(LV[lv])}</h1>
       <p style="color:var(--mute)">${place.score} من ${total} إجابة صحيحة (${pct}%)</p>
       <div class="rs"><div><b>${place.score}</b>صحيحة</div><div><b>${total-place.score}</b>خاطئة</div><div><b>${pct}%</b>النسبة</div></div>
-      ${detail?`<p style="color:var(--mute);font-size:12px">نتيجة كل مستوى: ${detail}</p>`:''}
+      ${detail?`<p style="color:var(--mute);font-size:12px">تفصيل الأداء حسب المستوى: ${detail} · معيار الاجتياز 70% لكل مستوى</p>`:''}
       <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button>
     </div>`;
   }
@@ -1121,7 +1121,7 @@ const A={
     if(window.LUGHAT_PLACEMENT_ENGINE){
       try{
         const groups=Object.fromEntries(ORD.map(level=>[level,ALL.filter(item=>item.lv===level)]));
-        questions=window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:5})
+        questions=window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:10})
           .map(item=>({q:item.q,o:item.options,a:item.answer,level:item.level,lessonId:item.lessonId}));
       }catch(error){
         console.warn('تعذر بناء اختبار المنهج؛ سيتم استخدام الاختبار الاحتياطي:',error);

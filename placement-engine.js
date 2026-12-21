@@ -13,7 +13,7 @@
 
   function create(groups, options) {
     if (!groups || typeof groups !== 'object' || Array.isArray(groups)) throw new Error('Course lesson groups are required');
-    const perLevel = Math.max(1, Math.min(20, Number(options && options.perLevel) || 5));
+    const perLevel = Math.max(1, Math.min(20, Number(options && options.perLevel) || 10));
     const questions = [];
     for (const level of LEVELS) {
       const lessons = groups[level] || groups[level.toLowerCase()] || [];
@@ -58,11 +58,11 @@
     for (const level of LEVELS) {
       const result = byLevel[level];
       if (!result || result.total === 0) break;
-      if (result.correct / result.total >= 0.6) recommendation = level;
+      if (result.correct / result.total >= 0.7) recommendation = level;
       else break;
     }
     const correct = questions.reduce((sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0), 0);
-    return Object.freeze({ correct, total: questions.length, percentage: Math.round(correct / questions.length * 100), recommendation, byLevel });
+    return Object.freeze({ correct, total: questions.length, percentage: Math.round(correct / questions.length * 100), recommendation, byLevel, threshold: 0.7 });
   }
 
   root.LUGHAT_PLACEMENT_ENGINE = Object.freeze({ levels: LEVELS, create, grade });
