@@ -32,5 +32,7 @@ jobs:
         run: node scripts/validate-italian-b1.mjs
       - name: Validate Italian B2 foundation batch
         run: node scripts/validate-italian-b2.mjs
+      - name: Validate Italian C1 foundation batch
+        run: node scripts/validate-italian-c1.mjs
       - name: Audit curriculum outcomes and content repetition
         run: node scripts/audit-curriculum.mjs
