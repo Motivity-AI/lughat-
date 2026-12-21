@@ -30,7 +30,7 @@ function validateLesson(lesson, language, level, index) {
   if (seenIds.has(lesson.id)) fail(label + ": duplicate lesson id " + lesson.id);
   seenIds.add(lesson.id);
 
-  for (const [field, minimum] of [["w", 5], ["s", 3], ["c", 3]]) {
+  for (const [field, minimum] of [["w", 5], ["s", 3], ["c", 4]]) {
     if (!Array.isArray(lesson[field]) || lesson[field].length < minimum) {
       fail(label + ": " + field + " requires at least " + minimum + " entries");
     }
