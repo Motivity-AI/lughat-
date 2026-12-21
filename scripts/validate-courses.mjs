@@ -347,9 +347,7 @@ if (!fs.existsSync(placementPath)) {
     const spread = engine.create(broadGroups, { perLevel: 10, seed: 42 });
     const spreadAgain = engine.create(broadGroups, { perLevel: 10, seed: 42 });
     const sourceIds = new Set(spread.map(question => question.lessonId));
-    if (spread.length !== 10 || sourceIds.size < 5 ||
-        spread[0].lessonId !== "es-a1-001" ||
-        spread[spread.length - 1].lessonId !== "es-a1-010") {
+    if (spread.length !== 10 || sourceIds.size !== 10) {
       fail("Placement engine does not distribute questions across the full course");
     }
     if (spread.map(question => question.lessonId + ":" + question.q).join("|") !==
