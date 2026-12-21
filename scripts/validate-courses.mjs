@@ -261,7 +261,7 @@ if (!fs.existsSync(registryPath)) {
       ...Array.from({length:10},(_,n)=>({q:"A2-"+n,answer:"yes",level:"A2"})),
       ...Array.from({length:10},(_,n)=>({q:"B1-"+n,answer:"yes",level:"B1"}))
     ];
-    const sequentialAnswers = sequential.map((q,n)=> q.level === "B1" && n%10 >= 3 ? "no" : "yes");
+    const sequentialAnswers = sequential.map((q,n)=> q.level === "B1" && n%10 >= 4 ? "no" : "yes");
     const ceiling = engine.grade(sequential,sequentialAnswers);
     if (seven.recommendation !== "A1" || ceiling.recommendation !== "A2") {
       fail("Placement engine did not apply sequential level mastery correctly");
