@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_A2;
 assert.ok(Array.isArray(lessons), 'Spanish A2 must register LESSONS_A2');
-assert.equal(lessons.length, 80, 'Spanish A2 foundation batch must contain eighty lessons');
+assert.equal(lessons.length, 90, 'Spanish A2 foundation batch must contain ninety lessons');
 const ids = new Set();
 let vocabulary = 0, examples = 0, checks = 0;
 for (const [i, lesson] of lessons.entries()) {
@@ -30,7 +30,7 @@ for (const [i, lesson] of lessons.entries()) {
   }
   vocabulary += lesson.w.length; examples += lesson.s.length; checks += lesson.c.length;
 }
-assert.equal(vocabulary, 640);
-assert.equal(examples, 320);
-assert.equal(checks, 320);
+assert.equal(vocabulary, 720);
+assert.equal(examples, 360);
+assert.equal(checks, 360);
 console.log('Spanish A2 foundation: ' + lessons.length + ' lessons, ' + vocabulary + ' vocabulary entries, ' + examples + ' examples, ' + checks + ' explained checks.');
