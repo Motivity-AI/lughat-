@@ -17,6 +17,8 @@ for (const [i, lesson] of lessons.entries()) {
   assert.ok(Array.isArray(lesson.s) && lesson.s.length >= 4, lesson.id + ': at least four examples');
   assert.ok(Array.isArray(lesson.c) && lesson.c.length === 4, lesson.id + ': exactly four practice checks');
   assert.ok(!ids.has(lesson.id), 'duplicate ID ' + lesson.id); ids.add(lesson.id);
+  const headwords = lesson.w.map(pair => pair[0].trim().toLocaleLowerCase());
+  assert.equal(new Set(headwords).size, headwords.length, lesson.id + ': duplicate vocabulary headword');
   for (const pair of [...lesson.w, ...lesson.s]) {
     assert.ok(Array.isArray(pair) && pair.length >= 2 && pair.every(x => typeof x === 'string' && x.trim()), lesson.id + ': malformed pair');
   }
