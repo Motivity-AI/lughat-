@@ -823,6 +823,108 @@ L(80, 'Proyecto A2: explicar, verificar y organizar — مشروع A2: الشر�
   ['«Surge un problema» تعني…',['تظهر مشكلة','تختفي المشكلة','نحل المشكلة'],'تظهر مشكلة','Surgir تعني الظهور أو الحدوث.'],
   ['«Evaluar el resultado» تعني…',['يقيّم النتيجة','يؤجل النتيجة','يخفي النتيجة'],'يقيّم النتيجة','Evaluar تعني تقدير جودة أو أثر شيء.']
 ])
+,
+
+L(81, 'Condiciones reales con si — الشروط الواقعية باستخدام Si', [
+  ['si tengo tiempo','إذا كان لدي وقت'], ['si hace buen tiempo','إذا كان الطقس جميلاً'], ['si llegas temprano','إذا وصلت مبكراً'], ['si no hay tráfico','إذا لم يكن هناك ازدحام'], ['la condición','الشرط'], ['el resultado posible','النتيجة الممكنة'], ['en ese caso','في تلك الحالة'], ['de lo contrario','وإلا']
+], [
+  ['Si tengo tiempo, te llamaré esta tarde.','إذا كان لدي وقت، سأتصل بك بعد الظهر.'], ['Si hace buen tiempo, iremos a la playa.','إذا كان الطقس جميلاً، سنذهب إلى الشاطئ.'], ['Si no hay tráfico, llegaremos pronto.','إذا لم يكن هناك ازدحام، فسنصل قريباً.'], ['En ese caso, podemos cambiar el plan.','في تلك الحالة يمكننا تغيير الخطة.']
+], [
+  ['في الشرط الواقعي، بعد si نستخدم غالباً…',['المضارع','المستقبل البسيط دائماً','الماضي التام'],'المضارع','في الشروط الواقعية الممكنة نستخدم المضارع بعد si، ويمكن أن يأتي المستقبل في النتيجة.'],
+  ['«De lo contrario» تعني…',['وإلا','في تلك الحالة','على سبيل المثال'],'وإلا','De lo contrario تقدم نتيجة بديلة إذا لم يتحقق الشرط.'],
+  ['«Si hace buen tiempo» تعني…',['إذا كان الطقس جميلاً','لأن الطقس جميل','رغم سوء الطقس'],'إذا كان الطقس جميلاً','Hace buen tiempo تعبير لوصف الطقس الجيد.'],
+  ['«El resultado posible» يعني…',['النتيجة الممكنة','السبب الماضي','القرار النهائي'],'النتيجة الممكنة','Resultado تعني نتيجة، وposible تعني ممكنة.']
+]),
+L(82, 'Transmitir lo que otra persona dijo — نقل ما قاله شخص آخر', [
+  ['me dijo que','قال لي إن'], ['me contó que','أخبرني أن'], ['preguntó si','سأل ما إذا'], ['explicó que','شرح أن'], ['la conversación','المحادثة'], ['el mensaje original','الرسالة الأصلية'], ['transmitir información','ينقل معلومات'], ['según él','بحسب قوله']
+], [
+  ['Ana me dijo que estaba ocupada.','قالت لي آنا إنها كانت مشغولة.'], ['Mi jefe explicó que la reunión empezaba a las nueve.','شرح مديري أن الاجتماع يبدأ في التاسعة.'], ['Me preguntaron si podía ayudar.','سألوني ما إذا كنت أستطيع المساعدة.'], ['Según él, el tren llegaría tarde.','بحسب قوله، سيصل القطار متأخراً.']
+], [
+  ['«Me dijo que» تعني…',['قال لي إن','سألتُه إن','قلت له إن'],'قال لي إن','Dijo هو الماضي من decir، وque تقدم الكلام المنقول.'],
+  ['«Preguntó si» تستخدم لنقل…',['سؤال بنعم أو لا','أمر مباشر','وصف مكان'],'سؤال بنعم أو لا','Si تنقل سؤالاً غير مباشر إجابته نعم أو لا.'],
+  ['«Me contó que» تعني…',['أخبرني أن','طلب مني أن','وافق على أن'],'أخبرني أن','Contar تعني يخبر أو يروي.'],
+  ['«Según él» تعني…',['بحسب قوله','على عكس رأيه','من دون علمه'],'بحسب قوله','Según تعني وفقاً لـ أو بحسب.']
+]),
+L(83, 'Expresar certeza y duda — التعبير عن اليقين والشك', [
+  ['sin duda','بلا شك'], ['seguro que','من المؤكد أن'], ['no creo que','لا أعتقد أن'], ['estoy convencido de','أنا مقتنع بـ'], ['tal vez','ربما'], ['es evidente','من الواضح'], ['no estoy seguro','لست متأكداً'], ['la certeza','اليقين']
+], [
+  ['Sin duda, esta es la mejor opción.','بلا شك، هذا هو الخيار الأفضل.'], ['Estoy convencido de que podemos terminar hoy.','أنا مقتنع بأننا نستطيع الانتهاء اليوم.'], ['No estoy seguro de la dirección.','لست متأكداً من العنوان.'], ['Tal vez lleguen un poco más tarde.','ربما يصلون متأخرين قليلاً.']
+], [
+  ['«Sin duda» تعني…',['بلا شك','ربما','نادراً'],'بلا شك','Sin duda تستخدم للتعبير عن يقين قوي.'],
+  ['«Tal vez» تعني…',['ربما','بالتأكيد','أبداً'],'ربما','Tal vez تقدم احتمالاً.'],
+  ['«La certeza» تعني…',['اليقين','الشك','الاقتراح'],'اليقين','Certeza هي حالة التأكد من معلومة.'],
+  ['«No estoy seguro» تعني…',['لست متأكداً','أنا مقتنع','أنا متأكد تماماً'],'لست متأكداً','Seguro تعني متأكد، ونفيها يعني عدم اليقين.']
+]),
+L(84, 'La voz pasiva y los resultados — المبني للمجهول والنتائج', [
+  ['fue construido','تم بناؤه'], ['fue inaugurado','تم افتتاحه'], ['está organizado','منظم'], ['está dividido','مقسّم'], ['ser publicado','يُنشر'], ['ser elegido','يُختار'], ['la construcción','البناء'], ['la inauguración','الافتتاح']
+], [
+  ['El puente fue construido en 1998.','تم بناء الجسر في عام 1998.'], ['El museo fue inaugurado el año pasado.','تم افتتاح المتحف العام الماضي.'], ['El informe está dividido en tres partes.','التقرير مقسم إلى ثلاثة أجزاء.'], ['La ganadora fue elegida por el jurado.','تم اختيار الفائزة من قبل لجنة التحكيم.']
+], [
+  ['«Fue construido» تعني…',['تم بناؤه','سيتم بناؤه','يبني الآن'],'تم بناؤه','Ser في الماضي مع اسم المفعول يصنع المبني للمجهول في الماضي.'],
+  ['«Fue inaugurado» تعني…',['تم افتتاحه','سيتم إغلاقه','افتتح بنفسه'],'تم افتتاحه','Inaugurado هو اسم المفعول من inaugurar.'],
+  ['«Está dividido» تصف…',['حالة أو نتيجة التقسيم','عملية مستقبلية','عادة يومية'],'حالة أو نتيجة التقسيم','Estar + participio يصف الحالة الناتجة.'],
+  ['«La construcción» تعني…',['البناء','الافتتاح','الاختيار'],'البناء','Construcción هي عملية البناء.']
+]),
+L(85, 'Proyectos y etapas de trabajo — المشاريع ومراحل العمل', [
+  ['la fase inicial','المرحلة الأولية'], ['la etapa final','المرحلة النهائية'], ['poner en marcha','يبدأ تشغيل'], ['llevar a cabo','ينفذ'], ['el progreso','التقدم'], ['la fecha de entrega','موعد التسليم'], ['revisar el resultado','يراجع النتيجة'], ['hacer ajustes','يجري تعديلات']
+], [
+  ['Estamos en la fase inicial del proyecto.','نحن في المرحلة الأولية من المشروع.'], ['La empresa va a poner en marcha un nuevo sistema.','ستبدأ الشركة تشغيل نظام جديد.'], ['Tenemos que llevar a cabo varias tareas.','علينا تنفيذ عدة مهام.'], ['Antes de la entrega, revisaremos el resultado.','قبل التسليم سنراجع النتيجة.']
+], [
+  ['«Poner en marcha» تعني…',['يبدأ تشغيل','يوقف','يؤجل'],'يبدأ تشغيل','Poner en marcha تعبير يعني بدء تشغيل نظام أو مشروع.'],
+  ['«Llevar a cabo» تعني…',['ينفذ','يلغي','يؤجل'],'ينفذ','Llevar a cabo تعني تنفيذ خطة أو مهمة.'],
+  ['«La fecha de entrega» تعني…',['موعد التسليم','تاريخ البداية','موعد الاجتماع'],'موعد التسليم','Entrega تعني التسليم.'],
+  ['«Hacer ajustes» تعني…',['يجري تعديلات','يكتب تقريراً','يؤكد موعداً'],'يجري تعديلات','Ajustes هي تغييرات صغيرة لتحسين شيء.']
+]),
+L(86, 'Cultura, tradiciones y diferencias — الثقافة والتقاليد والاختلافات', [
+  ['la tradición','التقليد'], ['la celebración local','الاحتفال المحلي'], ['la costumbre cultural','العادة الثقافية'], ['la diferencia cultural','الاختلاف الثقافي'], ['la gastronomía','فن الطهي'], ['la artesanía','الحرف اليدوية'], ['la vestimenta tradicional','الملابس التقليدية'], ['la región','المنطقة']
+], [
+  ['Cada región tiene sus propias tradiciones.','لكل منطقة تقاليدها الخاصة.'], ['La gastronomía local es muy variada.','فن الطهي المحلي متنوع جداً.'], ['La celebración reúne a toda la comunidad.','يجمع الاحتفال المجتمع كله.'], ['Es interesante conocer otras costumbres culturales.','من الممتع التعرف إلى عادات ثقافية أخرى.']
+], [
+  ['«La gastronomía» تعني…',['فن الطهي','الموسيقى','الملابس'],'فن الطهي','Gastronomía تشير إلى الطعام وثقافة المطبخ.'],
+  ['«La artesanía» تعني…',['الحرف اليدوية','الزراعة','التجارة'],'الحرف اليدوية','Artesanía هي المنتجات المصنوعة يدوياً.'],
+  ['«La región» تعني…',['المنطقة','المدينة فقط','العائلة'],'المنطقة','Región منطقة جغرافية أو إدارية.'],
+  ['«La vestimenta tradicional» تعني…',['الملابس التقليدية','الطعام الشعبي','الموسيقى المحلية'],'الملابس التقليدية','Vestimenta تعني الملابس أو الزي.']
+]),
+L(87, 'Expresar cambios de opinión — التعبير عن تغيير الرأي', [
+  ['al principio pensaba','كنت أعتقد في البداية'], ['ahora opino','أرى الآن'], ['he cambiado de opinión','غيرت رأيي'], ['darme cuenta de','أدرك'], ['reconsiderar','يعيد النظر'], ['la perspectiva','وجهة النظر'], ['la experiencia me enseñó','علمتني التجربة'], ['con el tiempo','مع مرور الوقت']
+], [
+  ['Al principio pensaba que era difícil.','كنت أعتقد في البداية أنه صعب.'], ['Con el tiempo he cambiado de opinión.','مع مرور الوقت غيرت رأيي.'], ['Me di cuenta de que necesitaba más práctica.','أدركت أنني أحتاج إلى مزيد من التدريب.'], ['La experiencia me enseñó a tener paciencia.','علمتني التجربة التحلي بالصبر.']
+], [
+  ['«Cambiar de opinión» تعني…',['يغير رأيه','يؤكد رأيه','يشرح رأيه'],'يغير رأيه','Opinión تعني الرأي.'],
+  ['«Darse cuenta de» تعني…',['يدرك','ينسى','يقرر'],'يدرك','Darse cuenta de تعبير يعني ملاحظة أو إدراك حقيقة.'],
+  ['«La perspectiva» تعني…',['وجهة النظر','النتيجة','العادة'],'وجهة النظر','Perspectiva هي الطريقة التي يرى بها الشخص الموضوع.'],
+  ['«Con el tiempo» تعني…',['مع مرور الوقت','في الوقت نفسه','قبل الوقت'],'مع مرور الوقت','Con el tiempo تشير إلى التغير التدريجي خلال الزمن.']
+]),
+L(88, 'Relaciones y resolución de conflictos — العلاقات وحل الخلافات', [
+  ['el malentendido','سوء الفهم'], ['discutir','يتجادل'], ['aclarar','يوضح'], ['pedir disculpas','يعتذر'], ['llegar a un compromiso','يتوصل إلى حل وسط'], ['escuchar con atención','يستمع بانتباه'], ['la confianza','الثقة'], ['el respeto mutuo','الاحترام المتبادل']
+], [
+  ['Tuvimos un malentendido, pero lo aclaramos.','حدث بيننا سوء فهم، لكننا أوضحناه.'], ['Es importante escuchar con atención.','من المهم الاستماع بانتباه.'], ['Le pedí disculpas por mi error.','اعتذرت له عن خطئي.'], ['Llegamos a un compromiso que nos conviene a todos.','توصلنا إلى حل وسط يناسبنا جميعاً.']
+], [
+  ['«El malentendido» يعني…',['سوء الفهم','الاتفاق','الثقة'],'سوء الفهم','Malentendido هو فهم خاطئ لكلام أو موقف.'],
+  ['«Aclarar» تعني…',['يوضح','يخفي','يعقد'],'يوضح','Aclarar تعني جعل المعلومة واضحة.'],
+  ['«Pedir disculpas» تعني…',['يعتذر','يطلب إذناً','يقدم شكوى'],'يعتذر','Disculpas تعني الاعتذار.'],
+  ['«El respeto mutuo» يعني…',['الاحترام المتبادل','الخلاف المستمر','المنافسة'],'الاحترام المتبادل','Mutuo تعني متبادل بين طرفين أو أكثر.']
+]),
+L(89, 'Describir habilidades y capacidades — وصف المهارات والقدرات', [
+  ['ser capaz de','يكون قادراً على'], ['tener habilidad para','يمتلك مهارة في'], ['manejar','يتعامل مع / يشغّل'], ['resolver problemas','يحل المشكلات'], ['comunicarse eficazmente','يتواصل بفاعلية'], ['trabajar bajo presión','يعمل تحت الضغط'], ['mejorar una habilidad','يطور مهارة'], ['la capacidad','القدرة']
+], [
+  ['Soy capaz de organizar un equipo pequeño.','أنا قادر على تنظيم فريق صغير.'], ['Tiene habilidad para resolver problemas.','لديه مهارة في حل المشكلات.'], ['Necesitamos comunicarnos eficazmente.','نحتاج إلى التواصل بفاعلية.'], ['Está aprendiendo a trabajar bajo presión.','يتعلم العمل تحت الضغط.']
+], [
+  ['«Ser capaz de» تعني…',['يكون قادراً على','يرغب في','يخاف من'],'يكون قادراً على','Capaz تعني قادر.'],
+  ['«Manejar» قد تعني…',['يتعامل مع / يشغّل','ينسى','يستريح'],'يتعامل مع / يشغّل','Manejar تستخدم للأجهزة أو المواقف أو المركبات حسب السياق.'],
+  ['«Eficazmente» تعني…',['بفاعلية','ببطء','بصعوبة'],'بفاعلية','Eficaz تعني فعال، وeficazmente ظرف الطريقة.'],
+  ['«La capacidad» تعني…',['القدرة','الفرصة','المسؤولية'],'القدرة','Capacidad هي القدرة على أداء مهمة أو نشاط.']
+]),
+L(90, 'Proyecto A2: colaborar y comunicar con claridad — مشروع A2: التعاون والتواصل بوضوح', [
+  ['coordinar un equipo','ينسق فريقاً'], ['explicar un procedimiento','يشرح إجراءً'], ['resolver un malentendido','يحل سوء فهم'], ['presentar una propuesta','يعرض مقترحاً'], ['negociar una solución','يفاوض على حل'], ['revisar los resultados','يراجع النتائج'], ['repartir responsabilidades','يوزع المسؤوليات'], ['alcanzar un objetivo','يحقق هدفاً']
+], [
+  ['Primero coordinamos el equipo y repartimos las responsabilidades.','ننسق الفريق أولاً ونوزع المسؤوليات.'], ['Después presentamos una propuesta y explicamos el procedimiento.','ثم نقدم مقترحاً ونشرح الإجراء.'], ['Si surge un malentendido, lo aclaramos con respeto.','إذا حدث سوء فهم، نوضحه باحترام.'], ['Al final revisamos los resultados y alcanzamos el objetivo.','في النهاية نراجع النتائج ونحقق الهدف.']
+], [
+  ['«Coordinar un equipo» تعني…',['ينسق فريقاً','يعمل وحده','يؤجل اجتماعاً'],'ينسق فريقاً','Coordinar تعني تنظيم الجهود بين أعضاء الفريق.'],
+  ['«Negociar una solución» تعني…',['يفاوض على حل','يرفض كل الحلول','يشرح المشكلة فقط'],'يفاوض على حل','Negociar تعني مناقشة الخيارات للوصول إلى اتفاق.'],
+  ['«Aclarar un malentendido» تعني…',['يوضح سوء فهم','يخلق مشكلة','ينهي مشروعاً'],'يوضح سوء فهم','Aclarar تعني إزالة الالتباس أو توضيح المقصود.'],
+  ['«Alcanzar un objetivo» تعني…',['يحقق هدفاً','يغير الهدف','يؤجل الهدف'],'يحقق هدفاً','Alcanzar تعني الوصول إلى نتيجة أو هدف.']
+])
 
 );
 })();
