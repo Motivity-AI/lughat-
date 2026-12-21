@@ -619,6 +619,108 @@ L(60, 'Proyecto A2: comunicarme con autonomía — مشروع A2: التواصل
   ['«Solicitar ayuda» تعني…',['يطلب المساعدة','يقدم شكوى','يلغي موعداً'],'يطلب المساعدة','Solicitar تعني تقديم طلب.'],
   ['«Mantener una conversación» تعني…',['يحافظ على محادثة','ينهي النقاش','يكتب تقريراً'],'يحافظ على محادثة','Mantener تعني الاستمرار أو المحافظة على التفاعل.']
 ])
+,
+
+L(61, 'Soler y las costumbres habituales — Soler والعادات المعتادة', [
+  ['suelo caminar','أمشي عادةً'], ['sueles estudiar','تدرس عادةً'], ['solía vivir','كنت أعيش عادةً'], ['solíamos salir','كنا نخرج عادةً'], ['la rutina habitual','الروتين المعتاد'], ['cambiar de costumbre','يغير عادة'], ['acostumbrarse','يعتاد'], ['dejar de hacer','يتوقف عن فعل']
+], [
+  ['Suelo caminar al trabajo cuando hace buen tiempo.','أمشي عادةً إلى العمل عندما يكون الطقس جميلاً.'], ['Antes solía vivir cerca de la universidad.','كنت أعيش سابقاً بالقرب من الجامعة.'], ['Los viernes solemos cenar fuera.','عادةً نتناول العشاء خارج المنزل أيام الجمعة.'], ['He dejado de tomar café por la noche.','توقفت عن شرب القهوة في الليل.']
+], [
+  ['«Suelo caminar» تعني…',['أمشي عادةً','مشيت أمس','سأمشي غداً'],'أمشي عادةً','Soler + infinitivo يصف عادة متكررة.'],
+  ['«Solía vivir» تعني…',['كنت أعيش عادةً','أعيش الآن','سأعيش'],'كنت أعيش عادةً','Solía هي صيغة imperfecto من soler.'],
+  ['«Dejar de hacer» تعني…',['يتوقف عن فعل','يبدأ في فعل','يستمر في فعل'],'يتوقف عن فعل','Dejar de + infinitivo تعني التوقف عن نشاط.'],
+  ['«La rutina habitual» تعني…',['الروتين المعتاد','التغيير المفاجئ','الخطة المستقبلية'],'الروتين المعتاد','Habitual تعني مألوفاً أو متكرراً.']
+]),
+L(62, 'Matices de por y para — فروق متقدمة بين Por وPara', [
+  ['por culpa de','بسبب (نتيجة سلبية)'], ['por primera vez','لأول مرة'], ['para entonces','بحلول ذلك الوقت'], ['para que','لكي'], ['por lo visto','على ما يبدو'], ['por mi parte','من جهتي'], ['estar a punto de','على وشك'], ['el propósito','الغرض']
+], [
+  ['Llegamos tarde por culpa del tráfico.','وصلنا متأخرين بسبب الازدحام.'], ['Voy a visitar ese país por primera vez.','سأزور ذلك البلد لأول مرة.'], ['Para entonces ya habremos terminado.','بحلول ذلك الوقت سنكون قد انتهينا.'], ['Te lo explico para que lo entiendas.','أشرح لك ذلك لكي تفهمه.']
+], [
+  ['«Por culpa de» تقدم…',['سبباً غالباً سلبياً','هدفاً مستقبلياً','مقارنة'],'سبباً غالباً سلبياً','Por culpa de تستخدم لذكر سبب غير مرغوب فيه.'],
+  ['«Por primera vez» تعني…',['لأول مرة','للمرة الأخيرة','مرة كل أسبوع'],'لأول مرة','Primera تعني الأولى.'],
+  ['«Para que» تعني…',['لكي','بسبب','على الرغم من'],'لكي','Para que تقدم الغاية أو الهدف.'],
+  ['«El propósito» تعني…',['الغرض','النتيجة','المشكلة'],'الغرض','Propósito هو الهدف أو الغاية من فعل ما.']
+]),
+L(63, 'Intensificadores y matices — أدوات تقوية المعنى والفروق الدقيقة', [
+  ['sumamente','للغاية'], ['bastante complicado','معقد إلى حد كبير'], ['un poco incómodo','غير مريح قليلاً'], ['totalmente de acuerdo','موافق تماماً'], ['casi imposible','شبه مستحيل'], ['muy recomendable','موصى به جداً'], ['especialmente','خصوصاً'], ['en absoluto','إطلاقاً']
+], [
+  ['El examen fue bastante complicado.','كان الاختبار معقداً إلى حد كبير.'], ['Estoy totalmente de acuerdo contigo.','أنا موافق معك تماماً.'], ['El hotel es muy recomendable.','الفندق موصى به جداً.'], ['No estoy cansado en absoluto.','لست متعباً إطلاقاً.']
+], [
+  ['«Sumamente» تعني…',['للغاية','قليلاً','نادراً'],'للغاية','Sumamente تقوي الصفة وتعني بدرجة كبيرة جداً.'],
+  ['«En absoluto» تستخدم للتأكيد على…',['النفي التام','الموافقة التامة','الاحتمال'],'النفي التام','En absoluto تأتي غالباً مع النفي لتأكيده.'],
+  ['«Especialmente» تعني…',['خصوصاً','تقريباً','بالتأكيد'],'خصوصاً','Especialmente تستخدم لتخصيص أو إبراز شيء.'],
+  ['«Totalmente de acuerdo» تعني…',['موافق تماماً','غير متأكد','مختلف تماماً'],'موافق تماماً','Totalmente تقوي معنى الموافقة.']
+]),
+L(64, 'Preguntas indirectas — الأسئلة غير المباشرة', [
+  ['¿sabes si…?','هل تعرف ما إذا…؟'], ['me gustaría saber','أود أن أعرف'], ['no recuerdo dónde','لا أتذكر أين'], ['podrías decirme cuándo','هل يمكنك إخباري متى'], ['la información','المعلومة'], ['la consulta','الاستفسار'], ['la duda','الشك / الاستفسار'], ['averiguar','يتحقق / يستعلم']
+], [
+  ['¿Sabes si la tienda está abierta?','هل تعرف ما إذا كان المتجر مفتوحاً؟'], ['Me gustaría saber dónde está la estación.','أود أن أعرف أين تقع المحطة.'], ['No recuerdo cuándo empieza la reunión.','لا أتذكر متى يبدأ الاجتماع.'], ['¿Podrías decirme cuánto cuesta?','هل يمكنك إخباري كم سعره؟']
+], [
+  ['«Me gustaría saber» تعني…',['أود أن أعرف','أعرف بالفعل','لا أريد أن أعرف'],'أود أن أعرف','تستخدم لبدء سؤال غير مباشر بطريقة مهذبة.'],
+  ['«¿Sabes si…?» تعني…',['هل تعرف ما إذا…؟','هل تعرف أين…؟','هل تعرف متى…؟'],'هل تعرف ما إذا…؟','Si تقدم سؤالاً غير مباشر بنعم أو لا.'],
+  ['في السؤال غير المباشر لا نستخدم عادةً…',['علامات الاستفهام حول الجملة كلها','أداة السؤال','ترتيب الكلمات الطبيعي'],'علامات الاستفهام حول الجملة كلها','السؤال غير المباشر يكون جزءاً من جملة أكبر.'],
+  ['«Averiguar» تعني…',['يتحقق / يستعلم','ينسى','يؤجل'],'يتحقق / يستعلم','Averiguar تعني البحث عن معلومة أو التحقق منها.']
+]),
+L(65, 'Contraste: aunque, sin embargo y a pesar de — أدوات الاستدراك والتناقض', [
+  ['aunque','على الرغم من / رغم أن'], ['sin embargo','ومع ذلك'], ['a pesar de','على الرغم من'], ['en cambio','في المقابل'], ['mientras que','بينما'], ['la diferencia','الاختلاف'], ['la contradicción','التناقض'], ['la excepción','الاستثناء']
+], [
+  ['Aunque estaba cansado, terminé el trabajo.','رغم أنني كنت متعباً، أنهيت العمل.'], ['El hotel era caro; sin embargo, estaba muy limpio.','كان الفندق غالياً؛ ومع ذلك كان نظيفاً جداً.'], ['A pesar de la lluvia, salimos a caminar.','على الرغم من المطر، خرجنا للمشي.'], ['Yo prefiero el tren, mientras que mi hermana prefiere el avión.','أفضل القطار، بينما تفضل أختي الطائرة.']
+], [
+  ['«Sin embargo» تعني…',['ومع ذلك','لذلك','على سبيل المثال'],'ومع ذلك','Sin embargo تقدم فكرة مخالفة لما سبق.'],
+  ['«A pesar de» تعني…',['على الرغم من','بسبب','من أجل'],'على الرغم من','A pesar de تقدم ظرفاً لا يمنع حدوث الفعل.'],
+  ['«En cambio» تعني…',['في المقابل','في البداية','في النهاية'],'في المقابل','En cambio تستخدم لإبراز اختلاف بين أمرين.'],
+  ['«Mientras que» تربط…',['فكرتين متقابلتين أو متزامنتين','سبباً بنتيجة فقط','سؤالاً بجواب'],'فكرتين متقابلتين أو متزامنتين','Mientras que تستخدم للمقارنة أو المقابلة بين طرفين.']
+]),
+L(66, 'Problemas de alojamiento — مشكلات الإقامة', [
+  ['la habitación ruidosa','الغرفة المزعجة'], ['el aire acondicionado averiado','مكيف الهواء المعطل'], ['la ducha no funciona','الدش لا يعمل'], ['cambiar de habitación','يغير الغرفة'], ['el ruido de la calle','ضجيج الشارع'], ['la limpieza','النظافة'], ['el mantenimiento','الصيانة'], ['presentar una reclamación','يقدم شكوى']
+], [
+  ['La habitación es muy ruidosa por la noche.','الغرفة مزعجة جداً في الليل.'], ['El aire acondicionado está averiado.','مكيف الهواء معطل.'], ['¿Sería posible cambiar de habitación?','هل سيكون من الممكن تغيير الغرفة؟'], ['Quiero presentar una reclamación sobre la limpieza.','أريد تقديم شكوى بشأن النظافة.']
+], [
+  ['«Averiado» تعني…',['معطل','نظيف','محجوز'],'معطل','Averiado يصف جهازاً لا يعمل بسبب عطل.'],
+  ['«El mantenimiento» تعني…',['الصيانة','الإقامة','التنظيف فقط'],'الصيانة','Mantenimiento يشير إلى إصلاح الأجهزة والمحافظة عليها.'],
+  ['«Cambiar de habitación» تعني…',['يغير الغرفة','ينظف الغرفة','يحجز غرفة جديدة فقط'],'يغير الغرفة','Cambiar de habitación تعني الانتقال إلى غرفة أخرى.'],
+  ['«Presentar una reclamación» تعني…',['يقدم شكوى','يؤكد الحجز','يدفع الفاتورة'],'يقدم شكوى','Reclamación شكوى رسمية بشأن خدمة أو منتج.']
+]),
+L(67, 'Salud y recomendaciones — الصحة والتوصيات', [
+  ['tener dolor de espalda','يعاني من ألم الظهر'], ['estar resfriado','مصاب بالزكام'], ['la garganta irritada','الحلق المتهيج'], ['la recuperación','التعافي'], ['hacer ejercicio regularmente','يمارس الرياضة بانتظام'], ['dormir lo suficiente','ينام بما يكفي'], ['seguir una dieta','يتبع نظاماً غذائياً'], ['pedir una cita médica','يحجز موعداً طبياً']
+], [
+  ['Tengo dolor de espalda desde ayer.','أعاني من ألم الظهر منذ أمس.'], ['Estoy resfriado y necesito descansar.','أنا مصاب بالزكام وأحتاج إلى الراحة.'], ['Es importante dormir lo suficiente.','من المهم النوم بما يكفي.'], ['Deberías pedir una cita médica.','ينبغي أن تحجز موعداً طبياً.']
+], [
+  ['«La recuperación» تعني…',['التعافي','الإصابة','الوصفة'],'التعافي','Recuperación هي العودة إلى الحالة الصحية أو الطبيعية.'],
+  ['«Dormir lo suficiente» تعني…',['ينام بما يكفي','ينام قليلاً','لا ينام'],'ينام بما يكفي','Suficiente تعني كمية كافية.'],
+  ['«La garganta irritada» تعني…',['الحلق المتهيج','ألم الظهر','الحمى'],'الحلق المتهيج','Garganta هي الحلق، وirritada تعني متهيج.'],
+  ['«Pedir una cita médica» تعني…',['يحجز موعداً طبياً','يشتري دواءً','يلغي موعداً'],'يحجز موعداً طبياً','Cita médica هي موعد مع طبيب.']
+]),
+L(68, 'Banca y gestiones económicas — الخدمات المصرفية والإجراءات المالية', [
+  ['transferir dinero','يحول المال'], ['la transferencia','التحويل'], ['retirar efectivo','يسحب نقداً'], ['ingresar dinero','يودع المال'], ['el saldo','الرصيد'], ['la comisión','الرسوم / العمولة'], ['la cuenta corriente','الحساب الجاري'], ['el recibo bancario','الإيصال المصرفي']
+], [
+  ['Necesito transferir dinero a otra cuenta.','أحتاج إلى تحويل المال إلى حساب آخر.'], ['¿Hay alguna comisión por retirar efectivo?','هل توجد رسوم على سحب النقد؟'], ['Mi saldo es más bajo de lo esperado.','رصيدي أقل مما توقعت.'], ['He ingresado dinero esta mañana.','أودعت المال هذا الصباح.']
+], [
+  ['«Transferir dinero» تعني…',['يحول المال','يسحب المال','يعد المال'],'يحول المال','Transferir تعني نقل المال من حساب إلى آخر.'],
+  ['«El saldo» تعني…',['الرصيد','الرسوم','الإيصال'],'الرصيد','Saldo هو المبلغ المتوفر في الحساب.'],
+  ['«La comisión» في البنك تعني…',['الرسوم / العمولة','المبلغ المحول','رقم الحساب'],'الرسوم / العمولة','Comisión مبلغ يفرض مقابل خدمة مالية.'],
+  ['«Ingresar dinero» تعني…',['يودع المال','يسحب المال','ينفق المال'],'يودع المال','Ingresar dinero تعني إضافة المال إلى الحساب.']
+]),
+L(69, 'Cambios y tendencias — التغيرات والاتجاهات', [
+  ['cada vez más','أكثر فأكثر'], ['cada vez menos','أقل فأقل'], ['aumentar','يزداد'], ['disminuir','ينخفض'], ['mejorar','يتحسن'], ['empeorar','يسوء'], ['la tendencia','الاتجاه'], ['el desarrollo','التطور']
+], [
+  ['Cada vez más personas trabajan desde casa.','يعمل عدد أكبر من الأشخاص من المنزل.'], ['El precio ha aumentado este año.','ارتفع السعر هذا العام.'], ['La situación está mejorando poco a poco.','الوضع يتحسن تدريجياً.'], ['El tráfico empeora durante las horas punta.','تزداد حركة المرور سوءاً خلال ساعات الذروة.']
+], [
+  ['«Aumentar» تعني…',['يزداد','ينخفض','يتوقف'],'يزداد','Aumentar تعني الارتفاع أو الزيادة.'],
+  ['«Disminuir» تعني…',['ينخفض','يزداد','يتكرر'],'ينخفض','Disminuir عكس aumentar.'],
+  ['«Poco a poco» تعني…',['تدريجياً','فجأة','بسرعة كبيرة'],'تدريجياً','Poco a poco تعني شيئاً فشيئاً.'],
+  ['«La tendencia» تعني…',['الاتجاه','النتيجة النهائية','المشكلة'],'الاتجاه','Tendencia تصف مساراً أو نمطاً متكرراً.']
+]),
+L(70, 'Proyecto A2: describir cambios y resolver gestiones — مشروع A2: وصف التغيرات وإنجاز المعاملات', [
+  ['describir una tendencia','يصف اتجاهاً'], ['comparar el pasado y el presente','يقارن الماضي والحاضر'], ['realizar una transferencia','ينفذ تحويلاً'], ['solicitar una reparación','يطلب إصلاحاً'], ['dar una explicación','يقدم تفسيراً'], ['proponer una mejora','يقترح تحسيناً'], ['expresar una condición','يعبر عن شرط'], ['llegar a una solución','يتوصل إلى حل']
+], [
+  ['Antes pagaba todo en efectivo, pero ahora uso más la tarjeta.','كنت أدفع كل شيء نقداً سابقاً، لكنني الآن أستخدم البطاقة أكثر.'], ['El servicio ha mejorado porque la empresa cambió el sistema.','تحسنت الخدمة لأن الشركة غيرت النظام.'], ['Si el aparato sigue averiado, solicitaré una reparación.','إذا استمر الجهاز معطلاً، سأطلب إصلاحه.'], ['Al final encontramos una solución que funciona para todos.','في النهاية وجدنا حلاً يناسب الجميع.']
+], [
+  ['«Antes pagaba» تصف…',['عادة في الماضي','قراراً مستقبلياً','حدثاً وقع مرة واحدة'],'عادة في الماضي','Imperfecto يصف عادة كانت متكررة في الماضي.'],
+  ['«Ha mejorado» تعني…',['تحسن','ساء','سيتحسن فقط'],'تحسن','Pretérito perfecto يربط التحسن بالفترة الحالية.'],
+  ['«Solicitaré una reparación» تعني…',['سأطلب إصلاحاً','طلبت إصلاحاً','أطلب إصلاحاً عادةً'],'سأطلب إصلاحاً','Solicitaré هي صيغة المستقبل من solicitar.'],
+  ['«Llegar a una solución» تعني…',['يتوصل إلى حل','يبدأ مشكلة','يؤجل القرار'],'يتوصل إلى حل','Llegar a una solución تعبير يعني الوصول إلى حل.']
+])
 
 );
 })();
