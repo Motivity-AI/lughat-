@@ -56,13 +56,27 @@ for (const level of levels) {
       malformed++; fail(`${lesson.id}: malformed sentence pair`);
     }
     for (const q of lesson.c || []) {
-      if (!Array.isArray(q) || q.length < 3 || typeof q[0] !== "string" ||
-          !Array.isArray(q[1]) || !q[1].length || !q[1].includes(q[2])) {
-        malformed++; fail(`${lesson.id}: malformed multiple-choice question`);
+      if (!Array.isArray(q) || q.length < 4 || typeof q[0] !== "string" || !q[0].trim() ||
+          !Array.isArray(q[1]) || q[1].length < 2 || !q[1].includes(q[2]) ||
+          typeof q[2] !== "string" || !q[2].trim() ||
+          typeof q[3] !== "string" || !q[3].trim()) {
+        malformed++; fail(`${lesson.id}: question needs a prompt, at least two options, a valid answer, and an explanation`);
+      } else if (new Set(q[1]).size !== q[1].length) {
+        malformed++; fail(`${lesson.id}: question contains duplicate answer options`);
       }
     }
-    if (!(lesson.w?.length || lesson.s?.length || lesson.c?.length)) {
-      malformed++; fail(`${lesson.id}: lesson has no exercises`);
+    if (!Array.isArray(lesson.w) || lesson.w.length < 5) {
+      malformed++; fail(`${lesson.id}: expected at least five vocabulary items`);
+    }
+    if (!Array.isArray(lesson.s) || lesson.s.length < 3) {
+      malformed++; fail(`${lesson.id}: expected at least three example sentences`);
+    }
+    if (!Array.isArray(lesson.c) || lesson.c.length < 3) {
+      malformed++; fail(`${lesson.id}: expected at least three practice questions`);
+    }
+    const vocabulary = (lesson.w || []).map(pair => String(pair?.[0] || "").trim().toLocaleLowerCase());
+    if (new Set(vocabulary).size !== vocabulary.length) {
+      malformed++; fail(`${lesson.id}: duplicate vocabulary items within lesson`);
     }
   }
   if (lessons.length !== 100) fail(`${key}: expected exactly 100 lessons, found ${lessons.length}`);

@@ -502,8 +502,8 @@ L(32, 'الكلام المنقول: الجمل', [
 ], [
   ['"I am tired" → He said he ___ tired.', ['was', 'is', 'will be'], 'was', 'نرجع الزمن خطوة للوراء.'],
   ['"I will come" → She said she ___ come.', ['would', 'will', 'is'], 'would', 'Will → would.'],
-  ['Say +', ['جملة مباشرة'], 'جملة مباشرة', 'Say + جملة.'],
-  ['Tell +', ['شخص + جملة'], 'شخص + جملة', 'Tell + مفعول + جملة.']
+  ['Say is followed by:', ['a reported statement', 'a person directly'], 'a reported statement', 'Say can introduce the words or content of a statement.'],
+  ['Tell is followed by:', ['a person + information', 'only a question word'], 'a person + information', 'Tell normally takes an object before the information.']
 ].map(x => Array.isArray(x) ? x : x)),
 
 L(33, 'الكلام المنقول: الأسئلة', [
