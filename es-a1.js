@@ -825,6 +825,108 @@ L(80, 'Proyecto A1: resolver una jornada de viaje — مشروع A1: إدارة 
   ['«Soy alérgico a los frutos secos» تعني…',['لدي حساسية من المكسرات','أحب المكسرات','أشتري المكسرات'],'لدي حساسية من المكسرات','Alérgico a تعني لديه حساسية من شيء.'],
   ['ما الترتيب الأنسب لإنهاء التفاعل؟',['pedir indicaciones, agradecer y despedirse','despedirse, pedir ayuda y saludar','comprar, dormir y estudiar'],'pedir indicaciones, agradecer y despedirse','الترتيب المنطقي هو طلب المعلومة ثم الشكر ثم الوداع.']
 ])
+,
+
+L(81, 'En la oficina — في المكتب', [
+  ['el compañero','الزميل'], ['la reunión','الاجتماع'], ['el documento','المستند'], ['el ordenador portátil','الحاسوب المحمول'], ['la impresora','الطابعة'], ['la agenda','جدول المواعيد'], ['enviar un correo','يرسل بريداً إلكترونياً'], ['tener una reunión','لديه اجتماع']
+], [
+  ['Tengo una reunión a las diez.','لدي اجتماع في العاشرة.'], ['Mi compañero imprime el documento.','زميلي يطبع المستند.'], ['Envío un correo a mi directora.','أرسل بريداً إلكترونياً إلى مديرتي.'], ['La agenda está sobre el escritorio.','جدول المواعيد على المكتب.']
+], [
+  ['«El compañero» تعني…',['الزميل','المدير','العميل'],'الزميل','Compañero هو شخص يعمل أو يدرس معك.'],
+  ['«La reunión» تعني…',['الاجتماع','الاستراحة','المهمة'],'الاجتماع','Reunión هي اجتماع مجموعة من الأشخاص.'],
+  ['«Enviar un correo» تعني…',['يرسل بريداً إلكترونياً','يطبع مستنداً','يحجز موعداً'],'يرسل بريداً إلكترونياً','Enviar تعني يرسل، وcorreo تعني البريد.'],
+  ['«La impresora» هي…',['الطابعة','الشاشة','لوحة المفاتيح'],'الطابعة','Impresora هي جهاز الطباعة.']
+]),
+L(82, 'En la escuela y en el curso — في المدرسة والدورة', [
+  ['el curso','الدورة'], ['la asignatura','المادة الدراسية'], ['el horario de clase','جدول الحصص'], ['la biblioteca escolar','مكتبة المدرسة'], ['el compañero de clase','زميل الصف'], ['aprobar','ينجح'], ['estudiar para un examen','يدرس لاختبار'], ['hacer los deberes','يؤدي الواجبات']
+], [
+  ['Mi asignatura favorita es español.','مادتي المفضلة هي الإسبانية.'], ['Estudio para el examen de mañana.','أدرس لاختبار الغد.'], ['Hacemos los deberes después de clase.','نؤدي الواجبات بعد الدرس.'], ['El curso empieza el próximo lunes.','تبدأ الدورة يوم الاثنين القادم.']
+], [
+  ['«La asignatura» تعني…',['المادة الدراسية','المدرسة','الاستراحة'],'المادة الدراسية','Asignatura هي مادة يتعلمها الطالب.'],
+  ['«Aprobar» تعني…',['ينجح','يرسب','يتغيب'],'ينجح','Aprobar تعني اجتياز اختبار أو مادة بنجاح.'],
+  ['«Hacer los deberes» تعني…',['يؤدي الواجبات','يقدم امتحاناً','يشرح الدرس'],'يؤدي الواجبات','Deberes هي الواجبات المدرسية.'],
+  ['«El horario de clase» يعني…',['جدول الحصص','كتاب الطالب','قاعة الدراسة'],'جدول الحصص','Horario يحدد أوقات الدروس.']
+]),
+L(83, 'Resolver pequeños problemas — حل المشكلات البسيطة', [
+  ['perder','يفقد / يضيع'], ['olvidar','ينسى'], ['romper','يكسر'], ['funcionar','يعمل (الجهاز)'], ['no funciona','لا يعمل'], ['necesitar ayuda','يحتاج إلى مساعدة'], ['buscar','يبحث'], ['encontrar','يعثر على']
+], [
+  ['He perdido mi tarjeta.','أضعت بطاقتي.'], ['Mi teléfono no funciona.','هاتفي لا يعمل.'], ['Olvido siempre dónde pongo las llaves.','أنسى دائماً أين أضع المفاتيح.'], ['Necesito ayuda para encontrar la estación.','أحتاج إلى مساعدة للعثور على المحطة.']
+], [
+  ['«Perder» تعني…',['يفقد / يضيع','يجد','يصل'],'يفقد / يضيع','Perder تعني فقدان شيء أو عدم العثور عليه.'],
+  ['«No funciona» تعني…',['لا يعمل','يعمل جيداً','مغلق'],'لا يعمل','Funcionar تستخدم لوصف عمل الأجهزة أو الأنظمة.'],
+  ['«Olvidar» تعني…',['ينسى','يتذكر','يشرح'],'ينسى','Olvidar هو نسيان شيء.'],
+  ['«Encontrar» تعني…',['يعثر على','يبحث عن فقط','يخسر'],'يعثر على','Encontrar تعني العثور على الشيء المطلوب.']
+]),
+L(84, 'Cambios durante un viaje — التغييرات أثناء السفر', [
+  ['cancelar','يلغي'], ['cambiar','يغير'], ['el billete','التذكرة'], ['la plataforma','الرصيف / المنصة'], ['la información','المعلومات'], ['la hora nueva','الوقت الجديد'], ['esperar','ينتظر'], ['pedir ayuda','يطلب المساعدة']
+], [
+  ['El tren está cancelado.','تم إلغاء القطار.'], ['Tenemos que cambiar el billete.','علينا تغيير التذكرة.'], ['La nueva hora de salida es las seis.','وقت المغادرة الجديد هو السادسة.'], ['Esperamos en la plataforma número cuatro.','ننتظر على الرصيف رقم أربعة.']
+], [
+  ['«Cancelar» تعني…',['يلغي','يؤكد','ينتظر'],'يلغي','Cancelar تعني إلغاء الحجز أو الرحلة أو الموعد.'],
+  ['«Cambiar el billete» تعني…',['يغير التذكرة','يشتري حقيبة','يلغي الفندق'],'يغير التذكرة','Cambiar تعني إجراء تغيير.'],
+  ['«Esperar» تعني…',['ينتظر','يغادر','يصل'],'ينتظر','Esperar تعني الانتظار.'],
+  ['«La nueva hora» تعني…',['الوقت الجديد','الوقت القديم','وقت الوصول فقط'],'الوقت الجديد','Nueva تعني جديد، وhora تعني الوقت أو الساعة.']
+]),
+L(85, 'Buscar una vivienda — البحث عن سكن', [
+  ['el apartamento','الشقة'], ['el dormitorio','غرفة النوم'], ['el balcón','الشرفة'], ['el alquiler mensual','الإيجار الشهري'], ['los gastos','المصاريف'], ['amueblado','مفروش'], ['disponible','متاح'], ['visitar el apartamento','يعاين الشقة']
+], [
+  ['Busco un apartamento cerca del trabajo.','أبحث عن شقة قريبة من العمل.'], ['El alquiler mensual incluye los gastos.','الإيجار الشهري يشمل المصاريف.'], ['El apartamento está amueblado.','الشقة مفروشة.'], ['¿Podemos visitar el apartamento mañana?','هل يمكننا معاينة الشقة غداً؟']
+], [
+  ['«El apartamento» تعني…',['الشقة','الحديقة','المكتب'],'الشقة','Apartamento هو مسكن مستقل داخل مبنى.'],
+  ['«Amueblado» تعني…',['مفروش','فارغ','بعيد'],'مفروش','Amueblado يصف مكاناً يحتوي على أثاث.'],
+  ['«Disponible» تعني…',['متاح','محجوز','مغلق'],'متاح','Disponible تعني متاحاً أو متوفراً.'],
+  ['«El alquiler mensual» يعني…',['الإيجار الشهري','الإيجار اليومي','فاتورة الكهرباء'],'الإيجار الشهري','Mensual تعني شهري.']
+]),
+L(86, 'En la farmacia — في الصيدلية', [
+  ['la farmacia','الصيدلية'], ['el farmacéutico','الصيدلي'], ['la pastilla','الحبة الدوائية'], ['el jarabe','الشراب الدوائي'], ['la dosis','الجرعة'], ['tomar un medicamento','يتناول دواءً'], ['dos veces al día','مرتين في اليوم'], ['sin receta','من دون وصفة']
+], [
+  ['¿Tiene algo para el dolor de cabeza?','هل لديك شيء لصداع الرأس؟'], ['El farmacéutico explica la dosis.','الصيدلي يشرح الجرعة.'], ['Tome una pastilla dos veces al día.','تناول حبة مرتين في اليوم.'], ['Este producto se vende sin receta.','هذا المنتج يباع من دون وصفة.']
+], [
+  ['«El farmacéutico» هو…',['الصيدلي','الطبيب','الممرض'],'الصيدلي','Farmacéutico هو المختص الذي يعمل في الصيدلية.'],
+  ['«La dosis» تعني…',['الجرعة','الدواء','الألم'],'الجرعة','Dosis هي كمية الدواء التي تؤخذ في مرة محددة.'],
+  ['«Dos veces al día» تعني…',['مرتين في اليوم','مرة في الأسبوع','كل ساعتين'],'مرتين في اليوم','Dos veces تعني مرتين، وal día تعني في اليوم.'],
+  ['«Sin receta» تعني…',['من دون وصفة','بوصفة طبية','من دون دواء'],'من دون وصفة','Sin تعني بدون، وreceta تعني وصفة.']
+]),
+L(87, 'Celebraciones y cumpleaños — الاحتفالات وأعياد الميلاد', [
+  ['el cumpleaños','عيد الميلاد'], ['la fiesta','الحفلة'], ['el regalo','الهدية'], ['la tarta','الكعكة'], ['las velas','الشموع'], ['felicidades','تهانينا'], ['invitar a los amigos','يدعو الأصدقاء'], ['celebrar','يحتفل']
+], [
+  ['¡Feliz cumpleaños! Te deseo lo mejor.','عيد ميلاد سعيد! أتمنى لك كل خير.'], ['Preparamos una tarta de chocolate.','نحضر كعكة بالشوكولاتة.'], ['Mi hermana invita a sus amigos a la fiesta.','أختي تدعو أصدقاءها إلى الحفلة.'], ['Abrimos los regalos después de la cena.','نفتح الهدايا بعد العشاء.']
+], [
+  ['«El regalo» تعني…',['الهدية','الكعكة','الشمعة'],'الهدية','Regalo هو الشيء الذي يقدم لشخص في مناسبة.'],
+  ['«Las velas» تعني…',['الشموع','الهدايا','الأصدقاء'],'الشموع','Velas جمع vela وتعني الشموع.'],
+  ['«Celebrar» تعني…',['يحتفل','يدعو','يطبخ'],'يحتفل','Celebrar هو إقامة مناسبة أو الاحتفال بها.'],
+  ['«Felicidades» تستخدم للتعبير عن…',['التهنئة','الاعتذار','الاستئذان'],'التهنئة','Felicidades تقال لتهنئة شخص في مناسبة سعيدة.']
+]),
+L(88, 'Los eventos culturales — الفعاليات الثقافية', [
+  ['la exposición','المعرض'], ['la entrada gratuita','الدخول المجاني'], ['el espectáculo','العرض'], ['la visita guiada','الجولة الإرشادية'], ['el horario de apertura','ساعات الفتح'], ['el visitante','الزائر'], ['la fotografía','الصورة الفوتوغرافية'], ['el arte','الفن']
+], [
+  ['La exposición abre a las diez.','يفتح المعرض في العاشرة.'], ['La entrada es gratuita los domingos.','الدخول مجاني أيام الأحد.'], ['Hacemos una visita guiada al museo.','نقوم بجولة إرشادية في المتحف.'], ['Me gusta el arte y la fotografía.','أحب الفن والتصوير الفوتوغرافي.']
+], [
+  ['«La exposición» تعني…',['المعرض','المسرحية','المكتبة'],'المعرض','Exposición هي مجموعة أعمال معروضة للجمهور.'],
+  ['«La visita guiada» تعني…',['الجولة الإرشادية','التذكرة المجانية','ساعات الفتح'],'الجولة الإرشادية','Visita guiada جولة يقودها مرشد.'],
+  ['«El visitante» هو…',['الزائر','المرشد','الفنان'],'الزائر','Visitante هو الشخص الذي يزور المكان.'],
+  ['«El arte» تعني…',['الفن','التاريخ','الطعام'],'الفن','Arte تعني الفن.']
+]),
+L(89, 'Moverse en transporte público — التنقل بالمواصلات العامة', [
+  ['el metro','مترو الأنفاق'], ['el tranvía','الترام'], ['la tarjeta de transporte','بطاقة المواصلات'], ['el abono mensual','اشتراك شهري'], ['hacer transbordo','يبدل خط المواصلات'], ['la parada siguiente','الموقف التالي'], ['bajarse','ينزل من وسيلة النقل'], ['subirse','يركب وسيلة النقل']
+], [
+  ['Tomo el metro para ir al centro.','أستقل المترو للذهاب إلى وسط المدينة.'], ['Necesito una tarjeta de transporte.','أحتاج إلى بطاقة مواصلات.'], ['Bájate en la parada siguiente.','انزل في الموقف التالي.'], ['Hacemos transbordo en la estación central.','نبدل خط المواصلات في المحطة المركزية.']
+], [
+  ['«El tranvía» تعني…',['الترام','المترو','الحافلة'],'الترام','Tranvía هو وسيلة نقل تسير غالباً على سكك في الشوارع.'],
+  ['«Bajarse» تعني…',['ينزل من وسيلة النقل','يركب وسيلة النقل','يشتري تذكرة'],'ينزل من وسيلة النقل','Bajarse فعل انعكاسي يعني النزول من وسيلة نقل.'],
+  ['«Hacer transbordo» تعني…',['يبدل خط المواصلات','يمشي إلى المنزل','يحجز مقعداً'],'يبدل خط المواصلات','Transbordo هو الانتقال من خط أو وسيلة إلى أخرى.'],
+  ['«El abono mensual» يعني…',['اشتراك شهري','تذكرة ذهاب فقط','بطاقة هوية'],'اشتراك شهري','Abono mensual هو اشتراك يغطي فترة شهر.']
+]),
+L(90, 'Proyecto A1: vivir, trabajar y viajar — مشروع A1: الحياة والعمل والسفر', [
+  ['desenvolverse','يتدبر أموره'], ['comunicarse','يتواصل'], ['solicitar un servicio','يطلب خدمة'], ['describir un problema','يصف مشكلة'], ['buscar una solución','يبحث عن حل'], ['organizar una actividad','ينظم نشاطاً'], ['dar las gracias','يشكر'], ['mantener el contacto','يحافظ على التواصل']
+], [
+  ['Trabajo en una oficina y estudio español por la noche.','أعمل في مكتب وأدرس الإسبانية في الليل.'], ['Si tengo un problema, pido ayuda y busco una solución.','إذا واجهت مشكلة أطلب المساعدة وأبحث عن حل.'], ['Los fines de semana visito a mis amigos o voy al museo.','في عطلات نهاية الأسبوع أزور أصدقائي أو أذهب إلى المتحف.'], ['Me comunico por teléfono y mantengo el contacto con mi familia.','أتواصل عبر الهاتف وأحافظ على التواصل مع أسرتي.']
+], [
+  ['«Comunicarse» تعني…',['يتواصل','يسافر','يعمل'],'يتواصل','Comunicarse تعني تبادل المعلومات مع الآخرين.'],
+  ['«Solicitar un servicio» تعني…',['يطلب خدمة','يلغي موعداً','يدفع فاتورة'],'يطلب خدمة','Solicitar تعني يقدم طلباً للحصول على خدمة.'],
+  ['«Buscar una solución» تعني…',['يبحث عن حل','يشرح مشكلة فقط','يؤجل العمل'],'يبحث عن حل','Solución تعني الحل، وbuscar تعني البحث.'],
+  ['«Mantener el contacto» تعني…',['يحافظ على التواصل','ينهي المحادثة','يغير رقم الهاتف'],'يحافظ على التواصل','Mantener تعني يحافظ، وcontacto تعني التواصل.']
+])
 
 );
 })();
