@@ -133,7 +133,7 @@ L(8, 'المستقبل التام المستمر', [
 ], [
   ['By next month, I ___ been working here for 5 years.', ['will have', 'will be', 'have'], 'will have', 'المستقبل التام المستمر.'],
   ['Future perfect continuous structure:', ['will have been + V-ing', 'will be + V-ing', 'will have + V3'], 'will have been + V-ing', 'التركيب الصحيح.'],
-  ['It emphasizes:', ['مدة قبل وقت مستقبلي', 'حدث ماضٍ', 'عادة'], 'مدة قبل وقت مستقبلي', 'المدة قبل المستقبل.'],
+  ['In the past perfect continuous, the form emphasizes:', ['مدة قبل وقت مستقبلي', 'حدث ماضٍ', 'عادة'], 'مدة قبل وقت مستقبلي', 'المدة قبل المستقبل.'],
   ['"for 5 years" shows:', ['المدة', 'النقطة', 'السبب'], 'المدة', 'المدة الزمنية.']
 ]),
 
@@ -150,7 +150,7 @@ L(9, 'الشرط الثالث (Third Conditional)', [
   ['If I ___ studied, I would have passed.', ['had', 'have', 'has'], 'had', 'If + had + V3.'],
   ['If I had known, I ___ helped.', ['would have', 'will have', 'have'], 'would have', 'النتيجة: would have + V3.'],
   ['Third conditional structure:', ['If + had + V3, would have + V3', 'If + V, will + V', 'If + past, would + V'], 'If + had + V3, would have + V3', 'التركيب الصحيح.'],
-  ['It describes:', ['ماضٍ غير واقعي', 'حاضر', 'مستقبل'], 'ماضٍ غير واقعي', 'ماضٍ افتراضي.']
+  ['The future continuous form describes:', ['ماضٍ غير واقعي', 'حاضر', 'مستقبل'], 'ماضٍ غير واقعي', 'ماضٍ افتراضي.']
 ]),
 
 L(10, 'الشروط المختلطة (Mixed Conditionals)', [
@@ -187,7 +187,7 @@ L(11, 'التمني مع wish (الحاضر)', [
   ['I wish I ___ taller.', ['were', 'am', 'will be'], 'were', 'Wish + past simple (were).'],
   ['I wish I ___ a car.', ['had', 'have', 'will have'], 'had', 'Wish + past simple.'],
   ['Wish + past describes:', ['حاضر غير واقعي', 'ماضٍ', 'مستقبل'], 'حاضر غير واقعي', 'حاضر افتراضي.'],
-  ['"If only" means:', ['لو فقط', 'إذا', 'لأن'], 'لو فقط', 'لو فقط.']
+  ['In a sentence expressing a wish, “if only” means:', ['لو فقط', 'إذا', 'لأن'], 'لو فقط', 'لو فقط.']
 ]),
 
 L(12, 'التمني مع wish (الماضي)', [
@@ -1404,7 +1404,7 @@ L(85, 'مفردات: الفضاء والاستكشاف', [
   ['الإطلاق نجح.', 'The launch succeeded.']
 ], [
   ['___ is vast.', ['Space', 'Galaxy', 'Orbit'], 'Space', 'الفضاء.'],
-  ['The ___ succeeded.', ['launch', 'orbit', 'spacecraft'], 'launch', 'الإطلاق.'],
+  ['In a research report, the ___ succeeded.', ['launch', 'orbit', 'spacecraft'], 'launch', 'الإطلاق.'],
   ['"astronaut" means:', ['رائد فضاء', 'مجرة', 'كوكب'], 'رائد فضاء', 'رائد الفضاء.'],
   ['"galaxy" means:', ['مجرة', 'كون', 'كوكب'], 'مجرة', 'المجرة.']
 ]),
