@@ -36,6 +36,7 @@
     if (!groups || typeof groups !== 'object' || Array.isArray(groups)) throw new Error('Course lesson groups are required');
     const perLevel = Math.max(1, Math.min(20, Number(options && options.perLevel) || 10));
     const questions = [];
+    const random = randomSource(options && options.seed);
     for (const level of LEVELS) {
       const lessons = groups[level] || groups[level.toLowerCase()] || [];
       if (!Array.isArray(lessons)) throw new Error('Lessons for ' + level + ' must be an array');
@@ -49,7 +50,6 @@
       }
       // Stratify by lesson, shuffle each lesson's items, then rotate across
       // lessons. This prevents one lesson from dominating the assessment.
-      const random = randomSource(options && options.seed);
       const byLesson = new Map();
       for (const item of pool) {
         if (!byLesson.has(item.lessonId)) byLesson.set(item.lessonId, []);
@@ -57,7 +57,7 @@
       }
       const buckets = shuffle([...byLesson.values()].map(items => shuffle(items, random)), random);
       let selected = 0;
-      for (let round = 0; selected < perLevel && buckets.some(bucket => bucket.length); round++) {
+      while (selected < perLevel && buckets.some(bucket => bucket.length)) {
         for (const bucket of buckets) {
           if (bucket.length && selected < perLevel) {
             questions.push(bucket.shift());
