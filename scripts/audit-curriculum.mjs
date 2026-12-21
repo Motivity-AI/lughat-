@@ -31,6 +31,7 @@ for (const key of ["learningOutcome", "context", "explicitInstruction", "example
 }
 
 const reports = [];
+const duplicateDetails = [];
 for (const level of expected) {
   const file = path.join(root, level.toLowerCase() + ".js");
   if (!fs.existsSync(file)) { failures.push("Missing course " + file); continue; }
@@ -65,6 +66,9 @@ for (const level of expected) {
   }
   const duplicateGroups = [...prompts.entries()].filter(([, occurrences]) => occurrences.length > 1);
   const accidental = duplicateGroups.filter(([, occurrences]) => occurrences.filter(x => !x.review).length > 1);
+  for (const [prompt, occurrences] of accidental) {
+    duplicateDetails.push({ level, prompt, lessons: occurrences.filter(x => !x.review).map(x => x.id) });
+  }
   const reviewOnly = duplicateGroups.filter(([, occurrences]) => occurrences.every(x => x.review));
   if (accidental.length) warnings.push(level + ": " + accidental.length + " repeated question stems across non-review lessons.");
   if (generic) warnings.push(level + ": " + generic + " generic sentence-frame questions need contextual rewriting.");
@@ -77,6 +81,12 @@ console.log("LUGHAT GLOBAL curriculum audit");
 console.table(reports);
 console.log("Warnings:");
 for (const warning of warnings) console.log("- " + warning);
+if (duplicateDetails.length) {
+  console.log("Repeated prompts requiring editorial review:");
+  for (const item of duplicateDetails) {
+    console.log("- [" + item.level + "] " + item.prompt + " | lessons: " + item.lessons.join(", "));
+  }
+}
 if (failures.length) {
   console.error("FAILED");
   for (const failure of failures) console.error("- " + failure);
