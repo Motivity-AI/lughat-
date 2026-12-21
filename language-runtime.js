@@ -20,7 +20,10 @@
       const prepared = await opts.session.prepare(code, catalogue);
       if (request !== revision) return { status: 'superseded', active };
       // Apply is the UI integration boundary. Commit only after it succeeds.
-      await apply(prepared, active);
+      const applied = apply(prepared, active);
+      if (applied && typeof applied.then === 'function') {
+        throw new Error('Language activation callback must be synchronous');
+      }
       if (request !== revision) return { status: 'superseded', active };
       active = prepared;
       return { status: 'active', session: active };
