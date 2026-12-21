@@ -445,7 +445,7 @@ if (!fs.existsSync(sessionPath)) {
     const saved = new Map([["es", { xp: 42, done: ["es-a1-001"] }]]);
     const registry = {
       language(catalogue, code) { return catalogue.languages.find(item => item.code === code) || null; },
-      async loadCourse(code, level) { loaded.push(code + ":" + level); return [{ id: code + "-" + level.toLowerCase() + "-001" }]; }
+      async loadCourse(code, level) { loaded.push(code + ":" + level); return Array.from({ length: 100 }, (_, i) => ({ id: code + "-" + level.toLowerCase() + "-" + String(i + 1).padStart(3, "0"), t: "Lesson " + (i + 1), w: Array.from({ length: 5 }, (_, j) => ["word" + j, "meaning" + j]), s: Array.from({ length: 3 }, (_, j) => ["support" + j, "target" + j]), c: Array.from({ length: 3 }, (_, j) => ["question" + j, ["yes", "no"], "yes", "reason"]) })); }
     };
     const store = {
       read(code) { return saved.get(code) || null; },
@@ -465,6 +465,12 @@ if (!fs.existsSync(sessionPath)) {
         Object.keys(session.courses).length !== 2 || loaded.join("|") !== "es:A1|es:A2") {
       fail("Multilingual session did not load course, locale, and scoped progress correctly");
     }
+    let malformedRejected = false;
+    try { manager.validateCourse([{ id: 'es-a1-001', t: 'Incomplete', w: [], s: [], c: [] }], 'es', 'A1'); } catch (_) { malformedRejected = true; }
+    if (!malformedRejected) fail('Multilingual session accepted a partial or malformed published course');
+    let wrongPrefixRejected = false;
+    try { manager.validateCourse(Array.from({ length: 100 }, (_, i) => ({ id: 'it-a1-' + String(i + 1).padStart(3, '0'), t: 'Lesson', w: [1,2,3,4,5], s: [1,2,3], c: [1,2,3] })), 'es', 'A1'); } catch (_) { wrongPrefixRejected = true; }
+    if (!wrongPrefixRejected) fail('Multilingual session accepted course IDs from another language');
     manager.persist(session, { xp: 50, done: [] });
     if (saved.get("es")?.xp !== 50) fail("Multilingual session did not persist to the active language namespace");
     let plannedRejected = false;
