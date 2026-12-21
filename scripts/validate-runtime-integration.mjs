@@ -141,8 +141,62 @@ assert.equal(preparedItalian.courses.B2[99].id, 'it-b2-100');
 assert.equal(preparedItalian.courses.C1.length, 100);
 assert.equal(preparedItalian.courses.C1[0].id, 'it-c1-001');
 assert.equal(preparedItalian.courses.C1[99].id, 'it-c1-100');
+
 assert.equal(preparedItalian.speech, 'it-IT');
 assert.equal(preparedItalian.progress, null);
+
+// Exercise the real locale and language-scoped learner store, including resume.
+const localeSource = fs.readFileSync(new URL('../locale-core.js', import.meta.url), 'utf8');
+const localeWindow = {};
+vm.runInNewContext(localeSource, { window: localeWindow }, { timeout: 3000 });
+const localeCore = localeWindow.LUGHAT_LOCALE_CORE;
+assert.equal(localeCore.get('it').speech, 'it-IT');
+assert.equal(localeCore.get('it').direction, 'ltr');
+assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'it-IT' }, { lang: 'en-US' }] }, 'it').length, 1);
+const learnerStoreSource = fs.readFileSync(new URL('../learner-store.js', import.meta.url), 'utf8');
+const learnerStoreWindow = {};
+vm.runInNewContext(learnerStoreSource, { window: learnerStoreWindow }, { timeout: 3000 });
+const learnerStore = learnerStoreWindow.LUGHAT_LEARNER_STORE;
+const storedValues = new Map();
+const memoryStorage = {
+  getItem: key => storedValues.has(key) ? storedValues.get(key) : null,
+  setItem: (key, value) => storedValues.set(key, value)
+};
+const isolatedStore = {
+  read: code => learnerStore.read(code, memoryStorage),
+  write: (code, state) => learnerStore.write(code, state, memoryStorage)
+};
+isolatedStore.write('it', { xp: 321, activeLv: 'C1', completed: ['it-c1-100'] });
+assert.equal(isolatedStore.read('it').xp, 321);
+assert.equal(isolatedStore.read('it').activeLv, 'C1');
+assert.equal(isolatedStore.read('en'), null);
+isolatedStore.write('en', { xp: 9, activeLv: 'A1' });
+assert.equal(isolatedStore.read('en').xp, 9);
+assert.equal(isolatedStore.read('it').xp, 321);
+const resumedSessionAdapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
+  registry: italianRegistry,
+  store: isolatedStore,
+  locale: localeCore
+});
+const resumedItalian = await resumedSessionAdapter.prepare('it', { languages: [italianLanguage] });
+assert.equal(resumedItalian.progress.xp, 321);
+assert.equal(resumedItalian.progress.activeLv, 'C1');
+
+// Verify the transactional runtime commits the fully prepared five-level session.
+const runtimeSource = fs.readFileSync(new URL('../language-runtime.js', import.meta.url), 'utf8');
+const runtimeWindow = {};
+vm.runInNewContext(runtimeSource, { window: runtimeWindow }, { timeout: 3000 });
+let appliedItalian = null;
+const runtime = runtimeWindow.LUGHAT_LANGUAGE_RUNTIME.create({
+  session: resumedSessionAdapter,
+  catalogue: async () => ({ languages: [italianLanguage] }),
+  apply: prepared => { appliedItalian = prepared; }
+});
+const activation = await runtime.switchTo('it');
+assert.equal(activation.status, 'active');
+assert.equal(runtime.current().code, 'it');
+assert.equal(appliedItalian.levels.length, 5);
+assert.equal(appliedItalian.courses.C1[99].id, 'it-c1-100');
 
 // Verify the actual placement engine can sample both accepted Italian levels.
 const placementSource = fs.readFileSync(new URL('../placement-engine.js', import.meta.url), 'utf8');
