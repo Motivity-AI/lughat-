@@ -1122,7 +1122,7 @@ const A={
       try{
         const groups=Object.fromEntries(ORD.map(level=>[level,ALL.filter(item=>item.lv===level)]));
         questions=window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:10})
-          .map(item=>({q:item.q,o:item.options,a:item.answer,level:item.level,lessonId:item.lessonId}));
+          .map(item=>({q:item.q,o:shuffle(item.options),a:item.answer,level:item.level,lessonId:item.lessonId}));
       }catch(error){
         console.warn('تعذر بناء اختبار المنهج؛ سيتم استخدام الاختبار الاحتياطي:',error);
       }
