@@ -417,6 +417,108 @@ L(40, 'Proyecto A1: comunicarme en situaciones cotidianas — مشروع A1: ا�
   ['«A la derecha» تعني…',['إلى اليمين','إلى اليسار','إلى الأمام'],'إلى اليمين','Derecha تعني اليمين.'],
   ['أي عبارة تنهي المحادثة بأدب؟',['Gracias por la información. ¡Hasta luego!','¿Cuánto cuesta?','Estoy en casa.'],'Gracias por la información. ¡Hasta luego!','الشكر ثم الوداع طريقة مناسبة لإنهاء محادثة يومية.']
 ])
+,
+
+L(41, 'La ubicación y las posiciones — الموقع والمواضع', [
+  ['delante de','أمام'], ['detrás de','خلف'], ['encima de','فوق'], ['debajo de','تحت'], ['entre','بين'], ['enfrente de','مقابل'], ['dentro de','داخل'], ['fuera de','خارج']
+], [
+  ['El coche está delante de la casa.','السيارة أمام المنزل.'], ['El gato duerme debajo de la mesa.','القطة تنام تحت الطاولة.'], ['La farmacia está enfrente del banco.','الصيدلية مقابل البنك.'], ['Las llaves están dentro del bolso.','المفاتيح داخل الحقيبة.']
+], [
+  ['«Debajo de» تعني…',['تحت','فوق','أمام'],'تحت','Debajo de تحدد موقع شيء أسفل شيء آخر.'],
+  ['«Enfrente de» تعني…',['مقابل','خلف','داخل'],'مقابل','Enfrente de تصف موقعاً في الجهة المقابلة.'],
+  ['«Delante de» تعني…',['أمام','بين','خارج'],'أمام','Delante de تعني في مقدمة شيء.'],
+  ['«Dentro de» تعني…',['داخل','خارج','فوق'],'داخل','Dentro de تستخدم للدلالة على الوجود في الداخل.']
+]),
+L(42, 'Los meses y las celebraciones — الشهور والمناسبات', [
+  ['enero','يناير'], ['febrero','فبراير'], ['marzo','مارس'], ['abril','أبريل'], ['mayo','مايو'], ['junio','يونيو'], ['julio','يوليو'], ['diciembre','ديسمبر']
+], [
+  ['El curso empieza en enero.','تبدأ الدورة في يناير.'], ['Mi cumpleaños es en marzo.','عيد ميلادي في مارس.'], ['En julio visitamos a nuestra familia.','في يوليو نزور أسرتنا.'], ['La fiesta es el veinte de diciembre.','الحفلة في العشرين من ديسمبر.']
+], [
+  ['«Enero» تعني…',['يناير','يونيو','ديسمبر'],'يناير','Enero هو الشهر الأول من السنة.'],
+  ['«Junio» تعني…',['يونيو','يوليو','مارس'],'يونيو','Junio هو الشهر السادس.'],
+  ['أي عبارة تعني «في مارس»؟',['en marzo','a marzo','con marzo'],'en marzo','نستخدم en قبل اسم الشهر لتحديد موعد في ذلك الشهر.'],
+  ['«La fiesta» تعني…',['الحفلة','الدورة','العائلة'],'الحفلة','Fiesta تعني حفلة أو مناسبة احتفالية.']
+]),
+L(43, 'Describir a las personas — وصف الأشخاص', [
+  ['alto','طويل القامة'], ['bajo','قصير القامة'], ['joven','شاب'], ['mayor','كبير السن'], ['el pelo','الشعر'], ['los ojos','العينان'], ['llevar gafas','يرتدي نظارات'], ['simpático','ودود']
+], [
+  ['Mi hermano es alto y simpático.','أخي طويل وودود.'], ['Mi abuela tiene el pelo blanco.','جدتي شعرها أبيض.'], ['La profesora lleva gafas.','المعلمة ترتدي نظارات.'], ['Los niños tienen los ojos marrones.','عيون الأطفال بنية.']
+], [
+  ['«Alto» تصف شخصاً…',['طويل القامة','قصير القامة','متعباً'],'طويل القامة','Alto تصف الطول.'],
+  ['«El pelo» تعني…',['الشعر','العينين','النظارات'],'الشعر','Pelo تعني الشعر.'],
+  ['«Lleva gafas» تعني…',['يرتدي نظارات','لديه شعر أبيض','هو طويل'],'يرتدي نظارات','Llevar gafas تعبير يعني ارتداء النظارات.'],
+  ['«Simpático» تعني…',['ودود / لطيف','حزين','مشغول'],'ودود / لطيف','Simpático صفة إيجابية لوصف شخصية محبوبة.']
+]),
+L(44, 'Las acciones personales — الأفعال الشخصية اليومية', [
+  ['ducharse','يستحم'], ['vestirse','يرتدي ملابسه'], ['peinarse','يمشط شعره'], ['afeitarse','يحلق ذقنه'], ['acostarse','يذهب إلى الفراش'], ['despertarse','يستيقظ'], ['lavarse','يغتسل / يغسل نفسه'], ['prepararse','يستعد']
+], [
+  ['Me ducho por la mañana.','أستحم في الصباح.'], ['Ella se viste antes del desayuno.','هي ترتدي ملابسها قبل الإفطار.'], ['Nos acostamos a las diez.','نذهب إلى الفراش في العاشرة.'], ['Mi padre se afeita todos los días.','أبي يحلق ذقنه كل يوم.']
+], [
+  ['«Ducharse» تعني…',['يستحم','يمشط شعره','يستيقظ'],'يستحم','Ducharse فعل انعكاسي يعني الاستحمام.'],
+  ['«Se viste» تعني…',['يرتدي ملابسه','يخلع ملابسه','يذهب للعمل'],'يرتدي ملابسه','Vestirse تعني ارتداء الملابس.'],
+  ['«Acostarse» تعني…',['يذهب إلى الفراش','يتناول الإفطار','يستحم'],'يذهب إلى الفراش','Acostarse هو الذهاب إلى السرير للنوم.'],
+  ['اختر: Yo ___ por la mañana.',['me peino','se peina','te peinas'],'me peino','مع yo نستخدم الضمير me في الفعل الانعكاسي.']
+]),
+L(45, 'Pedir ayuda con cortesía — طلب المساعدة بأدب', [
+  ['perdón','عذراً'], ['disculpe','اعذرني (رسمي)'], ['lo siento','أنا آسف'], ['¿puede ayudarme?','هل يمكنك مساعدتي؟'], ['necesito','أحتاج'], ['claro','بالتأكيد'], ['por supuesto','بالطبع'], ['no hay problema','لا توجد مشكلة']
+], [
+  ['Disculpe, ¿puede ayudarme?','اعذرني، هل يمكنك مساعدتي؟'], ['Lo siento, no entiendo la pregunta.','أنا آسف، لا أفهم السؤال.'], ['Necesito información sobre el autobús.','أحتاج إلى معلومات عن الحافلة.'], ['Claro, no hay problema.','بالتأكيد، لا توجد مشكلة.']
+], [
+  ['«Disculpe» تستخدم عادةً…',['للاعتذار أو لفت الانتباه بأدب','للتعبير عن الجوع','لإنهاء الطعام'],'للاعتذار أو لفت الانتباه بأدب','Disculpe صيغة مهذبة ورسمية للاعتذار أو بدء الحديث.'],
+  ['«Lo siento» تعني…',['أنا آسف','بالطبع','شكراً'],'أنا آسف','Lo siento تعبير للاعتذار أو إظهار الأسف.'],
+  ['«Por supuesto» تعني…',['بالطبع','ربما','أبداً'],'بالطبع','Por supuesto تعني بالتأكيد أو بالطبع.'],
+  ['«¿Puede ayudarme?» تعني…',['هل يمكنك مساعدتي؟','هل تستطيع الذهاب؟','هل تريد القهوة؟'],'هل يمكنك مساعدتي؟','Puede صيغة رسمية من poder مع usted.']
+]),
+L(46, 'En el hotel — في الفندق', [
+  ['el hotel','الفندق'], ['la recepción','الاستقبال'], ['la habitación','الغرفة'], ['la reserva','الحجز'], ['la llave','المفتاح'], ['el desayuno','الإفطار'], ['una noche','ليلة واحدة'], ['el pasaporte','جواز السفر']
+], [
+  ['Tengo una reserva para dos noches.','لدي حجز لليلتين.'], ['La recepción está a la derecha.','مكتب الاستقبال على اليمين.'], ['Aquí tiene mi pasaporte.','تفضل جواز سفري.'], ['¿El desayuno está incluido?','هل الإفطار مشمول؟']
+], [
+  ['«La reserva» تعني…',['الحجز','المفتاح','الإفطار'],'الحجز','Reserva تعني حجزاً مسبقاً.'],
+  ['«La recepción» في الفندق هي…',['مكتب الاستقبال','غرفة النوم','المطعم'],'مكتب الاستقبال','Recepción هي منطقة استقبال النزلاء.'],
+  ['«Una noche» تعني…',['ليلة واحدة','أسبوع واحد','شهر واحد'],'ليلة واحدة','Noche تعني ليلة.'],
+  ['«¿El desayuno está incluido?» تسأل عن…',['هل الإفطار مشمول؟','أين المطار؟','كم سعر التذكرة؟'],'هل الإفطار مشمول؟','Incluido تعني مشمولاً ضمن السعر أو الخدمة.']
+]),
+L(47, 'Los números grandes y el dinero — الأعداد الكبيرة والمال', [
+  ['cien','مئة'], ['doscientos','مئتان'], ['quinientos','خمسمئة'], ['mil','ألف'], ['el dinero','المال'], ['el euro','اليورو'], ['la moneda','العملة المعدنية'], ['el cambio','الباقي / الصرف']
+], [
+  ['El libro cuesta cien euros.','سعر الكتاب مئة يورو.'], ['Tengo quinientos pesos.','لدي خمسمئة بيزو.'], ['¿Tiene cambio de veinte euros?','هل لديك صرف لعشرين يورو؟'], ['El billete cuesta mil pesos.','سعر التذكرة ألف بيزو.']
+], [
+  ['«Cien» تعني…',['مئة','ألف','خمسمئة'],'مئة','Cien هو العدد 100.'],
+  ['«Mil» تعني…',['ألف','مئة','مئتان'],'ألف','Mil هو العدد 1000.'],
+  ['«El dinero» تعني…',['المال','الوقت','الطعام'],'المال','Dinero تعني المال.'],
+  ['«El cambio» في المتجر قد يعني…',['الباقي النقدي','الحقيبة','السعر الأصلي'],'الباقي النقدي','Cambio قد تعني الباقي الذي يعيده البائع بعد الدفع.']
+]),
+L(48, 'Conectores sencillos — أدوات الربط البسيطة', [
+  ['y','و'], ['pero','لكن'], ['también','أيضاً'], ['tampoco','ولا أيضاً'], ['primero','أولاً'], ['luego','ثم'], ['finalmente','أخيراً'], ['entonces','إذن / عندئذ']
+], [
+  ['Estudio español y trabajo por la tarde.','أدرس الإسبانية وأعمل بعد الظهر.'], ['Quiero salir, pero estoy cansado.','أريد الخروج، لكنني متعب.'], ['Primero desayuno y luego voy al trabajo.','أولاً أتناول الإفطار ثم أذهب إلى العمل.'], ['No tengo coche y tampoco tengo bicicleta.','ليس لدي سيارة ولا دراجة أيضاً.']
+], [
+  ['«Pero» تعني…',['لكن','و','أخيراً'],'لكن','Pero تستخدم للربط مع معنى الاستدراك أو التضاد.'],
+  ['«Luego» تعني…',['ثم','أولاً','أبداً'],'ثم','Luego ترتب حدثاً يأتي بعد حدث آخر.'],
+  ['«También» تعني…',['أيضاً','ولا أيضاً','لكن'],'أيضاً','También تضيف معلومة مشابهة.'],
+  ['«Primero» تعني…',['أولاً','أخيراً','بعد ذلك'],'أولاً','Primero تستخدم لبدء ترتيب الخطوات.']
+]),
+L(49, 'Organizar una salida — تنظيم نزهة أو لقاء', [
+  ['quedar','يتفق على لقاء'], ['el sábado','يوم السبت'], ['a las seis','في السادسة'], ['el restaurante','المطعم'], ['el cine','السينما'], ['la entrada','التذكرة / المدخل'], ['confirmar','يؤكد'], ['cambiar el plan','يغير الخطة']
+], [
+  ['¿Quedamos el sábado a las seis?','هل نلتقي يوم السبت في السادسة؟'], ['Podemos cenar en un restaurante.','يمكننا تناول العشاء في مطعم.'], ['Tengo dos entradas para el cine.','لدي تذكرتان للسينما.'], ['Te llamo para confirmar el plan.','سأتصل بك لتأكيد الخطة.']
+], [
+  ['«Quedar» في هذا السياق تعني…',['يتفق على لقاء','يشتري','يستيقظ'],'يتفق على لقاء','Quedar se utiliza para acordar una cita o encuentro.'],
+  ['«A las seis» تعني…',['في السادسة','بعد السادسة','ست مرات'],'في السادسة','A las + hora تستخدم لتحديد موعد.'],
+  ['«La entrada» قد تعني…',['التذكرة','المطبخ','الحقيبة'],'التذكرة','Entrada قد تعني تذكرة الدخول أو المدخل حسب السياق.'],
+  ['«Confirmar» تعني…',['يؤكد','يرفض','ينسى'],'يؤكد','Confirmar تعني تأكيد الموعد أو المعلومة.']
+]),
+L(50, 'Proyecto A1: una jornada completa — مشروع A1: يوم كامل', [
+  ['organizar el día','ينظم اليوم'], ['describir actividades','يصف الأنشطة'], ['indicar la hora','يحدد الوقت'], ['hablar de preferencias','يتحدث عن التفضيلات'], ['pedir un servicio','يطلب خدمة'], ['explicar una ubicación','يوضح موقعاً'], ['resolver una necesidad','يلبي حاجة'], ['cerrar una conversación','ينهي محادثة']
+], [
+  ['Me despierto temprano, desayuno y voy al trabajo.','أستيقظ مبكراً، وأتناول الإفطار، وأذهب إلى العمل.'], ['A las dos compro comida en el supermercado.','في الثانية أشتري الطعام من السوبرماركت.'], ['Por la tarde estudio español y después llamo a mi hermana.','بعد الظهر أدرس الإسبانية ثم أتصل بأختي.'], ['Por la noche ceno con mis amigos y vuelvo a casa.','في الليل أتناول العشاء مع أصدقائي وأعود إلى المنزل.']
+], [
+  ['أي عبارة ترتب أحداث اليوم؟',['Me despierto, desayuno y voy al trabajo','¿Cuánto cuesta?','La ventana es azul'],'Me despierto, desayuno y voy al trabajo','تسرد الجملة أنشطة متتابعة في الروتين اليومي.'],
+  ['«A las dos» تعني…',['في الثانية','في الثانية عشرة','بعد الظهر دائماً'],'في الثانية','A las dos تحدد الساعة الثانية.'],
+  ['«Después» تعني…',['بعد ذلك','قبل ذلك','أبداً'],'بعد ذلك','Después تستخدم لترتيب حدث يأتي لاحقاً.'],
+  ['ما العبارة المناسبة لإنهاء حديث مهذب؟',['Muchas gracias. Hasta luego.','¿Dónde está el baño?','Quiero un kilo de arroz.'],'Muchas gracias. Hasta luego.','الشكر ثم الوداع صيغة مناسبة لإنهاء محادثة.']
+])
 
 );
 })();
