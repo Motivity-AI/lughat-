@@ -203,6 +203,7 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="locale-core.js"></script>
 <script src="course-registry.js"></script>
 <script src="learner-store.js"></script>
+<script src="course-session.js"></script>
 <script src="placement-engine.js"></script>
 
 <script>
@@ -1279,7 +1280,7 @@ document.addEventListener('keydown',e=>{
     if(e.key==='Escape'){e.preventDefault();home()}
     else if(/^[1-4]$/.test(e.key)){
       const i=+e.key-1;
-      if(PLACEMENT[place.i].o[i]!==undefined){sel=PLACEMENT[place.i].o[i];render()}
+      if(place.questions[place.i].o[i]!==undefined){sel=place.questions[place.i].o[i];render()}
     }
     else if(e.key==='Enter'&&sel!==null){e.preventDefault();A.pnext()}
   }
