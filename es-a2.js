@@ -313,6 +313,108 @@ L(30, 'Proyecto A2: contar, explicar y proponer — مشروع A2: السرد و
   ['«Llegar a un acuerdo» تعني…',['يتوصل إلى اتفاق','يصل إلى المطار','يبدأ نقاشاً'],'يتوصل إلى اتفاق','Acuerdo هو اتفاق بين طرفين أو أكثر.'],
   ['ما العبارة التي تقدم نصيحة؟',['Te recomiendo reservar con tiempo','Ayer tuve un problema','El tren está retrasado'],'Te recomiendo reservar con tiempo','Te recomiendo صيغة واضحة لتقديم نصيحة.']
 ])
+,
+
+L(31, 'Pronombres indefinidos — الضمائر غير المحددة', [
+  ['algo','شيء ما'], ['nada','لا شيء'], ['alguien','شخص ما'], ['nadie','لا أحد'], ['alguno','بعض / أحد'], ['ninguno','لا أحد / لا شيء'], ['cualquiera','أيّ شخص / أيّ شيء'], ['cada uno','كل واحد']
+], [
+  ['¿Hay alguien en la oficina?','هل يوجد أحد في المكتب؟'], ['No necesito nada más.','لا أحتاج إلى أي شيء آخر.'], ['Quiero comprar algo para mi madre.','أريد شراء شيء لأمي.'], ['Nadie sabe la respuesta.','لا أحد يعرف الإجابة.']
+], [
+  ['«Alguien» تشير إلى…',['شخص ما','شيء ما','لا أحد'],'شخص ما','Alguien تستخدم للإشارة إلى شخص غير محدد.'],
+  ['«Nada» تعني…',['لا شيء','شيء ما','كل شيء'],'لا شيء','Nada تنفي وجود شيء أو حدوثه.'],
+  ['«Cualquiera» تعني…',['أيّ شخص / أيّ شيء','لا أحد','شخص محدد'],'أيّ شخص / أيّ شيء','Cualquiera تشير إلى اختيار غير محدد.'],
+  ['«Nadie sabe» تعني…',['لا أحد يعرف','الجميع يعرف','شخص ما يعرف'],'لا أحد يعرف','Nadie تعني لا أحد وتأتي مع فعل مفرد.']
+]),
+L(32, 'Pretérito perfecto con ya y todavía — الماضي القريب مع Ya وTodavía', [
+  ['ya he terminado','لقد انتهيت بالفعل'], ['todavía no he comido','لم آكل بعد'], ['¿has visto ya?','هل شاهدت بالفعل؟'], ['aún no','ليس بعد'], ['alguna vez','من قبل'], ['nunca he probado','لم أجرب قط'], ['la última vez','المرة الأخيرة'], ['la experiencia','التجربة']
+], [
+  ['Ya he terminado el informe.','لقد أنهيت التقرير بالفعل.'], ['Todavía no he hablado con Ana.','لم أتحدث مع آنا بعد.'], ['¿Has probado alguna vez la paella?','هل جربت الباييّا من قبل؟'], ['Nunca he viajado a Perú.','لم أسافر إلى بيرو قط.']
+], [
+  ['«Ya he terminado» تعني…',['انتهيت بالفعل','لم أنته بعد','سأنتهي غداً'],'انتهيت بالفعل','Ya تشير إلى أن الفعل اكتمل قبل الآن.'],
+  ['«Todavía no» تعني…',['ليس بعد','بالفعل','من قبل'],'ليس بعد','Todavía no تنفي حدوث الفعل حتى اللحظة.'],
+  ['«Nunca he probado» تعني…',['لم أجرب قط','جربت أمس','سأجرب لاحقاً'],'لم أجرب قط','Nunca مع الماضي القريب تعبر عن تجربة لم تحدث مطلقاً.'],
+  ['«La última vez» تعني…',['المرة الأخيرة','المرة الأولى','كل مرة'],'المرة الأخيرة','Última تعني الأخيرة أو السابقة في سلسلة.']
+]),
+L(33, 'Relativos: quien, donde y lo que — أدوات الوصل Quien وDonde وLo que', [
+  ['la persona con quien','الشخص الذي معه'], ['el sitio donde','المكان الذي'], ['lo que necesito','ما أحتاج إليه'], ['la razón por la que','السبب الذي من أجله'], ['quien vive aquí','الذي يعيش هنا'], ['lo que pasó','ما حدث'], ['el momento en que','الوقت الذي'], ['la forma en que','الطريقة التي']
+], [
+  ['La persona con quien trabajo es muy amable.','الشخص الذي أعمل معه لطيف جداً.'], ['No entiendo lo que dices.','لا أفهم ما تقوله.'], ['Este es el sitio donde nos conocimos.','هذا هو المكان الذي تعرفنا فيه.'], ['Explícame la razón por la que llegaste tarde.','اشرح لي السبب الذي جعلك تصل متأخراً.']
+], [
+  ['«Lo que» تشير إلى…',['ما / الشيء الذي','الشخص الذي','المكان الذي'],'ما / الشيء الذي','Lo que تستخدم للإشارة إلى فكرة أو شيء غير محدد.'],
+  ['«Con quien» تعني…',['مع من / الشخص الذي معه','إلى أين','متى'],'مع من / الشخص الذي معه','Quien تشير إلى شخص، وتأتي بعد حرف الجر con هنا.'],
+  ['«Donde» تربط الكلام بـ…',['مكان','شخص','سبب'],'مكان','Donde تستخدم للمكان.'],
+  ['«La razón por la que» تعني…',['السبب الذي من أجله','المكان الذي فيه','الشخص الذي معه'],'السبب الذي من أجله','Por la que تربط السبب بالشرح الذي يأتي بعده.']
+]),
+L(34, 'Describir procesos y resultados — وصف العمليات والنتائج', [
+  ['primero se prepara','يتم التحضير أولاً'], ['después se añade','ثم تتم الإضافة'], ['se mezcla','يتم الخلط'], ['se sirve','يتم التقديم'], ['el proceso','العملية'], ['el resultado','النتيجة'], ['la instrucción','التعليمة'], ['el ingrediente principal','المكون الرئيسي']
+], [
+  ['Primero se prepara la masa.','يتم تحضير العجين أولاً.'], ['Después se añaden los ingredientes.','ثم تضاف المكونات.'], ['Todo se mezcla con cuidado.','يتم خلط كل شيء بعناية.'], ['Al final se sirve el plato caliente.','في النهاية يقدم الطبق ساخناً.']
+], [
+  ['«Se prepara» في وصف الوصفة تعني…',['يتم التحضير','أنا أحضر','سوف يحضر'],'يتم التحضير','Se مع الفعل تستخدم لوصف عملية عامة دون ذكر من يقوم بها.'],
+  ['«El proceso» تعني…',['العملية','النتيجة','المكون'],'العملية','Proceso هو تسلسل الخطوات أو الإجراءات.'],
+  ['«Se añade» تعني…',['تتم الإضافة','يتم الحذف','يتم التقديم'],'تتم الإضافة','Añadir تعني يضيف، وصيغة se تصف الإجراء بشكل عام.'],
+  ['«Al final» تعني…',['في النهاية','في البداية','أثناء ذلك'],'في النهاية','Al final تستخدم لتحديد آخر مرحلة.']
+]),
+L(35, 'Describir el pasado con detalle — وصف الماضي بتفصيل', [
+  ['de pequeño','عندما كنت صغيراً'], ['solía visitar','كنت أزور عادةً'], ['estaba situado','كان يقع'], ['tenía vistas','كان يطل على'], ['el ambiente','الأجواء'], ['la costumbre familiar','العادة العائلية'], ['la infancia','الطفولة'], ['recordar con cariño','يتذكر بمحبة']
+], [
+  ['De pequeño solía visitar a mis abuelos.','عندما كنت صغيراً كنت أزور أجدادي عادةً.'], ['La casa estaba situada cerca del río.','كان المنزل يقع بالقرب من النهر.'], ['En verano teníamos mucho tiempo libre.','كان لدينا وقت فراغ كثير في الصيف.'], ['Recuerdo con cariño aquellos días.','أتذكر تلك الأيام بمحبة.']
+], [
+  ['«Solía visitar» تعني…',['كنت أزور عادةً','زرت مرة واحدة','سأزور'],'كنت أزور عادةً','Soler في imperfecto يصف عادة متكررة في الماضي.'],
+  ['«Estaba situado» تعني…',['كان يقع','يقع الآن','سيكون قريباً'],'كان يقع','Imperfecto من estar يصف موقعاً أو حالة في الماضي.'],
+  ['«De pequeño» تعني…',['عندما كنت صغيراً','في المستقبل','بعد التخرج'],'عندما كنت صغيراً','De pequeño تستخدم للحديث عن مرحلة الطفولة.'],
+  ['«Recordar con cariño» تعني…',['يتذكر بمحبة','ينسى بسرعة','يشرح بوضوح'],'يتذكر بمحبة','Cariño تعني المودة أو المحبة.']
+]),
+L(36, 'Organizar y secuenciar una historia — تنظيم أحداث القصة وتسلسلها', [
+  ['al comienzo','في البداية'], ['poco después','بعد ذلك بقليل'], ['de pronto','فجأة'], ['al mismo tiempo','في الوقت نفسه'], ['más adelante','في وقت لاحق'], ['finalmente','أخيراً'], ['la secuencia','التسلسل'], ['el desenlace','الخاتمة']
+], [
+  ['Al comienzo todo parecía normal.','في البداية بدا كل شيء طبيعياً.'], ['Poco después empezó a llover.','بعد ذلك بقليل بدأ المطر.'], ['De pronto escuchamos un ruido.','فجأة سمعنا صوتاً.'], ['Finalmente encontramos el camino.','أخيراً وجدنا الطريق.']
+], [
+  ['«Poco después» تعني…',['بعد ذلك بقليل','قبل ذلك بكثير','في النهاية'],'بعد ذلك بقليل','Poco después تحدد حدثاً يأتي بعد وقت قصير.'],
+  ['«Al mismo tiempo» تعني…',['في الوقت نفسه','بعد أسبوع','في البداية'],'في الوقت نفسه','تستخدم للتعبير عن التزامن.'],
+  ['«El desenlace» يعني…',['الخاتمة','المقدمة','المشكلة'],'الخاتمة','Desenlace هو الجزء الذي تنتهي فيه القصة أو المشكلة.'],
+  ['«De pronto» تعني…',['فجأة','ببطء','عادةً'],'فجأة','De pronto تقدم حدثاً غير متوقع.']
+]),
+L(37, 'Reservas y servicios: cambios y preferencias — الحجوزات والخدمات والتعديلات', [
+  ['modificar una reserva','يعدل حجزاً'], ['cancelar sin coste','يلغي دون تكلفة'], ['la habitación disponible','الغرفة المتاحة'], ['la preferencia','التفضيل'], ['la petición especial','الطلب الخاص'], ['confirmar por escrito','يؤكد كتابياً'], ['el alojamiento','مكان الإقامة'], ['la tarifa','التعرفة / السعر']
+], [
+  ['Quisiera modificar mi reserva para dos personas.','أود تعديل حجزي لشخصين.'], ['¿Puedo cancelar sin coste?','هل يمكنني الإلغاء دون تكلفة؟'], ['Prefiero una habitación con balcón.','أفضل غرفة بشرفة.'], ['¿Puede confirmar el cambio por escrito?','هل يمكنك تأكيد التغيير كتابياً؟']
+], [
+  ['«Modificar una reserva» تعني…',['يعدل حجزاً','يؤكد الوصول','يدفع الفاتورة'],'يعدل حجزاً','Modificar تعني إجراء تعديل على شيء موجود.'],
+  ['«Sin coste» تعني…',['دون تكلفة','بتكلفة إضافية','نقداً فقط'],'دون تكلفة','Coste تعني التكلفة، وsin تعني بدون.'],
+  ['«El alojamiento» يعني…',['مكان الإقامة','المواصلات','الطعام'],'مكان الإقامة','Alojamiento يشير إلى الفندق أو مكان السكن المؤقت.'],
+  ['«Por escrito» تعني…',['كتابياً','شفهياً','عبر الهاتف فقط'],'كتابياً','Por escrito تعني في صيغة مكتوبة.']
+]),
+L(38, 'Entrevistas y experiencia laboral — المقابلات والخبرة المهنية', [
+  ['la entrevista','المقابلة'], ['la experiencia laboral','الخبرة المهنية'], ['el puesto','الوظيفة'], ['las responsabilidades','المسؤوليات'], ['el horario flexible','الدوام المرن'], ['trabajar en equipo','يعمل ضمن فريق'], ['tener experiencia en','لديه خبرة في'], ['solicitar un empleo','يتقدم لوظيفة']
+], [
+  ['Tengo experiencia en atención al cliente.','لدي خبرة في خدمة العملاء.'], ['Solicité un puesto en una empresa internacional.','تقدمت لوظيفة في شركة دولية.'], ['Me gusta trabajar en equipo.','أحب العمل ضمن فريق.'], ['La entrevista será el próximo martes.','ستكون المقابلة يوم الثلاثاء القادم.']
+], [
+  ['«La entrevista» تعني…',['المقابلة','الوظيفة','الراتب'],'المقابلة','Entrevista هي مقابلة عمل أو حوار رسمي.'],
+  ['«El puesto» في العمل يعني…',['الوظيفة','المكتب','الاجتماع'],'الوظيفة','Puesto puede referirse al cargo o puesto de trabajo.'],
+  ['«Trabajar en equipo» تعني…',['يعمل ضمن فريق','يعمل وحده','يعمل ليلاً'],'يعمل ضمن فريق','Equipo تعني فريقاً.'],
+  ['«Solicitar un empleo» تعني…',['يتقدم لوظيفة','يستقيل','يأخذ إجازة'],'يتقدم لوظيفة','Solicitar un empleo تعني تقديم طلب للحصول على وظيفة.']
+]),
+L(39, 'Opiniones y acuerdos — الآراء والاتفاقات', [
+  ['desde mi punto de vista','من وجهة نظري'], ['en mi opinión','في رأيي'], ['estoy convencido','أنا مقتنع'], ['no lo veo así','لا أرى الأمر هكذا'], ['tienes razón','أنت محق'], ['depende de','يعتمد على'], ['la ventaja','الميزة'], ['la desventaja','العيب']
+], [
+  ['Desde mi punto de vista, esta opción es mejor.','من وجهة نظري، هذا الخيار أفضل.'], ['Estoy convencido de que podemos hacerlo.','أنا مقتنع بأننا نستطيع فعل ذلك.'], ['No lo veo así; prefiero otra solución.','لا أرى الأمر هكذا؛ أفضل حلاً آخر.'], ['La ventaja es que depende de nosotros.','الميزة أنها تعتمد علينا.']
+], [
+  ['«Desde mi punto de vista» تعني…',['من وجهة نظري','منذ الأمس','في المستقبل'],'من وجهة نظري','تستخدم لتقديم رأي شخصي.'],
+  ['«Estoy convencido» تعني…',['أنا مقتنع','أنا متردد','أنا متعب'],'أنا مقتنع','Convencido تعني مقتنعاً أو واثقاً من الرأي.'],
+  ['«Depende de» تعني…',['يعتمد على','يختلف عن','يبتعد عن'],'يعتمد على','Depender de تعني أن النتيجة مرتبطة بشيء آخر.'],
+  ['«La desventaja» تعني…',['العيب','الميزة','النتيجة'],'العيب','Desventaja هي الجانب السلبي أو العيب.']
+]),
+L(40, 'Proyecto A2: explicar una experiencia y una opinión — مشروع A2: شرح تجربة ورأي', [
+  ['la explicación','الشرح'], ['la opinión personal','الرأي الشخصي'], ['el argumento','الحجة'], ['la evidencia','الدليل'], ['la comparación','المقارنة'], ['la propuesta','المقترح'], ['la conclusión','الخلاصة'], ['la conversación fluida','المحادثة السلسة']
+], [
+  ['El año pasado cambié de ciudad porque encontré un trabajo mejor.','انتقلت إلى مدينة أخرى العام الماضي لأنني وجدت عملاً أفضل.'], ['Al principio fue difícil, pero después me acostumbré.','كان الأمر صعباً في البداية، لكنني اعتدت عليه لاحقاً.'], ['Desde mi punto de vista, la experiencia fue positiva.','من وجهة نظري، كانت التجربة إيجابية.'], ['Por eso recomiendo prepararse antes de tomar una decisión.','لذلك أنصح بالاستعداد قبل اتخاذ القرار.']
+], [
+  ['«Me acostumbré» تعني…',['اعتدت على الأمر','رفضت الأمر','نسيت الأمر'],'اعتدت على الأمر','Acostumbrarse تعني التأقلم أو الاعتياد على وضع جديد.'],
+  ['«Desde mi punto de vista» تقدم…',['رأياً شخصياً','تاريخاً محدداً','أمراً مباشراً'],'رأياً شخصياً','هذه العبارة تمهد لعرض وجهة نظر المتحدث.'],
+  ['«La evidencia» تعني…',['الدليل','المقترح','الخاتمة'],'الدليل','Evidencia هي معلومة أو واقعة تدعم فكرة.'],
+  ['«Tomar una decisión» تعني…',['يتخذ قراراً','يؤجل اجتماعاً','يشرح تجربة'],'يتخذ قراراً','Tomar una decisión تعبير يعني اختيار أحد البدائل.']
+])
 
 );
 })();
