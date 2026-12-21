@@ -26,8 +26,17 @@
           if (item) pool.push(item);
         }
       }
-      // Stable ordering makes placement reproducible and testable.
-      questions.push(...pool.slice(0, perLevel));
+      // Sample across the full course instead of biasing the assessment toward
+      // the first lessons. Midpoint sampling is deterministic and spreads items
+      // evenly while keeping the result reproducible for QA.
+      if (pool.length <= perLevel) {
+        questions.push(...pool);
+      } else {
+        for (let i = 0; i < perLevel; i++) {
+          const index = Math.floor(((i + 0.5) * pool.length) / perLevel);
+          questions.push(pool[Math.min(pool.length - 1, index)]);
+        }
+      }
     }
     if (!questions.length) throw new Error('No valid placement questions in this course');
     return questions;
