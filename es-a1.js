@@ -213,6 +213,108 @@ L(20, 'Proyecto A1: una conversación completa — مشروع A1: محادثة �
   ['«Me gusta viajar» تعني…',['أحب السفر','أحب الطبخ','أحب النوم'],'أحب السفر','Gustar مع me expresa ما يعجب المتحدث.'],
   ['أي عبارة مناسبة لإنهاء المحادثة؟',['¡Hasta mañana!','¿Cuánto cuesta?','¿Dónde vives?'],'¡Hasta mañana!','Hasta mañana عبارة وداع تعني أراك غداً.']
 ])
+,
+
+L(21, 'Las profesiones y el trabajo — المهن والعمل', [
+  ['el profesor','المعلم'], ['la médica','الطبيبة'], ['el ingeniero','المهندس'], ['la dependienta','البائعة'], ['el conductor','السائق'], ['la oficina','المكتب'], ['el hospital','المستشفى'], ['trabajar en','يعمل في']
+], [
+  ['Mi hermana es profesora de español.','أختي معلمة للغة الإسبانية.'], ['El ingeniero trabaja en una empresa.','المهندس يعمل في شركة.'], ['La médica está en el hospital.','الطبيبة في المستشفى.'], ['¿Dónde trabajas?','أين تعمل؟']
+], [
+  ['«El conductor» تعني…',['السائق','المعلم','الطبيب'],'السائق','Conductor هو الشخص الذي يقود مركبة.'],
+  ['«La oficina» تعني…',['المكتب','المستشفى','المدرسة'],'المكتب','Oficina تعني مكان العمل أو المكتب.'],
+  ['اختر: Mi padre ___ ingeniero.',['es','están','tengo'],'es','Ser يستخدم للتعريف بالمهنة.'],
+  ['«¿Dónde trabajas?» تسأل عن…',['مكان العمل','العمر','الاسم'],'مكان العمل','Dónde تسأل عن المكان، وtrabajas تعني تعمل.']
+]),
+L(22, 'La casa y los muebles — المنزل والأثاث', [
+  ['la habitación','الغرفة'], ['la cocina','المطبخ'], ['el dormitorio','غرفة النوم'], ['el baño','الحمام'], ['el salón','غرفة الجلوس'], ['la puerta','الباب'], ['la ventana','النافذة'], ['la silla','الكرسي']
+], [
+  ['La cocina es pequeña y luminosa.','المطبخ صغير ومضيء.'], ['Hay una silla junto a la ventana.','يوجد كرسي بجوار النافذة.'], ['Mi dormitorio tiene una cama grande.','غرفة نومي فيها سرير كبير.'], ['El baño está al lado del salón.','الحمام بجوار غرفة الجلوس.']
+], [
+  ['«La cocina» تعني…',['المطبخ','الحمام','النافذة'],'المطبخ','Cocina هي المطبخ.'],
+  ['«La ventana» تعني…',['النافذة','الباب','الكرسي'],'النافذة','Ventana هي النافذة.'],
+  ['«Al lado de» تعني…',['بجوار','بعيداً عن','فوق'],'بجوار','Al lado de تستخدم لتحديد شيء قريب بجانب شيء آخر.'],
+  ['«El dormitorio» هو…',['غرفة النوم','غرفة الجلوس','المطبخ'],'غرفة النوم','Dormitorio هو المكان المخصص للنوم.']
+]),
+L(23, 'La ropa y los colores — الملابس والألوان', [
+  ['la camisa','القميص'], ['los pantalones','السروال'], ['el vestido','الفستان'], ['los zapatos','الأحذية'], ['la chaqueta','السترة'], ['rojo','أحمر'], ['azul','أزرق'], ['negro','أسود']
+], [
+  ['Llevo una camisa blanca.','أرتدي قميصاً أبيض.'], ['Los zapatos negros son cómodos.','الأحذية السوداء مريحة.'], ['Ella compra un vestido rojo.','هي تشتري فستاناً أحمر.'], ['¿Te gusta esta chaqueta azul?','هل تعجبك هذه السترة الزرقاء؟']
+], [
+  ['«El vestido» تعني…',['الفستان','القميص','الحذاء'],'الفستان','Vestido هو الفستان.'],
+  ['ما معنى «azul»؟',['أزرق','أحمر','أسود'],'أزرق','Azul هو اللون الأزرق.'],
+  ['اختر: una camisa ___.',['roja','rojo','rojos'],'roja','Camisa اسم مؤنث، والصفة roja تطابقه.'],
+  ['«Los pantalones» تعني…',['السروال / البنطال','السترة','الفستان'],'السروال / البنطال','Pantalones كلمة جمع تستخدم للبنطال.']
+]),
+L(24, 'Los verbos regulares en -ER e -IR — الأفعال المنتظمة المنتهية بـ ER وIR', [
+  ['comer','يأكل'], ['beber','يشرب'], ['aprender','يتعلم'], ['vender','يبيع'], ['vivir','يعيش'], ['escribir','يكتب'], ['abrir','يفتح'], ['recibir','يستلم']
+], [
+  ['Como fruta todos los días.','آكل الفاكهة كل يوم.'], ['Bebemos agua después de correr.','نشرب الماء بعد الجري.'], ['Ellos viven en Valencia.','هم يعيشون في فالنسيا.'], ['Escribo un mensaje a mi amiga.','أكتب رسالة إلى صديقتي.']
+], [
+  ['«Comer» تعني…',['يأكل','يشرب','يكتب'],'يأكل','Comer هو الفعل الذي يعني يأكل.'],
+  ['اختر: Nosotros ___ español.',['aprendemos','aprendo','aprenden'],'aprendemos','مع nosotros في أفعال -er نستخدم النهاية -emos.'],
+  ['«Viven» تعني…',['هم يعيشون','أنا أعيش','أنت تعيش'],'هم يعيشون','Viven تصريف vivir مع ellos أو ellas.'],
+  ['أي فعل يعني «يستلم»؟',['recibir','abrir','vender'],'recibir','Recibir يعني يستلم أو يتلقى.']
+]),
+L(25, 'Ir, venir y los lugares — الذهاب والإتيان والأماكن', [
+  ['ir','يذهب'], ['venir','يأتي'], ['voy','أذهب'], ['vienes','تأتي'], ['vamos','نذهب'], ['vienen','يأتون'], ['el centro','وسط المدينة'], ['la universidad','الجامعة']
+], [
+  ['Voy al centro en autobús.','أذهب إلى وسط المدينة بالحافلة.'], ['¿Vienes a mi casa esta noche?','هل تأتي إلى منزلي هذه الليلة؟'], ['Vamos a la universidad por la mañana.','نذهب إلى الجامعة صباحاً.'], ['Mis amigos vienen mañana.','أصدقائي يأتون غداً.']
+], [
+  ['«Voy» تعني…',['أذهب','تأتي','يأتون'],'أذهب','Voy هو تصريف ir مع yo.'],
+  ['«Vamos» تعني…',['نذهب','أذهب','يذهبون'],'نذهب','Vamos هو تصريف ir مع nosotros.'],
+  ['«La universidad» تعني…',['الجامعة','المتجر','المحطة'],'الجامعة','Universidad هي الجامعة.'],
+  ['«¿Vienes a mi casa?» تعني…',['هل تأتي إلى منزلي؟','هل أذهب إلى منزلك؟','هل تسكن هنا؟'],'هل تأتي إلى منزلي؟','Vienes هو تصريف venir مع tú.']
+]),
+L(26, 'La hora y los horarios — الساعة والمواعيد', [
+  ['¿qué hora es?','كم الساعة؟'], ['es la una','الساعة الواحدة'], ['son las dos','الساعة الثانية'], ['y media','والنصف'], ['menos cuarto','إلا ربعاً'], ['por la mañana','في الصباح'], ['por la tarde','بعد الظهر'], ['a tiempo','في الوقت المحدد']
+], [
+  ['¿Qué hora es? Son las tres y media.','كم الساعة؟ إنها الثالثة والنصف.'], ['La clase empieza a las nueve.','يبدأ الدرس في التاسعة.'], ['Trabajo por la mañana y estudio por la tarde.','أعمل صباحاً وأدرس بعد الظهر.'], ['Llegamos a tiempo a la reunión.','وصلنا إلى الاجتماع في الوقت المحدد.']
+], [
+  ['«¿Qué hora es?» تعني…',['كم الساعة؟','ما التاريخ؟','أين المكان؟'],'كم الساعة؟','هذا السؤال يستخدم لمعرفة الوقت.'],
+  ['«Y media» تعني…',['والنصف','إلا ربعاً','تماماً'],'والنصف','Media تعني نصف ساعة.'],
+  ['«Por la mañana» تعني…',['في الصباح','في المساء','في الليل'],'في الصباح','Mañana تعني الصباح في هذا التعبير.'],
+  ['«A tiempo» تعني…',['في الوقت المحدد','متأخراً','مبكراً جداً'],'في الوقت المحدد','A tiempo تعني في الموعد أو دون تأخير.']
+]),
+L(27, 'Verbos frecuentes: hacer, poder y querer — أفعال شائعة: يفعل ويستطيع ويريد', [
+  ['hacer','يفعل / يصنع'], ['poder','يستطيع'], ['querer','يريد / يحب'], ['hago','أفعل'], ['puedo','أستطيع'], ['quiero','أريد'], ['¿puedo?','هل أستطيع؟'], ['¿quieres?','هل تريد؟']
+], [
+  ['Hago ejercicio tres veces por semana.','أمارس الرياضة ثلاث مرات في الأسبوع.'], ['¿Puedes ayudarme, por favor?','هل تستطيع مساعدتي من فضلك؟'], ['Quiero aprender español.','أريد تعلم الإسبانية.'], ['¿Quieres un café?','هل تريد قهوة؟']
+], [
+  ['«Quiero aprender» تعني…',['أريد أن أتعلم','أستطيع أن أتعلم','أنا أتعلم الآن'],'أريد أن أتعلم','Quiero هو تصريف querer مع yo ويعني أريد.'],
+  ['«¿Puedes ayudarme?» تعني…',['هل تستطيع مساعدتي؟','هل تريد المغادرة؟','أين أساعدك؟'],'هل تستطيع مساعدتي؟','Puedes هو تصريف poder مع tú.'],
+  ['«Hago ejercicio» تعني…',['أمارس الرياضة','أشاهد التلفاز','أذهب إلى العمل'],'أمارس الرياضة','Hacer ejercicio تعبير يعني ممارسة التمارين.'],
+  ['اختر: Yo ___ un café.',['quiero','puedes','quiere'],'quiero','مع yo نستخدم quiero من الفعل querer.']
+]),
+L(28, 'El cuerpo y la salud básica — الجسم والصحة الأساسية', [
+  ['la cabeza','الرأس'], ['la mano','اليد'], ['el brazo','الذراع'], ['la pierna','الساق'], ['el pie','القدم'], ['el médico','الطبيب'], ['me duele','يؤلمني'], ['estar enfermo','يكون مريضاً']
+], [
+  ['Me duele la cabeza.','رأسي يؤلمني.'], ['Tengo dolor en la pierna.','لدي ألم في الساق.'], ['Necesito hablar con el médico.','أحتاج إلى التحدث مع الطبيب.'], ['Mi hijo está enfermo hoy.','ابني مريض اليوم.']
+], [
+  ['«La cabeza» تعني…',['الرأس','اليد','القدم'],'الرأس','Cabeza هي الرأس.'],
+  ['«Me duele» تستخدم للتعبير عن…',['الألم','الجوع','السعادة'],'الألم','Me duele تعني أن شيئاً يؤلم المتحدث.'],
+  ['«El médico» تعني…',['الطبيب','المعلم','السائق'],'الطبيب','Médico هو الطبيب.'],
+  ['«Está enfermo» تعني…',['هو مريض','هو سعيد','هو جائع'],'هو مريض','Estar enfermo يصف حالة المرض.']
+]),
+L(29, 'Invitaciones y planes sencillos — الدعوات والخطط البسيطة', [
+  ['¿te gustaría?','هل ترغب؟'], ['vamos a…','هيا بنا إلى… / سوف…'], ['esta noche','هذه الليلة'], ['mañana','غداً'], ['el fin de semana','عطلة نهاية الأسبوع'], ['aceptar','يقبل'], ['rechazar','يرفض'], ['quizás','ربما']
+], [
+  ['¿Te gustaría cenar conmigo?','هل ترغب في تناول العشاء معي؟'], ['Vamos a visitar el museo mañana.','سنزور المتحف غداً.'], ['Quizás voy al parque el fin de semana.','ربما أذهب إلى الحديقة في عطلة نهاية الأسبوع.'], ['Gracias por la invitación, pero no puedo.','شكراً على الدعوة، لكنني لا أستطيع.']
+], [
+  ['«Esta noche» تعني…',['هذه الليلة','غداً صباحاً','الأسبوع القادم'],'هذه الليلة','Esta noche تشير إلى مساء اليوم أو ليلته.'],
+  ['«Vamos a visitar» تعني…',['سنزور','زرنا','لا نريد الزيارة'],'سنزور','Vamos a مع المصدر تستخدم للتعبير عن خطة مستقبلية قريبة.'],
+  ['«Quizás» تعني…',['ربما','بالتأكيد','أبداً'],'ربما','Quizás تعبر عن احتمال أو عدم يقين.'],
+  ['أي عبارة ترفض الدعوة بأدب؟',['Gracias, pero no puedo','Sí, por supuesto','Me encanta'],'Gracias, pero no puedo','شكر الشخص ثم الاعتذار صيغة مهذبة لرفض الدعوة.']
+]),
+L(30, 'Proyecto A1: mi vida y mis planes — مشروع A1: حياتي وخططي', [
+  ['la experiencia','التجربة'], ['la presentación','التقديم'], ['la información personal','المعلومات الشخصية'], ['la actividad','النشاط'], ['la preferencia','التفضيل'], ['el horario','الجدول الزمني'], ['el destino','الوجهة'], ['el plan','الخطة']
+], [
+  ['Me llamo Nadia, soy de Sudán y vivo en Abu Dabi.','اسمي نادية، أنا من السودان وأعيش في أبوظبي.'], ['Trabajo por la mañana y estudio español por la tarde.','أعمل صباحاً وأدرس الإسبانية بعد الظهر.'], ['Me gusta viajar y quiero visitar España.','أحب السفر وأريد زيارة إسبانيا.'], ['El sábado voy al centro con mis amigos.','يوم السبت أذهب إلى وسط المدينة مع أصدقائي.']
+], [
+  ['أي جملة تقدم معلومات شخصية؟',['Me llamo Nadia y vivo en Abu Dabi','Hace frío hoy','La cuenta, por favor'],'Me llamo Nadia y vivo en Abu Dabi','الجملة تقدم الاسم ومكان السكن.'],
+  ['«Quiero visitar España» تعني…',['أريد زيارة إسبانيا','أعيش في إسبانيا','لا أحب إسبانيا'],'أريد زيارة إسبانيا','Quiero + المصدر يعبر عن الرغبة في فعل شيء.'],
+  ['«Por la tarde» تعني…',['بعد الظهر','في الصباح','في منتصف الليل'],'بعد الظهر','Por la tarde تستخدم لفترة بعد الظهر.'],
+  ['«El sábado voy al centro» تعني…',['يوم السبت أذهب إلى وسط المدينة','يوم الأحد أعمل في المكتب','غداً أعود إلى المنزل'],'يوم السبت أذهب إلى وسط المدينة','Voy هو تصريف ir مع yo، وal centro تعني إلى وسط المدينة.']
+])
 
 );
 })();
