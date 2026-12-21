@@ -925,6 +925,108 @@ L(90, 'Proyecto A2: colaborar y comunicar con claridad — مشروع A2: الت
   ['«Aclarar un malentendido» تعني…',['يوضح سوء فهم','يخلق مشكلة','ينهي مشروعاً'],'يوضح سوء فهم','Aclarar تعني إزالة الالتباس أو توضيح المقصود.'],
   ['«Alcanzar un objetivo» تعني…',['يحقق هدفاً','يغير الهدف','يؤجل الهدف'],'يحقق هدفاً','Alcanzar تعني الوصول إلى نتيجة أو هدف.']
 ])
+,
+
+L(91, 'Escribir mensajes y correos formales — كتابة الرسائل والبريد الرسمي', [
+  ['Estimado señor','السيد المحترم'], ['Estimada señora','السيدة المحترمة'], ['me pongo en contacto','أتواصل'], ['solicitar información','يطلب معلومات'], ['adjuntar un archivo','يرفق ملفاً'], ['quedo a la espera','أنتظر الرد'], ['atentamente','مع خالص التحية'], ['el asunto del correo','موضوع البريد']
+], [
+  ['Estimado señor, me pongo en contacto para solicitar información.','السيد المحترم، أتواصل معكم لطلب معلومات.'], ['Adjunto el documento solicitado.','أرفق المستند المطلوب.'], ['Quedo a la espera de su respuesta.','أنتظر ردكم.'], ['Atentamente, muchas gracias por su atención.','مع خالص التحية، شكراً جزيلاً لاهتمامكم.']
+], [
+  ['«Me pongo en contacto» تعني…',['أتواصل','أنهي الاتصال','أؤجل الرد'],'أتواصل','Ponerse en contacto تعبير يعني التواصل مع شخص أو جهة.'],
+  ['«Adjuntar un archivo» تعني…',['يرفق ملفاً','يحذف ملفاً','يطبع ملفاً'],'يرفق ملفاً','Adjuntar تعني إضافة ملف إلى رسالة أو طلب.'],
+  ['«Quedo a la espera» تعني…',['أنتظر','أرفض','أؤكد'],'أنتظر','Quedar a la espera تعني انتظار رد أو إجراء.'],
+  ['«Atentamente» تستخدم في…',['ختام الرسائل الرسمية','بداية محادثة ودية','طلب الطعام'],'ختام الرسائل الرسمية','Atentamente صيغة ختامية مهذبة في المراسلات.']
+]),
+L(92, 'Defender una opinión con razones — الدفاع عن الرأي بالأسباب', [
+  ['estoy a favor de','أنا مؤيد لـ'], ['estoy en contra de','أنا معارض لـ'], ['la razón principal','السبب الرئيسي'], ['por una parte','من ناحية'], ['por otra parte','ومن ناحية أخرى'], ['desde luego','بالتأكيد'], ['considerar que','يرى أن'], ['la conclusión','الخلاصة']
+], [
+  ['Estoy a favor de usar más transporte público.','أنا مؤيد لاستخدام المواصلات العامة أكثر.'], ['La razón principal es que reduce el tráfico.','السبب الرئيسي هو أنه يقلل الازدحام.'], ['Por una parte es cómodo; por otra parte puede ser caro.','من ناحية هو مريح، ومن ناحية أخرى قد يكون مكلفاً.'], ['Considero que esta es una buena solución.','أرى أن هذا حل جيد.']
+], [
+  ['«Estoy a favor de» تعني…',['أنا مؤيد لـ','أنا معارض لـ','أنا غير متأكد من'],'أنا مؤيد لـ','A favor de تستخدم للتعبير عن التأييد.'],
+  ['«Estoy en contra de» تعني…',['أنا معارض لـ','أنا موافق على','أنا مهتم بـ'],'أنا معارض لـ','En contra de تعبر عن المعارضة.'],
+  ['«Por una parte» تقدم…',['جانباً من النقاش','الخلاصة فقط','سبباً نهائياً'],'جانباً من النقاش','تستخدم لتقديم جانب أول، وغالباً تتبعها por otra parte.'],
+  ['«La razón principal» تعني…',['السبب الرئيسي','النتيجة النهائية','الرأي الشخصي'],'السبب الرئيسي','Principal تعني أساسي أو أهم.']
+]),
+L(93, 'Explicar consecuencias y resultados — شرح العواقب والنتائج', [
+  ['como consecuencia','ونتيجة لذلك'], ['por consiguiente','وبناءً على ذلك'], ['de ahí que','ومن هنا أن'], ['provocar','يسبب'], ['evitar','يتجنب'], ['afectar a','يؤثر في'], ['tener un efecto','يكون له تأثير'], ['el impacto','الأثر']
+], [
+  ['El tráfico aumentó y, como consecuencia, llegamos tarde.','ازداد الازدحام ونتيجة لذلك وصلنا متأخرين.'], ['La lluvia provocó problemas en la carretera.','تسبب المطر في مشكلات على الطريق.'], ['Debemos evitar el desperdicio de agua.','يجب أن نتجنب هدر الماء.'], ['El cambio afectó a todos los trabajadores.','أثر التغيير في جميع العاملين.']
+], [
+  ['«Como consecuencia» تعني…',['ونتيجة لذلك','على الرغم من','في البداية'],'ونتيجة لذلك','تقدم عبارة نتيجة مترتبة على ما سبق.'],
+  ['«Provocar» تعني…',['يسبب','يتجنب','يصلح'],'يسبب','Provocar تعني أن يؤدي شيء إلى حدوث نتيجة.'],
+  ['«Evitar» تعني…',['يتجنب','يؤكد','يشارك'],'يتجنب','Evitar تعني منع حدوث شيء أو الابتعاد عنه.'],
+  ['«El impacto» تعني…',['الأثر','السبب','الاقتراح'],'الأثر','Impacto هو التأثير الذي يحدثه فعل أو حدث.']
+]),
+L(94, 'Planificar un itinerario — تخطيط برنامج رحلة', [
+  ['el itinerario','برنامج الرحلة'], ['la primera parada','المحطة الأولى'], ['la duración','المدة'], ['el tiempo libre','وقت الفراغ'], ['el desplazamiento','التنقل'], ['reservar con antelación','يحجز مسبقاً'], ['el punto de encuentro','نقطة اللقاء'], ['ajustar el horario','يعدل الجدول']
+], [
+  ['La primera parada será el museo de la ciudad.','ستكون المحطة الأولى متحف المدينة.'], ['La duración de la visita es de dos horas.','مدة الزيارة ساعتان.'], ['Debemos reservar las entradas con antelación.','يجب أن نحجز التذاكر مسبقاً.'], ['El punto de encuentro está frente a la estación.','نقطة اللقاء أمام المحطة.']
+], [
+  ['«El itinerario» يعني…',['برنامج الرحلة','الحقيبة','التذكرة'],'برنامج الرحلة','Itinerario هو ترتيب الأماكن والأنشطة خلال الرحلة.'],
+  ['«La duración» تعني…',['المدة','المسافة','الوجهة'],'المدة','Duración تشير إلى مقدار الوقت الذي يستغرقه النشاط.'],
+  ['«Con antelación» تعني…',['مسبقاً','متأخراً','في اللحظة نفسها'],'مسبقاً','Antelación تعني قبل الموعد بوقت.'],
+  ['«Ajustar el horario» تعني…',['يعدل الجدول','يلغي الرحلة','يؤكد التذكرة'],'يعدل الجدول','Ajustar تعني إجراء تعديل ليناسب الحاجة.']
+]),
+L(95, 'Solicitar un empleo o una plaza — التقدم لوظيفة أو مقعد دراسي', [
+  ['el currículum','السيرة الذاتية'], ['la solicitud','طلب التقديم'], ['la formación','التعليم / التدريب'], ['la experiencia previa','الخبرة السابقة'], ['la vacante','الوظيفة الشاغرة'], ['cumplir los requisitos','يستوفي الشروط'], ['la entrevista personal','المقابلة الشخصية'], ['la carta de presentación','خطاب التقديم']
+], [
+  ['He enviado mi currículum para la vacante.','أرسلت سيرتي الذاتية للوظيفة الشاغرة.'], ['La solicitud debe incluir una carta de presentación.','يجب أن يتضمن الطلب خطاب تقديم.'], ['Cumplo los requisitos del puesto.','أستوفي متطلبات الوظيفة.'], ['La entrevista personal será el jueves.','ستكون المقابلة الشخصية يوم الخميس.']
+], [
+  ['«El currículum» يعني…',['السيرة الذاتية','خطاب الرفض','العقد'],'السيرة الذاتية','Currículum هو ملخص التعليم والخبرة المهنية.'],
+  ['«La vacante» تعني…',['الوظيفة الشاغرة','الوظيفة الحالية','الإجازة'],'الوظيفة الشاغرة','Vacante تعني منصباً متاحاً لشخص جديد.'],
+  ['«Cumplir los requisitos» تعني…',['يستوفي الشروط','يغير الشروط','يرفض الشروط'],'يستوفي الشروط','Cumplir تعني تحقيق أو استيفاء المطلوب.'],
+  ['«La carta de presentación» هي…',['خطاب التقديم','السيرة الذاتية','رسالة شكر'],'خطاب التقديم','Carta de presentación ترافق طلب الوظيفة وتقدم المتقدم.']
+]),
+L(96, 'Evaluar noticias y fuentes — تقييم الأخبار والمصادر', [
+  ['la noticia fiable','الخبر الموثوق'], ['la fuente oficial','المصدر الرسمي'], ['la fecha de publicación','تاريخ النشر'], ['el dato comprobado','المعلومة المتحقق منها'], ['la opinión personal','الرأي الشخصي'], ['el rumor','الإشاعة'], ['contrastar información','يقارن المعلومات للتحقق'], ['la desinformación','التضليل المعلوماتي']
+], [
+  ['Comprueba la fecha de publicación antes de compartir la noticia.','تحقق من تاريخ النشر قبل مشاركة الخبر.'], ['Es mejor consultar una fuente oficial.','من الأفضل الرجوع إلى مصدر رسمي.'], ['No compartas un rumor sin comprobarlo.','لا تشارك إشاعة دون التحقق منها.'], ['Debemos contrastar la información con otras fuentes.','يجب أن نقارن المعلومات بمصادر أخرى للتحقق.']
+], [
+  ['«La fuente oficial» تعني…',['المصدر الرسمي','الرأي الشخصي','الإشاعة'],'المصدر الرسمي','Oficial تعني صادر عن جهة معتمدة.'],
+  ['«El rumor» تعني…',['الإشاعة','المعلومة المؤكدة','التقرير'],'الإشاعة','Rumor معلومة متداولة لم يتم التحقق منها.'],
+  ['«Contrastar información» تعني…',['يقارن المعلومات للتحقق','ينشر المعلومة فوراً','يتجاهل المصدر'],'يقارن المعلومات للتحقق','Contrastar تعني مقارنة المعلومات بمصادر أخرى لفحص صحتها.'],
+  ['«La desinformación» تعني…',['التضليل المعلوماتي','التعليم','التواصل'],'التضليل المعلوماتي','Desinformación هي معلومات خاطئة أو مضللة.']
+]),
+L(97, 'Proponer mejoras en la comunidad — اقتراح تحسينات في المجتمع', [
+  ['el barrio','الحي'], ['la zona verde','المساحة الخضراء'], ['mejorar el transporte','يحسن المواصلات'], ['reducir el ruido','يقلل الضوضاء'], ['instalar iluminación','يركب إنارة'], ['organizar una campaña','ينظم حملة'], ['la participación vecinal','مشاركة السكان'], ['la propuesta ciudadana','المقترح المجتمعي']
+], [
+  ['Propongo instalar más iluminación en el parque.','أقترح تركيب إنارة إضافية في الحديقة.'], ['Podríamos organizar una campaña de limpieza.','يمكننا تنظيم حملة نظافة.'], ['Mejorar el transporte ayudaría a reducir el tráfico.','سيساعد تحسين المواصلات على تقليل الازدحام.'], ['La participación de los vecinos es importante.','مشاركة السكان مهمة.']
+], [
+  ['«La zona verde» تعني…',['المساحة الخضراء','منطقة صناعية','موقف السيارات'],'المساحة الخضراء','Zona verde هي مساحة مخصصة للنباتات والحدائق.'],
+  ['«Instalar iluminación» تعني…',['يركب إنارة','يطفئ الأنوار','يغير الطريق'],'يركب إنارة','Instalar تعني تركيب جهاز أو نظام.'],
+  ['«La participación vecinal» تعني…',['مشاركة السكان','قرار البلدية فقط','النقل العام'],'مشاركة السكان','Vecinal تشير إلى سكان الحي أو الجوار.'],
+  ['«La propuesta ciudadana» هي…',['المقترح المجتمعي','القانون الوطني','الخبر الرسمي'],'المقترح المجتمعي','Propuesta ciudadana اقتراح يقدمه أفراد المجتمع.']
+]),
+L(98, 'Describir un proceso de aprendizaje — وصف عملية التعلم', [
+  ['al principio me costaba','كان الأمر صعباً علي في البداية'], ['poco a poco mejoré','تحسنت تدريجياً'], ['cometer errores','يرتكب أخطاء'], ['corregir errores','يصحح الأخطاء'], ['ganar confianza','يكتسب الثقة'], ['practicar con regularidad','يمارس بانتظام'], ['el progreso personal','التقدم الشخصي'], ['alcanzar un nivel','يصل إلى مستوى']
+], [
+  ['Al principio me costaba entender a los hablantes nativos.','كان من الصعب علي في البداية فهم المتحدثين الأصليين.'], ['Poco a poco mejoré mi pronunciación.','حسنت نطقي تدريجياً.'], ['Cometer errores forma parte del aprendizaje.','ارتكاب الأخطاء جزء من التعلم.'], ['Practicar con regularidad me ayudó a ganar confianza.','ساعدني التدريب المنتظم على اكتساب الثقة.']
+], [
+  ['«Me costaba» تعني…',['كان الأمر صعباً علي','كان سهلاً علي','لم أحاول'],'كان الأمر صعباً علي','Costar في imperfecto يصف صعوبة مستمرة في الماضي.'],
+  ['«Poco a poco» تعني…',['تدريجياً','فجأة','بلا سبب'],'تدريجياً','تعبير يصف حدوث التغير خطوة بعد خطوة.'],
+  ['«Ganar confianza» تعني…',['يكتسب الثقة','يفقد الثقة','يطلب نصيحة'],'يكتسب الثقة','Ganar تعني يكتسب، وconfianza تعني الثقة.'],
+  ['«Cometer errores» تعني…',['يرتكب أخطاء','يصحح الأخطاء','يتجنب التعلم'],'يرتكب أخطاء','Cometer un error تعبير يعني ارتكاب خطأ.']
+]),
+L(99, 'Integrar habilidades en una situación real — دمج المهارات في موقف واقعي', [
+  ['interpretar una necesidad','يفهم حاجة'], ['recopilar información','يجمع معلومات'], ['comparar alternativas','يقارن البدائل'], ['tomar medidas','يتخذ إجراءات'], ['comunicar una decisión','يبلغ قراراً'], ['hacer un seguimiento','يتابع التنفيذ'], ['evaluar el impacto','يقيّم الأثر'], ['proponer ajustes','يقترح تعديلات']
+], [
+  ['Primero recopilamos información para entender la necesidad.','نجمع المعلومات أولاً لفهم الحاجة.'], ['Después comparamos las alternativas disponibles.','ثم نقارن البدائل المتاحة.'], ['Comunicamos la decisión y tomamos medidas.','نبلغ القرار ونتخذ الإجراءات.'], ['Finalmente evaluamos el impacto y proponemos ajustes.','أخيراً نقيّم الأثر ونقترح تعديلات.']
+], [
+  ['«Recopilar información» تعني…',['يجمع معلومات','يخفي معلومات','ينشر إشاعة'],'يجمع معلومات','Recopilar تعني جمع عناصر أو معلومات من مصادر مختلفة.'],
+  ['«Tomar medidas» تعني…',['يتخذ إجراءات','يؤجل القرار','يطرح سؤالاً'],'يتخذ إجراءات','Medidas تعني خطوات أو إجراءات لمعالجة موقف.'],
+  ['«Evaluar el impacto» تعني…',['يقيّم الأثر','يغير المصدر','يجمع الوثائق'],'يقيّم الأثر','Evaluar تعني تقدير النتائج أو التأثير.'],
+  ['«Proponer ajustes» تعني…',['يقترح تعديلات','يرفض الحلول','ينهي المشروع'],'يقترح تعديلات','Ajustes هي تغييرات لتحسين النتيجة.']
+]),
+L(100, 'Evaluación final A2: comunicar con independencia — التقييم النهائي A2: التواصل باستقلالية', [
+  ['contar experiencias','يروي تجارب'], ['explicar opiniones','يشرح آراء'], ['dar consejos','يقدم نصائح'], ['describir procesos','يصف عمليات'], ['resolver situaciones','يحل مواقف'], ['comparar posibilidades','يقارن احتمالات'], ['escribir mensajes formales','يكتب رسائل رسمية'], ['participar en conversaciones','يشارك في محادثات']
+], [
+  ['Puedo narrar una experiencia pasada y explicar cómo me sentí.','أستطيع سرد تجربة ماضية وشرح ما شعرت به.'], ['Puedo pedir información de forma educada y resolver problemas cotidianos.','أستطيع طلب المعلومات بأدب وحل المشكلات اليومية.'], ['Puedo comparar opciones y justificar una decisión sencilla.','أستطيع مقارنة الخيارات وتبرير قرار بسيط.'], ['Puedo participar en conversaciones sobre trabajo, viajes y vida diaria.','أستطيع المشاركة في محادثات عن العمل والسفر والحياة اليومية.']
+], [
+  ['«Narrar una experiencia pasada» تعني…',['يروي تجربة ماضية','يصف خطة مستقبلية','يعطي أمراً'],'يروي تجربة ماضية','Narrar تعني سرد أحداث، وpasada تعني ماضية.'],
+  ['«Justificar una decisión» تعني…',['يبرر قراراً','يغير قراراً','ينسى قراراً'],'يبرر قراراً','Justificar تعني تقديم أسباب تدعم القرار.'],
+  ['«De forma educada» تعني…',['بأسلوب مهذب','بسرعة','بصوت مرتفع'],'بأسلوب مهذب','Educada تصف أسلوباً محترماً ومهذباً.'],
+  ['أي مهارة تميز نهاية A2؟',['التواصل في مواقف يومية مألوفة باستقلالية أكبر','إتقان كل التراكيب الأكاديمية','الترجمة الأدبية المتخصصة'],'التواصل في مواقف يومية مألوفة باستقلالية أكبر','A2 يركز على التواصل العملي في المواقف اليومية المألوفة.']
+])
 
 );
 })();
