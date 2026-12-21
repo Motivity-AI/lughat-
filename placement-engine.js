@@ -11,10 +11,32 @@
     return Object.freeze({ q, options: options.slice(), answer, explanation: String(explanation || ''), level, lessonId });
   }
 
+  function randomSource(seed) {
+    if (seed === undefined || seed === null) return Math.random;
+    let state = Number(seed) >>> 0;
+    return function () {
+      state += 0x6D2B79F5;
+      let value = state;
+      value = Math.imul(value ^ (value >>> 15), value | 1);
+      value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
+      return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function shuffle(items, random) {
+    const result = items.slice();
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+  }
+
   function create(groups, options) {
     if (!groups || typeof groups !== 'object' || Array.isArray(groups)) throw new Error('Course lesson groups are required');
     const perLevel = Math.max(1, Math.min(20, Number(options && options.perLevel) || 10));
     const questions = [];
+    const random = randomSource(options && options.seed);
     for (const level of LEVELS) {
       const lessons = groups[level] || groups[level.toLowerCase()] || [];
       if (!Array.isArray(lessons)) throw new Error('Lessons for ' + level + ' must be an array');
@@ -26,15 +48,21 @@
           if (item) pool.push(item);
         }
       }
-      // Sample across the full course instead of biasing the assessment toward
-      // the first lessons. Midpoint sampling is deterministic and spreads items
-      // evenly while keeping the result reproducible for QA.
-      if (pool.length <= perLevel) {
-        questions.push(...pool);
-      } else {
-        for (let i = 0; i < perLevel; i++) {
-          const index = Math.floor(((i + 0.5) * pool.length) / perLevel);
-          questions.push(pool[Math.min(pool.length - 1, index)]);
+      // Stratify by lesson, shuffle each lesson's items, then rotate across
+      // lessons. This prevents one lesson from dominating the assessment.
+      const byLesson = new Map();
+      for (const item of pool) {
+        if (!byLesson.has(item.lessonId)) byLesson.set(item.lessonId, []);
+        byLesson.get(item.lessonId).push(item);
+      }
+      const buckets = shuffle([...byLesson.values()].map(items => shuffle(items, random)), random);
+      let selected = 0;
+      while (selected < perLevel && buckets.some(bucket => bucket.length)) {
+        for (const bucket of buckets) {
+          if (bucket.length && selected < perLevel) {
+            questions.push(bucket.shift());
+            selected++;
+          }
         }
       }
     }
