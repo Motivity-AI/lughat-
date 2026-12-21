@@ -549,5 +549,138 @@ L(40, 'Ripasso A1: presentarsi e raccontare — مراجعة A1: التعريف 
  ['Quale frase significa «أتحدث العربية»?',['Parlo arabo','Studio arabo domani','Abito arabo'],'Parlo arabo','Parlo هو تصريف parlare مع io، ويعني أتحدث.']
 ])
 
+
+,
+L(41, 'I verbi regolari in -are — الأفعال المنتظمة المنتهية بـ -are', [
+ ['parlare','يتحدث'],['abitare','يسكن'],['lavorare','يعمل'],['ascoltare','يستمع'],['comprare','يشتري'],['guardare','يشاهد'],['aspettare','ينتظر'],['preparare','يحضّر']
+], [
+ ['Parlo italiano con la mia insegnante.','أتحدث الإيطالية مع معلمتي.'],
+ ['Abitiamo vicino al centro.','نسكن بالقرب من وسط المدينة.'],
+ ['Loro preparano la cena insieme.','هم يحضّرون العشاء معاً.'],
+ ['Aspetti l’autobus qui?','هل تنتظر الحافلة هنا؟']
+], [
+ ['Completa: «Io ___ italiano».',['parlo','parli','parla'],'parlo','مع io تنتهي صيغة الفعل المنتظم في -are غالباً بـ -o.'],
+ ['«Noi abitiamo» significa…',['نحن نسكن','هم يسكنون','أنت تسكن'],'نحن نسكن','Abitiamo هو تصريف abitare مع noi.'],
+ ['Completa: «Maria ___ la musica».',['ascolta','ascolto','ascolti'],'ascolta','مع Maria (هي) نستخدم ascolta.'],
+ ['Qual è l’infinito di «preparo»?',['preparare','preparire','preparere'],'preparare','Preparo هو تصريف المتكلم من المصدر preparare.']
+]),
+L(42, 'I verbi in -ere e -ire — أفعال -ere و-ire', [
+ ['prendere','يأخذ'],['scrivere','يكتب'],['leggere','يقرأ'],['vedere','يرى'],['vivere','يعيش'],['aprire','يفتح'],['partire','يغادر'],['sentire','يسمع / يشعر']
+], [
+ ['Prendo un caffè al bar.','أشرب قهوة في المقهى.'],
+ ['Scriviamo una cartolina agli amici.','نكتب بطاقة بريدية للأصدقاء.'],
+ ['Mio padre apre la finestra.','يفتح أبي النافذة.'],
+ ['Partite domani mattina?','هل تغادرون صباح الغد؟']
+], [
+ ['Completa: «Io ___ un libro».',['leggo','legge','leggi'],'leggo','Leggere مع io يصبح leggo.'],
+ ['«Aprire» significa…',['يفتح','يغلق','يكتب'],'يفتح','Aprire هو المصدر الذي يعني يفتح.'],
+ ['Completa: «Loro ___ alle otto».',['partono','partite','parto'],'partono','Partono هو تصريف partire مع loro.'],
+ ['«Prendiamo» corrisponde a…',['نحن نأخذ','أنا آخذ','هم يأخذون'],'نحن نأخذ','Prendiamo هو تصريف prendere مع noi.']
+]),
+L(43, 'Potere, volere e dovere — أفعال الاستطاعة والرغبة والوجوب', [
+ ['potere','يستطيع'],['volere','يريد'],['dovere','يجب عليه'],['posso','أستطيع'],['voglio','أريد'],['devo','يجب عليّ'],['bisogno','حاجة'],['permesso','إذن']
+], [
+ ['Posso entrare?','هل يمكنني الدخول؟'],
+ ['Voglio imparare l’italiano.','أريد تعلم الإيطالية.'],
+ ['Devo andare al lavoro adesso.','يجب أن أذهب إلى العمل الآن.'],
+ ['Possiamo pagare con la carta?','هل يمكننا الدفع بالبطاقة؟']
+], [
+ ['«Posso» significa…',['أستطيع','أريد','يجب عليّ'],'أستطيع','Posso هو تصريف potere مع io.'],
+ ['Completa: «Io ___ un tè».',['voglio','vuoi','vuole'],'voglio','Voglio هو تصريف volere مع io.'],
+ ['«Devo studiare» significa…',['يجب أن أدرس','أحب الدراسة','أستطيع التدريس'],'يجب أن أدرس','Devo يتبعه مصدر الفعل ويعبّر عن الوجوب.'],
+ ['Quale frase chiede il permesso?',['Posso entrare?','Voglio entrare.','Devo entrare.'],'Posso entrare?','Posso entrare? سؤال مهذب لطلب الإذن.']
+]),
+L(44, 'Mi piace e non mi piace — التعبير عن الإعجاب وعدم الإعجاب', [
+ ['mi piace','يعجبني'],['mi piacciono','تعجبني (جمع)'],['non mi piace','لا يعجبني'],['preferire','يفضّل'],['la musica','الموسيقى'],['lo sport','الرياضة'],['il cinema','السينما'],['molto','كثيراً']
+], [
+ ['Mi piace la musica italiana.','تعجبني الموسيقى الإيطالية.'],
+ ['Mi piacciono i film comici.','تعجبني الأفلام الكوميدية.'],
+ ['Non mi piace svegliarmi presto.','لا أحب الاستيقاظ مبكراً.'],
+ ['Preferisco il tè al caffè.','أفضل الشاي على القهوة.']
+], [
+ ['Quale forma si usa con «i libri»?',['mi piacciono','mi piace','mi piaci'],'mi piacciono','نستخدم mi piacciono مع الاسم الجمع.'],
+ ['«Non mi piace» significa…',['لا يعجبني','أحبه كثيراً','أحتاج إليه'],'لا يعجبني','Non تنفي التعبير mi piace.'],
+ ['Completa: «Mi ___ il cinema».',['piace','piacciono','piaci'],'piace','Cinema اسم مفرد، لذلك نستخدم piace.'],
+ ['«Preferisco» significa…',['أفضل','أكره','أشتري'],'أفضل','Preferire تعني يفضّل، وpreferisco مع io.']
+]),
+L(45, 'Preposizioni semplici — حروف الجر الأساسية', [
+ ['a','إلى / في (مع المدن)'],['in','في / إلى (مع البلدان ووسائل النقل)'],['di','من / لـ'],['da','من عند / لدى'],['con','مع'],['su','على'],['per','من أجل / عبر'],['tra / fra','بين / بعد (زمنياً)']
+], [
+ ['Vado a Roma domani.','أذهب إلى روما غداً.'],
+ ['Abito in Italia da due mesi.','أسكن في إيطاليا منذ شهرين.'],
+ ['Vado al lavoro con Marco.','أذهب إلى العمل مع ماركو.'],
+ ['Il libro è sul tavolo.','الكتاب على الطاولة.']
+], [
+ ['Quale preposizione si usa normalmente con una città?',['a','in','su'],'a','نستخدم غالباً a قبل اسم المدينة: a Roma.'],
+ ['«Con Marco» significa…',['مع ماركو','من ماركو','إلى ماركو'],'مع ماركو','Con تعني مع.'],
+ ['Completa: «Il libro è ___ tavolo».',['sul','da','tra'],'sul','Su مع أداة il تندمج لتصبح sul.'],
+ ['«In Italia» significa…',['في إيطاليا','إلى روما','من إيطاليا فقط'],'في إيطاليا','In تُستخدم مع أسماء البلدان مثل in Italia.']
+]),
+L(46, 'C’è e ci sono — التعبير عن وجود الأشياء', [
+ ['c’è','يوجد (مفرد)'],['ci sono','توجد (جمع)'],['nessuno','لا أحد / لا شيء'],['qualcuno','شخص ما'],['molti','كثيرون / كثيرة'],['poco','قليل'],['davanti a','أمام'],['dietro a','خلف']
+], [
+ ['C’è una farmacia vicino a casa.','توجد صيدلية بالقرب من المنزل.'],
+ ['Ci sono tre sedie in cucina.','توجد ثلاثة كراسٍ في المطبخ.'],
+ ['Non c’è nessuno in ufficio.','لا يوجد أحد في المكتب.'],
+ ['Davanti alla scuola ci sono molti alberi.','أمام المدرسة توجد أشجار كثيرة.']
+], [
+ ['Quale forma si usa con «una banca»?',['c’è','ci sono','sono c’è'],'c’è','Una banca مفرد، لذلك نستخدم c’è.'],
+ ['Completa: «___ due studenti».',['Ci sono','C’è','È ci'],'Ci sono','مع الاسم الجمع نستخدم ci sono.'],
+ ['«Dietro a» significa…',['خلف','أمام','فوق'],'خلف','Dietro a تعني خلف.'],
+ ['«Non c’è nessuno» significa…',['لا يوجد أحد','يوجد كثيرون','هناك شخص ما'],'لا يوجد أحد','Nessuno تعني لا أحد، وnon c’è تنفي الوجود.']
+]),
+L(47, 'Aggettivi e accordo — الصفات والتطابق', [
+ ['bello','جميل'],['brutto','قبيح'],['facile','سهل'],['difficile','صعب'],['nuovo','جديد'],['vecchio','قديم'],['caro','غالٍ'],['economico','اقتصادي / رخيص']
+], [
+ ['È una casa bella e luminosa.','إنه منزل جميل ومضيء.'],
+ ['Questi esercizi sono facili.','هذه التمارين سهلة.'],
+ ['Ho una macchina nuova.','لدي سيارة جديدة.'],
+ ['Il ristorante non è caro.','المطعم ليس غالياً.']
+], [
+ ['Qual è il femminile di «nuovo»?',['nuova','nuovi','nuove'],'nuova','الصفة تتفق مع الاسم المؤنث المفرد: nuova.'],
+ ['«Esercizi facili» è…',['جمع مذكر','مفرد مؤنث','مفرد مذكر'],'جمع مذكر','Facili صيغة جمع تُستخدم مع الأسماء المذكرة والمؤنثة المنتهية بـ-e.'],
+ ['«Economico» significa…',['رخيص / اقتصادي','صعب','قديم'],'رخيص / اقتصادي','Economico تعني اقتصادي أو غير مرتفع السعر.'],
+ ['Completa: «Le case sono ___».',['belle','bello','bel'],'belle','مع الاسم المؤنث الجمع case نستخدم belle.']
+]),
+L(48, 'La città: servizi e luoghi pubblici — المدينة: الخدمات والأماكن العامة', [
+ ['il municipio','البلدية'],['la biblioteca','المكتبة'],['il museo','المتحف'],['la piscina','المسبح'],['la palestra','الصالة الرياضية'],['la chiesa','الكنيسة'],['la moschea','المسجد'],['il ponte','الجسر']
+], [
+ ['La biblioteca apre alle nove.','تفتح المكتبة في التاسعة.'],
+ ['Il museo è chiuso il lunedì.','المتحف مغلق يوم الاثنين.'],
+ ['La moschea è vicino al mercato.','المسجد قريب من السوق.'],
+ ['Ci incontriamo davanti al municipio.','نلتقي أمام مبنى البلدية.']
+], [
+ ['«La biblioteca» significa…',['المكتبة','البلدية','الصالة الرياضية'],'المكتبة','Biblioteca تعني المكتبة.'],
+ ['Dove puoi vedere opere d’arte?',['Al museo','Al municipio','Al ponte'],'Al museo','المتحف هو المكان الذي تُعرض فيه الأعمال الفنية.'],
+ ['«La piscina» è…',['المسبح','الجسر','المكتبة'],'المسبح','Piscina تعني مسبحاً.'],
+ ['«Il ponte» significa…',['الجسر','المتحف','المسجد'],'الجسر','Ponte تعني الجسر.']
+]),
+L(49, 'Invitare e fissare un incontro — الدعوة وتحديد موعد للقاء', [
+ ['quando','متى'],['dove','أين'],['a che ora','في أي ساعة'],['sabato prossimo','السبت القادم'],['va bene','مناسب / حسناً'],['d’accordo','متفق'],['incontrarsi','يلتقي'],['confermare','يؤكد']
+], [
+ ['Quando ci incontriamo?','متى نلتقي؟'],
+ ['Va bene sabato alle sei.','السبت الساعة السادسة مناسب.'],
+ ['Ci vediamo davanti al cinema.','نلتقي أمام السينما.'],
+ ['Puoi confermare l’orario, per favore?','هل يمكنك تأكيد الوقت من فضلك؟']
+], [
+ ['«Quando» chiede…',['متى','أين','لماذا'],'متى','Quando أداة استفهام للسؤال عن الوقت.'],
+ ['«Va bene» significa…',['مناسب / حسناً','غير ممكن','متأخر'],'مناسب / حسناً','Va bene تعبير للموافقة.'],
+ ['Come chiedi «أين نلتقي؟»?',['Dove ci incontriamo?','Quando partiamo?','Chi conferma?'],'Dove ci incontriamo?','Dove تعني أين.'],
+ ['«Sabato prossimo» è…',['السبت القادم','السبت الماضي','كل يوم سبت'],'السبت القادم','Prossimo تعني القادم أو التالي.']
+]),
+L(50, 'Ripasso A1: comunicare nella vita quotidiana — مراجعة A1: التواصل اليومي', [
+ ['capire','يفهم'],['ripetere','يعيد'],['lentamente','ببطء'],['più piano','بصوت أخفض / أبطأ'],['la domanda','السؤال'],['la risposta','الإجابة'],['l’esempio','المثال'],['la conversazione','المحادثة']
+], [
+ ['Non capisco questa parola.','لا أفهم هذه الكلمة.'],
+ ['Può ripetere, per favore?','هل يمكنك الإعادة من فضلك؟ (رسمي)'],
+ ['Parla più lentamente, per favore.','تحدث ببطء أكثر، من فضلك.'],
+ ['Facciamo una breve conversazione in italiano.','لنجري محادثة قصيرة بالإيطالية.']
+], [
+ ['«Non capisco» significa…',['لا أفهم','لا أسمع','لا أتكلم'],'لا أفهم','Capire تعني يفهم، وnon capisco تعني لا أفهم.'],
+ ['Come chiedi di ripetere in modo cortese?',['Può ripetere, per favore?','Ripeti subito!','Non parlare!'],'Può ripetere, per favore?','Può ripetere صيغة مهذبة لطلب الإعادة.'],
+ ['«Lentamente» significa…',['ببطء','بسرعة','بوضوح فقط'],'ببطء','Lentamente تعني ببطء.'],
+ ['«La conversazione» è…',['المحادثة','الإجابة','السؤال'],'المحادثة','Conversazione تعني محادثة.']
+])
+
 );
 })();
