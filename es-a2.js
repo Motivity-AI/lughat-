@@ -109,6 +109,108 @@ L(10, 'Planes y futuro próximo — الخطط والمستقبل القريب',
   ['«Dentro de dos días» تعني…',['بعد يومين','قبل يومين','كل يومين'],'بعد يومين','Dentro de يحدد زمناً في المستقبل بعد مدة معينة.'],
   ['«Planear» تعني…',['يخطط','ينسى','يصل'],'يخطط','Planear هو وضع خطة لعمل مستقبلي.'],
   ['اختر صيغة المستقبل القريب مع nosotros: ___ a viajar.',['Vamos','Voy','Van'],'Vamos','Nosotros يستخدم vamos a + المصدر.']
+]),
+
+L(11, 'Por y para — الفرق بين Por وPara', [
+  ['por la mañana','في الصباح'], ['por eso','لذلك'], ['por ejemplo','على سبيل المثال'], ['para mí','بالنسبة لي'], ['para estudiar','من أجل الدراسة'], ['para mañana','بحلول الغد'], ['el motivo','السبب'], ['el objetivo','الهدف']
+], [
+  ['Estudio español para trabajar en España.','أدرس الإسبانية من أجل العمل في إسبانيا.'], ['Gracias por tu ayuda.','شكراً على مساعدتك.'], ['Salimos por la mañana.','نخرج في الصباح.'], ['Este regalo es para mi hermana.','هذه الهدية لأختي.']
+], [
+  ['«Para estudiar» تدل على…',['الغاية أو الهدف','السبب السابق فقط','المكان'],'الغاية أو الهدف','Para تستخدم كثيراً للتعبير عن الهدف أو الغاية.'],
+  ['«Gracias por tu ayuda» تستخدم por من أجل…',['ذكر سبب الشكر','تحديد وجهة السفر','تحديد موعد'],'ذكر سبب الشكر','Por تأتي هنا لتوضيح سبب الامتنان.'],
+  ['«Para mañana» تعني…',['بحلول الغد','منذ الأمس','كل صباح'],'بحلول الغد','Para مع موعد نهائي تعني بحلول ذلك الوقت.'],
+  ['«Por ejemplo» تعني…',['على سبيل المثال','من أجل العمل','بسبب ذلك'],'على سبيل المثال','Por ejemplo تقدم مثالاً توضيحياً.']
+]),
+L(12, 'El imperativo afirmativo — صيغة الأمر المثبتة', [
+  ['escucha','استمع'], ['lee','اقرأ'], ['escribe','اكتب'], ['abre','افتح'], ['cierra','أغلق'], ['ven','تعال'], ['haz','افعل'], ['pon','ضع']
+], [
+  ['Escucha con atención.','استمع بانتباه.'], ['Lee las instrucciones antes de empezar.','اقرأ التعليمات قبل أن تبدأ.'], ['Haz los ejercicios en tu cuaderno.','حل التمارين في دفترك.'], ['Pon las llaves sobre la mesa.','ضع المفاتيح على الطاولة.']
+], [
+  ['«Haz» هي صيغة الأمر من…',['hacer','tener','venir'],'hacer','Haz هو أمر غير منتظم من hacer.'],
+  ['«Cierra la puerta» تعني…',['أغلق الباب','افتح الباب','نظف الباب'],'أغلق الباب','Cierra هو أمر من cerrar.'],
+  ['«Ven aquí» تعني…',['تعال هنا','اذهب هناك','اجلس هنا'],'تعال هنا','Ven هو أمر غير منتظم من venir.'],
+  ['«Pon el libro aquí» تعني…',['ضع الكتاب هنا','اقرأ الكتاب هنا','اشتر الكتاب هنا'],'ضع الكتاب هنا','Pon هو أمر غير منتظم من poner.']
+]),
+L(13, 'El imperativo negativo y las instrucciones — الأمر المنفي والتعليمات', [
+  ['no hables','لا تتحدث'], ['no comas','لا تأكل'], ['no escribas','لا تكتب'], ['no salgas','لا تخرج'], ['tener cuidado','ينتبه / يحذر'], ['seguir las instrucciones','يتبع التعليمات'], ['prohibido','ممنوع'], ['permitido','مسموح']
+], [
+  ['No hables durante la película.','لا تتحدث أثناء الفيلم.'], ['No comas en la biblioteca.','لا تأكل في المكتبة.'], ['No salgas sin tu documento.','لا تخرج من دون وثيقتك.'], ['Sigue las instrucciones y ten cuidado.','اتبع التعليمات وانتبه.']
+], [
+  ['«No hables» تعني…',['لا تتحدث','تحدث','لا تكتب'],'لا تتحدث','النهي مع tú يستخدم no ثم صيغة الأمر المنفي.'],
+  ['«Prohibido fumar» تعني…',['التدخين ممنوع','التدخين مسموح','التدخين مطلوب'],'التدخين ممنوع','Prohibido تعني محظور أو ممنوع.'],
+  ['«No salgas» هي صيغة نهي من…',['salir','ser','saber'],'salir','Salir يصبح salgas في الأمر المنفي مع tú.'],
+  ['«Permitido» تعني…',['مسموح','ممنوع','خطر'],'مسموح','Permitido عكس prohibido.']
+]),
+L(14, 'Se impersonal y usos de se — استخدام Se للتعميم', [
+  ['se habla','يُتحدث / يتحدث الناس'], ['se vive','يعيش الناس'], ['se necesita','هناك حاجة إلى'], ['se puede','يمكن'], ['se vende','يباع'], ['se busca','يُبحث عن'], ['en general','بشكل عام'], ['la norma','القاعدة']
+], [
+  ['En esta ciudad se habla español.','في هذه المدينة يتحدث الناس الإسبانية.'], ['Aquí se puede pagar con tarjeta.','يمكن الدفع بالبطاقة هنا.'], ['Se necesita experiencia para este trabajo.','هناك حاجة إلى خبرة لهذه الوظيفة.'], ['En esta tienda se venden libros usados.','تباع كتب مستعملة في هذا المتجر.']
+], [
+  ['«Se puede pagar» تعني…',['يمكن الدفع','يجب الدفع فقط','لا يمكن الدفع'],'يمكن الدفع','Se puede تعبر عن إمكانية عامة دون تحديد الفاعل.'],
+  ['«Se habla español» تعني…',['يتحدث الناس الإسبانية','أنا أتحدث الإسبانية','سوف نتحدث الإسبانية'],'يتحدث الناس الإسبانية','Se impersonal يستخدم للتعميم عندما لا نحدد الفاعل.'],
+  ['«Se necesita experiencia» تعني…',['هناك حاجة إلى خبرة','الخبرة غير مطلوبة','الخبرة متاحة للجميع'],'هناك حاجة إلى خبرة','Se necesita تعبر عن متطلب عام.'],
+  ['«En general» تعني…',['بشكل عام','في الوقت الحالي','في الماضي'],'بشكل عام','En general تقدم حكماً عاماً أو وصفاً واسعاً.']
+]),
+L(15, 'Presente simple o progresivo — المضارع البسيط والمستمر', [
+  ['normalmente trabajo','أعمل عادةً'], ['ahora estoy trabajando','أعمل الآن'], ['cada día estudio','أدرس كل يوم'], ['en este momento leo','أقرأ في هذه اللحظة'], ['la costumbre','العادة'], ['la acción temporal','الفعل المؤقت'], ['habitualmente','عادةً'], ['actualmente','حالياً']
+], [
+  ['Normalmente trabajo en casa, pero hoy estoy trabajando en la oficina.','أعمل عادةً في المنزل، لكنني أعمل اليوم في المكتب.'], ['Cada día estudio una hora.','أدرس ساعة كل يوم.'], ['Ahora estamos preparando la cena.','نحن نحضر العشاء الآن.'], ['Actualmente vive en otra ciudad.','هو يعيش حالياً في مدينة أخرى.']
+], [
+  ['المضارع البسيط يستخدم عادةً لوصف…',['العادات والحقائق','فعلاً يحدث الآن فقط','حدثاً انتهى أمس'],'العادات والحقائق','Presente simple يصف العادات والحقائق العامة.'],
+  ['«Estoy trabajando ahora» تصف…',['فعلاً جارياً الآن','عادة يومية ثابتة','حدثاً قديماً'],'فعلاً جارياً الآن','Estar + gerundio يركز على فعل مستمر في لحظة الكلام.'],
+  ['«Habitualmente» تعني…',['عادةً','فجأة','نادراً جداً'],'عادةً','Habitualmente تدل على التكرار المعتاد.'],
+  ['«Actualmente» تعني…',['حالياً','سابقاً','غداً'],'حالياً','Actualmente تشير إلى الفترة الحالية.']
+]),
+L(16, 'Oraciones relativas con que y donde — جمل الوصل باستخدام Que وDonde', [
+  ['la persona que','الشخص الذي'], ['el lugar donde','المكان الذي'], ['el libro que','الكتاب الذي'], ['la ciudad donde','المدينة التي'], ['conocer a alguien','يتعرف إلى شخص'], ['vivir en','يسكن في'], ['explicar','يشرح'], ['describir','يصف']
+], [
+  ['La mujer que trabaja aquí es mi tía.','المرأة التي تعمل هنا هي عمتي.'], ['Esta es la ciudad donde nací.','هذه هي المدينة التي وُلدت فيها.'], ['El libro que me prestaste es interesante.','الكتاب الذي أعرتني إياه ممتع.'], ['Busco un lugar donde pueda estudiar.','أبحث عن مكان يمكنني الدراسة فيه.']
+], [
+  ['«Que» في «la persona que trabaja» تربط…',['الاسم بوصف أو معلومة عنه','الفعل بالمستقبل','السؤال بالجواب'],'الاسم بوصف أو معلومة عنه','Que تقدم جملة وصفية تحدد الشخص أو الشيء.'],
+  ['«Donde» تستخدم للإشارة إلى…',['المكان','الزمان','السبب'],'المكان','Donde تعني حيث أو المكان الذي.'],
+  ['«La ciudad donde nací» تعني…',['المدينة التي وُلدت فيها','المدينة التي سأزورها','المدينة التي أعمل فيها'],'المدينة التي وُلدت فيها','Donde تربط المدينة بالمعلومة المتعلقة بمكان الولادة.'],
+  ['«El libro que me prestaste» هو…',['الكتاب الذي أعرتني إياه','الكتاب الذي اشتريته','الكتاب الذي كتبته'],'الكتاب الذي أعرتني إياه','Que تربط الكتاب بالفعل الذي قام به المخاطب.']
+]),
+L(17, 'Adverbios de cantidad y frecuencia — ظروف الكمية والتكرار', [
+  ['demasiado','أكثر من اللازم'], ['bastante','إلى حد كبير / كافٍ'], ['apenas','بالكاد'], ['casi','تقريباً'], ['raramente','نادراً'], ['frecuentemente','بشكل متكرر'], ['por lo menos','على الأقل'], ['la cantidad','الكمية']
+], [
+  ['Hay demasiada gente en el autobús.','هناك عدد كبير أكثر من اللازم في الحافلة.'], ['Estudio bastante para el examen.','أدرس كثيراً بما يكفي للاختبار.'], ['Apenas tengo tiempo hoy.','ليس لدي وقت تقريباً اليوم.'], ['Voy al gimnasio por lo menos dos veces por semana.','أذهب إلى النادي الرياضي مرتين أسبوعياً على الأقل.']
+], [
+  ['«Demasiado» تعني…',['أكثر من اللازم','بالكاد','نادراً'],'أكثر من اللازم','Demasiado تدل على كمية أو درجة زائدة.'],
+  ['«Apenas» تعني…',['بالكاد','كثيراً جداً','دائماً'],'بالكاد','Apenas تشير إلى مقدار ضئيل جداً.'],
+  ['«Por lo menos» تعني…',['على الأقل','على الأكثر','في النهاية'],'على الأقل','Por lo menos تحدد الحد الأدنى.'],
+  ['«Frecuentemente» تعني…',['بشكل متكرر','نادراً','مرة واحدة'],'بشكل متكرر','Frecuentemente تعني كثير التكرار.']
+]),
+L(18, 'Preposiciones de tiempo y lugar — حروف الجر للزمان والمكان', [
+  ['desde hace','منذ مدة'], ['durante','خلال'], ['hasta','حتى'], ['hacia','نحو'], ['alrededor de','حوالي'], ['a través de','عبر'], ['junto a','بجوار'], ['enfrente de','مقابل']
+], [
+  ['Vivo aquí desde hace tres años.','أعيش هنا منذ ثلاث سنوات.'], ['Durante el verano trabajamos menos.','خلال الصيف نعمل أقل.'], ['Caminamos hacia la estación.','نسير نحو المحطة.'], ['La farmacia está junto a la biblioteca.','الصيدلية بجوار المكتبة.']
+], [
+  ['«Desde hace tres años» تعني…',['منذ ثلاث سنوات','بعد ثلاث سنوات','لمدة ثلاث ساعات'],'منذ ثلاث سنوات','Desde hace تربط بداية حالة مستمرة بالوقت الحالي.'],
+  ['«Durante el verano» تعني…',['خلال الصيف','قبل الصيف','بعد الصيف'],'خلال الصيف','Durante تحدد الفترة التي يحدث فيها الفعل.'],
+  ['«Hacia la estación» تعني…',['نحو المحطة','داخل المحطة','خارج المحطة'],'نحو المحطة','Hacia تدل على الاتجاه.'],
+  ['«Junto a» تعني…',['بجوار','بعيداً عن','في الداخل'],'بجوار','Junto a تصف القرب المكاني.']
+]),
+L(19, 'Condicional para pedir con cortesía — الشرط للتعبير عن الطلب المهذب', [
+  ['me gustaría','أود'], ['podría','هل يمكن / يستطيع؟'], ['querría','أرغب'], ['sería posible','هل سيكون ممكناً؟'], ['hacer el favor','يتفضل'], ['la solicitud','الطلب'], ['la disponibilidad','التوفر'], ['agradecería','سأكون ممتناً']
+], [
+  ['Me gustaría reservar una habitación.','أود حجز غرفة.'], ['¿Podría ayudarme con este formulario?','هل يمكن أن تساعدني في هذه الاستمارة؟'], ['¿Sería posible cambiar la fecha?','هل سيكون من الممكن تغيير التاريخ؟'], ['Le agradecería una respuesta.','سأكون ممتناً للحصول على رد.']
+], [
+  ['«Me gustaría» تستخدم للتعبير عن…',['رغبة مهذبة','أمر مباشر','حدث ماضٍ'],'رغبة مهذبة','الشرط يجعل الطلب أقل مباشرة وأكثر تهذيباً.'],
+  ['«¿Podría ayudarme?» تعني…',['هل يمكن أن تساعدني؟','هل ساعدتني أمس؟','هل تساعدني دائماً؟'],'هل يمكن أن تساعدني؟','Podría صيغة شرطية مهذبة من poder.'],
+  ['«Sería posible» تعني…',['هل سيكون ممكناً؟','كان مستحيلاً','هو ممكن الآن بالتأكيد'],'هل سيكون ممكناً؟','Sería صيغة الشرط من ser.'],
+  ['«Le agradecería» تعني…',['سأكون ممتناً لك','أنا غاضب منك','لا أحتاج إلى شيء'],'سأكون ممتناً لك','Agradecería صيغة مهذبة للتعبير عن الامتنان.']
+]),
+L(20, 'Narrar una experiencia completa — سرد تجربة متكاملة', [
+  ['la experiencia inolvidable','التجربة التي لا تُنسى'], ['al principio','في البداية'], ['más tarde','لاحقاً'], ['mientras tanto','في أثناء ذلك'], ['por suerte','لحسن الحظ'], ['al final','في النهاية'], ['sentirse','يشعر'], ['recordar','يتذكر']
+], [
+  ['El año pasado viajé a Granada por primera vez.','سافرت العام الماضي إلى غرناطة لأول مرة.'], ['Al principio estaba nervioso porque no conocía a nadie.','في البداية كنت متوتراً لأنني لم أكن أعرف أحداً.'], ['Más tarde conocí a una familia muy amable.','لاحقاً تعرفت إلى أسرة لطيفة جداً.'], ['Al final fue una experiencia inolvidable.','في النهاية كانت تجربة لا تُنسى.']
+], [
+  ['«Al principio» تعني…',['في البداية','في النهاية','في أثناء ذلك'],'في البداية','Al principio تستخدم لتقديم أول مرحلة من السرد.'],
+  ['«Mientras tanto» تعني…',['في أثناء ذلك','بعد سنوات','فجأة فقط'],'في أثناء ذلك','Mientras tanto تربط أحداثاً متزامنة.'],
+  ['«Por suerte» تعني…',['لحسن الحظ','لسوء الحظ','بالتأكيد'],'لحسن الحظ','Por suerte تقدم نتيجة إيجابية أو أمراً ساراً.'],
+  ['في السرد، أي زمن يصف خلفية أو شعوراً مستمراً؟',['imperfecto','imperativo','futuro'],'imperfecto','Imperfecto يصف الخلفية والحالات التي كانت مستمرة في الماضي.']
 ])
+
 );
 })();
