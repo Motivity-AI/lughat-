@@ -221,7 +221,7 @@ L(14, 'الأفعال الناقصة: might / may', [
   ['ربما نحتاج المزيد من الوقت.', 'We may need more time.']
 ], [
   ['It ___ rain later.', ['might', 'must', 'should'], 'might', 'Might = قد (احتمال).'],
-  ['She ___ come.', ['may', 'must', 'have to'], 'may', 'May = قد.'],
+  ['She ___ come to the meeting if she is free.', ['may', 'must', 'have to'], 'may', 'May = قد.'],
   ['Might/may express:', ['احتمال', 'إلزام', 'نصيحة'], 'احتمال', 'للتعبير عن الاحتمال.'],
   ['After "might" we use:', ['فعل أساسي', 'to + V', 'V-ing'], 'فعل أساسي', 'Might + V.']
 ]),
@@ -998,7 +998,7 @@ L(64, 'مفردات: الهوايات ووقت الفراغ', [
   ['البستنة مريحة.', 'Gardening is relaxing.']
 ], [
   ['My ___ is painting.', ['hobby', 'job', 'time'], 'hobby', 'الهواية.'],
-  ['She enjoys ___.', ['painting', 'paint', 'paints'], 'painting', 'Enjoy + V-ing.'],
+  ['After work, she enjoys ___.', ['painting', 'paint', 'paints'], 'painting', 'Enjoy + V-ing.'],
   ['"collect" means:', ['يجمع', 'يرسم', 'يلعب'], 'يجمع', 'يجمع.'],
   ['"gardening" means:', ['بستنة', 'رسم', 'صيد'], 'بستنة', 'البستنة.']
 ]),
@@ -1462,7 +1462,7 @@ L(94, 'تقديم النصيحة', [
   ['لو كنت مكانك، سأعتذر.', 'If I were you, I would apologize.'],
   ['لمَ لا تحاول مرة أخرى؟', 'Why don’t you try again?']
 ], [
-  ['You ___ see a doctor.', ['should', 'should to', 'shoulds'], 'should', 'Should + V.'],
+  ['If the fever continues, you ___ see a doctor.', ['should', 'should to', 'shoulds'], 'should', 'Should + V.'],
   ['If I ___ you, I would go.', ['were', 'am', 'will be'], 'were', 'If I were you.'],
   ['"Why don’t you" is used for:', ['النصيحة', 'السؤال', 'الرفض'], 'النصيحة', 'النصيحة.'],
   ['"had better" is followed by:', ['فعل أساسي', 'V-ing', 'اسم'], 'فعل أساسي', 'Had better + V.']

@@ -491,7 +491,7 @@ L(30, 'الساعة والمواعيد والحياة اليومية', [
   ['أمس ذهبت إلى السوق.', 'Yesterday, I went to the market.']
 ], [
   ['The meeting starts ___ eight.', ['at', 'on', 'under'], 'at', 'نستخدم at مع الساعة المحددة.'],
-  ['Tomorrow means:', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Tomorrow تعني غداً.'],
+  ['In “I will call you tomorrow,” tomorrow refers to:', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Tomorrow تعني غداً.'],
   ['I am five minutes ___.', ['late', 'early', 'hungry'], 'late', 'Late تعني متأخر.'],
   ['Weekend means:', ['عطلة نهاية الأسبوع', 'بداية الأسبوع', 'منتصف اليوم'], 'عطلة نهاية الأسبوع', 'Weekend تعني عطلة نهاية الأسبوع.']
 ])
@@ -530,7 +530,7 @@ L(32, 'القدرة can / can’t', [
   ['هل يمكنك مساعدتي؟', 'Can you help me?']
 ], [
   ['I ___ swim.', ['can', 'cans', 'can to'], 'can', 'Can لا تأخذ s مع I.'],
-  ['She ___ speak French.', ['can', 'cans', 'can to'], 'can', 'Can لا تتغير مع she.'],
+  ['She ___ speak French at work every day.', ['can', 'cans', 'can to'], 'can', 'Can لا تتغير مع she.'],
   ['Can you...? asks about:', ['القدرة', 'الوقت', 'المكان'], 'القدرة', 'Can you للسؤال عن القدرة.'],
   ['After "can" we use:', ['الفعل الأساسي', 'الفعل + ing', 'الفعل + s'], 'الفعل الأساسي', 'بعد can نستخدم الفعل بصيغته الأساسية.']
 ]),
@@ -1364,7 +1364,7 @@ L(80, 'المعلومات الشخصية', [
   ['رقم هاتفي هو 123456.', 'My phone number is 123456.'],
   ['أنا طالب.', 'I am a student.']
 ], [
-  ['What is your ___?', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
+  ['At a registration desk, “What is your ___?” asks for your name:', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
   ['My ___ is 20.', ['age', 'name', 'address'], 'age', 'Age = عمر.'],
   ['"occupation" means:', ['مهنة', 'عمر', 'مدينة'], 'مهنة', 'Occupation = مهنة.'],
   ['A person who is not married is ___.', ['single', 'married', 'old'], 'single', 'Single = أعزب.']
@@ -1611,10 +1611,10 @@ L(94, 'الأرقام والكميات', [
   ['كيلو تفاح.', 'A kilo of apples.'],
   ['اشتريت دستة بيض.', 'I bought a dozen eggs.']
 ], [
-  ['100 =', ['one hundred', 'one thousand', 'ten'], 'one hundred', '100 = one hundred.'],
-  ['1,000 =', ['one thousand', 'one hundred', 'one million'], 'one thousand', '1,000 = one thousand.'],
-  ['Half of 10 =', ['5', '2', '20'], '5', 'نصف العشرة خمسة.'],
-  ['A dozen =', ['12', '10', '20'], '12', 'الدستة 12.']
+  ['Write the number 100 in words:', ['one hundred', 'one thousand', 'ten'], 'one hundred', '100 = one hundred.'],
+  ['Which words represent 1,000?', ['one thousand', 'one hundred', 'one million'], 'one thousand', '1,000 = one thousand.'],
+  ['What is the result of dividing 10 by 2?', ['5', '2', '20'], '5', 'نصف العشرة خمسة.'],
+  ['How many items are in a dozen?', ['12', '10', '20'], '12', 'الدستة 12.']
 ]),
 
 L(95, 'ظروف الزمن والتعبيرات الزمنية', [
@@ -1664,7 +1664,7 @@ L(97, 'أنشطة نهاية الأسبوع', [
 ], [
   ['I ___ my family on weekends.', ['visit', 'visits', 'visiting'], 'visit', 'مع I نستخدم الفعل الأساسي.'],
   ['We ___ TV together.', ['watch', 'watches', 'watching'], 'watch', 'مع we نستخدم الفعل الأساسي.'],
-  ['"relax" means:', ['يسترخي', 'يعمل', 'يذهب'], 'يسترخي', 'Relax = يسترخي.'],
+  ['In a weekend plan, “relax” means:', ['يسترخي', 'يعمل', 'ينام'], 'يسترخي', 'Relax = يسترخي.'],
   ['"go out" means:', ['يخرج', 'يدخل', 'ينام'], 'يخرج', 'Go out = يخرج.']
 ]),
 

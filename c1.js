@@ -705,7 +705,7 @@ L(43, 'الذكاء الاصطناعي وأخلاقياته', [
 ], [
   ['A hiring system that disadvantages applicants from one group may reflect ___.', ['Algorithmic bias', 'Transparency', 'Autonomy'], 'Algorithmic bias', 'تحيز خوارزمي.'],
   ['___ is required.', ['Regulation', 'Surveillance', 'Privacy'], 'Regulation', 'تنظيم.'],
-  ['"accountability" means:', ['مساءلة', 'شفافية', 'تنظيم'], 'مساءلة', 'مساءلة.'],
+  ['In public governance, “accountability” means:', ['مساءلة', 'شفافية', 'تنظيم'], 'مساءلة', 'مساءلة.'],
   ['"surveillance" means:', ['مراقبة', 'خصوصية', 'أخلاق'], 'مراقبة', 'مراقبة.']
 ]),
 
@@ -735,7 +735,7 @@ L(45, 'الأمن السيبراني', [
   ['الثغرة خطيرة.', 'The vulnerability is serious.'],
   ['التهديدات تتزايد.', 'Threats are increasing.']
 ], [
-  ['___ is a priority.', ['Cybersecurity', 'Malware', 'Phishing'], 'Cybersecurity', 'أمن سيبراني.'],
+  ['In an inclusive school, ___ is a priority.', ['Cybersecurity', 'Malware', 'Phishing'], 'Cybersecurity', 'أمن سيبراني.'],
   ['Banks use end-to-end ___ to protect confidential customer transactions.', ['Encryption', 'Phishing', 'Threat'], 'Encryption', 'تشفير.'],
   ['"vulnerability" means:', ['ثغرة', 'تهديد', 'اختراق'], 'ثغرة', 'ثغرة.'],
   ['"phishing" means:', ['تصيد', 'تشفير', 'مصادقة'], 'تصيد', 'تصيد.']
@@ -1120,7 +1120,7 @@ L(69, 'العمل التطوعي', [
   ['الاستدامة أساسية.', 'Sustainability is essential.']
 ], [
   ['The charity expanded its ___ programme to connect skilled residents with local projects.', ['Volunteering', 'Impact', 'Outreach'], 'Volunteering', 'تطوع.'],
-  ['___ supports rights.', ['Advocacy', 'Impact', 'Fundraising'], 'Advocacy', 'مناصرة.'],
+  ['In a civil society campaign, ___ supports rights.', ['Advocacy', 'Impact', 'Fundraising'], 'Advocacy', 'مناصرة.'],
   ['"philanthropy" means:', ['عمل خيري', 'تطوع', 'مناصرة'], 'عمل خيري', 'عمل خيري.'],
   ['"outreach" means:', ['تواصل', 'أثر', 'تطوع'], 'تواصل', 'تواصل.']
 ]),
@@ -1137,7 +1137,7 @@ L(70, 'التنوع والشمول', [
 ], [
   ['___ is a strength.', ['Diversity', 'Bias', 'Privilege'], 'Diversity', 'تنوع.'],
   ['Accessible hiring practices help promote workplace ___ across different backgrounds.', ['Inclusion', 'Bias', 'Marginalisation'], 'Inclusion', 'شمول.'],
-  ['"equity" means:', ['إنصاف', 'تنوع', 'شمول'], 'إنصاف', 'إنصاف.'],
+  ['In a finance context, “equity” means:', ['إنصاف', 'تنوع', 'شمول'], 'إنصاف', 'إنصاف.'],
   ['"accessibility" means:', ['إمكانية الوصول', 'تمثيل', 'تكييف'], 'إمكانية الوصول', 'إمكانية الوصول.']
 ])
 
@@ -1255,7 +1255,7 @@ L(77, 'التركيب والدمج', [
   ['The essay brought several studies together to produce a new interpretation through ___.', ['Synthesis', 'Cohesion', 'Concept'], 'Synthesis', 'تركيب.'],
   ['___ creates value.', ['Integration', 'Model', 'Paradigm'], 'Integration', 'دمج.'],
   ['"interdisciplinary" means:', ['متعدد التخصصات', 'بين التخصصات', 'نموذج'], 'متعدد التخصصات', 'متعدد التخصصات.'],
-  ['"paradigm" means:', ['نموذج', 'إطار', 'مفهوم'], 'نموذج', 'نموذج.']
+  ['In scientific discussion, “paradigm” means:', ['نموذج', 'إطار', 'مفهوم'], 'نموذج', 'نموذج.']
 ]),
 
 L(78, 'الرسائل الرسمية', [
@@ -1381,7 +1381,7 @@ L(85, 'البلاغة والتأثير', [
   ['العاطفة تؤثر.', 'Pathos influences.']
 ], [
   ['___ is the art of persuasion.', ['Rhetoric', 'Ethos', 'Logos'], 'Rhetoric', 'بلاغة.'],
-  ['___ is fundamental.', ['Ethos', 'Pathos', 'Irony'], 'Ethos', 'مصداقية.'],
+  ['In classical rhetoric, ___ establishes a speaker’s credibility:', ['Ethos', 'Pathos', 'Irony'], 'Ethos', 'مصداقية.'],
   ['"pathos" means:', ['عاطفة', 'منطق', 'مصداقية'], 'عاطفة', 'عاطفة.'],
   ['"understatement" means:', ['تهوين', 'سخرية', 'تكرار'], 'تهوين', 'تهوين.']
 ]),
@@ -1396,7 +1396,7 @@ L(86, 'الكتابة الإقناعية', [
   ['الدحض مهم.', 'The rebuttal is important.'],
   ['الدعوة للعمل واضحة.', 'The call to action is clear.']
 ], [
-  ['The argument is ___.', ['persuasive', 'claim', 'warrant'], 'persuasive', 'مقنعة.'],
+  ['A logically well-supported argument is ___.', ['persuasive', 'claim', 'warrant'], 'persuasive', 'مقنعة.'],
   ['Evidence supports the ___.', ['claim', 'appeal', 'rebuttal'], 'claim', 'ادعاء.'],
   ['"warrant" means:', ['مبرر', 'ادعاء', 'دليل'], 'مبرر', 'مبرر.'],
   ['"appeal" means:', ['مناشدة', 'دليل', 'حجة'], 'مناشدة', 'مناشدة.']
@@ -1412,9 +1412,9 @@ L(87, 'الحذر والتخفيف', [
   ['بشكل عام، النتائج إيجابية.', 'Broadly speaking, the results are positive.'],
   ['إلى حد ما، أنا أوافق.', 'To some extent, I agree.']
 ], [
-  ['"it seems" is used for:', ['hedging', 'boosting', 'inversion'], 'hedging', 'تخفيف.'],
+  ['In cautious academic writing, “it seems” is used for:', ['hedging', 'boosting', 'inversion'], 'hedging', 'تخفيف.'],
   ['"broadly" means:', ['بشكل عام', 'بدقة', 'فقط'], 'بشكل عام', 'بشكل عام.'],
-  ['Hedging makes claims:', ['more cautious', 'stronger', 'emotional'], 'more cautious', 'أكثر حذراً.'],
+  ['When writers use hedging devices, they make claims:', ['more cautious', 'stronger', 'emotional'], 'more cautious', 'أكثر حذراً.'],
   ['"arguably" means:', ['قد يقال', 'بالتأكيد', 'بلا شك'], 'قد يقال', 'قد يقال.']
 ]),
 
@@ -1548,7 +1548,7 @@ L(95, 'الدقة اللغوية', [
 ], [
   ['Technical writing requires ___ so that readers can interpret each claim correctly.', ['Precision', 'Ambiguity', 'Vagueness'], 'Precision', 'دقة.'],
   ['The editor improved the instructions by removing ambiguity and strengthening ___.', ['Clarity', 'Vagueness', 'Consistency'], 'Clarity', 'وضوح.'],
-  ['"concision" means:', ['إيجاز', 'دقة', 'وضوح'], 'إيجاز', 'إيجاز.'],
+  ['In academic editing, “concision” means:', ['إيجاز', 'دقة', 'وضوح'], 'إيجاز', 'إيجاز.'],
   ['"consistency" means:', ['اتساق', 'ملاءمة', 'صحة'], 'اتساق', 'اتساق.']
 ]),
 
@@ -1564,7 +1564,7 @@ L(96, 'المفردات الأكاديمية', [
 ], [
   ['A strong academic ___ states a claim that evidence can support or challenge.', ['hypothesis', 'analysis', 'framework'], 'hypothesis', 'فرضية.'],
   ['The research team documented its ___ so that other scholars could evaluate the process.', ['methodology', 'synthesis', 'limitation'], 'methodology', 'منهجية.'],
-  ['"empirical" means:', ['تجريبي', 'نظري', 'منهجي'], 'تجريبي', 'تجريبي.'],
+  ['In research methodology, “empirical” means:', ['تجريبي', 'نظري', 'منهجي'], 'تجريبي', 'تجريبي.'],
   ['"limitation" means:', ['قيد', 'دلالة', 'تضمين'], 'قيد', 'قيد.']
 ]),
 
@@ -1611,7 +1611,7 @@ L(99, 'التفكير الناقد المتقدم', [
   ['الاستدلال المنطقي أساسي.', 'Logical reasoning is essential.']
 ], [
   ['___ thinking is important.', ['Critical', 'Logical', 'Sound'], 'Critical', 'ناقد.'],
-  ['We need to ___ evidence.', ['evaluate', 'analyse', 'synthesise'], 'evaluate', 'يقيّم.'],
+  ['Before drawing a conclusion, researchers need to ___ evidence.', ['evaluate', 'analyse', 'synthesise'], 'evaluate', 'يقيّم.'],
   ['"fallacy" means:', ['مغالطة', 'افتراض', 'تحيز'], 'مغالطة', 'مغالطة.'],
   ['"sound" means:', ['سليم', 'منطقي', 'ناقد'], 'سليم', 'سليم.']
 ]),
