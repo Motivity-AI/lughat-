@@ -1364,7 +1364,7 @@ L(80, 'المعلومات الشخصية', [
   ['رقم هاتفي هو 123456.', 'My phone number is 123456.'],
   ['أنا طالب.', 'I am a student.']
 ], [
-  ['Which word completes “What is your ___?” when asking about clothing size?', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
+  ['At a registration desk, “What is your ___?” asks for your name:', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
   ['My ___ is 20.', ['age', 'name', 'address'], 'age', 'Age = عمر.'],
   ['"occupation" means:', ['مهنة', 'عمر', 'مدينة'], 'مهنة', 'Occupation = مهنة.'],
   ['A person who is not married is ___.', ['single', 'married', 'old'], 'single', 'Single = أعزب.']
@@ -1664,7 +1664,7 @@ L(97, 'أنشطة نهاية الأسبوع', [
 ], [
   ['I ___ my family on weekends.', ['visit', 'visits', 'visiting'], 'visit', 'مع I نستخدم الفعل الأساسي.'],
   ['We ___ TV together.', ['watch', 'watches', 'watching'], 'watch', 'مع we نستخدم الفعل الأساسي.'],
-  ['In a weekend plan, “relax” means: ['يسترخي', 'يعمل', 'يذهب'], 'يسترخي', 'Relax = يسترخي.'],
+  ['In a weekend plan, “relax” means:',, 'يعمل', 'يذهب'], 'يسترخي', 'Relax = يسترخي.'],
   ['"go out" means:', ['يخرج', 'يدخل', 'ينام'], 'يخرج', 'Go out = يخرج.']
 ]),
 
