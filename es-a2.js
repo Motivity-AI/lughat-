@@ -415,6 +415,108 @@ L(40, 'Proyecto A2: explicar una experiencia y una opinión — مشروع A2: �
   ['«La evidencia» تعني…',['الدليل','المقترح','الخاتمة'],'الدليل','Evidencia هي معلومة أو واقعة تدعم فكرة.'],
   ['«Tomar una decisión» تعني…',['يتخذ قراراً','يؤجل اجتماعاً','يشرح تجربة'],'يتخذ قراراً','Tomar una decisión تعبير يعني اختيار أحد البدائل.']
 ])
+,
+
+L(41, 'Perfecto o indefinido: elegir el pasado — اختيار زمن الماضي المناسب', [
+  ['hoy','اليوم'], ['esta mañana','هذا الصباح'], ['el lunes pasado','يوم الاثنين الماضي'], ['en 2020','في عام 2020'], ['hace un año','منذ عام'], ['la semana pasada','الأسبوع الماضي'], ['el periodo actual','الفترة الحالية'], ['el periodo terminado','الفترة المنتهية']
+], [
+  ['Hoy he hablado con mi jefe.','تحدثت مع مديري اليوم.'], ['Ayer hablé con mi jefe.','تحدثت مع مديري أمس.'], ['Esta semana hemos tenido dos reuniones.','عقدنا اجتماعين هذا الأسبوع.'], ['El mes pasado tuvimos muchas reuniones.','عقدنا اجتماعات كثيرة الشهر الماضي.']
+], [
+  ['«Hoy he hablado» يستخدم perfecto لأن…',['الفترة الزمنية ما زالت مستمرة','الحدث سيقع غداً','الحدث عادة يومية'],'الفترة الزمنية ما زالت مستمرة','Hoy فترة لم تنته بعد، ولذلك يناسبها perfecto في هذا السياق.'],
+  ['«Ayer hablé» يستخدم indefinido لأن…',['الفترة انتهت','الفترة مستمرة','الفعل يحدث الآن'],'الفترة انتهت','Ayer يحدد زمناً ماضياً منتهياً.'],
+  ['أي عبارة ترتبط غالباً بـ indefinido؟',['el año pasado','esta semana','hoy'],'el año pasado','El año pasado فترة انتهت.'],
+  ['«Esta semana hemos tenido…» تعني…',['عقدنا هذا الأسبوع…','سنُعقد الأسبوع القادم…','كنا نعقد كل أسبوع…'],'عقدنا هذا الأسبوع…','Pretérito perfecto يربط الحدث بالفترة الحالية.']
+]),
+L(42, 'Futuro irregular — المستقبل غير المنتظم', [
+  ['saldré','سأخرج'], ['tendré','سيكون لديّ'], ['haré','سأفعل'], ['dirás','ستقول'], ['vendrán','سيأتون'], ['podrá','سيستطيع'], ['querríamos','نود / كنا سنرغب'], ['el pronóstico','التوقع']
+], [
+  ['Mañana saldré temprano.','سأخرج مبكراً غداً.'], ['Tendremos noticias la próxima semana.','ستكون لدينا أخبار الأسبوع القادم.'], ['¿Qué harás durante las vacaciones?','ماذا ستفعل خلال العطلة؟'], ['Ellos vendrán después de las seis.','سيأتون بعد السادسة.']
+], [
+  ['«Saldré» هو المستقبل من…',['salir','ser','saber'],'salir','Salir يصبح saldré في المستقبل.'],
+  ['«Tendré» هو المستقبل من…',['tener','tomar','traer'],'tener','Tener يصبح tendré مع yo.'],
+  ['«Harás» تعني…',['ستفعل','فعلت','كنت تفعل'],'ستفعل','Harás هي صيغة tú من hacer في المستقبل.'],
+  ['«Vendrán» تعني…',['سيأتون','أتوا','يأتون عادةً'],'سيأتون','Vendrán هي صيغة ellos من venir في المستقبل.']
+]),
+L(43, 'Condicional: deseos y situaciones hipotéticas — الشرط للتمنيات والاحتمالات', [
+  ['me gustaría viajar','أود السفر'], ['viviría en','كنت سأعيش في'], ['podríamos salir','يمكننا الخروج'], ['sería interesante','سيكون ممتعاً'], ['si tuviera tiempo','لو كان لدي وقت'], ['la posibilidad','الاحتمال'], ['el deseo','الرغبة'], ['la situación hipotética','الحالة الافتراضية']
+], [
+  ['Me gustaría aprender italiano también.','أود تعلم الإيطالية أيضاً.'], ['Viviría cerca del mar si pudiera.','كنت سأعيش بالقرب من البحر لو استطعت.'], ['Podríamos visitar el museo mañana.','يمكننا زيارة المتحف غداً.'], ['Sería interesante conocer otra cultura.','سيكون من الممتع التعرف إلى ثقافة أخرى.']
+], [
+  ['«Me gustaría» تعبر عن…',['رغبة مهذبة أو افتراضية','حدث ماضٍ مؤكد','أمر مباشر'],'رغبة مهذبة أو افتراضية','Condicional يستخدم للتعبير عن رغبة أو احتمال غير مؤكد.'],
+  ['«Podríamos» تعني…',['يمكننا / قد نستطيع','استطعنا أمس','نستطيع عادةً'],'يمكننا / قد نستطيع','Podríamos هي صيغة nosotros من poder في الشرط.'],
+  ['«La posibilidad» تعني…',['الاحتمال','السبب','النتيجة'],'الاحتمال','Posibilidad تشير إلى إمكانية حدوث شيء.'],
+  ['«Si pudiera» تعني…',['لو استطعت','عندما أستطيع دائماً','لأنني استطعت'],'لو استطعت','Pudiera هي صيغة افتراضية من poder.']
+]),
+L(44, 'Imperativo con pronombres — الأمر مع الضمائر', [
+  ['dímelo','قل لي ذلك'], ['cómpralo','اشتره'], ['explícamelo','اشرحه لي'], ['tráemela','أحضرها لي'], ['no me lo digas','لا تقل لي ذلك'], ['no lo compres','لا تشتره'], ['el pronombre unido','الضمير المتصل'], ['la orden negativa','الأمر المنفي']
+], [
+  ['Dímelo ahora, por favor.','قل لي ذلك الآن من فضلك.'], ['Cómpralo si está barato.','اشتره إذا كان رخيصاً.'], ['Explícamelo otra vez.','اشرحه لي مرة أخرى.'], ['No me lo digas todavía.','لا تقل لي ذلك بعد.']
+], [
+  ['«Dímelo» تعني…',['قل لي ذلك','لا تقل ذلك','أعطني إياه'],'قل لي ذلك','في الأمر المثبت تتصل الضمائر بالفعل في كلمة واحدة.'],
+  ['«Cómpralo» تعني…',['اشتره','لا تشتره','بعْه'],'اشتره','Compra + lo تصبح cómpralo مع علامة النبر.'],
+  ['في النهي «No lo compres» يأتي الضمير…',['قبل الفعل','بعد الفعل متصلاً','في نهاية الجملة دائماً'],'قبل الفعل','في الأمر المنفي تسبق الضمائر الفعل.'],
+  ['«Explícamelo» تحتوي على…',['ضميرين متصلين بالفعل','ضمير واحد فقط','لا تحتوي على ضمير'],'ضميرين متصلين بالفعل','Me وlo يتصلان بصيغة الأمر explíca.']
+]),
+L(45, 'Movimiento y dirección — الحركة والاتجاه', [
+  ['hacia el norte','نحو الشمال'], ['desde la estación','من المحطة'], ['a través del parque','عبر الحديقة'], ['por el centro','عبر وسط المدينة'], ['alrededor de la plaza','حول الساحة'], ['cruzar el puente','يعبر الجسر'], ['seguir la ruta','يتبع الطريق'], ['el destino final','الوجهة النهائية']
+], [
+  ['Caminamos hacia el norte durante diez minutos.','نسير نحو الشمال لمدة عشر دقائق.'], ['Vamos desde la estación hasta el museo.','نذهب من المحطة حتى المتحف.'], ['Pasamos a través del parque.','نعبر الحديقة.'], ['La ruta continúa alrededor de la plaza.','يستمر الطريق حول الساحة.']
+], [
+  ['«Hacia el norte» تعني…',['نحو الشمال','من الشمال','داخل الشمال'],'نحو الشمال','Hacia تشير إلى الاتجاه المقصود.'],
+  ['«Desde… hasta…» تحدد…',['نقطة البداية والنهاية','السبب والنتيجة','الفاعل والمفعول'],'نقطة البداية والنهاية','Desde تحدد البداية وhasta تحدد النهاية.'],
+  ['«A través de» تعني…',['عبر','حول','بعيداً عن'],'عبر','A través de تصف المرور من داخل مكان أو خلاله.'],
+  ['«El destino final» يعني…',['الوجهة النهائية','نقطة البداية','المسار البديل'],'الوجهة النهائية','Destino هو المكان المقصود الوصول إليه.']
+]),
+L(46, 'Cuantificadores y cantidades — أدوات تحديد الكمية', [
+  ['la mayoría de','معظم'], ['la mitad de','نصف'], ['un poco de','قليل من'], ['varios','عدة'], ['cada vez más','أكثر فأكثر'], ['ningún problema','لا مشكلة'], ['la cantidad suficiente','الكمية الكافية'], ['demasiados','عدد كبير أكثر من اللازم']
+], [
+  ['La mayoría de mis amigos vive cerca.','معظم أصدقائي يسكنون بالقرب.'], ['Necesito un poco de tiempo.','أحتاج إلى قليل من الوقت.'], ['Hay demasiados coches en esta calle.','هناك سيارات كثيرة أكثر من اللازم في هذا الشارع.'], ['Tenemos comida suficiente para todos.','لدينا طعام كافٍ للجميع.']
+], [
+  ['«La mitad de» تعني…',['نصف','معظم','كل'],'نصف','Mitad تعني نصف الكمية.'],
+  ['«Varios» تعني…',['عدة','لا أحد','قليل جداً'],'عدة','Varios تشير إلى عدد من الأشياء أو الأشخاص.'],
+  ['«Demasiados coches» تعني…',['سيارات كثيرة أكثر من اللازم','سيارات قليلة','سيارة واحدة'],'سيارات كثيرة أكثر من اللازم','Demasiados توافق الاسم المذكر الجمع coches.'],
+  ['«Suficiente» تعني…',['كافٍ','زائد عن الحد','مفقود'],'كافٍ','Suficiente تصف كمية تلبي الحاجة.']
+]),
+L(47, 'Recomendar y advertir — التوصية والتحذير', [
+  ['te aconsejo','أنصحك'], ['te sugiero','أقترح عليك'], ['deberías evitar','ينبغي أن تتجنب'], ['es recomendable','من المستحسن'], ['tener cuidado con','ينتبه من'], ['conviene','من المناسب'], ['el riesgo','الخطر'], ['la precaución','الاحتياط']
+], [
+  ['Te aconsejo reservar con antelación.','أنصحك بالحجز مسبقاً.'], ['Deberías evitar salir durante la tormenta.','ينبغي أن تتجنب الخروج أثناء العاصفة.'], ['Es recomendable llevar una copia del documento.','من المستحسن حمل نسخة من الوثيقة.'], ['Ten cuidado con el tráfico.','انتبه من حركة المرور.']
+], [
+  ['«Te aconsejo» تعني…',['أنصحك','أحذرك فقط','أشكرك'],'أنصحك','Aconsejar تعني تقديم نصيحة.'],
+  ['«Con antelación» تعني…',['مسبقاً','متأخراً','في اللحظة الأخيرة'],'مسبقاً','Antelación تشير إلى وقت يسبق الموعد.'],
+  ['«El riesgo» تعني…',['الخطر','الفرصة','الراحة'],'الخطر','Riesgo هو احتمال حدوث ضرر أو مشكلة.'],
+  ['«Ten cuidado» تعني…',['انتبه','أسرع','استرح'],'انتبه','Tener cuidado تعبير للحث على الحذر.']
+]),
+L(48, 'Quejas y soluciones — الشكاوى والحلول', [
+  ['no estoy satisfecho','لست راضياً'], ['el producto defectuoso','المنتج المعيب'], ['el servicio lento','الخدمة البطيئة'], ['solicitar un reembolso','يطلب استرداد المال'], ['cambiar el producto','يبدل المنتج'], ['el comprobante','إثبات الشراء'], ['resolver el problema','يحل المشكلة'], ['la atención al cliente','خدمة العملاء']
+], [
+  ['No estoy satisfecho con el servicio.','لست راضياً عن الخدمة.'], ['El producto llegó defectuoso.','وصل المنتج معيباً.'], ['Quisiera solicitar un reembolso.','أود طلب استرداد المال.'], ['Espero que podamos resolver el problema.','آمل أن نتمكن من حل المشكلة.']
+], [
+  ['«Defectuoso» تعني…',['معيب','جديد','مجاني'],'معيب','Defectuoso يصف شيئاً فيه خلل أو عيب.'],
+  ['«Solicitar un reembolso» تعني…',['يطلب استرداد المال','يطلب خصماً فقط','يدفع مرة أخرى'],'يطلب استرداد المال','Reembolso هو إعادة المبلغ المدفوع.'],
+  ['«El comprobante» تعني…',['إثبات الشراء','المنتج','الخدمة'],'إثبات الشراء','Comprobante مستند يثبت عملية أو معاملة.'],
+  ['«No estoy satisfecho» تعني…',['لست راضياً','أنا متحمس','أنا متأخر'],'لست راضياً','Satisfecho تعني راضٍ أو مكتفٍ.']
+]),
+L(49, 'Experiencias y emociones — التجارب والمشاعر', [
+  ['sentirse orgulloso','يشعر بالفخر'], ['estar decepcionado','يشعر بخيبة أمل'], ['quedarse sorprendido','يصاب بالدهشة'], ['sentirse aliviado','يشعر بالارتياح'], ['la expectativa','التوقع'], ['la reacción','رد الفعل'], ['la emoción','الشعور'], ['la experiencia previa','التجربة السابقة']
+], [
+  ['Me sentí orgulloso de mi resultado.','شعرت بالفخر بنتيجتي.'], ['Se quedó sorprendido con la noticia.','أصيب بالدهشة من الخبر.'], ['Estábamos decepcionados porque el evento se canceló.','كنا نشعر بخيبة أمل لأن الفعالية ألغيت.'], ['Me sentí aliviada después del examen.','شعرت بالارتياح بعد الاختبار.']
+], [
+  ['«Sentirse orgulloso» تعني…',['يشعر بالفخر','يشعر بالخوف','يشعر بالملل'],'يشعر بالفخر','Orgulloso تعني فخوراً.'],
+  ['«Decepcionado» تعني…',['يشعر بخيبة أمل','يشعر بالفرح','يشعر بالراحة'],'يشعر بخيبة أمل','Decepcionado يصف عدم تحقق التوقعات.'],
+  ['«Aliviado» تعني…',['يشعر بالارتياح','يشعر بالغضب','يشعر بالدهشة'],'يشعر بالارتياح','Aliviado يصف زوال القلق أو الضغط.'],
+  ['«La expectativa» تعني…',['التوقع','النتيجة','القرار'],'التوقع','Expectativa هي ما يتوقع الشخص حدوثه.']
+]),
+L(50, 'Proyecto A2: resolver, narrar y recomendar — مشروع A2: الحل والسرد والتوصية', [
+  ['analizar una situación','يحلل موقفاً'], ['explicar las causas','يشرح الأسباب'], ['describir las consecuencias','يصف النتائج'], ['proponer una solución','يقترح حلاً'], ['recomendar una opción','يوصي بخيار'], ['expresar una queja','يعبر عن شكوى'], ['relatar una experiencia','يروي تجربة'], ['justificar una decisión','يبرر قراراً']
+], [
+  ['El vuelo se retrasó porque había mal tiempo.','تأخرت الرحلة لأن الطقس كان سيئاً.'], ['Por eso solicité información en el mostrador.','لذلك طلبت معلومات من مكتب الخدمة.'], ['Me recomendaron tomar otro vuelo.','نصحوني بأخذ رحلة أخرى.'], ['Al final resolvimos el problema y llegamos a tiempo.','في النهاية حللنا المشكلة ووصلنا في الوقت المحدد.']
+], [
+  ['«Explicar las causas» تعني…',['يشرح الأسباب','يصف النتائج','يقترح حلاً'],'يشرح الأسباب','Causa هي السبب الذي أدى إلى حدث.'],
+  ['«Proponer una solución» تعني…',['يقترح حلاً','يعبر عن شكوى','يروي ذكرى'],'يقترح حلاً','Proponer تعني تقديم اقتراح، وsolución تعني الحل.'],
+  ['«Relatar una experiencia» تعني…',['يروي تجربة','يؤكد حجزاً','يطلب استرداداً'],'يروي تجربة','Relatar تعني سرد أحداث أو تجربة.'],
+  ['«Justificar una decisión» تعني…',['يبرر قراراً','يلغي قراراً','ينسى قراراً'],'يبرر قراراً','Justificar تعني تقديم أسباب تفسر القرار.']
+])
 
 );
 })();
