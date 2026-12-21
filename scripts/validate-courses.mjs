@@ -233,14 +233,19 @@ if (!fs.existsSync(registryPath)) {
         registry.resolve(catalogue, "en", "C1") !== "c1.js") {
       fail("Course registry does not resolve published English courses");
     }
-    for (const code of ["es", "it", "de", "fr", "tr", "ar"]) {
+    for (const code of ["es", "de", "fr", "tr", "ar"]) {
       if (registry.resolve(catalogue, code, "A1") !== null) {
         fail("Course registry exposed a planned language: " + code);
       }
     }
-    if (registry.available(catalogue).length !== 1 ||
-        registry.available(catalogue)[0].code !== "en") {
-      fail("Course registry available-language list is incorrect");
+    const availableLanguages = registry.available(catalogue).map(item => item.code);
+    if (availableLanguages.length !== 2 ||
+        !availableLanguages.includes("en") || !availableLanguages.includes("it")) {
+      fail("Course registry available-language list must contain English and Italian only");
+    }
+    if (registry.resolve(catalogue, "it", "A1") !== "it-a1.js" ||
+        registry.resolve(catalogue, "it", "C1") !== "it-c1.js") {
+      fail("Course registry does not resolve the published Italian A1–C1 curriculum");
     }
     const loadedEnglish = await registry.loadCourse("en", "A1");
     if (loadedEnglish !== sandbox.window.LESSONS_A1 || loadedEnglish[0].id !== "en-a1-test") {
