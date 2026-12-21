@@ -20,6 +20,8 @@ jobs:
           node-version: "20"
       - name: Validate lesson data, JSON and offline assets
         run: node scripts/validate-courses.mjs
+      - name: Validate multilingual runtime integration
+        run: node scripts/validate-runtime-integration.mjs
       - name: Validate every published language and CEFR level
         run: node scripts/validate-published-courses.mjs
       - name: Audit curriculum outcomes and content repetition
