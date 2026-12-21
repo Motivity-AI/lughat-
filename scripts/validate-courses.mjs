@@ -503,6 +503,72 @@ if (!fs.readFileSync(indexPath, "utf8").includes('src="course-session.js"')) {
   fail("index.html does not load course-session.js");
 }
 
+// Transactional language runtime: failed or superseded switches must not replace the active session.
+try {
+  const source = fs.readFileSync(path.join(root, "language-runtime.js"), "utf8");
+  new vm.Script(source, { filename: "language-runtime.js" });
+  const prepared = {
+    en: { code: "en", speech: "en-US" },
+    es: { code: "es", speech: "es-ES" },
+    it: { code: "it", speech: "it-IT" }
+  };
+  let rejectSpanish = false;
+  const session = { async prepare(code) {
+    if (code === "it") await new Promise(resolve => setTimeout(resolve, 5));
+    if (code === "es" && rejectSpanish) throw new Error("course validation failed");
+    if (!prepared[code]) throw new Error("unknown language");
+    return prepared[code];
+  } };
+  let failApply = false;
+  const applied = [];
+  const sandbox = { window: {}, Promise, Error };
+  vm.runInNewContext(source, sandbox, { timeout: 2000, filename: "language-runtime.js" });
+  const runtime = sandbox.window.LUGHAT_LANGUAGE_RUNTIME.create({
+    session, catalogue: async () => ({ languages: [] }),
+    apply(next) {
+      if (failApply) throw new Error("UI activation failed");
+      applied.push(next.code);
+    }
+  });
+  const first = await runtime.switchTo("en");
+  if (first.status !== "active" || runtime.current()?.code !== "en") {
+    fail("Language runtime did not activate the initial prepared session");
+  }
+  rejectSpanish = true;
+  let prepareRejected = false;
+  try { await runtime.switchTo("es"); } catch (_) { prepareRejected = true; }
+  if (!prepareRejected || runtime.current()?.code !== "en") {
+    fail("Failed course preparation replaced the previously active language");
+  }
+  rejectSpanish = false;
+  failApply = true;
+  let applyRejected = false;
+  try { await runtime.switchTo("es"); } catch (_) { applyRejected = true; }
+  if (!applyRejected || runtime.current()?.code !== "en") {
+    fail("Failed UI activation replaced the previously active language");
+  }
+  failApply = false;
+  const slow = runtime.switchTo("it");
+  const fast = runtime.switchTo("es");
+  const [slowResult, fastResult] = await Promise.all([slow, fast]);
+  if (slowResult.status !== "superseded" || fastResult.status !== "active" ||
+      runtime.current()?.code !== "es") {
+    fail("A stale language request overrode a newer language selection");
+  }
+  if (applied.join("|") !== "en|es") {
+    fail("Superseded or failed language session reached the activation callback");
+  }
+  runtime.invalidate();
+  if (runtime.current()?.code !== "es") {
+    fail("Invalidating pending switches unexpectedly erased the active session");
+  }
+} catch (error) {
+  fail("Transactional language runtime test failed: " + error.message);
+}
+if (!fs.readFileSync(indexPath, "utf8").includes('src="language-runtime.js"')) {
+  fail("index.html does not load language-runtime.js");
+}
+
 const swPath = path.join(root, "sw.js");
 if (fs.existsSync(swPath)) {
   const sw = fs.readFileSync(swPath, "utf8");
