@@ -211,6 +211,108 @@ L(20, 'Narrar una experiencia completa — سرد تجربة متكاملة', [
   ['«Por suerte» تعني…',['لحسن الحظ','لسوء الحظ','بالتأكيد'],'لحسن الحظ','Por suerte تقدم نتيجة إيجابية أو أمراً ساراً.'],
   ['في السرد، أي زمن يصف خلفية أو شعوراً مستمراً؟',['imperfecto','imperativo','futuro'],'imperfecto','Imperfecto يصف الخلفية والحالات التي كانت مستمرة في الماضي.']
 ])
+,
+
+L(21, 'Combinación de pronombres: se lo, se la — اجتماع الضمائر', [
+  ['se lo doy','أعطيه له / لها'], ['se la envío','أرسلها له / لها'], ['se los compro','أشتريها لهم'], ['se las explico','أشرحها لهم'], ['el destinatario','المستلم'], ['el objeto directo','المفعول به المباشر'], ['el objeto indirecto','المفعول به غير المباشر'], ['la combinación','التركيب']
+], [
+  ['El libro es para Ana; se lo doy mañana.','الكتاب لآنا؛ سأعطيه لها غداً.'], ['La carta es para mis padres; se la envío hoy.','الرسالة لوالديّ؛ أرسلها لهما اليوم.'], ['Los documentos son para ellos; se los llevo.','المستندات لهم؛ أحضرها لهم.'], ['Las instrucciones son para vosotros; se las explico ahora.','التعليمات لكم؛ أشرحها لكم الآن.']
+], [
+  ['عند اجتماع le مع lo تتحول le إلى…',['se','me','te'],'se','قبل lo/la/los/las تتحول le وles إلى se.'],
+  ['«Se la envío» تعني…',['أرسلها له / لها','أرسلها لنفسي','يرسلها إليّ'],'أرسلها له / لها','Se تمثل المفعول غير المباشر وla تمثل المفعول المباشر المؤنث.'],
+  ['في «Se los compro»، الضمير los يعود على…',['أشياء مذكرة جمع','شخص مؤنث مفرد','أشخاص مؤنث جمع'],'أشياء مذكرة جمع','Los هو ضمير المفعول المباشر المذكر الجمع.'],
+  ['«El destinatario» هو…',['المستلم','المرسل','المترجم'],'المستلم','Destinatario هو الشخص الذي يتلقى الرسالة أو الشيء.']
+]),
+L(22, 'Verbos reflexivos en pasado — الأفعال الانعكاسية في الماضي', [
+  ['me levanté','نهضتُ'], ['te duchaste','استحممتَ'], ['se vistió','ارتدى ملابسه'], ['nos acostamos','ذهبنا إلى الفراش'], ['se despertaron','استيقظوا'], ['la rutina de ayer','روتين الأمس'], ['temprano','مبكراً'], ['tarde','متأخراً']
+], [
+  ['Ayer me levanté a las seis.','نهضت أمس في السادسة.'], ['Mi hermana se duchó después de correr.','استحمت أختي بعد الجري.'], ['Nos acostamos muy tarde anoche.','ذهبنا إلى الفراش متأخرين جداً الليلة الماضية.'], ['Los niños se despertaron temprano.','استيقظ الأطفال مبكراً.']
+], [
+  ['«Me levanté» تعني…',['نهضتُ','أنهض عادةً','سأنهض'],'نهضتُ','Me levanté هي صيغة الماضي البسيط للفعل الانعكاسي levantarse.'],
+  ['«Se vistió» تعني…',['ارتدى ملابسه','خلع ملابسه','استحم'],'ارتدى ملابسه','Vestirse في الماضي مع él/ella تصبح se vistió.'],
+  ['«Nos acostamos» في سياق أمس تعني…',['ذهبنا إلى الفراش','نذهب كل يوم إلى الفراش','سنذهب إلى الفراش'],'ذهبنا إلى الفراش','السياق الزمني anoche يجعل الفعل ماضياً.'],
+  ['الضمير الانعكاسي مع nosotros هو…',['nos','se','les'],'nos','Nos يرافق أفعال nosotros الانعكاسية.']
+]),
+L(23, 'Futuro simple: predicciones y decisiones — المستقبل البسيط والتوقعات والقرارات', [
+  ['viajaré','سأسافر'], ['tendrás','سيكون لديك'], ['podremos','سنستطيع'], ['harán','سيفعلون'], ['habrá','سيكون هناك'], ['probablemente','على الأرجح'], ['el año que viene','العام القادم'], ['en el futuro','في المستقبل']
+], [
+  ['El año que viene viajaré a Chile.','سأسافر إلى تشيلي العام القادم.'], ['Probablemente tendremos más tiempo.','على الأرجح سيكون لدينا وقت أكثر.'], ['Mañana hará buen tiempo.','سيكون الطقس جميلاً غداً.'], ['En el futuro habrá nuevas oportunidades.','ستكون هناك فرص جديدة في المستقبل.']
+], [
+  ['«Viajaré» تعني…',['سأسافر','سافرت','كنت أسافر'],'سأسافر','النهاية -é تصنع المستقبل البسيط مع yo.'],
+  ['«Habrá» تعني…',['سيكون هناك','كان هناك','يوجد الآن فقط'],'سيكون هناك','Habrá هي صيغة المستقبل من haber.'],
+  ['«El año que viene» تعني…',['العام القادم','العام الماضي','هذا الشهر'],'العام القادم','Viene هنا تعني القادم.'],
+  ['«Probablemente» تعني…',['على الأرجح','بالتأكيد','نادراً'],'على الأرجح','Probablemente تشير إلى احتمال مرجح.']
+]),
+L(24, 'Pedir y dar consejos — طلب النصيحة وتقديمها', [
+  ['deberías','ينبغي لك'], ['podrías','يمكنك / بإمكانك'], ['te recomiendo','أنصحك'], ['es mejor','من الأفضل'], ['tener que','يجب أن'], ['la sugerencia','الاقتراح'], ['la solución','الحل'], ['el consejo','النصيحة']
+], [
+  ['Deberías descansar un poco.','ينبغي لك أن ترتاح قليلاً.'], ['Te recomiendo visitar el museo.','أنصحك بزيارة المتحف.'], ['Podrías hablar con tu profesor.','يمكنك التحدث مع معلمك.'], ['Es mejor salir temprano para evitar el tráfico.','من الأفضل الخروج مبكراً لتجنب الازدحام.']
+], [
+  ['«Deberías» تستخدم لتقديم…',['نصيحة','أمر ماضٍ','وصف مكان'],'نصيحة','Deberías صيغة شرطية من deber وتستخدم للنصيحة.'],
+  ['«Te recomiendo» تعني…',['أنصحك','أحذرك','أشكرك'],'أنصحك','Recomendar تعني تقديم توصية أو نصيحة.'],
+  ['«Es mejor» تعني…',['من الأفضل','من المستحيل','من المؤكد'],'من الأفضل','Es mejor تقدم خياراً تراه أكثر ملاءمة.'],
+  ['«El consejo» تعني…',['النصيحة','القرار','الموعد'],'النصيحة','Consejo هو اقتراح يساعد شخصاً على اتخاذ قرار.']
+]),
+L(25, 'Marcadores temporales del pasado — مؤشرات الزمن في الماضي', [
+  ['hace dos años','منذ عامين'], ['hace un momento','منذ لحظة'], ['el otro día','في اليوم الآخر'], ['la semana anterior','الأسبوع السابق'], ['desde entonces','منذ ذلك الحين'], ['hasta aquel día','حتى ذلك اليوم'], ['recientemente','مؤخراً'], ['ya','بالفعل']
+], [
+  ['Hace dos años empecé a estudiar español.','بدأت دراسة الإسبانية منذ عامين.'], ['El otro día encontré a un viejo amigo.','التقيت صديقاً قديماً في اليوم الآخر.'], ['Desde entonces vivimos en esta ciudad.','منذ ذلك الحين نعيش في هذه المدينة.'], ['Recientemente he cambiado de trabajo.','غيّرت عملي مؤخراً.']
+], [
+  ['«Hace dos años» تعني…',['منذ عامين','بعد عامين','كل عامين'],'منذ عامين','Hace مع مدة زمنية تحدد وقتاً مضى.'],
+  ['«El otro día» تعني…',['في اليوم الآخر','غداً','كل يوم'],'في اليوم الآخر','التعبير يشير إلى يوم قريب في الماضي.'],
+  ['«Desde entonces» تعني…',['منذ ذلك الحين','قبل ذلك','في الوقت نفسه'],'منذ ذلك الحين','Desde entonces تربط حدثاً ماضياً بفترة تالية له.'],
+  ['«Recientemente» تعني…',['مؤخراً','سابقاً جداً','في المستقبل'],'مؤخراً','Recientemente تشير إلى وقت قريب.']
+]),
+L(26, 'Participios irregulares — أسماء المفعول غير المنتظمة', [
+  ['hecho','مفعول من hacer'], ['dicho','مفعول من decir'], ['visto','مفعول من ver'], ['escrito','مفعول من escribir'], ['puesto','مفعول من poner'], ['abierto','مفعول من abrir'], ['vuelto','مفعول من volver'], ['roto','مفعول من romper']
+], [
+  ['He hecho todos los ejercicios.','أنجزت جميع التمارين.'], ['Nunca he visto esa película.','لم أشاهد ذلك الفيلم قط.'], ['¿Has escrito el correo?','هل كتبت البريد الإلكتروني؟'], ['La tienda ha abierto temprano.','فتح المتجر مبكراً.']
+], [
+  ['«Hecho» هو اسم المفعول من…',['hacer','decir','ver'],'hacer','Hacer له اسم مفعول غير منتظم هو hecho.'],
+  ['«Visto» هو اسم المفعول من…',['ver','volver','vivir'],'ver','Ver يتحول إلى visto.'],
+  ['«Escrito» هو اسم المفعول من…',['escribir','abrir','romper'],'escribir','Escribir يتحول إلى escrito.'],
+  ['«Roto» هو اسم المفعول من…',['romper','poner','volver'],'romper','Romper يتحول إلى roto.']
+]),
+L(27, 'Verbos como gustar: interesar y encantar — أفعال مثل Gustar', [
+  ['me interesa','يهمني'], ['te encanta','تحبه كثيراً'], ['le molesta','يزعجه'], ['nos preocupa','يقلقنا'], ['les sorprende','يدهشهم'], ['la afición','الهواية'], ['la actividad','النشاط'], ['el tema','الموضوع']
+], [
+  ['Me interesa la historia de España.','يهمني تاريخ إسبانيا.'], ['A mi hermano le encanta cocinar.','أخي يحب الطبخ كثيراً.'], ['Nos preocupa el medio ambiente.','تقلقنا البيئة.'], ['A ellos les sorprende la noticia.','الخبر يدهشهم.']
+], [
+  ['«Me interesa la historia» تعني…',['يهمني التاريخ','أنا أدرس التاريخ الآن','التاريخ يزعجني'],'يهمني التاريخ','Interesar يتصرف مثل gustar ويأتي الشيء الذي يثير الاهتمام فاعلاً.'],
+  ['«Le molesta» تعني…',['يزعجه / يزعجها','يعجبه كثيراً','يقلقه فقط'],'يزعجه / يزعجها','Molestar تعني يسبب الإزعاج لشخص.'],
+  ['«Nos preocupa» تعني…',['يقلقنا','يدهشنا','يسعدنا'],'يقلقنا','Nos هو ضمير المتأثر بالفعل مع nosotros.'],
+  ['«La afición» تعني…',['الهواية','الموضوع','الخبر'],'الهواية','Afición تعني اهتماماً أو نشاطاً يمارسه الشخص في وقت الفراغ.']
+]),
+L(28, 'Conectores de causa y consecuencia — أدوات الربط للسبب والنتيجة', [
+  ['porque','لأن'], ['como','بما أن'], ['por eso','لذلك'], ['por lo tanto','وبالتالي'], ['así que','لذا'], ['debido a','بسبب'], ['la consecuencia','النتيجة'], ['la causa','السبب']
+], [
+  ['No salí porque estaba lloviendo.','لم أخرج لأن المطر كان يهطل.'], ['Como estaba cansado, me fui a dormir.','بما أنني كنت متعباً، ذهبت للنوم.'], ['Perdimos el autobús, por eso llegamos tarde.','فاتتنا الحافلة، لذلك وصلنا متأخرين.'], ['Había mucho tráfico, así que tomamos el metro.','كان هناك ازدحام شديد، لذا استقللنا المترو.']
+], [
+  ['«Por lo tanto» تعني…',['وبالتالي','على سبيل المثال','قبل ذلك'],'وبالتالي','Por lo tanto تقدم نتيجة منطقية.'],
+  ['«Debido a» تعني…',['بسبب','رغم','بدلاً من'],'بسبب','Debido a تقدم سبباً يتبعه اسم أو عبارة اسمية.'],
+  ['«La consecuencia» تعني…',['النتيجة','السبب','الاقتراح'],'النتيجة','Consecuencia هي ما ينتج عن حدث أو سبب.'],
+  ['«Como estaba cansado…» في بداية الجملة تقدم…',['سبباً','نتيجة','مقارنة'],'سبباً','Como في بداية الجملة قد تعني بما أن وتقدم السبب.']
+]),
+L(29, 'Resolver problemas de viaje — حل مشكلات السفر', [
+  ['la reclamación','الشكوى'], ['el equipaje perdido','الأمتعة المفقودة'], ['el vuelo retrasado','الرحلة المتأخرة'], ['la reserva equivocada','الحجز الخاطئ'], ['solicitar información','يطلب معلومات'], ['presentar una queja','يقدم شكوى'], ['el mostrador de ayuda','مكتب المساعدة'], ['la compensación','التعويض']
+], [
+  ['Quiero presentar una queja por el vuelo retrasado.','أريد تقديم شكوى بسبب تأخر الرحلة.'], ['Mi equipaje no ha llegado.','أمتعتي لم تصل.'], ['La reserva tiene una fecha equivocada.','الحجز يحتوي على تاريخ خاطئ.'], ['¿Dónde está el mostrador de ayuda?','أين مكتب المساعدة؟']
+], [
+  ['«Presentar una queja» تعني…',['يقدم شكوى','يؤكد حجزاً','يشتري تذكرة'],'يقدم شكوى','Queja تعني شكوى، وpresentar تعني يقدم.'],
+  ['«El equipaje perdido» يعني…',['الأمتعة المفقودة','الأمتعة اليدوية','الأمتعة الجديدة'],'الأمتعة المفقودة','Perdido تعني مفقود.'],
+  ['«La compensación» تعني…',['التعويض','الحجز','المغادرة'],'التعويض','Compensación هي ما يقدم لمعالجة ضرر أو مشكلة.'],
+  ['«Solicitar información» تعني…',['يطلب معلومات','يقدم شكوى','يغير التذكرة'],'يطلب معلومات','Solicitar تعني طلب شيء بطريقة رسمية.']
+]),
+L(30, 'Proyecto A2: contar, explicar y proponer — مشروع A2: السرد والشرح والاقتراح', [
+  ['contar una anécdota','يروي موقفاً طريفاً'], ['explicar una decisión','يشرح قراراً'], ['describir una dificultad','يصف صعوبة'], ['proponer una alternativa','يقترح بديلاً'], ['justificar una opinión','يبرر رأياً'], ['resumir una experiencia','يلخص تجربة'], ['reaccionar con cortesía','يرد بأدب'], ['llegar a un acuerdo','يتوصل إلى اتفاق']
+], [
+  ['El año pasado tuve un problema durante un viaje, pero encontré una solución.','واجهت مشكلة أثناء رحلة العام الماضي، لكنني وجدت حلاً.'], ['Como el tren estaba retrasado, decidimos tomar un autobús.','بما أن القطار كان متأخراً، قررنا ركوب حافلة.'], ['Te recomiendo reservar con tiempo para evitar problemas.','أنصحك بالحجز مبكراً لتجنب المشكلات.'], ['Al final llegamos a un acuerdo y todos estuvieron contentos.','في النهاية توصلنا إلى اتفاق وكان الجميع سعداء.']
+], [
+  ['«Proponer una alternativa» تعني…',['يقترح بديلاً','يرفض كل الخيارات','يشرح الماضي'],'يقترح بديلاً','Alternativa هي خيار آخر يمكن اختياره.'],
+  ['«Justificar una opinión» تعني…',['يبرر رأياً','يغير موضوعاً','يطلب موعداً'],'يبرر رأياً','Justificar تعني تقديم أسباب تدعم الرأي.'],
+  ['«Llegar a un acuerdo» تعني…',['يتوصل إلى اتفاق','يصل إلى المطار','يبدأ نقاشاً'],'يتوصل إلى اتفاق','Acuerdo هو اتفاق بين طرفين أو أكثر.'],
+  ['ما العبارة التي تقدم نصيحة؟',['Te recomiendo reservar con tiempo','Ayer tuve un problema','El tren está retrasado'],'Te recomiendo reservar con tiempo','Te recomiendo صيغة واضحة لتقديم نصيحة.']
+])
 
 );
 })();
