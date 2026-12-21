@@ -198,7 +198,7 @@ L(14, 'L’ora e gli orari — الساعة والمواعيد', [
   ['che ore sono?','كم الساعة؟'], ['è l’una','الساعة الواحدة'], ['sono le due','الساعة الثانية'], ['mezzogiorno','الظهر'], ['mezzanotte','منتصف الليل'], ['e mezzo','والنصف'], ['un quarto','ربع ساعة'], ['in punto','تماماً']
 ], [
   ['Che ore sono? Sono le otto.','كم الساعة؟ إنها الثامنة.'],
-  ['La lezione comincia alle nove e mezzo.','يبدأ الدرس في التاسعة والنصف.'],
+  ['La lezione comincia alle nove e mezza.','يبدأ الدرس في التاسعة والنصف.'],
   ['Pranzo a mezzogiorno.','أتناول الغداء عند الظهر.'],
   ['Il treno parte alle sei in punto.','ينطلق القطار في السادسة تماماً.']
 ], [
