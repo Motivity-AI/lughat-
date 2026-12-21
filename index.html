@@ -1280,7 +1280,7 @@ document.addEventListener('keydown',e=>{
     if(e.key==='Escape'){e.preventDefault();home()}
     else if(/^[1-4]$/.test(e.key)){
       const i=+e.key-1;
-      if(PLACEMENT[place.i].o[i]!==undefined){sel=PLACEMENT[place.i].o[i];render()}
+      if(place.questions[place.i].o[i]!==undefined){sel=place.questions[place.i].o[i];render()}
     }
     else if(e.key==='Enter'&&sel!==null){e.preventDefault();A.pnext()}
   }
