@@ -517,6 +517,108 @@ L(50, 'Proyecto A2: resolver, narrar y recomendar — مشروع A2: الحل و
   ['«Relatar una experiencia» تعني…',['يروي تجربة','يؤكد حجزاً','يطلب استرداداً'],'يروي تجربة','Relatar تعني سرد أحداث أو تجربة.'],
   ['«Justificar una decisión» تعني…',['يبرر قراراً','يلغي قراراً','ينسى قراراً'],'يبرر قراراً','Justificar تعني تقديم أسباب تفسر القرار.']
 ])
+,
+
+L(51, 'Experiencias de vida — تجارب الحياة', [
+  ['alguna vez he','سبق أن فعلت'], ['nunca he','لم أفعل قط'], ['la primera vez','المرة الأولى'], ['la última vez','المرة الأخيرة'], ['la experiencia personal','التجربة الشخصية'], ['atreverse a','يجرؤ على'], ['conseguir','يحقق / يحصل على'], ['aprender de','يتعلم من']
+], [
+  ['Nunca he vivido en otro país.','لم أعش في بلد آخر قط.'], ['La primera vez que viajé sola fue emocionante.','كانت المرة الأولى التي سافرت فيها وحدي مثيرة.'], ['He conseguido un nuevo trabajo.','حصلت على عمل جديد.'], ['Aprendí mucho de aquella experiencia.','تعلمت كثيراً من تلك التجربة.']
+], [
+  ['«Nunca he vivido» تعني…',['لم أعش قط','كنت أعيش دائماً','سأعيش قريباً'],'لم أعش قط','Nunca مع pretérito perfecto تنفي حدوث تجربة حتى الآن.'],
+  ['«Atreverse a» تعني…',['يجرؤ على','يتجنب','ينسى'],'يجرؤ على','Atreverse a تعبر عن امتلاك الشجاعة لفعل شيء.'],
+  ['«Conseguir» تعني…',['يحقق / يحصل على','يخسر','يؤجل'],'يحقق / يحصل على','Conseguir تعني الوصول إلى نتيجة أو الحصول على شيء.'],
+  ['«Aprender de una experiencia» تعني…',['يتعلم من تجربة','ينسى تجربة','يكرر تجربة'],'يتعلم من تجربة','Aprender de تعني استخلاص المعرفة من موقف سابق.']
+]),
+L(52, 'Hablar de cambios personales — الحديث عن التغيرات الشخصية', [
+  ['antes era','كنت سابقاً'], ['ahora soy','أنا الآن'], ['he cambiado','تغيرت'], ['acostumbrarse a','يعتاد على'], ['adaptarse a','يتأقلم مع'], ['la etapa','المرحلة'], ['la costumbre','العادة'], ['el cambio','التغيير']
+], [
+  ['Antes era tímido, pero ahora hablo con más confianza.','كنت خجولاً سابقاً، لكنني الآن أتحدث بثقة أكبر.'], ['Me he acostumbrado a vivir aquí.','اعتدت على العيش هنا.'], ['Mi familia se ha adaptado a la nueva ciudad.','تأقلمت أسرتي مع المدينة الجديدة.'], ['He cambiado mucho desde aquella etapa.','تغيرت كثيراً منذ تلك المرحلة.']
+], [
+  ['«Acostumbrarse a» تعني…',['يعتاد على','يبتعد عن','يعارض'],'يعتاد على','Acostumbrarse a تعبر عن الاعتياد على وضع أو عادة.'],
+  ['«Adaptarse a» تعني…',['يتأقلم مع','يرفض','ينسى'],'يتأقلم مع','Adaptarse تعني التكيف مع ظروف جديدة.'],
+  ['«La etapa» تعني…',['المرحلة','العادة','النتيجة'],'المرحلة','Etapa هي فترة أو مرحلة من الحياة.'],
+  ['«Antes era tímido» تعني…',['كنت خجولاً سابقاً','أنا خجول الآن فقط','سأكون خجولاً'],'كنت خجولاً سابقاً','Era هو imperfecto من ser لوصف حالة سابقة.']
+]),
+L(53, 'Expresar posibilidad y probabilidad — التعبير عن الإمكانية والاحتمال', [
+  ['es posible que','من الممكن أن'], ['quizá','ربما'], ['a lo mejor','ربما'], ['seguramente','على الأرجح'], ['puede que','قد يكون'], ['es probable','من المحتمل'], ['la posibilidad','الإمكانية'], ['la probabilidad','الاحتمالية']
+], [
+  ['Es posible que lleguemos tarde por el tráfico.','من الممكن أن نصل متأخرين بسبب الازدحام.'], ['A lo mejor vamos al cine esta noche.','ربما نذهب إلى السينما هذه الليلة.'], ['Seguramente estará en casa.','على الأرجح سيكون في المنزل.'], ['Puede que el museo esté cerrado.','قد يكون المتحف مغلقاً.']
+], [
+  ['«A lo mejor» تعني…',['ربما','بالتأكيد','أبداً'],'ربما','A lo mejor تقدم احتمالاً غير مؤكد.'],
+  ['«Seguramente» تعني…',['على الأرجح','نادراً','مستحيلاً'],'على الأرجح','Seguramente تدل على احتمال قوي.'],
+  ['«La probabilidad» تعني…',['الاحتمالية','النتيجة','السبب'],'الاحتمالية','Probabilidad هي مدى احتمال وقوع حدث.'],
+  ['«Puede que» تقدم…',['احتمالاً','أمراً مؤكداً','حدثاً منتهياً'],'احتمالاً','Puede que تستخدم لتقديم أمر محتمل.']
+]),
+L(54, 'Atención al cliente y reservas — خدمة العملاء والحجوزات', [
+  ['el servicio de atención','خدمة العملاء'], ['la disponibilidad','التوفر'], ['la confirmación','التأكيد'], ['el cambio de fecha','تغيير التاريخ'], ['la política de cancelación','سياسة الإلغاء'], ['la solicitud','الطلب'], ['el número de referencia','الرقم المرجعي'], ['quedar pendiente','يبقى قيد الانتظار']
+], [
+  ['Quisiera comprobar la disponibilidad para el viernes.','أود التحقق من التوفر ليوم الجمعة.'], ['Todavía no he recibido la confirmación.','لم أتلق التأكيد بعد.'], ['¿Cuál es la política de cancelación?','ما سياسة الإلغاء؟'], ['Mi solicitud sigue pendiente.','لا يزال طلبي قيد الانتظار.']
+], [
+  ['«La disponibilidad» تعني…',['التوفر','الإلغاء','التأخير'],'التوفر','Disponible تعني متاح، وdisponibilidad تعني حالة التوفر.'],
+  ['«La política de cancelación» تعني…',['سياسة الإلغاء','سياسة الدفع','جدول المواعيد'],'سياسة الإلغاء','Cancelación هي الإلغاء، وpolítica هي السياسة.'],
+  ['«Sigue pendiente» تعني…',['لا يزال قيد الانتظار','تم تأكيده','أُلغي نهائياً'],'لا يزال قيد الانتظار','Seguir + pendiente تعني أن الأمر لم يُحسم بعد.'],
+  ['«El número de referencia» هو…',['الرقم المرجعي','رقم الغرفة','رقم الهاتف'],'الرقم المرجعي','Referencia تحدد رمزاً يستخدم لتتبع الطلب.']
+]),
+L(55, 'Comunicación en el trabajo — التواصل في العمل', [
+  ['la fecha límite','الموعد النهائي'], ['entregar un informe','يسلم تقريراً'], ['la tarea asignada','المهمة المسندة'], ['el compañero de equipo','زميل الفريق'], ['la prioridad','الأولوية'], ['organizar una reunión','ينظم اجتماعاً'], ['estar disponible','يكون متاحاً'], ['posponer','يؤجل']
+], [
+  ['La fecha límite del informe es el jueves.','الموعد النهائي للتقرير يوم الخميس.'], ['Mi compañero está disponible por la tarde.','زميلي متاح بعد الظهر.'], ['Tenemos que organizar una reunión.','علينا تنظيم اجتماع.'], ['Vamos a posponer la llamada hasta mañana.','سنؤجل المكالمة إلى الغد.']
+], [
+  ['«La fecha límite» تعني…',['الموعد النهائي','تاريخ البداية','تاريخ الميلاد'],'الموعد النهائي','Fecha límite تحدد آخر موعد لإنجاز شيء.'],
+  ['«Posponer» تعني…',['يؤجل','يقدم الموعد','يلغي'],'يؤجل','Posponer تعني نقل الحدث إلى وقت لاحق.'],
+  ['«La prioridad» تعني…',['الأولوية','النتيجة','الاستراحة'],'الأولوية','Prioridad هي ما يجب الاهتمام به أولاً.'],
+  ['«Entregar un informe» تعني…',['يسلم تقريراً','يكتب رسالة شخصية','يحضر اجتماعاً'],'يسلم تقريراً','Entregar تعني يسلم، وinforme تعني تقريراً.']
+]),
+L(56, 'Comparar opciones y tomar decisiones — مقارنة الخيارات واتخاذ القرارات', [
+  ['la opción más adecuada','الخيار الأنسب'], ['tener en cuenta','يأخذ في الاعتبار'], ['comparar ventajas','يقارن المزايا'], ['el inconveniente','العيب / العقبة'], ['la alternativa','البديل'], ['elegir entre','يختار بين'], ['tomar una decisión','يتخذ قراراً'], ['depender de','يعتمد على']
+], [
+  ['Tenemos que comparar las ventajas y los inconvenientes.','علينا مقارنة المزايا والعيوب.'], ['La opción más adecuada depende del presupuesto.','الخيار الأنسب يعتمد على الميزانية.'], ['Debemos tener en cuenta el tiempo disponible.','يجب أن نأخذ الوقت المتاح في الاعتبار.'], ['Al final elegimos la alternativa más sencilla.','في النهاية اخترنا البديل الأبسط.']
+], [
+  ['«Tener en cuenta» تعني…',['يأخذ في الاعتبار','يتجاهل','يؤجل'],'يأخذ في الاعتبار','التعبير يعني مراعاة معلومة عند اتخاذ القرار.'],
+  ['«El inconveniente» تعني…',['العيب / العقبة','الميزة','الحل'],'العيب / العقبة','Inconveniente هو الجانب السلبي أو الصعوبة.'],
+  ['«La alternativa» تعني…',['البديل','النتيجة','الميزانية'],'البديل','Alternativa هي خيار آخر.'],
+  ['«Tomar una decisión» تعني…',['يتخذ قراراً','يطرح سؤالاً','يشرح سبباً'],'يتخذ قراراً','هذا تعبير ثابت يعني اتخاذ قرار.']
+]),
+L(57, 'Describir personalidad y comportamiento — وصف الشخصية والسلوك', [
+  ['responsable','مسؤول'], ['paciente','صبور'], ['generoso','كريم'], ['organizado','منظم'], ['sociable','اجتماعي'], ['reservado','كتوم / متحفظ'], ['de buen humor','مرح'], ['comportarse','يتصرف']
+], [
+  ['Mi compañera es responsable y muy organizada.','زميلتي مسؤولة ومنظمة جداً.'], ['A veces soy reservado con personas nuevas.','أحياناً أكون متحفظاً مع أشخاص جدد.'], ['Mi abuelo siempre está de buen humor.','جدي دائماً مرح.'], ['Los niños se comportaron muy bien.','تصرف الأطفال بشكل جيد جداً.']
+], [
+  ['«Responsable» تعني…',['مسؤول','متسرع','متعب'],'مسؤول','Responsable تصف شخصاً يعتمد عليه.'],
+  ['«Reservado» تعني…',['متحفظ / كتوم','اجتماعي جداً','غاضب'],'متحفظ / كتوم','Reservado يصف شخصاً لا يتحدث كثيراً عن نفسه.'],
+  ['«De buen humor» تعني…',['مرح','قلق','حزين'],'مرح','Buen humor تعني مزاجاً جيداً.'],
+  ['«Comportarse» تعني…',['يتصرف','يقرر','يتذكر'],'يتصرف','Comportarse تشير إلى طريقة سلوك الشخص.']
+]),
+L(58, 'Costumbres y normas sociales — العادات والقواعد الاجتماعية', [
+  ['la costumbre local','العادة المحلية'], ['ser puntual','يكون دقيقاً في المواعيد'], ['dar la mano','يصافح'], ['saludar con un beso','يحيي بقبلة'], ['quitarse los zapatos','يخلع الحذاء'], ['la norma social','القاعدة الاجتماعية'], ['respetar','يحترم'], ['acostumbrarse','يعتاد']
+], [
+  ['En algunas culturas es importante ser puntual.','في بعض الثقافات من المهم الالتزام بالمواعيد.'], ['En mi familia solemos saludar con un abrazo.','في أسرتي نعتاد التحية بالعناق.'], ['Es necesario respetar las normas locales.','من الضروري احترام القواعد المحلية.'], ['Me estoy acostumbrando a las costumbres de aquí.','أنا أعتاد على عادات هذا المكان.']
+], [
+  ['«Ser puntual» تعني…',['يلتزم بالمواعيد','يصل متأخراً','يتحدث بسرعة'],'يلتزم بالمواعيد','Puntual تعني دقيقاً في الوقت.'],
+  ['«Dar la mano» تعني…',['يصافح','يعطي هدية','يمد يده لالتقاط شيء'],'يصافح','Dar la mano تعبير يعني المصافحة.'],
+  ['«Respetar» تعني…',['يحترم','يتجاهل','يغير'],'يحترم','Respetar تعني إظهار الاحترام للقواعد أو الأشخاص.'],
+  ['«La norma social» تعني…',['القاعدة الاجتماعية','العادة الشخصية فقط','القانون التجاري'],'القاعدة الاجتماعية','Norma social هي قاعدة سلوك متعارف عليها في المجتمع.']
+]),
+L(59, 'Medio ambiente y hábitos sostenibles — البيئة والعادات المستدامة', [
+  ['reciclar','يعيد التدوير'], ['reducir el consumo','يقلل الاستهلاك'], ['ahorrar energía','يوفر الطاقة'], ['separar la basura','يفرز النفايات'], ['el transporte público','المواصلات العامة'], ['la contaminación','التلوث'], ['reutilizar','يعيد الاستخدام'], ['el medio ambiente','البيئة']
+], [
+  ['Intento reducir el consumo de plástico.','أحاول تقليل استهلاك البلاستيك.'], ['Separamos la basura para reciclarla.','نفرز النفايات لإعادة تدويرها.'], ['Usar el transporte público ayuda a reducir la contaminación.','يساعد استخدام المواصلات العامة على تقليل التلوث.'], ['Apagamos las luces para ahorrar energía.','نطفئ الأنوار لتوفير الطاقة.']
+], [
+  ['«Reciclar» تعني…',['يعيد التدوير','يهدر','يستهلك'],'يعيد التدوير','Reciclar تعني معالجة المواد لاستخدامها مرة أخرى.'],
+  ['«Ahorrar energía» تعني…',['يوفر الطاقة','يستهلك الطاقة','ينقل الطاقة'],'يوفر الطاقة','Ahorrar تعني توفير أو ادخار.'],
+  ['«La contaminación» تعني…',['التلوث','النظافة','الطبيعة'],'التلوث','Contaminación تشير إلى تلوث البيئة.'],
+  ['«Reutilizar» تعني…',['يعيد الاستخدام','يرمي','يشتري جديداً'],'يعيد الاستخدام','Reutilizar تعني استخدام الشيء مرة أخرى بدلاً من التخلص منه.']
+]),
+L(60, 'Proyecto A2: comunicarme con autonomía — مشروع A2: التواصل باستقلالية', [
+  ['expresar una preferencia','يعبر عن تفضيل'], ['narrar un acontecimiento','يسرد حدثاً'], ['describir una costumbre','يصف عادة'], ['formular una queja','يصوغ شكوى'], ['dar una recomendación','يقدم توصية'], ['comparar alternativas','يقارن البدائل'], ['explicar una consecuencia','يشرح نتيجة'], ['mantener una conversación','يحافظ على محادثة']
+], [
+  ['Antes vivía en una ciudad pequeña, pero ahora prefiero una ciudad grande.','كنت أعيش سابقاً في مدينة صغيرة، لكنني الآن أفضل مدينة كبيرة.'], ['El mes pasado tuve un problema con una reserva y solicité ayuda.','واجهت مشكلة في حجز الشهر الماضي وطلبت المساعدة.'], ['Me recomendaron cambiar la fecha y la solución funcionó.','نصحوني بتغيير التاريخ ونجح الحل.'], ['Puedo explicar mi opinión y hablar de experiencias pasadas.','أستطيع شرح رأيي والتحدث عن تجارب سابقة.']
+], [
+  ['«Expresar una preferencia» تعني…',['يعبر عن تفضيل','يسرد حدثاً','يطلب تعويضاً'],'يعبر عن تفضيل','Preferencia تعني الخيار الذي يميل إليه الشخص.'],
+  ['«Narrar un acontecimiento» تعني…',['يسرد حدثاً','يصف قاعدة','يقدم نصيحة'],'يسرد حدثاً','Acontecimiento هو حدث أو واقعة.'],
+  ['«Solicitar ayuda» تعني…',['يطلب المساعدة','يقدم شكوى','يلغي موعداً'],'يطلب المساعدة','Solicitar تعني تقديم طلب.'],
+  ['«Mantener una conversación» تعني…',['يحافظ على محادثة','ينهي النقاش','يكتب تقريراً'],'يحافظ على محادثة','Mantener تعني الاستمرار أو المحافظة على التفاعل.']
+])
 
 );
 })();
