@@ -621,6 +621,108 @@ L(60, 'Capstone A1: comunicarme con confianza — ختام A1: التواصل ب
   ['«Me gustaría ir» تعني…',['أود الذهاب','ذهبت بالفعل','لا أريد الذهاب'],'أود الذهاب','Me gustaría صيغة مهذبة للتعبير عن الرغبة.'],
   ['أي عبارة ختامية مهذبة؟',['Muchas gracias. ¡Que tengas un buen día!','¿Cuánto cuesta?','Estoy en la estación.'],'Muchas gracias. ¡Que tengas un buen día!','الشكر وتمني يوم سعيد طريقة ودودة لإنهاء الحديث.']
 ])
+,
+
+L(61, 'En el aeropuerto — في المطار', [
+  ['el aeropuerto','المطار'], ['el vuelo','الرحلة الجوية'], ['la puerta de embarque','بوابة الصعود'], ['la tarjeta de embarque','بطاقة الصعود'], ['la maleta','الحقيبة'], ['el control de seguridad','التفتيش الأمني'], ['despegar','تقلع الطائرة'], ['aterrizar','تهبط الطائرة']
+], [
+  ['Mi vuelo sale a las nueve.','رحلتي الجوية تغادر في التاسعة.'], ['La puerta de embarque es la número doce.','بوابة الصعود رقم اثني عشر.'], ['Tengo una maleta pequeña.','لدي حقيبة صغيرة.'], ['El avión aterriza a tiempo.','تهبط الطائرة في الوقت المحدد.']
+], [
+  ['«La puerta de embarque» تعني…',['بوابة الصعود','باب المنزل','مكتب الاستقبال'],'بوابة الصعود','هي البوابة التي يصعد منها المسافرون إلى الطائرة.'],
+  ['«La tarjeta de embarque» تعني…',['بطاقة الصعود','جواز السفر','تذكرة القطار'],'بطاقة الصعود','Tarjeta de embarque هي بطاقة الصعود إلى الطائرة.'],
+  ['«Despegar» تعني…',['تقلع الطائرة','تهبط الطائرة','تتوقف الطائرة'],'تقلع الطائرة','Despegar هو الإقلاع، وعكسه aterrizar أي يهبط.'],
+  ['«La maleta» تعني…',['الحقيبة','البوابة','الطائرة'],'الحقيبة','Maleta هي حقيبة السفر.']
+]),
+L(62, 'Los aparatos de casa — الأجهزة المنزلية', [
+  ['el frigorífico','الثلاجة'], ['la lavadora','الغسالة'], ['el horno','الفرن'], ['la televisión','التلفاز'], ['el ventilador','المروحة'], ['el aire acondicionado','مكيف الهواء'], ['encender','يشغل'], ['apagar','يطفئ']
+], [
+  ['La leche está en el frigorífico.','الحليب في الثلاجة.'], ['Uso la lavadora los domingos.','أستخدم الغسالة أيام الأحد.'], ['¿Puedes encender el ventilador?','هل يمكنك تشغيل المروحة؟'], ['Apaga la televisión, por favor.','أطفئ التلفاز من فضلك.']
+], [
+  ['«La lavadora» تعني…',['الغسالة','الثلاجة','المروحة'],'الغسالة','Lavadora هي الغسالة.'],
+  ['«El horno» تعني…',['الفرن','التلفاز','المكيف'],'الفرن','Horno هو الفرن.'],
+  ['«Encender» تعني…',['يشغل','يطفئ','ينظف'],'يشغل','Encender تعني تشغيل جهاز، وعكسها apagar.'],
+  ['«Apagar la televisión» تعني…',['يطفئ التلفاز','يشغل التلفاز','يشاهد التلفاز'],'يطفئ التلفاز','Apagar تعني إطفاء الجهاز.']
+]),
+L(63, 'Cocinar en casa — الطبخ في المنزل', [
+  ['cortar','يقطع'], ['hervir','يغلي'], ['freír','يقلي'], ['mezclar','يخلط'], ['la receta','الوصفة'], ['los ingredientes','المكونات'], ['la sartén','المقلاة'], ['la olla','القدر']
+], [
+  ['Corto las verduras para la sopa.','أقطع الخضروات للحساء.'], ['Hervimos el agua en una olla.','نغلي الماء في قدر.'], ['Mezcla los ingredientes en un bol.','اخلط المكونات في وعاء.'], ['Esta receta es muy fácil.','هذه الوصفة سهلة جداً.']
+], [
+  ['«Cortar» تعني…',['يقطع','يخلط','يغلي'],'يقطع','Cortar هو الفعل الذي يعني القطع.'],
+  ['«Hervir» تعني…',['يغلي','يقلي','يخبز'],'يغلي','Hervir تعني جعل السائل يصل إلى الغليان.'],
+  ['«Los ingredientes» تعني…',['المكونات','الأدوات','الأطباق'],'المكونات','Ingredientes هي المواد المستخدمة في إعداد الطعام.'],
+  ['«La sartén» هي…',['المقلاة','القدر','الفرن'],'المقلاة','Sartén هي المقلاة المستخدمة للقلي.']
+]),
+L(64, 'Las comidas del día — وجبات اليوم', [
+  ['el desayuno','الإفطار'], ['el almuerzo','الغداء'], ['la merienda','وجبة خفيفة بعد الظهر'], ['la cena','العشاء'], ['tener sed','يشعر بالعطش'], ['tener hambre','يشعر بالجوع'], ['dulce','حلو'], ['salado','مالح']
+], [
+  ['Desayuno pan y queso.','أتناول الخبز والجبن في الإفطار.'], ['El almuerzo es a la una.','الغداء في الواحدة.'], ['Tomamos fruta en la merienda.','نتناول الفاكهة في الوجبة الخفيفة.'], ['No quiero comida salada.','لا أريد طعاماً مالحاً.']
+], [
+  ['«El almuerzo» تعني…',['الغداء','الإفطار','العشاء'],'الغداء','Almuerzo هي وجبة منتصف اليوم.'],
+  ['«La merienda» تعني…',['وجبة خفيفة بعد الظهر','وجبة العشاء','وجبة الصباح فقط'],'وجبة خفيفة بعد الظهر','Merienda وجبة خفيفة غالباً بين الغداء والعشاء.'],
+  ['«Tener sed» تعني…',['يشعر بالعطش','يشعر بالجوع','يشعر بالبرد'],'يشعر بالعطش','Sed تعني العطش ويستخدم معها الفعل tener.'],
+  ['«Salado» تعني…',['مالح','حلو','حامض'],'مالح','Salado تصف الطعام ذي الطعم المالح.']
+]),
+L(65, 'Los planes de vacaciones — خطط العطلة', [
+  ['las vacaciones','العطلة'], ['el viaje','الرحلة'], ['la maleta','الحقيبة'], ['la reserva','الحجز'], ['la montaña','الجبل'], ['el mar','البحر'], ['visitar un lugar','يزور مكاناً'], ['hacer fotos','يلتقط صوراً']
+], [
+  ['En agosto tenemos vacaciones.','لدينا عطلة في أغسطس.'], ['Quiero viajar a la montaña.','أريد السفر إلى الجبل.'], ['Hacemos fotos cerca del mar.','نلتقط صوراً بالقرب من البحر.'], ['La reserva del hotel está confirmada.','حجز الفندق مؤكد.']
+], [
+  ['«Las vacaciones» تعني…',['العطلة','الرحلة اليومية','العمل'],'العطلة','Vacaciones تعني فترة الإجازة أو العطلة.'],
+  ['«La montaña» تعني…',['الجبل','البحر','المدينة'],'الجبل','Montaña هي الجبل.'],
+  ['«Hacer fotos» تعني…',['يلتقط صوراً','يحجز غرفة','يحزم حقيبة'],'يلتقط صوراً','Hacer fotos تعبير يعني التقاط الصور.'],
+  ['«El viaje» تعني…',['الرحلة','الحقيبة','الحجز'],'الرحلة','Viaje هو السفر أو الرحلة.']
+]),
+L(66, 'Comparaciones sencillas — المقارنات البسيطة', [
+  ['más… que','أكثر… من'], ['menos… que','أقل… من'], ['tan… como','بقدر… مثل'], ['mejor','أفضل'], ['peor','أسوأ'], ['más grande','أكبر'], ['más pequeño','أصغر'], ['el mismo','نفس الشيء (مذكر)']
+], [
+  ['Mi casa es más grande que tu casa.','منزلي أكبر من منزلك.'], ['Este libro es menos caro que aquel.','هذا الكتاب أقل سعراً من ذاك.'], ['Ana es tan alta como María.','آنا بطول ماريا نفسه.'], ['Hoy estoy mejor que ayer.','أنا اليوم أفضل من الأمس.']
+], [
+  ['«Más… que» تستخدم للمقارنة بمعنى…',['أكثر… من','أقل… من','مساوٍ لـ'],'أكثر… من','Más…que تبين أن الصفة أو الكمية أكبر.'],
+  ['«Menos… que» تعني…',['أقل… من','أكثر… من','أفضل من'],'أقل… من','Menos…que تستخدم للمقارنة بدرجة أقل.'],
+  ['«Tan… como» تعني…',['بقدر… مثل','أكثر من','أقل من'],'بقدر… مثل','Tan…como تفيد المساواة في الصفة.'],
+  ['«Mejor» تعني…',['أفضل','أسوأ','أكبر'],'أفضل','Mejor هي صيغة تفضيل غير منتظمة وتعني أفضل.']
+]),
+L(67, 'Las estaciones y el clima durante el año — الفصول والطقس خلال السنة', [
+  ['el otoño','الخريف'], ['la estación','الفصل'], ['soleado','مشمس'], ['nublado','غائم'], ['húmedo','رطب'], ['seco','جاف'], ['la temperatura','درجة الحرارة'], ['la lluvia','المطر']
+], [
+  ['En otoño hace viento y llueve.','في الخريف تهب الرياح وتهطل الأمطار.'], ['Hoy está nublado, pero no hace frío.','الجو غائم اليوم لكنه ليس بارداً.'], ['La temperatura es de treinta grados.','درجة الحرارة ثلاثون درجة.'], ['El clima es seco en esta región.','المناخ جاف في هذه المنطقة.']
+], [
+  ['«El otoño» هو…',['الخريف','الربيع','الصيف'],'الخريف','Otoño هو فصل الخريف.'],
+  ['«Nublado» تعني…',['غائم','مشمس','جاف'],'غائم','Nublado تصف السماء المليئة بالغيوم.'],
+  ['«La temperatura» تعني…',['درجة الحرارة','الرطوبة','الرياح'],'درجة الحرارة','Temperatura هي درجة الحرارة.'],
+  ['«Seco» تعني…',['جاف','رطب','بارد'],'جاف','Seco عكس húmedo أي رطب.']
+]),
+L(68, 'Los servicios y las gestiones — الخدمات والإجراءات اليومية', [
+  ['el banco','البنك'], ['la cuenta bancaria','الحساب المصرفي'], ['sacar dinero','يسحب نقوداً'], ['el cajero automático','الصراف الآلي'], ['la oficina','المكتب'], ['el formulario','الاستمارة'], ['firmar','يوقع'], ['mostrar el documento','يُظهر الوثيقة']
+], [
+  ['Voy al banco para sacar dinero.','أذهب إلى البنك لسحب النقود.'], ['El cajero automático está fuera.','الصراف الآلي في الخارج.'], ['Necesito rellenar este formulario.','أحتاج إلى تعبئة هذه الاستمارة.'], ['Firme aquí, por favor.','وقع هنا من فضلك.']
+], [
+  ['«Sacar dinero» تعني…',['يسحب نقوداً','يودع رسالة','يشتري طعاماً'],'يسحب نقوداً','Sacar dinero تعبير يعني سحب المال.'],
+  ['«El cajero automático» هو…',['الصراف الآلي','الموظف','الحساب'],'الصراف الآلي','Cajero automático هو جهاز سحب النقود.'],
+  ['«Firmar» تعني…',['يوقع','يقرأ','يدفع'],'يوقع','Firmar تعني وضع التوقيع على مستند.'],
+  ['«El formulario» تعني…',['الاستمارة','البطاقة','الطاولة'],'الاستمارة','Formulario هو نموذج أو استمارة لملء البيانات.']
+]),
+L(69, 'Los sentimientos y las preferencias — المشاعر والتفضيلات', [
+  ['preferir','يفضل'], ['me interesa','يهمني'], ['me preocupa','يقلقني'], ['estar feliz','يكون سعيداً'], ['estar aburrido','يشعر بالملل'], ['tener miedo','يشعر بالخوف'], ['estar sorprendido','يشعر بالدهشة'], ['disfrutar','يستمتع']
+], [
+  ['Prefiero el té al café.','أفضل الشاي على القهوة.'], ['Me interesa la música española.','تهمني الموسيقى الإسبانية.'], ['Estoy feliz porque mis amigos vienen.','أنا سعيد لأن أصدقائي قادمون.'], ['Disfrutamos mucho del viaje.','استمتعنا كثيراً بالرحلة.']
+], [
+  ['«Preferir» تعني…',['يفضل','يخاف','ينسى'],'يفضل','Preferir تعني اختيار شيء على شيء آخر.'],
+  ['«Me preocupa» تعني…',['يقلقني','يسعدني','يعجبني'],'يقلقني','Preocupar تعني يسبب القلق.'],
+  ['«Tener miedo» تعني…',['يشعر بالخوف','يشعر بالعطش','يشعر بالملل'],'يشعر بالخوف','Miedo تعني الخوف وتستخدم مع tener.'],
+  ['«Disfrutar» تعني…',['يستمتع','يعمل','يستيقظ'],'يستمتع','Disfrutar هو الاستمتاع بنشاط أو تجربة.']
+]),
+L(70, 'Proyecto A1: viajar y resolver situaciones — مشروع A1: السفر وحل المواقف', [
+  ['planificar un viaje','يخطط لرحلة'], ['confirmar una reserva','يؤكد حجزاً'], ['comprar un billete','يشتري تذكرة'], ['preguntar por una dirección','يسأل عن اتجاه'], ['pedir en un restaurante','يطلب في مطعم'], ['explicar un problema','يشرح مشكلة'], ['comparar opciones','يقارن الخيارات'], ['agradecer la ayuda','يشكر على المساعدة']
+], [
+  ['Tengo una reserva en un hotel para tres noches.','لدي حجز في فندق لثلاث ليالٍ.'], ['¿Dónde está la estación y cómo llego allí?','أين المحطة وكيف أصل إليها؟'], ['Quiero comprar un billete de ida y vuelta.','أريد شراء تذكرة ذهاب وعودة.'], ['Muchas gracias por ayudarme. Ahora entiendo el camino.','شكراً جزيلاً لمساعدتي. أفهم الطريق الآن.']
+], [
+  ['«Confirmar una reserva» تعني…',['يؤكد حجزاً','يلغي رحلة','يطلب الطعام'],'يؤكد حجزاً','Confirmar تعني التأكيد، وreserva تعني الحجز.'],
+  ['«De ida y vuelta» تصف تذكرة…',['ذهاب وعودة','ذهاب فقط','بلا موعد'],'ذهاب وعودة','هذا التعبير يحدد رحلة في الاتجاهين.'],
+  ['«¿Cómo llego allí?» تعني…',['كيف أصل إلى هناك؟','متى أصل؟','كم السعر؟'],'كيف أصل إلى هناك؟','Cómo تسأل عن الطريقة، وllego تعني أصل.'],
+  ['ما العبارة المناسبة لشكر المساعدة؟',['Muchas gracias por ayudarme','¿Cuánto cuesta?','Estoy aburrido'],'Muchas gracias por ayudarme','هذه عبارة مباشرة ومهذبة للشكر على المساعدة.']
+])
 
 );
 })();
