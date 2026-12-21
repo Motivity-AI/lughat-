@@ -24,5 +24,7 @@ jobs:
         run: node scripts/validate-runtime-integration.mjs
       - name: Validate every published language and CEFR level
         run: node scripts/validate-published-courses.mjs
+      - name: Validate Italian A1 foundation batch
+        run: node scripts/validate-italian-a1.mjs
       - name: Audit curriculum outcomes and content repetition
         run: node scripts/audit-curriculum.mjs
