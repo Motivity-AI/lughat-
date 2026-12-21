@@ -362,6 +362,11 @@ if (!fs.existsSync(placementPath)) {
     if (six.recommendation !== "A1" || six.byLevel.A1.correct !== 6 || six.threshold !== 0.7) {
       fail("Placement engine did not expose the 70% mastery threshold");
     }
+    if (six.levelAssessment?.[0]?.passed !== false || six.firstNotPassed !== "A1" ||
+        six.passedLevels !== 0 || seven.levelAssessment?.[0]?.passed !== true ||
+        seven.firstNotPassed !== null || seven.passedLevels !== 1) {
+      fail("Placement engine did not expose accurate level-by-level mastery diagnostics");
+    }
     const sequential = [
       ...Array.from({length:10},(_,n)=>({q:"A1-"+n,answer:"yes",level:"A1"})),
       ...Array.from({length:10},(_,n)=>({q:"A2-"+n,answer:"yes",level:"A2"})),
@@ -391,7 +396,7 @@ try {
   for (const required of [
     "place.answers.push(sel)",
     "window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers)",
-    "place.levelResult.byLevel"
+    "place.levelResult.levelAssessment"
   ]) {
     if (!appSource.includes(required)) fail("Placement UI integration is missing: " + required);
   }

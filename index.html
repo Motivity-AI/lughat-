@@ -956,16 +956,30 @@ function vPlace(){
   const total=place.questions.length;
   if(place.done){
     const lv=S.recLv,pct=Math.round(place.score/total*100);
-    const detail=place.levelResult?ORD.map(level=>{
-      const r=place.levelResult.byLevel[level];
-      return r?`<span>${level}: ${r.correct}/${r.total} (${Math.round(r.correct/r.total*100)}%)</span>`:'';
-    }).filter(Boolean).join(' · '):'';
+    const assessment=place.levelResult&&place.levelResult.levelAssessment||[];
+    const detail=assessment.map(item=>{
+      const status=item.passed?'اجتياز':'يحتاج مراجعة';
+      const color=item.passed?'var(--good)':'var(--bad)';
+      return `<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)">
+        <b>${item.level}</b><span>${item.correct}/${item.total} (${item.percentage}%)</span>
+        <small style="color:${color}">${status}</small></div>`;
+    }).join('');
+    const boundary=place.levelResult&&place.levelResult.firstNotPassed;
+    const advice=boundary
+      ? `أعلى مستوى اجتزت معياره هو ${esc(LV[lv])}. ركّز الآن على دروس ${esc(LV[boundary])}، ثم أعد الاختبار للتحقق من تقدمك.`
+      : 'اجتزت جميع المستويات التي يغطيها هذا الاختبار. تحتاج إلى تقييم إضافي قبل تحديد مستوى أعلى من C1.';
     return `<div class="res"><div class="em">🎯</div>
       <h1>مستواك المرشح: ${esc(LV[lv])}</h1>
       <p style="color:var(--mute)">${place.score} من ${total} إجابة صحيحة (${pct}%)</p>
       <div class="rs"><div><b>${place.score}</b>صحيحة</div><div><b>${total-place.score}</b>خاطئة</div><div><b>${pct}%</b>النسبة</div></div>
-      ${detail?`<p style="color:var(--mute);font-size:12px">تفصيل الأداء حسب المستوى: ${detail} · معيار الاجتياز 70% لكل مستوى</p>`:''}
+      <section style="text-align:start;margin:16px 0;padding:12px;border:1px solid var(--line);border-radius:12px">
+        <b>تفصيل أدائك حسب المستوى</b>
+        ${detail}
+        <p style="font-size:12px;color:var(--mute);margin:10px 0 0">معيار اجتياز كل مستوى: 7 إجابات صحيحة من 10 (70%).</p>
+      </section>
+      <p style="font-size:13px;color:var(--mute);line-height:1.8">${advice}</p>
       <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button>
+      <button class="go secondary" style="margin-top:8px" data-a="place">أعد الاختبار بأسئلة مختلفة</button>
     </div>`;
   }
   const q=place.questions[place.i];
