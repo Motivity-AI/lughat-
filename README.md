@@ -27,7 +27,8 @@ An interactive language-learning platform, starting with English for Arabic spea
 | `LEARNER_DATA.md` | عقد تخزين بيانات المتعلم والتوافق والترحيل |
 | `COURSE_ENGINE.md` | عقد محرك المناهج وشروط نشر لغة جديدة |
 | `COURSE_AUTHORING.md` | معيار إعداد المناهج واختبار جودتها |
-| `scripts/validate-courses.mjs` | اختبارات بنية المناهج ومحركات السجل والتقدم وتحديد المستوى |\n| `scripts/validate-published-courses.mjs` | فحص مستقل لكل لغة ومستوى معلن قبل النشر |
+| `scripts/validate-courses.mjs` | اختبارات بنية المناهج ومحركات السجل والتقدم وتحديد المستوى |
+| `scripts/validate-published-courses.mjs` | فحص مستقل لكل لغة ومستوى معلن قبل النشر |
 | `manifest.webmanifest` | تعريف التطبيق القابل للتثبيت |
 | `sw.js` | التخزين المؤقت ودعم الاستخدام دون اتصال بعد أول تحميل ناجح |
 | `icon.svg` | أيقونة التطبيق |
