@@ -932,7 +932,7 @@ L(60, 'مفردات: الطقس والفصول', [
   ['درجة الحرارة 30 اليوم.', 'The temperature is 30 today.'],
   ['رأيت قوس قزح.', 'I saw a rainbow.']
 ], [
-  ['The ___ is 25 degrees.', ['temperature', 'humidity', 'breeze'], 'temperature', 'درجة الحرارة.'],
+  ['The weather station reports a ___ of 25 degrees.', ['temperature', 'humidity', 'breeze'], 'temperature', 'درجة الحرارة.'],
   ['Bright flash in the sky:', ['lightning', 'thunder', 'rainbow'], 'lightning', 'البرق.'],
   ['Loud sound in a storm:', ['thunder', 'breeze', 'humidity'], 'thunder', 'الرعد.'],
   ['"forecast" means:', ['توقعات', 'مطر', 'رياح'], 'توقعات', 'التوقعات.']

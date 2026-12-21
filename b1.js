@@ -711,7 +711,7 @@ L(43, 'مفردات: التعليم والتعلم', [
   ['سلمت التكليف قبل الموعد النهائي.', 'I submitted the assignment before the deadline.'],
   ['حصلت على شهادة.', 'I got a certificate.']
 ], [
-  ['The ___ is difficult.', ['curriculum', 'lecture', 'grade'], 'curriculum', 'المنهج.'],
+  ['The school revised its ___ to include more project-based learning.', ['curriculum', 'lecture', 'grade'], 'curriculum', 'المنهج.'],
   ['I have a ___ tomorrow.', ['lecture', 'certificate', 'deadline'], 'lecture', 'المحاضرة.'],
   ['"deadline" means:', ['موعد نهائي', 'محاضرة', 'درجة'], 'موعد نهائي', 'الموعد النهائي.'],
   ['"qualification" means:', ['مؤهل', 'شهادة', 'منهج'], 'مؤهل', 'المؤهل.']
@@ -877,7 +877,7 @@ L(53, 'مفردات: الإنترنت والتواصل الاجتماعي', [
   ['لدي بصمة رقمية.', 'I have a digital footprint.']
 ], [
   ['The video went ___.', ['viral', 'online', 'content'], 'viral', 'فيروسي.'],
-  ['___ is important.', ['Privacy', 'Content', 'Platform'], 'Privacy', 'الخصوصية.'],
+  ['Users should review their settings to protect their online ___.', ['Privacy', 'Content', 'Platform'], 'Privacy', 'الخصوصية.'],
   ['"influencer" means:', ['مؤثر', 'منصة', 'محتوى'], 'مؤثر', 'المؤثر.'],
   ['"cybersecurity" means:', ['أمن سيبراني', 'خصوصية', 'إنترنت'], 'أمن سيبراني', 'الأمن السيبراني.']
 ]),
@@ -924,7 +924,7 @@ L(56, 'مفردات: النقل والمرور', [
   ['ساعة الذروة مزدحمة.', 'Rush hour is crowded.'],
   ['هناك إشارة مرور.', 'There are traffic lights.']
 ], [
-  ['The ___ is terrible.', ['traffic jam', 'fare', 'lane'], 'traffic jam', 'الزحام المروري.'],
+  ['We were late because a serious ___ blocked the main road.', ['traffic jam', 'fare', 'lane'], 'traffic jam', 'الزحام المروري.'],
   ['I use public ___.', ['transport', 'pedestrian', 'fare'], 'transport', 'النقل.'],
   ['"fare" means:', ['أجرة', 'مسار', 'زحام'], 'أجرة', 'الأجرة.'],
   ['"pedestrian" means:', ['مشاة', 'سائق', 'راكب دراجة'], 'مشاة', 'المشاة.']
@@ -941,7 +941,7 @@ L(57, 'مفردات: الإقامة والسكن', [
   ['أحتاج وديعة.', 'I need a deposit.']
 ], [
   ['I pay ___.', ['rent', 'deposit', 'lease'], 'rent', 'الإيجار.'],
-  ['The ___ is kind.', ['landlord', 'tenant', 'deposit'], 'landlord', 'المالك.'],
+  ['The ___ agreed to repair the leaking roof before the new tenant moved in.', ['landlord', 'tenant', 'deposit'], 'landlord', 'المالك.'],
   ['"mortgage" means:', ['رهن عقاري', 'إيجار', 'وديعة'], 'رهن عقاري', 'الرهن العقاري.'],
   ['"furnished" means:', ['مفروش', 'فارغ', 'جديد'], 'مفروش', 'مفروش.']
 ]),
@@ -988,8 +988,8 @@ L(60, 'مفردات: الإعلانات', [
   ['الشعار جذاب.', 'The slogan is catchy.'],
   ['الجمهور المستهدف شباب.', 'The target audience is young.']
 ], [
-  ['The ___ is famous.', ['advertisement', 'slogan', 'campaign'], 'advertisement', 'الإعلان.'],
-  ['The ___ is catchy.', ['slogan', 'campaign', 'brand'], 'slogan', 'الشعار.'],
+  ['The television ___ introduced the product to millions of viewers.', ['advertisement', 'slogan', 'campaign'], 'advertisement', 'الإعلان.'],
+  ['The short phrase Just do it is an example of a memorable ___.', ['slogan', 'campaign', 'brand'], 'slogan', 'الشعار.'],
   ['"campaign" means:', ['حملة', 'إعلان', 'شعار'], 'حملة', 'الحملة.'],
   ['"target audience" means:', ['الجمهور المستهدف', 'الراعي', 'الشعار'], 'الجمهور المستهدف', 'الجمهور المستهدف.']
 ])
@@ -1009,8 +1009,8 @@ L(61, 'مفردات: الإعلام والأخبار', [
   ['البث مباشر.', 'The broadcast is live.'],
   ['المصدر موثوق.', 'The source is reliable.']
 ], [
-  ['The ___ is shocking.', ['headline', 'source', 'coverage'], 'headline', 'العنوان.'],
-  ['The ___ is reliable.', ['source', 'headline', 'article'], 'source', 'المصدر.'],
+  ['The newspaper\'s front-page ___ revealed the unexpected election result.', ['headline', 'source', 'coverage'], 'headline', 'العنوان.'],
+  ['Before quoting a statistic, check whether the ___ is reliable.', ['source', 'headline', 'article'], 'source', 'المصدر.'],
   ['"breaking news" means:', ['خبر عاجل', 'مقال', 'مقابلة'], 'خبر عاجل', 'خبر عاجل.'],
   ['"editorial" means:', ['مقال افتتاحي', 'خبر', 'تغطية'], 'مقال افتتاحي', 'مقال افتتاحي.']
 ]),
@@ -1026,7 +1026,7 @@ L(62, 'مفردات: التلفاز والبث', [
   ['أشاهد مع الترجمة.', 'I watch with subtitles.']
 ], [
   ['I watched the last ___.', ['episode', 'season', 'series'], 'episode', 'الحلقة.'],
-  ['The ___ is useful.', ['documentary', 'sitcom', 'channel'], 'documentary', 'الوثائقي.'],
+  ['The ___ explored the history of the Nile using interviews and archive footage.', ['documentary', 'sitcom', 'channel'], 'documentary', 'الوثائقي.'],
   ['"binge-watch" means:', ['مشاهدة متواصلة', 'بث', 'ترجمة'], 'مشاهدة متواصلة', 'المشاهدة المتواصلة.'],
   ['"streaming service" means:', ['خدمة بث', 'قناة', 'مسلسل'], 'خدمة بث', 'خدمة البث.']
 ]),
@@ -1041,8 +1041,8 @@ L(63, 'مفردات: السينما والأفلام', [
   ['الموسيقى التصويرية جميلة.', 'The soundtrack is beautiful.'],
   ['المخرج مشهور.', 'The director is famous.']
 ], [
-  ['The ___ is exciting.', ['plot', 'cast', 'sequel'], 'plot', 'الحبكة.'],
-  ['The ___ is beautiful.', ['soundtrack', 'plot', 'cast'], 'soundtrack', 'الموسيقى.'],
+  ['The film\'s unexpected twist made the ___ exciting.', ['plot', 'cast', 'sequel'], 'plot', 'الحبكة.'],
+  ['The film\'s emotional ___ combined orchestral music with traditional instruments.', ['soundtrack', 'plot', 'cast'], 'soundtrack', 'الموسيقى.'],
   ['"sequel" means:', ['جزء ثانٍ', 'جزء سابق', 'حبكة'], 'جزء ثانٍ', 'الجزء الثاني.'],
   ['"cast" means:', ['طاقم الممثلين', 'مخرج', 'مؤثرات'], 'طاقم الممثلين', 'طاقم الممثلين.']
 ]),
@@ -1058,7 +1058,7 @@ L(64, 'مفردات: الموسيقى والفنون', [
   ['النحت تحفة فنية.', 'The sculpture is a masterpiece.']
 ], [
   ['The ___ are beautiful.', ['lyrics', 'melody', 'rhythm'], 'lyrics', 'الكلمات.'],
-  ['The ___ is a masterpiece.', ['sculpture', 'lyrics', 'genre'], 'sculpture', 'النحت.'],
+  ['The museum displayed a marble ___ created by a local artist.', ['sculpture', 'lyrics', 'genre'], 'sculpture', 'النحت.'],
   ['"genre" means:', ['نوع فني', 'لحن', 'إيقاع'], 'نوع فني', 'النوع الفني.'],
   ['"gallery" means:', ['صالة عرض', 'أوركسترا', 'نحت'], 'صالة عرض', 'صالة العرض.']
 ]),
@@ -1074,7 +1074,7 @@ L(65, 'مفردات: الأدب والقراءة', [
   ['هذه السيرة الذاتية مؤثرة.', 'This autobiography is touching.']
 ], [
   ['I am reading a ___.', ['novel', 'author', 'poetry'], 'novel', 'الرواية.'],
-  ['The ___ is famous.', ['author', 'novel', 'plot'], 'author', 'المؤلف.'],
+  ['The ___ discussed her new novel during a public reading.', ['author', 'novel', 'plot'], 'author', 'المؤلف.'],
   ['"fiction" means:', ['خيال', 'واقع', 'شعر'], 'خيال', 'الخيال.'],
   ['"biography" means:', ['سيرة', 'رواية', 'شعر'], 'سيرة', 'السيرة.']
 ]),
@@ -1121,7 +1121,7 @@ L(68, 'مفردات: الطعام والطبخ', [
   ['الطعام لذيذ.', 'The food is delicious.'],
   ['أحب المأكولات الإيطالية.', 'I love Italian cuisine.']
 ], [
-  ['The ___ is easy.', ['recipe', 'cuisine', 'seasoning'], 'recipe', 'الوصفة.'],
+  ['The ___ explains how to prepare the dish step by step.', ['recipe', 'cuisine', 'seasoning'], 'recipe', 'الوصفة.'],
   ['The food is ___.', ['delicious', 'cuisine', 'ingredient'], 'delicious', 'لذيذ.'],
   ['"cuisine" means:', ['مطبخ / طعام', 'وصفة', 'مكون'], 'مطبخ / طعام', 'المطبخ.'],
   ['"seasoning" means:', ['توابل', 'مكون', 'وصفة'], 'توابل', 'التوابل.']
@@ -1223,7 +1223,7 @@ L(74, 'مفردات: الحب والزواج', [
   ['هم زوجان سعيدان.', 'They are a happy couple.']
 ], [
   ['Our ___ is strong.', ['relationship', 'engagement', 'wedding'], 'relationship', 'العلاقة.'],
-  ['The ___ is in June.', ['wedding', 'engagement', 'date'], 'wedding', 'الزفاف.'],
+  ['Their ___ is in June, so the family has begun making arrangements.', ['wedding', 'engagement', 'date'], 'wedding', 'الزفاف.'],
   ['"engagement" means:', ['خطوبة', 'زواج', 'طلاق'], 'خطوبة', 'الخطوبة.'],
   ['"spouse" means:', ['زوج/زوجة', 'شريك', 'زوجان'], 'زوج/زوجة', 'الزوج/الزوجة.']
 ]),
@@ -1254,8 +1254,8 @@ L(76, 'مفردات: الشخصية والطبع', [
   ['صديقي موثوق.', 'My friend is reliable.'],
   ['هو متفائل.', 'He is optimistic.']
 ], [
-  ['He is ___.', ['outgoing', 'introverted', 'stubborn'], 'outgoing', 'اجتماعي.'],
-  ['She is ___.', ['ambitious', 'pessimistic', 'introverted'], 'ambitious', 'طموحة.'],
+  ['At networking events, an ___ person often starts conversations with strangers.', ['outgoing', 'introverted', 'stubborn'], 'outgoing', 'اجتماعي.'],
+  ['She is ___ and hopes to lead an international research team one day.', ['ambitious', 'pessimistic', 'introverted'], 'ambitious', 'طموحة.'],
   ['"stubborn" means:', ['عنيد', 'صبور', 'كريم'], 'عنيد', 'عنيد.'],
   ['"pessimistic" means:', ['متشائم', 'متفائل', 'طموح'], 'متشائم', 'متشائم.']
 ]),
@@ -1271,7 +1271,7 @@ L(77, 'مفردات: المظهر والموضة', [
   ['الموضة تتغير.', 'Fashion changes.']
 ], [
   ['His clothes are ___.', ['elegant', 'casual', 'trendy'], 'elegant', 'أنيقة.'],
-  ['He is ___.', ['well-dressed', 'casual', 'stylish'], 'well-dressed', 'أنيق.'],
+  ['The presenter looked ___ in a tailored suit at the conference.', ['well-dressed', 'casual', 'stylish'], 'well-dressed', 'أنيق.'],
   ['"accessory" means:', ['إكسسوار', 'زي', 'موضة'], 'إكسسوار', 'الإكسسوار.'],
   ['"trendy" means:', ['عصري', 'رسمي', 'أنيق'], 'عصري', 'عصري.']
 ]),
@@ -1287,7 +1287,7 @@ L(78, 'مفردات: الحياة في المدينة مقابل الريف', [
   ['المدينة بها مرافق أكثر.', 'The city has more facilities.']
 ], [
   ['___ life is crowded.', ['Urban', 'Rural', 'Countryside'], 'Urban', 'الحضرية.'],
-  ['The ___ is peaceful.', ['countryside', 'city centre', 'suburb'], 'countryside', 'الريف.'],
+  ['They moved to the ___ to enjoy quieter roads and open fields.', ['countryside', 'city centre', 'suburb'], 'countryside', 'الريف.'],
   ['"rural" means:', ['ريفي', 'حضري', 'ضاحية'], 'ريفي', 'ريفي.'],
   ['"commute" means:', ['تنقل', 'سكن', 'عمل'], 'تنقل', 'التنقل.']
 ]),
@@ -1302,7 +1302,7 @@ L(79, 'مفردات: الجيرة والمجتمع', [
   ['نشارك في الأنشطة.', 'We participate in events.'],
   ['أتفق مع جيراني.', 'I get along with my neighbours.']
 ], [
-  ['The ___ is quiet.', ['neighbourhood', 'community', 'resident'], 'neighbourhood', 'الحي.'],
+  ['The ___ becomes quiet after the shops close at night.', ['neighbourhood', 'community', 'resident'], 'neighbourhood', 'الحي.'],
   ['I am a ___.', ['volunteer', 'resident', 'local'], 'volunteer', 'متطوع.'],
   ['"resident" means:', ['مقيم', 'متطوع', 'محلي'], 'مقيم', 'المقيم.'],
   ['"get along" means:', ['يتفاهم', 'يتشاجر', 'يشارك'], 'يتفاهم', 'يتفاهم.']
@@ -1318,8 +1318,8 @@ L(80, 'مفردات: الجريمة والقانون', [
   ['المحكمة أصدرت الحكم.', 'The court passed the sentence.'],
   ['المحامي يدافع عن موكله.', 'The lawyer defends his client.']
 ], [
-  ['___ is increasing.', ['Crime', 'Court', 'Punishment'], 'Crime', 'الجريمة.'],
-  ['The ___ is investigating.', ['police', 'judge', 'lawyer'], 'police', 'الشرطة.'],
+  ['Police statistics show that reported ___ is increasing in the city.', ['Crime', 'Court', 'Punishment'], 'Crime', 'الجريمة.'],
+  ['After the robbery, investigators from the ___ began interviewing witnesses.', ['police', 'judge', 'lawyer'], 'police', 'الشرطة.'],
   ['"punishment" means:', ['عقاب', 'حكم', 'محكمة'], 'عقاب', 'العقاب.'],
   ['"lawyer" means:', ['محامٍ', 'قاضٍ', 'مجرم'], 'محامٍ', 'المحامي.']
 ])
@@ -1340,7 +1340,7 @@ L(81, 'مفردات: السياسة والحكومة', [
   ['المواطنون يصوتون.', 'Citizens vote.']
 ], [
   ['The ___ announced a new policy.', ['government', 'election', 'vote'], 'government', 'الحكومة.'],
-  ['The ___ is next month.', ['election', 'campaign', 'policy'], 'election', 'الانتخابات.'],
+  ['The national ___ is next month, and candidates are preparing for debates.', ['election', 'campaign', 'policy'], 'election', 'الانتخابات.'],
   ['"parliament" means:', ['برلمان', 'حكومة', 'وزير'], 'برلمان', 'البرلمان.'],
   ['"democracy" means:', ['ديمقراطية', 'حكومة', 'سياسة'], 'ديمقراطية', 'الديمقراطية.']
 ]),
@@ -1355,8 +1355,8 @@ L(82, 'مفردات: المجتمع والقضايا الاجتماعية', [
   ['التمييز غير مقبول.', 'Discrimination is unacceptable.'],
   ['التنوع قوة.', 'Diversity is a strength.']
 ], [
-  ['___ is important.', ['Equality', 'Poverty', 'Discrimination'], 'Equality', 'المساواة.'],
-  ['___ is a problem.', ['Poverty', 'Diversity', 'Justice'], 'Poverty', 'الفقر.'],
+  ['Equal access to education is essential for social ___.', ['Equality', 'Poverty', 'Discrimination'], 'Equality', 'المساواة.'],
+  ['Lack of stable employment can trap families in long-term ___.', ['Poverty', 'Diversity', 'Justice'], 'Poverty', 'الفقر.'],
   ['"inequality" means:', ['عدم مساواة', 'مساواة', 'تنوع'], 'عدم مساواة', 'عدم المساواة.'],
   ['"human rights" means:', ['حقوق الإنسان', 'عدالة', 'رفاهية'], 'حقوق الإنسان', 'حقوق الإنسان.']
 ]),
@@ -1436,7 +1436,7 @@ L(87, 'مفردات: اللغات والتواصل', [
   ['أحتاج مترجماً.', 'I need an interpreter.']
 ], [
   ['I am ___ in English.', ['fluent', 'bilingual', 'native'], 'fluent', 'طليق.'],
-  ['He is ___.', ['bilingual', 'fluent', 'native'], 'bilingual', 'ثنائي اللغة.'],
+  ['Because he speaks Arabic and English fluently, he is ___.', ['bilingual', 'fluent', 'native'], 'bilingual', 'ثنائي اللغة.'],
   ['"accent" means:', ['لكنة', 'لهجة', 'لغة'], 'لكنة', 'اللكنة.'],
   ['"mother tongue" means:', ['لغة أم', 'لغة أجنبية', 'لهجة'], 'لغة أم', 'اللغة الأم.']
 ]),
@@ -1569,7 +1569,7 @@ L(95, 'وصف الأشخاص والأشياء', [
   ['المنزل واسع.', 'The house is spacious.']
 ], [
   ['He is tall and ___.', ['slim', 'curly', 'modern'], 'slim', 'نحيف.'],
-  ['She is ___.', ['friendly', 'spacious', 'modern'], 'friendly', 'ودودة.'],
+  ['Although she had never met the visitors, she was warm and ___.', ['friendly', 'spacious', 'modern'], 'friendly', 'ودودة.'],
   ['"spacious" means:', ['واسع', 'مريح', 'حديث'], 'واسع', 'واسع.'],
   ['"reliable" means:', ['موثوق', 'ودود', 'كريم'], 'موثوق', 'موثوق.']
 ]),
