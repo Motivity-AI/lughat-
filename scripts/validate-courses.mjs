@@ -468,6 +468,25 @@ if (!fs.existsSync(sessionPath)) {
     let malformedRejected = false;
     try { manager.validateCourse([{ id: 'es-a1-001', t: 'Incomplete', w: [], s: [], c: [] }], 'es', 'A1'); } catch (_) { malformedRejected = true; }
     if (!malformedRejected) fail('Multilingual session accepted a partial or malformed published course');
+    const makeCourse = mutate => Array.from({ length: 100 }, (_, i) => {
+      const lesson = { id: 'es-a1-' + String(i + 1).padStart(3, '0'), t: 'Lesson ' + (i + 1),
+        w: Array.from({ length: 5 }, (_, j) => ['word' + j, 'meaning' + j]),
+        s: Array.from({ length: 3 }, (_, j) => ['support' + j, 'target' + j]),
+        c: Array.from({ length: 3 }, (_, j) => ['question' + j, ['yes', 'no'], 'yes', 'reason']) };
+      if (i === 0) mutate(lesson);
+      return lesson;
+    });
+    for (const [label, mutate] of [
+      ['malformed vocabulary', lesson => { lesson.w[0] = ['   ', 'meaning']; }],
+      ['duplicate vocabulary', lesson => { lesson.w[1] = ['word0', 'duplicate']; }],
+      ['malformed example', lesson => { lesson.s[0] = ['support', '']; }],
+      ['invalid question answer', lesson => { lesson.c[0][2] = 'maybe'; }],
+      ['duplicate question options', lesson => { lesson.c[0][1] = ['yes', 'yes']; }]
+    ]) {
+      let rejected = false;
+      try { manager.validateCourse(makeCourse(mutate), 'es', 'A1'); } catch (_) { rejected = true; }
+      if (!rejected) fail('Multilingual session accepted ' + label);
+    }
     let wrongPrefixRejected = false;
     try { manager.validateCourse(Array.from({ length: 100 }, (_, i) => ({ id: 'it-a1-' + String(i + 1).padStart(3, '0'), t: 'Lesson', w: [1,2,3,4,5], s: [1,2,3], c: [1,2,3] })), 'es', 'A1'); } catch (_) { wrongPrefixRejected = true; }
     if (!wrongPrefixRejected) fail('Multilingual session accepted course IDs from another language');

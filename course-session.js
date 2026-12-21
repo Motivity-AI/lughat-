@@ -22,8 +22,29 @@
       for (const lesson of lessons) {
         if (!lesson || typeof lesson !== 'object' || typeof lesson.id !== 'string' || !lesson.id.startsWith(prefix) || ids.has(lesson.id) || typeof lesson.t !== 'string' || !lesson.t.trim()) throw new Error('Course ' + level + ' contains an invalid or duplicate lesson identity');
         ids.add(lesson.id);
-        for (const pair of [['w', 5], ['s', 3], ['c', 3]]) {
-          if (!Array.isArray(lesson[pair[0]]) || lesson[pair[0]].length < pair[1]) throw new Error('Course ' + level + ' lesson ' + lesson.id + ' has insufficient ' + pair[0] + ' data');
+        for (const pair of [['w', 5], ['s', 3]]) {
+          const entries = lesson[pair[0]];
+          if (!Array.isArray(entries) || entries.length < pair[1] ||
+              entries.some(item => !Array.isArray(item) || item.length < 2 ||
+                typeof item[0] !== 'string' || !item[0].trim() ||
+                typeof item[1] !== 'string' || !item[1].trim())) {
+            throw new Error('Course ' + level + ' lesson ' + lesson.id + ' has invalid ' + pair[0] + ' data');
+          }
+        }
+        const vocabulary = lesson.w.map(item => item[0].trim().toLocaleLowerCase());
+        if (new Set(vocabulary).size !== vocabulary.length) {
+          throw new Error('Course ' + level + ' lesson ' + lesson.id + ' contains duplicate vocabulary');
+        }
+        if (!Array.isArray(lesson.c) || lesson.c.length < 3 ||
+            lesson.c.some(question => !Array.isArray(question) || question.length < 4 ||
+              typeof question[0] !== 'string' || !question[0].trim() ||
+              !Array.isArray(question[1]) || question[1].length < 2 ||
+              question[1].some(option => typeof option !== 'string' || !option.trim()) ||
+              new Set(question[1]).size !== question[1].length ||
+              typeof question[2] !== 'string' || !question[2].trim() ||
+              !question[1].includes(question[2]) ||
+              typeof question[3] !== 'string' || !question[3].trim())) {
+          throw new Error('Course ' + level + ' lesson ' + lesson.id + ' has invalid practice questions');
         }
       }
       return lessons.slice();
