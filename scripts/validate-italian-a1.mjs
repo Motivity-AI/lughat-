@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_A1;
 assert.ok(Array.isArray(lessons), 'Italian A1 must register LESSONS_A1');
-assert.equal(lessons.length, 90, 'Italian A1 curriculum batch must contain ninety lessons');
+assert.equal(lessons.length, 100, 'Italian A1 curriculum batch must contain one hundred lessons');
 const ids = new Set();
 for (const [i, lesson] of lessons.entries()) {
   assert.equal(lesson.id, 'it-a1-' + String(i + 1).padStart(3, '0'));
