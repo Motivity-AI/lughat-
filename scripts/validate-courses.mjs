@@ -396,7 +396,7 @@ try {
   for (const required of [
     "place.answers.push(sel)",
     "window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers)",
-    "place.levelResult.byLevel"
+    "place.levelResult.levelAssessment"
   ]) {
     if (!appSource.includes(required)) fail("Placement UI integration is missing: " + required);
   }
