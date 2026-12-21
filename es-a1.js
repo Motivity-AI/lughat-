@@ -519,6 +519,108 @@ L(50, 'Proyecto A1: una jornada completa — مشروع A1: يوم كامل', [
   ['«Después» تعني…',['بعد ذلك','قبل ذلك','أبداً'],'بعد ذلك','Después تستخدم لترتيب حدث يأتي لاحقاً.'],
   ['ما العبارة المناسبة لإنهاء حديث مهذب؟',['Muchas gracias. Hasta luego.','¿Dónde está el baño?','Quiero un kilo de arroz.'],'Muchas gracias. Hasta luego.','الشكر ثم الوداع صيغة مناسبة لإنهاء محادثة.']
 ])
+,
+
+L(51, 'En el restaurante — في المطعم', [
+  ['el menú','قائمة الطعام'], ['el camarero','النادل'], ['la mesa','الطاولة'], ['el plato','الطبق'], ['la sopa','الحساء'], ['el postre','الحلوى'], ['reservar una mesa','يحجز طاولة'], ['la propina','الإكرامية']
+], [
+  ['¿Podemos reservar una mesa para dos?','هل يمكننا حجز طاولة لشخصين؟'], ['El camarero trae el menú.','النادل يحضر قائمة الطعام.'], ['Quiero sopa y pescado, por favor.','أريد حساءً وسمكاً من فضلك.'], ['El postre está delicioso.','الحلوى لذيذة.']
+], [
+  ['«El menú» تعني…',['قائمة الطعام','الحساب','المطبخ'],'قائمة الطعام','Menú هي قائمة الأطعمة والمشروبات المتاحة.'],
+  ['«Reservar una mesa» تعني…',['يحجز طاولة','يدفع الحساب','يطلب الحلوى'],'يحجز طاولة','Reservar تعني يحجز، وmesa تعني طاولة.'],
+  ['«El camarero» هو…',['النادل','الطاهي','الزبون'],'النادل','Camarero هو الشخص الذي يقدم الخدمة في المطعم.'],
+  ['«El postre» تعني…',['الحلوى','الحساء','الطبق الرئيسي'],'الحلوى','Postre هي الحلوى التي تؤكل غالباً بعد الوجبة.']
+]),
+L(52, 'En la estación de tren — في محطة القطار', [
+  ['el andén','رصيف القطار'], ['la salida','المغادرة'], ['la llegada','الوصول'], ['el horario','جدول المواعيد'], ['el retraso','التأخير'], ['el equipaje','الأمتعة'], ['de ida','ذهاب فقط'], ['de ida y vuelta','ذهاب وعودة']
+], [
+  ['El tren sale del andén número tres.','ينطلق القطار من الرصيف رقم ثلاثة.'], ['La llegada está prevista para las cinco.','من المتوقع الوصول في الخامسة.'], ['Hay un retraso de veinte minutos.','هناك تأخير لمدة عشرين دقيقة.'], ['Necesito un billete de ida y vuelta.','أحتاج إلى تذكرة ذهاب وعودة.']
+], [
+  ['«El andén» يعني…',['رصيف القطار','المطار','الحقيبة'],'رصيف القطار','Andén هو الرصيف الذي يصعد منه المسافرون إلى القطار.'],
+  ['«La llegada» تعني…',['الوصول','المغادرة','التأخير'],'الوصول','Llegada هي الوصول، وعكسها salida أي المغادرة.'],
+  ['«De ida y vuelta» تعني…',['ذهاب وعودة','ذهاب فقط','رحلة بلا تذكرة'],'ذهاب وعودة','التعبير يصف تذكرة للذهاب والعودة.'],
+  ['«El retraso» تعني…',['التأخير','الوصول','جدول المواعيد'],'التأخير','Retraso يعني التأخير عن الوقت المحدد.']
+]),
+L(53, 'Cruzar la ciudad — عبور المدينة واتباع الاتجاهات', [
+  ['cruzar','يعبر'], ['girar','ينعطف'], ['la esquina','الزاوية'], ['el semáforo','إشارة المرور'], ['el puente','الجسر'], ['la manzana','مربع سكني'], ['el mapa','الخريطة'], ['seguir','يتابع / يواصل']
+], [
+  ['Cruza la calle en el semáforo.','اعبر الشارع عند إشارة المرور.'], ['Gira a la izquierda en la esquina.','انعطف يساراً عند الزاوية.'], ['El puente está después del parque.','الجسر بعد الحديقة.'], ['Sigue dos manzanas y verás el banco.','واصل السير مربعين وسترى البنك.']
+], [
+  ['«Cruzar» تعني…',['يعبر','ينعطف','ينتظر'],'يعبر','Cruzar تعني الانتقال من جانب إلى الجانب الآخر.'],
+  ['«El semáforo» هو…',['إشارة المرور','الجسر','الخريطة'],'إشارة المرور','Semáforo هو جهاز تنظيم المرور عند التقاطعات.'],
+  ['«La esquina» تعني…',['الزاوية','المحطة','الساحة'],'الزاوية','Esquina هي زاوية الشارع أو المبنى.'],
+  ['«Sigue» في الاتجاهات تعني…',['واصل السير','توقف','ارجع'],'واصل السير','Sigue هو أمر غير رسمي من seguir أي يواصل.']
+]),
+L(54, 'Una visita al médico — زيارة الطبيب', [
+  ['la cita','الموعد'], ['la fiebre','الحمى'], ['el dolor','الألم'], ['el síntoma','العَرَض'], ['el medicamento','الدواء'], ['descansar','يرتاح'], ['la receta','الوصفة الطبية'], ['me siento mal','أشعر أنني لست بخير']
+], [
+  ['Tengo una cita con el médico a las diez.','لدي موعد مع الطبيب في العاشرة.'], ['Me duele la garganta y tengo fiebre.','حلقي يؤلمني ولدي حمى.'], ['El médico escribe una receta.','الطبيب يكتب وصفة طبية.'], ['Necesito descansar hoy.','أحتاج إلى الراحة اليوم.']
+], [
+  ['«La fiebre» تعني…',['الحمى','الألم','الوصفة'],'الحمى','Fiebre هي ارتفاع درجة حرارة الجسم.'],
+  ['«La cita» تعني…',['الموعد','الدواء','الطبيب'],'الموعد','Cita تعني موعداً محدداً.'],
+  ['«Me siento mal» تعني…',['أشعر أنني لست بخير','أشعر بالجوع','أنا سعيد'],'أشعر أنني لست بخير','Sentirse mal تعبير عن الشعور بالتعب أو المرض.'],
+  ['«La receta» في العيادة هي…',['الوصفة الطبية','الفاتورة','بطاقة الهوية'],'الوصفة الطبية','Receta هي الوصفة التي يكتبها الطبيب للدواء.']
+]),
+L(55, 'Instrucciones en clase — التعليمات في الصف', [
+  ['escuchar','يستمع'], ['leer','يقرأ'], ['escribir','يكتب'], ['repetir','يكرر'], ['comprender','يفهم'], ['hablar despacio','يتحدث ببطء'], ['abrir el libro','يفتح الكتاب'], ['cerrar el cuaderno','يغلق الدفتر']
+], [
+  ['Escucha y repite la frase.','استمع وكرر العبارة.'], ['Lee el texto en voz alta.','اقرأ النص بصوت مرتفع.'], ['Escribe tu nombre en el cuaderno.','اكتب اسمك في الدفتر.'], ['¿Puede hablar más despacio, por favor?','هل يمكنك التحدث ببطء أكثر من فضلك؟']
+], [
+  ['«Repetir» تعني…',['يكرر','يقرأ','يكتب'],'يكرر','Repetir تعني قول أو فعل الشيء مرة أخرى.'],
+  ['«En voz alta» تعني…',['بصوت مرتفع','بصمت','بسرعة'],'بصوت مرتفع','Voz alta تعني صوتاً مسموعاً وواضحاً.'],
+  ['«Hablar despacio» تعني…',['يتحدث ببطء','يتحدث بصوت عالٍ','يكتب ببطء'],'يتحدث ببطء','Despacio تعني ببطء.'],
+  ['«Comprender» تعني…',['يفهم','يستمع فقط','يكرر'],'يفهم','Comprender مرادف للفعل entender ويعني يفهم.']
+]),
+L(56, 'Los deportes y el ejercicio — الرياضة والتمارين', [
+  ['el fútbol','كرة القدم'], ['el baloncesto','كرة السلة'], ['la natación','السباحة'], ['correr','يجري'], ['caminar','يمشي'], ['el equipo','الفريق'], ['el partido','المباراة'], ['entrenar','يتدرب']
+], [
+  ['Juego al fútbol los viernes.','ألعب كرة القدم أيام الجمعة.'], ['Mi equipo tiene un partido mañana.','لفريقي مباراة غداً.'], ['Me gusta caminar por el parque.','أحب المشي في الحديقة.'], ['Entrenamos dos veces por semana.','نتدرب مرتين في الأسبوع.']
+], [
+  ['«El baloncesto» تعني…',['كرة السلة','كرة القدم','السباحة'],'كرة السلة','Baloncesto هي كرة السلة.'],
+  ['«Correr» تعني…',['يجري','يمشي','يسبح'],'يجري','Correr هو الجري.'],
+  ['«El equipo» تعني…',['الفريق','الملعب','المدرب'],'الفريق','Equipo تعني فريقاً رياضياً أو مجموعة عمل.'],
+  ['«Entrenar» تعني…',['يتدرب','يفوز','يستريح'],'يتدرب','Entrenar هو ممارسة التدريب لتحسين الأداء.']
+]),
+L(57, 'El fin de semana — عطلة نهاية الأسبوع', [
+  ['el fin de semana','عطلة نهاية الأسبوع'], ['visitar','يزور'], ['quedarse en casa','يبقى في المنزل'], ['salir con amigos','يخرج مع الأصدقاء'], ['la playa','الشاطئ'], ['el museo','المتحف'], ['hacer una excursión','يقوم برحلة قصيرة'], ['descansar','يرتاح']
+], [
+  ['El sábado visitamos a nuestros amigos.','يوم السبت نزور أصدقاءنا.'], ['El domingo me quedo en casa y descanso.','يوم الأحد أبقى في المنزل وأرتاح.'], ['Vamos a la playa si hace buen tiempo.','نذهب إلى الشاطئ إذا كان الطقس جيداً.'], ['Quiero visitar el museo este fin de semana.','أريد زيارة المتحف في عطلة نهاية الأسبوع.']
+], [
+  ['«Quedarse en casa» تعني…',['يبقى في المنزل','يخرج مع الأصدقاء','يزور المتحف'],'يبقى في المنزل','Quedarse en casa تعني عدم الخروج والبقاء في المنزل.'],
+  ['«La playa» تعني…',['الشاطئ','المتحف','الحديقة'],'الشاطئ','Playa هي الشاطئ.'],
+  ['«Hacer una excursión» تعني…',['يقوم برحلة قصيرة','ينظف المنزل','يذهب إلى العمل'],'يقوم برحلة قصيرة','Excursión تعني رحلة أو نزهة قصيرة.'],
+  ['«Este fin de semana» تعني…',['عطلة نهاية الأسبوع هذه','الأسبوع الماضي','كل صباح'],'عطلة نهاية الأسبوع هذه','Este تشير إلى عطلة نهاية الأسبوع الحالية أو القادمة حسب السياق.']
+]),
+L(58, 'La casa y la convivencia — المنزل والتعايش', [
+  ['compartir','يشارك'], ['el vecino','الجار'], ['la vecina','الجارة'], ['el alquiler','الإيجار'], ['la habitación libre','الغرفة الشاغرة'], ['el ruido','الضجيج'], ['ayudar','يساعد'], ['vivir juntos','يعيشون معاً']
+], [
+  ['Comparto el piso con dos amigos.','أشارك الشقة مع صديقين.'], ['Mi vecina es muy amable.','جارتي لطيفة جداً.'], ['El alquiler incluye el agua.','الإيجار يشمل الماء.'], ['¿Puedes ayudarme a limpiar la cocina?','هل يمكنك مساعدتي في تنظيف المطبخ؟']
+], [
+  ['«El vecino» تعني…',['الجار','المالك','الضيف'],'الجار','Vecino هو الشخص الذي يسكن بالقرب منك.'],
+  ['«El alquiler» تعني…',['الإيجار','الضجيج','المفتاح'],'الإيجار','Alquiler هو المبلغ المدفوع مقابل السكن أو الاستعمال.'],
+  ['«Compartir» تعني…',['يشارك','يغلق','ينتقل'],'يشارك','Compartir تعني تقاسم شيء مع الآخرين.'],
+  ['«El ruido» تعني…',['الضجيج','الهدوء','المساعدة'],'الضجيج','Ruido هو الصوت المرتفع أو غير المرغوب فيه.']
+]),
+L(59, 'Invitar y responder — الدعوة والرد عليها', [
+  ['te invito','أدعوك'], ['¿vienes conmigo?','هل تأتي معي؟'], ['me encantaría','يسعدني ذلك'], ['lo siento, no puedo','آسف، لا أستطيع'], ['quizá otro día','ربما في يوم آخر'], ['de acuerdo','موافق'], ['qué buena idea','يا لها من فكرة جيدة'], ['gracias por invitarme','شكراً على دعوتي']
+], [
+  ['Te invito a cenar el viernes.','أدعوك إلى العشاء يوم الجمعة.'], ['Me encantaría ir al cine contigo.','يسعدني الذهاب إلى السينما معك.'], ['Lo siento, no puedo esta noche.','آسف، لا أستطيع هذه الليلة.'], ['De acuerdo, nos vemos a las siete.','موافق، نلتقي في السابعة.']
+], [
+  ['«Me encantaría» تعني…',['يسعدني ذلك كثيراً','لا أستطيع','ربما غداً'],'يسعدني ذلك كثيراً','Me encantaría تعبير مهذب لقبول فكرة أو دعوة بحماس.'],
+  ['«De acuerdo» تعني…',['موافق','آسف','وداعاً'],'موافق','De acuerdo تستخدم للموافقة.'],
+  ['«Quizá otro día» تعني…',['ربما في يوم آخر','اليوم بالتأكيد','كل يوم'],'ربما في يوم آخر','Quizá تعبر عن الاحتمال وotro día تعني يوماً آخر.'],
+  ['«Gracias por invitarme» تعني…',['شكراً على دعوتي','أدعوك غداً','أين نلتقي؟'],'شكراً على دعوتي','Invitar تعني يدعو، وpor invitarme تعني على دعوتي.']
+]),
+L(60, 'Capstone A1: comunicarme con confianza — ختام A1: التواصل بثقة', [
+  ['iniciar una conversación','يبدأ محادثة'], ['presentar a alguien','يقدم شخصاً'], ['pedir una aclaración','يطلب توضيحاً'], ['describir una experiencia','يصف تجربة'], ['hacer una sugerencia','يقدم اقتراحاً'], ['aceptar una invitación','يقبل دعوة'], ['expresar una necesidad','يعبر عن حاجة'], ['despedirse cordialmente','يودع بود']
+], [
+  ['Hola, soy Karim. Te presento a mi amiga Elena.','مرحباً، أنا كريم. أقدم لك صديقتي إلينا.'], ['¿Puedes explicar otra vez cómo llegar a la estación?','هل يمكنك شرح كيفية الوصول إلى المحطة مرة أخرى؟'], ['Me gustaría ir al museo, pero primero necesito comprar un billete.','أود الذهاب إلى المتحف، لكنني أحتاج أولاً إلى شراء تذكرة.'], ['Muchas gracias por tu ayuda. ¡Que tengas un buen día!','شكراً جزيلاً على مساعدتك. أتمنى لك يوماً سعيداً!']
+], [
+  ['«Te presento a mi amiga» تعني…',['أقدم لك صديقتي','أزور صديقتي','أتصل بصديقتي'],'أقدم لك صديقتي','Presentar a alguien تعني تعريف شخص بشخص آخر.'],
+  ['«Pedir una aclaración» تعني…',['يطلب توضيحاً','يطلب الطعام','يغير الموعد'],'يطلب توضيحاً','Aclaración هي توضيح معلومة غير مفهومة.'],
+  ['«Me gustaría ir» تعني…',['أود الذهاب','ذهبت بالفعل','لا أريد الذهاب'],'أود الذهاب','Me gustaría صيغة مهذبة للتعبير عن الرغبة.'],
+  ['أي عبارة ختامية مهذبة؟',['Muchas gracias. ¡Que tengas un buen día!','¿Cuánto cuesta?','Estoy en la estación.'],'Muchas gracias. ¡Que tengas un buen día!','الشكر وتمني يوم سعيد طريقة ودودة لإنهاء الحديث.']
+])
 
 );
 })();
