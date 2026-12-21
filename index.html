@@ -331,15 +331,29 @@ let IPA_MAP=(()=>{const map={};ALL.forEach(L=>{if(L._rich&&L._rich.ipa)Object.as
 let ACTIVE_LANGUAGE='en';
 let LANGUAGE_RUNTIME=null;
 function installCourseSession(session){
+  // Build and validate every replacement before touching the active learner state.
   const nextSeen=new Set();
   const nextAll=session.levels.flatMap(level=>(session.courses[level]||[]).map(adaptLesson).filter(validLesson).filter(item=>!nextSeen.has(item.id)&&nextSeen.add(item.id)).map((item,i)=>({...item,lv:level,n:i+1,w:(item.w||[]).map(pair=>[String(pair[0]).trim(),String(pair[1]).trim()])})));
   if(!nextAll.length)throw new Error('The selected language has no valid lessons');
-  seen=nextSeen;ALL=nextAll;WORDS=ALL.flatMap(item=>item.w||[]);
-  IPA_MAP=(()=>{const map={};ALL.forEach(item=>{if(item._rich&&item._rich.ipa)Object.assign(map,item._rich.ipa)});return map})();
-  ACTIVE_LANGUAGE=session.code;
-  document.documentElement.lang=session.code;
-  document.documentElement.dir=session.direction||'ltr';
-  if('speechSynthesis' in window){speechSynthesis.cancel();pickVoice();}
+  const nextWords=nextAll.flatMap(item=>item.w||[]);
+  const nextIpa=(()=>{const map={};nextAll.forEach(item=>{if(item._rich&&item._rich.ipa)Object.assign(map,item._rich.ipa)});return map})();
+  const rootElement=document.documentElement;
+  const previous={lang:rootElement.lang,dir:rootElement.dir};
+  // DOM changes happen before the in-memory commit. If they fail, the old
+  // language and all of its lesson collections remain untouched.
+  try{
+    rootElement.lang=session.code;
+    rootElement.dir=session.direction||'ltr';
+  }catch(error){
+    try{rootElement.lang=previous.lang;rootElement.dir=previous.dir}catch(_){}
+    throw error;
+  }
+  seen=nextSeen;ALL=nextAll;WORDS=nextWords;IPA_MAP=nextIpa;ACTIVE_LANGUAGE=session.code;
+  // Speech APIs differ by browser/device; an unavailable voice must never
+  // invalidate an otherwise successful course activation.
+  if('speechSynthesis' in window){
+    try{speechSynthesis.cancel();pickVoice()}catch(error){console.warn('Speech voice refresh skipped:',error)}
+  }
 }
 
 /* ============================================================
