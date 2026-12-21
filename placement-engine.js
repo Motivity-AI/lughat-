@@ -90,7 +90,28 @@
       else break;
     }
     const correct = questions.reduce((sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0), 0);
-    return Object.freeze({ correct, total: questions.length, percentage: Math.round(correct / questions.length * 100), recommendation, byLevel, threshold: 0.7 });
+    const levelAssessment = LEVELS.filter(level => byLevel[level]).map(level => {
+      const result = byLevel[level];
+      const ratio = result.correct / result.total;
+      return Object.freeze({
+        level,
+        correct: result.correct,
+        total: result.total,
+        percentage: Math.round(ratio * 100),
+        passed: ratio >= 0.7
+      });
+    });
+    const firstNotPassed = levelAssessment.find(item => !item.passed);
+    const passedLevels = levelAssessment.filter(item => item.passed).length;
+    return Object.freeze({
+      correct, total: questions.length,
+      percentage: Math.round(correct / questions.length * 100),
+      recommendation, byLevel, levelAssessment,
+      passedLevels,
+      firstNotPassed: firstNotPassed ? firstNotPassed.level : null,
+      nextLevel: firstNotPassed ? firstNotPassed.level : null,
+      threshold: 0.7
+    });
   }
 
   root.LUGHAT_PLACEMENT_ENGINE = Object.freeze({ levels: LEVELS, create, grade });
