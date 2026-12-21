@@ -69,6 +69,15 @@ assert.ok(Array.isArray(italianB2Lessons), 'Italian B2 lesson payload must load'
 assert.equal(italianB2Lessons.length, 100, 'Italian B2 must contain exactly one hundred lessons');
 assert.equal(italianB2Lessons[0].id, 'it-b2-001');
 assert.equal(italianB2Lessons[99].id, 'it-b2-100');
+const italianC1Source = fs.readFileSync(new URL('../it-c1.js', import.meta.url), 'utf8');
+new vm.Script(italianC1Source, { filename: 'it-c1.js' });
+const italianC1Window = {};
+vm.runInNewContext(italianC1Source, { window: italianC1Window }, { timeout: 5000 });
+const italianC1Lessons = italianC1Window.LESSONS_C1;
+assert.ok(Array.isArray(italianC1Lessons), 'Italian C1 lesson payload must load');
+assert.equal(italianC1Lessons.length, 100, 'Italian C1 must contain exactly one hundred lessons');
+assert.equal(italianC1Lessons[0].id, 'it-c1-001');
+assert.equal(italianC1Lessons[99].id, 'it-c1-100');
 
 // The real public catalogue must keep Italian unavailable until every required
 // level is ready. A staged catalogue is used only to test the session contract.
@@ -82,16 +91,17 @@ assert.equal(courseRegistry.resolve(catalogue, 'it', 'A1'), null);
 const stagedCatalogue = JSON.parse(JSON.stringify(catalogue));
 const stagedItalian = stagedCatalogue.languages.find(item => item.code === 'it');
 stagedItalian.status = 'available';
-stagedItalian.levels = ['A1', 'A2', 'B1', 'B2'];
-stagedItalian.courseFiles = { A1: 'it-a1.js', A2: 'it-a2.js', B1: 'it-b1.js', B2: 'it-b2.js' };
+stagedItalian.levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
+stagedItalian.courseFiles = { A1: 'it-a1.js', A2: 'it-a2.js', B1: 'it-b1.js', B2: 'it-b2.js', C1: 'it-c1.js' };
 assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'A1'), 'it-a1.js');
 assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'A2'), 'it-a2.js');
 assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'B1'), 'it-b1.js');
 assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'B2'), 'it-b2.js');
+assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'C1'), 'it-c1.js');
 
 const italianLanguage = {
   code: 'it', name: 'Italian', nativeName: 'Italiano',
-  direction: 'ltr', status: 'available', levels: ['A1', 'A2', 'B1', 'B2']
+  direction: 'ltr', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const italianRegistry = {
   language: (_catalogue, code) => code === 'it' ? italianLanguage : null,
@@ -101,6 +111,7 @@ const italianRegistry = {
     if (level === 'A2') return italianA2Lessons;
     if (level === 'B1') return italianB1Lessons;
     if (level === 'B2') return italianB2Lessons;
+    if (level === 'C1') return italianC1Lessons;
     throw new Error('Unexpected Italian level: ' + level);
   }
 };
@@ -114,7 +125,7 @@ const italianSessionAdapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
 });
 const preparedItalian = await italianSessionAdapter.prepare('it', { languages: [italianLanguage] });
 assert.equal(preparedItalian.code, 'it');
-assert.deepEqual(preparedItalian.levels, ['A1', 'A2', 'B1', 'B2']);
+assert.deepEqual(preparedItalian.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
 assert.equal(preparedItalian.courses.A1.length, 100);
 assert.equal(preparedItalian.courses.A1[0].id, 'it-a1-001');
 assert.equal(preparedItalian.courses.A1[99].id, 'it-a1-100');
@@ -127,6 +138,9 @@ assert.equal(preparedItalian.courses.B1[99].id, 'it-b1-100');
 assert.equal(preparedItalian.courses.B2.length, 100);
 assert.equal(preparedItalian.courses.B2[0].id, 'it-b2-001');
 assert.equal(preparedItalian.courses.B2[99].id, 'it-b2-100');
+assert.equal(preparedItalian.courses.C1.length, 100);
+assert.equal(preparedItalian.courses.C1[0].id, 'it-c1-001');
+assert.equal(preparedItalian.courses.C1[99].id, 'it-c1-100');
 assert.equal(preparedItalian.speech, 'it-IT');
 assert.equal(preparedItalian.progress, null);
 
@@ -138,17 +152,19 @@ const italianPlacement = placementWindow.LUGHAT_PLACEMENT_ENGINE.create({
   A1: preparedItalian.courses.A1,
   A2: preparedItalian.courses.A2,
   B1: preparedItalian.courses.B1,
-  B2: preparedItalian.courses.B2
+  B2: preparedItalian.courses.B2,
+  C1: preparedItalian.courses.C1
 }, { perLevel: 10, seed: 20261221 });
-assert.equal(italianPlacement.length, 40);
+assert.equal(italianPlacement.length, 50);
 assert.equal(italianPlacement.filter(item => item.level === 'A1').length, 10);
 assert.equal(italianPlacement.filter(item => item.level === 'A2').length, 10);
 assert.equal(italianPlacement.filter(item => item.level === 'B1').length, 10);
 assert.equal(italianPlacement.filter(item => item.level === 'B2').length, 10);
-assert.ok(italianPlacement.every(item => item.lessonId.startsWith('it-a1-') || item.lessonId.startsWith('it-a2-') || item.lessonId.startsWith('it-b1-') || item.lessonId.startsWith('it-b2-')));
+assert.equal(italianPlacement.filter(item => item.level === 'C1').length, 10);
+assert.ok(italianPlacement.every(item => /^it-(a1|a2|b1|b2|c1)-/.test(item.lessonId)));
 const placementAnswers = italianPlacement.map(item => item.answer);
 const placementResult = placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(italianPlacement, placementAnswers);
-assert.equal(placementResult.recommendation, 'B2');
-assert.equal(placementResult.passedLevels, 4);
+assert.equal(placementResult.recommendation, 'C1');
+assert.equal(placementResult.passedLevels, 5);
 
-console.log('Multilingual runtime integration, Italian A1/A2/B1/B2 course-session acceptance, publication guard and placement sampling passed.');
+console.log('Multilingual runtime integration, Italian A1–C1 course-session acceptance, publication guard and 50-question placement sampling passed.');
