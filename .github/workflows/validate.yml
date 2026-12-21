@@ -26,6 +26,8 @@ jobs:
         run: node scripts/validate-published-courses.mjs
       - name: Validate Italian A1 foundation batch
         run: node scripts/validate-italian-a1.mjs
+      - name: Validate Spanish A1 foundation batch
+        run: node scripts/validate-spanish-a1.mjs
       - name: Validate Italian A2 foundation batch
         run: node scripts/validate-italian-a2.mjs
       - name: Validate Italian B1 foundation batch
