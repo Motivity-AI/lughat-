@@ -927,6 +927,108 @@ L(90, 'Proyecto A1: vivir, trabajar y viajar — مشروع A1: الحياة و�
   ['«Buscar una solución» تعني…',['يبحث عن حل','يشرح مشكلة فقط','يؤجل العمل'],'يبحث عن حل','Solución تعني الحل، وbuscar تعني البحث.'],
   ['«Mantener el contacto» تعني…',['يحافظ على التواصل','ينهي المحادثة','يغير رقم الهاتف'],'يحافظ على التواصل','Mantener تعني يحافظ، وcontacto تعني التواصل.']
 ])
+,
+
+L(91, 'Pedir y confirmar información — طلب المعلومات وتأكيدها', [
+  ['¿podría decirme?','هل يمكن أن تخبرني؟'], ['¿está seguro?','هل أنت متأكد؟'], ['confirmar','يؤكد'], ['la dirección exacta','العنوان الدقيق'], ['el número de teléfono','رقم الهاتف'], ['la fecha','التاريخ'], ['la hora','الوقت'], ['muchas gracias de antemano','شكراً جزيلاً مقدماً']
+], [
+  ['¿Podría decirme la dirección exacta?','هل يمكن أن تخبرني بالعنوان الدقيق؟'], ['Quiero confirmar la fecha de la reunión.','أريد تأكيد تاريخ الاجتماع.'], ['¿Está seguro de que la tienda está abierta?','هل أنت متأكد أن المتجر مفتوح؟'], ['Muchas gracias de antemano por su ayuda.','شكراً جزيلاً مقدماً على مساعدتك.']
+], [
+  ['«La dirección exacta» تعني…',['العنوان الدقيق','رقم الهاتف','التاريخ القديم'],'العنوان الدقيق','Dirección هي العنوان، وexacta تعني دقيق.'],
+  ['«Confirmar» تعني…',['يؤكد','يلغي','ينسى'],'يؤكد','Confirmar تعني التأكد من صحة الموعد أو المعلومة.'],
+  ['«¿Podría decirme…?» هي صيغة…',['مهذبة لطلب معلومة','لرفض دعوة','لإنهاء الطعام'],'مهذبة لطلب معلومة','Podría صيغة شرطية مهذبة من poder.'],
+  ['«De antemano» تعني…',['مقدماً','لاحقاً','أبداً'],'مقدماً','De antemano تعني مسبقاً أو مقدماً.']
+]),
+L(92, 'Las redes y los mensajes — الشبكات والرسائل', [
+  ['la red social','الشبكة الاجتماعية'], ['publicar','ينشر'], ['compartir','يشارك'], ['el comentario','التعليق'], ['la foto','الصورة'], ['el enlace','الرابط'], ['el perfil','الملف الشخصي'], ['privado','خاص']
+], [
+  ['Publico una foto en mi perfil.','أنشر صورة في ملفي الشخصي.'], ['Comparto el enlace con mis amigos.','أشارك الرابط مع أصدقائي.'], ['Escribo un comentario corto.','أكتب تعليقاً قصيراً.'], ['Mi cuenta es privada.','حسابي خاص.']
+], [
+  ['«Publicar» تعني…',['ينشر','يحذف','يشتري'],'ينشر','Publicar تعني نشر محتوى للآخرين.'],
+  ['«El enlace» تعني…',['الرابط','التعليق','الصورة'],'الرابط','Enlace هو رابط صفحة أو محتوى على الإنترنت.'],
+  ['«Privado» تعني…',['خاص','عام','مجاني'],'خاص','Privado عكس público أي عام.'],
+  ['«El perfil» يعني…',['الملف الشخصي','الرسالة','كلمة المرور'],'الملف الشخصي','Perfil هو الصفحة التي تعرض معلومات المستخدم.']
+]),
+L(93, 'Mi jornada de trabajo y estudio — يومي في العمل والدراسة', [
+  ['la jornada','اليوم العملي / مدة العمل'], ['el descanso','الاستراحة'], ['la pausa','فترة التوقف'], ['la tarea pendiente','المهمة المتبقية'], ['terminar','ينهي'], ['empezar','يبدأ'], ['continuar','يواصل'], ['estar ocupado','يكون مشغولاً']
+], [
+  ['Empiezo a trabajar a las ocho.','أبدأ العمل في الثامنة.'], ['Hago una pausa para tomar café.','آخذ استراحة لشرب القهوة.'], ['Termino mis tareas a las cinco.','أنهي مهامي في الخامسة.'], ['Después de trabajar, continúo estudiando español.','بعد العمل أواصل دراسة الإسبانية.']
+], [
+  ['«La pausa» تعني…',['الاستراحة','المهمة','النهاية'],'الاستراحة','Pausa تعني توقفاً قصيراً للراحة.'],
+  ['«Terminar» تعني…',['ينهي','يبدأ','يواصل'],'ينهي','Terminar هو إنهاء نشاط أو مهمة.'],
+  ['«La tarea pendiente» تعني…',['المهمة المتبقية','المهمة المنتهية','الاستراحة'],'المهمة المتبقية','Pendiente تعني ما زال مطلوباً أو لم يكتمل.'],
+  ['«Continuar» تعني…',['يواصل','يتوقف','يبدأ'],'يواصل','Continuar تعني الاستمرار في نشاط.']
+]),
+L(94, 'Pedir ayuda en una situación urgente — طلب المساعدة في موقف عاجل', [
+  ['¡ayuda!','النجدة / المساعدة!'], ['la emergencia','حالة الطوارئ'], ['la policía','الشرطة'], ['los bomberos','الإطفاء'], ['la ambulancia','سيارة الإسعاف'], ['estoy perdido','أنا تائه'], ['necesito llamar','أحتاج إلى الاتصال'], ['aquí','هنا']
+], [
+  ['¡Ayuda, por favor! Estoy perdido.','المساعدة من فضلك! أنا تائه.'], ['Necesito llamar a la policía.','أحتاج إلى الاتصال بالشرطة.'], ['Hay una emergencia en esta calle.','هناك حالة طوارئ في هذا الشارع.'], ['La ambulancia está aquí.','سيارة الإسعاف هنا.']
+], [
+  ['«La emergencia» تعني…',['حالة الطوارئ','الموعد','الرحلة'],'حالة الطوارئ','Emergencia موقف يحتاج إلى استجابة عاجلة.'],
+  ['«Los bomberos» هم…',['رجال الإطفاء','الشرطة','المسافرون'],'رجال الإطفاء','Bomberos هم العاملون في إطفاء الحرائق والإنقاذ.'],
+  ['«Estoy perdido» تعني…',['أنا تائه','أنا متعب','أنا مشغول'],'أنا تائه','Perdido تعني ضائع أو لا يعرف الطريق.'],
+  ['«Necesito llamar» تعني…',['أحتاج إلى الاتصال','أريد النوم','أستطيع الانتظار'],'أحتاج إلى الاتصال','Necesito تعني أحتاج، وllamar تعني يتصل.']
+]),
+L(95, 'Llegar y registrarse — الوصول وإجراءات التسجيل', [
+  ['llegar','يصل'], ['registrarse','يسجل الوصول'], ['el mostrador','منضدة الخدمة'], ['la identificación','بطاقة إثبات الهوية'], ['la confirmación','التأكيد'], ['el número de reserva','رقم الحجز'], ['el equipaje de mano','أمتعة اليد'], ['la habitación está lista','الغرفة جاهزة']
+], [
+  ['Llegamos al hotel por la tarde.','نصل إلى الفندق بعد الظهر.'], ['Me registro en el mostrador de recepción.','أسجل الوصول عند منضدة الاستقبال.'], ['Aquí está el número de reserva.','هذا رقم الحجز.'], ['¿La habitación está lista?','هل الغرفة جاهزة؟']
+], [
+  ['«Registrarse» في الفندق تعني…',['يسجل الوصول','يلغي الحجز','يغادر الفندق'],'يسجل الوصول','Registrarse هو إتمام إجراءات الوصول وتسجيل بيانات النزيل.'],
+  ['«El mostrador» يعني…',['منضدة الخدمة','غرفة النوم','المصعد'],'منضدة الخدمة','Mostrador هو المنضدة التي تقدم عندها الخدمة.'],
+  ['«El equipaje de mano» يعني…',['أمتعة اليد','الأمتعة المشحونة','جواز السفر'],'أمتعة اليد','Equipaje de mano هو ما يحمله المسافر معه داخل الطائرة.'],
+  ['«La confirmación» تعني…',['التأكيد','الإلغاء','التأخير'],'التأكيد','Confirmación هي إثبات أو رسالة تأكيد.']
+]),
+L(96, 'Cambios y devoluciones en una tienda — التبديل والإرجاع في المتجر', [
+  ['devolver','يعيد / يرجع سلعة'], ['cambiar de talla','يبدل المقاس'], ['la talla','المقاس'], ['el recibo','الإيصال'], ['la devolución','الإرجاع'], ['no me queda bien','لا يناسبني'], ['demasiado grande','كبير جداً'], ['demasiado pequeño','صغير جداً']
+], [
+  ['Quiero cambiar esta camisa de talla.','أريد تبديل مقاس هذا القميص.'], ['No me queda bien; es demasiado grande.','لا يناسبني؛ إنه كبير جداً.'], ['¿Necesita el recibo para la devolución?','هل تحتاج إلى الإيصال للإرجاع؟'], ['Prefiero una talla más pequeña.','أفضل مقاساً أصغر.']
+], [
+  ['«La talla» تعني…',['المقاس','السعر','اللون'],'المقاس','Talla تشير إلى مقاس الملابس أو الأحذية.'],
+  ['«El recibo» تعني…',['الإيصال','الحقيبة','الخصم'],'الإيصال','Recibo هو مستند يثبت عملية الشراء.'],
+  ['«Devolver» تعني…',['يرجع سلعة','يشتري سلعة','يصل إلى المتجر'],'يرجع سلعة','Devolver تعني إعادة شيء إلى البائع أو صاحبه.'],
+  ['«Demasiado pequeño» تعني…',['صغير جداً','كبير جداً','مناسب تماماً'],'صغير جداً','Demasiado تعني أكثر من اللازم، وpequeño تعني صغير.']
+]),
+L(97, 'Describir mi semana — وصف أسبوعي', [
+  ['entre semana','خلال أيام الأسبوع'], ['los días laborables','أيام العمل'], ['el día libre','يوم الإجازة'], ['normalmente','عادةً'], ['a primera hora','في أول الوقت'], ['por la noche','في الليل'], ['una vez al mes','مرة في الشهر'], ['cada semana','كل أسبوع']
+], [
+  ['Entre semana trabajo y estudio español.','خلال أيام الأسبوع أعمل وأدرس الإسبانية.'], ['Normalmente hago deporte por la noche.','عادةً أمارس الرياضة في الليل.'], ['Mi día libre es el viernes.','يوم إجازتي هو الجمعة.'], ['Visito a mis padres una vez al mes.','أزور والديّ مرة في الشهر.']
+], [
+  ['«Entre semana» تعني…',['خلال أيام الأسبوع','في عطلة نهاية الأسبوع','مرة في الشهر'],'خلال أيام الأسبوع','Entre semana تشير إلى أيام العمل أو الدراسة.'],
+  ['«Normalmente» تعني…',['عادةً','نادراً','فجأة'],'عادةً','Normalmente تصف ما يحدث في معظم الأوقات.'],
+  ['«Una vez al mes» تعني…',['مرة في الشهر','مرتين في الأسبوع','كل يوم'],'مرة في الشهر','Una vez تعني مرة واحدة، وal mes تعني في الشهر.'],
+  ['«El día libre» تعني…',['يوم الإجازة','يوم الاختبار','يوم السفر'],'يوم الإجازة','Día libre هو اليوم الذي لا يعمل فيه الشخص عادةً.']
+]),
+L(98, 'Mis gustos y mi entorno — أذواقي ومحيطي', [
+  ['el entorno','المحيط'], ['la naturaleza','الطبيعة'], ['la ciudad','المدينة'], ['el campo','الريف'], ['ruidoso','صاخب'], ['tranquilo','هادئ'], ['preferir vivir','يفضل العيش'], ['estar cerca de','يكون قريباً من']
+], [
+  ['Prefiero vivir en una ciudad tranquila.','أفضل العيش في مدينة هادئة.'], ['Mi casa está cerca de un parque.','منزلي قريب من حديقة.'], ['El centro es ruidoso por la noche.','وسط المدينة صاخب في الليل.'], ['Me gusta pasar tiempo en la naturaleza.','أحب قضاء الوقت في الطبيعة.']
+], [
+  ['«El entorno» تعني…',['المحيط','الموعد','المتجر'],'المحيط','Entorno هو المكان والظروف المحيطة بالشخص.'],
+  ['«El campo» في مقابل المدينة يعني…',['الريف','المطار','المكتب'],'الريف','Campo قد تعني الريف أو المناطق خارج المدينة.'],
+  ['«Ruidoso» تعني…',['صاخب','هادئ','بعيد'],'صاخب','Ruidoso تصف مكاناً فيه ضوضاء كثيرة.'],
+  ['«La naturaleza» تعني…',['الطبيعة','التكنولوجيا','المواصلات'],'الطبيعة','Naturaleza تشمل البيئة الطبيعية والنباتات والحيوانات.']
+]),
+L(99, 'Una conversación práctica completa — محادثة عملية متكاملة', [
+  ['dar la bienvenida','يرحب'], ['explicar el motivo','يوضح السبب'], ['hacer una petición','يقدم طلباً'], ['responder con claridad','يرد بوضوح'], ['comprobar un dato','يتحقق من معلومة'], ['resolver una duda','يحل استفساراً'], ['aceptar una propuesta','يقبل اقتراحاً'], ['cerrar el diálogo','ينهي الحوار']
+], [
+  ['Buenos días, tengo una reserva a nombre de Sara.','صباح الخير، لدي حجز باسم سارة.'], ['Quisiera confirmar la hora de salida, por favor.','أود تأكيد وقت المغادرة من فضلك.'], ['La salida es a las once y el desayuno está incluido.','المغادرة في الحادية عشرة والإفطار مشمول.'], ['Perfecto, muchas gracias por la información.','ممتاز، شكراً جزيلاً على المعلومات.']
+], [
+  ['«A nombre de Sara» تعني…',['باسم سارة','من منزل سارة','مع سارة'],'باسم سارة','A nombre de تعني أن الحجز أو الوثيقة مسجلة باسم شخص.'],
+  ['«Quisiera confirmar» تعني…',['أود أن أؤكد','لا أريد التأكيد','أكدت أمس'],'أود أن أؤكد','Quisiera صيغة مهذبة للتعبير عن الرغبة.'],
+  ['«La salida es a las once» تعني…',['المغادرة في الحادية عشرة','الوصول في التاسعة','الإفطار في الحادية عشرة'],'المغادرة في الحادية عشرة','Salida تعني المغادرة، وa las once تحدد الساعة.'],
+  ['«Perfecto, muchas gracias» تستخدم من أجل…',['الموافقة والشكر','الاعتذار','السؤال عن الاتجاهات'],'الموافقة والشكر','Perfecto تعبر عن قبول أو رضا، ثم يأتي الشكر.']
+]),
+L(100, 'Evaluación final A1: comunicarme de forma básica — التقييم النهائي A1: التواصل الأساسي', [
+  ['comprensión básica','الفهم الأساسي'], ['presentación personal','التعريف بالنفس'], ['interacción cotidiana','التفاعل اليومي'], ['vocabulario frecuente','المفردات الشائعة'], ['frase sencilla','جملة بسيطة'], ['pregunta directa','سؤال مباشر'], ['respuesta adecuada','إجابة مناسبة'], ['confianza al hablar','الثقة أثناء التحدث']
+], [
+  ['Puedo presentarme, hablar de mi familia y describir mi rutina.','أستطيع تقديم نفسي والتحدث عن أسرتي ووصف روتيني.'], ['Puedo pedir comida, comprar un billete y preguntar por una dirección.','أستطيع طلب الطعام وشراء تذكرة والسؤال عن اتجاه.'], ['Si no entiendo, pido que repitan o hablen más despacio.','إذا لم أفهم أطلب منهم الإعادة أو التحدث ببطء أكثر.'], ['Puedo mantener una conversación sencilla en situaciones conocidas.','أستطيع إجراء محادثة بسيطة في المواقف المألوفة.']
+], [
+  ['ما المهارة التي يصفها «Puedo presentarme»؟',['التعريف بالنفس','حجز رحلة','وصف الطقس'],'التعريف بالنفس','Presentarse تعني تقديم النفس وذكر المعلومات الأساسية.'],
+  ['«Pedir que repitan» تعني…',['طلب إعادة الكلام','طلب الحساب','طلب تذكرة'],'طلب إعادة الكلام','Repetir تعني يكرر، وpedir que تعني طلب أن يقوم شخص بفعل.'],
+  ['«Una conversación sencilla» تعني…',['محادثة بسيطة','مقال أكاديمي','خطاب رسمي طويل'],'محادثة بسيطة','Sencilla تعني بسيطة أو غير معقدة.'],
+  ['ما التصرف المناسب إذا لم تفهم؟',['أطلب الإعادة أو التحدث ببطء','أتظاهر بالفهم','أنهي الحديث فوراً'],'أطلب الإعادة أو التحدث ببطء','طلب التوضيح استراتيجية تواصل أساسية لمتعلم A1.']
+])
 
 );
 })();
