@@ -41,8 +41,15 @@
       "nativeName": "Italiano",
       "speechLocale": "it-IT",
       "direction": "ltr",
-      "status": "planned",
-      "levels": []
+      "status": "available",
+      "levels": ["A1", "A2", "B1", "B2", "C1"],
+      "courseFiles": {
+        "A1": "it-a1.js",
+        "A2": "it-a2.js",
+        "B1": "it-b1.js",
+        "B2": "it-b2.js",
+        "C1": "it-c1.js"
+      }
     },
     {
       "code": "de",
