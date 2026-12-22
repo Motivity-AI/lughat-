@@ -458,25 +458,50 @@ const heartPillText=()=>{
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let VOICE=null;
-function pickVoice(){
-  if(!('speechSynthesis' in window))return;
+let SPEECH_TOKEN=0;
+function languageVoices(){
+  if(!('speechSynthesis' in window))return [];
   const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
   const prefix=locale.split('-')[0].toLowerCase();
-  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,ACTIVE_LANGUAGE):speechSynthesis.getVoices().filter(x=>String(x.lang||'').toLowerCase().startsWith(prefix)));
-  VOICE=v.find(x=>x.name===S.voice)||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))||v.find(x=>x.lang===locale)||v[0]||null;
+  const available=window.LUGHAT_LOCALE_CORE
+    ?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,ACTIVE_LANGUAGE)
+    :speechSynthesis.getVoices().filter(x=>String(x.lang||'').toLowerCase().split('-')[0]===prefix);
+  const exact=available.filter(x=>String(x.lang||'').toLowerCase()===locale.toLowerCase());
+  return exact.concat(available.filter(x=>!exact.includes(x)));
+}
+function pickVoice(){
+  if(!('speechSynthesis' in window)){VOICE=null;return;}
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  const v=languageVoices();
+  VOICE=v.find(x=>x.name===S.voice)
+    ||v.find(x=>String(x.lang||'').toLowerCase()===locale.toLowerCase())
+    ||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name)&&String(x.lang||'').toLowerCase()===locale.toLowerCase())
+    ||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))
+    ||v[0]||null;
 }
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
-  const v=(window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,'en'):speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang)));
+  const v=languageVoices();
   if(v.length<2)return '';
-  return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)}</option>`).join('')}</select>`;
+  return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)} — ${esc(x.lang||'')}</option>`).join('')}</select>`;
+}
+function speechTestPhrase(){
+  return ({it:'Ciao, come stai?',es:'Hola, ¿cómo estás?',fr:'Bonjour, comment ça va?',de:'Hallo, wie geht es dir?',tr:'Merhaba, nasılsın?',ar:'مرحباً، كيف حالك؟',en:'Hello, how are you?'})[ACTIVE_LANGUAGE]||'Hello, how are you?';
 }
 function speak(t,r=.95){
   if(!t)return;
   const url=(window.AUDIO||{})[t];
   if(url&&/^https:/.test(url)){try{const a=new Audio(url);a.playbackRate=r<.8?.75:1;a.play();return}catch(e){}}
   if(!('speechSynthesis' in window))return;
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';u.rate=r;if(VOICE)u.voice=VOICE;speechSynthesis.speak(u);
+  const token=++SPEECH_TOKEN;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(t);
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  u.lang=VOICE&&VOICE.lang?VOICE.lang:locale;
+  u.rate=Math.max(.65,Math.min(1.15,Number(r)||.95));
+  if(VOICE)u.voice=VOICE;
+  // A short pause after cancel avoids dropped utterances in some mobile browsers.
+  setTimeout(()=>{if(token===SPEECH_TOKEN)speechSynthesis.speak(u)},60);
 }
 const spk=t=>`<span class="spk-wrap"><button class="spk" data-a="say" data-v="${esc(t)}" aria-label="استمع">🔊</button><button class="spk slow" data-a="say" data-v="${esc(t)}" data-r=".68" aria-label="استمع ببطء">🐢</button></span>`;
 const words=s=>window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.tokenize(s):String(s||'').toLowerCase().replace(/[^a-z0-9'\\s]/g,' ').split(/\\s+/).filter(Boolean);
@@ -1268,7 +1293,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('change',e=>{
   if(e.target.id==='pt'){S.pron=e.target.value.slice(0,200);pr=null;save();render()}
-  if(e.target.id==='vs'){S.voice=e.target.value;pickVoice();save();speak('Hello, how are you?')}
+  if(e.target.id==='vs'){S.voice=e.target.value;pickVoice();save();speak(speechTestPhrase())}
   if(e.target.id==='imp'){
     const f=e.target.files&&e.target.files[0];
     if(!f)return;
