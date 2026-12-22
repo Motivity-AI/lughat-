@@ -363,6 +363,108 @@ L(70, "Réduire les déchets au quotidien", [
 ['«Au lieu de» introduit…',['بديلاً عن شيء','سبباً مؤكداً','مكاناً بعيداً'],'بديلاً عن شيء','L’expression compare deux actions et indique celle qu’on choisit.'],
 ['Une habitude écologique vise à…',['تقليل الأثر على البيئة','زيادة النفايات','إهدار الموارد'],'تقليل الأثر على البيئة','Elle favorise des gestes qui protègent les ressources et l’environnement.']
 ])
+,
+
+L(71, "Visiter un musée et demander des renseignements", [
+['une exposition','معرض'],['une œuvre','عمل فني'],['un billet d’entrée','تذكرة دخول'],['une visite guidée','جولة إرشادية'],['un audioguide','دليل صوتي'],['un tarif étudiant','سعر للطلاب'],['être autorisé à','يُسمح له بـ'],['prendre des photos','يلتقط صوراً']
+], [
+['L’exposition temporaire est ouverte jusqu’à dimanche.','المعرض المؤقت مفتوح حتى يوم الأحد.'],['La visite guidée commence devant l’entrée principale.','تبدأ الجولة الإرشادية أمام المدخل الرئيسي.'],['Est-ce que les photos sont autorisées ici ?','هل يُسمح بالتصوير هنا؟'],['Un tarif étudiant est disponible sur présentation de la carte.','يتوفر سعر خاص للطلاب عند إبراز البطاقة.']
+], [
+['Une œuvre est…',['عمل فني','تذكرة','قاعة انتظار'],'عمل فني','Une œuvre peut être une peinture, une sculpture ou une création.'],
+['Un audioguide sert à…',['الاستماع إلى شرح مسجل','شراء تذكرة','prendre des photos'],'الاستماع إلى شرح مسجل','Il donne des explications audio pendant la visite.'],
+['«Être autorisé à» signifie…',['يُسمح له بـ','يُمنع من','ينسى أن'],'يُسمح له بـ','Cette expression indique une permission.'],
+['Une exposition temporaire est…',['معرض لفترة محدودة','معرض دائم','مخزن مغلق'],'معرض لفترة محدودة','Temporaire signifie qui ne dure pas longtemps.']
+]),
+L(72, "Prendre soin de son apparence et demander un service", [
+['un rendez-vous chez le coiffeur','موعد عند الحلاق'],['couper les cheveux','يقص الشعر'],['une coupe courte','قصة قصيرة'],['raccourcir','يقصّر'],['une coloration','صبغة شعر'],['un soin','عناية'],['un miroir','مرآة'],['le résultat','النتيجة']
+], [
+['J’ai rendez-vous chez le coiffeur à quinze heures.','لدي موعد عند الحلاق في الثالثة.'],['Je voudrais raccourcir un peu les cheveux.','أود تقصير الشعر قليلاً.'],['Est-ce que vous proposez aussi une coloration ?','هل تقدمون صبغ الشعر أيضاً؟'],['Le résultat est exactement comme je le souhaitais.','النتيجة تماماً كما كنت أريد.']
+], [
+['Raccourcir signifie…',['تقليل الطول','زيادة الطول','تغيير اللون فقط'],'تقليل الطول','Raccourcir veut dire rendre quelque chose plus court.'],
+['Une coloration est…',['صبغة شعر','قصة شعر','غسول يدين'],'صبغة شعر','La coloration change la couleur des cheveux.'],
+['«J’ai rendez-vous chez le coiffeur» indique…',['موعداً عند الحلاق','موعداً في البنك','موعداً في المدرسة'],'موعداً عند الحلاق','Chez le coiffeur désigne le salon ou le professionnel.'],
+['Le résultat est…',['النتيجة','الموعد','الطلب'],'النتيجة','Résultat désigne ce qu’on obtient à la fin.']
+]),
+L(73, "Exprimer son accord et son désaccord", [
+['être d’accord avec','يوافق على'],['ne pas être du même avis','لا يشاركه الرأي'],['je pense que','أعتقد أن'],['à mon avis','في رأيي'],['c’est vrai que','صحيح أن'],['pourtant','ومع ذلك'],['je comprends ton point de vue','أفهم وجهة نظرك'],['être convaincu','يكون مقتنعاً']
+], [
+['Je suis d’accord avec ta proposition.','أوافق على اقتراحك.'],['Je comprends ton point de vue, pourtant je préfère attendre.','أفهم وجهة نظرك، ومع ذلك أفضل الانتظار.'],['À mon avis, cette solution est plus simple.','في رأيي، هذا الحل أبسط.'],['Elle n’est pas convaincue par cette explication.','هي غير مقتنعة بهذا التفسير.']
+], [
+['«Être d’accord avec» signifie…',['الموافقة على','الاعتراض على','النسيان'],'الموافقة على','L’expression indique qu’on partage une opinion.'],
+['«Pourtant» introduit…',['تعارضاً أو مقابلة','سبباً مباشراً','ترتيباً زمنياً'],'تعارضاً أو مقابلة','Pourtant marque une opposition entre deux idées.'],
+['«À mon avis» présente…',['رأياً شخصياً','حقيقة علمية دائماً','أمراً إلزامياً'],'رأياً شخصياً','Cette expression introduit une opinion.'],
+['Être convaincu signifie…',['يكون مقتنعاً','يكون متأخراً','يكون متعباً'],'يكون مقتنعاً','Convaincu décrit une personne persuadée.']
+]),
+L(74, "Raconter une suite d’événements", [
+['d’abord','أولاً'],['ensuite','بعد ذلك'],['puis','ثم'],['enfin','أخيراً'],['pendant que','بينما'],['tout à coup','فجأة'],['à la fin','في النهاية'],['se passer','يحدث']
+], [
+['D’abord, nous avons pris le bus, puis nous avons marché.','أولاً استقللنا الحافلة، ثم مشينا.'],['Pendant que je préparais le repas, il mettait la table.','بينما كنت أعد الطعام، كان يجهز المائدة.'],['Tout à coup, la lumière s’est éteinte.','فجأة انطفأ الضوء.'],['Enfin, tout s’est bien passé.','أخيراً، سارت الأمور على ما يرام.']
+], [
+['«D’abord» sert à indiquer…',['بداية التسلسل','نهايته','سبباً'],'بداية التسلسل','D’abord introduit la première étape.'],
+['«Tout à coup» signifie…',['فجأة','ببطء','في اليوم التالي'],'فجأة','L’expression indique un événement inattendu.'],
+['«Pendant que» exprime…',['حدثين متزامنين','حدثاً futur uniquement','une opposition'],'حدثين متزامنين','La locution relie deux actions qui se déroulent en même temps.'],
+['«Enfin» indique généralement…',['المرحلة الأخيرة','البداية','التكرار'],'المرحلة الأخيرة','Enfin peut introduire la dernière étape d’un récit.']
+]),
+L(75, "Comparer des personnes et des façons de faire", [
+['aussi… que','بنفس درجة'],['plus… que','أكثر من'],['moins… que','أقل من'],['le meilleur','الأفضل'],['la moins chère','الأقل سعراً'],['rapide','سريع'],['efficace','فعّال'],['différent de','مختلف عن']
+], [
+['Cette méthode est aussi efficace que l’autre.','هذه الطريقة فعّالة بقدر الأخرى.'],['Le bus est moins rapide que le métro.','الحافلة أبطأ من المترو.'],['C’est le meilleur choix pour notre budget.','هذا أفضل اختيار لميزانيتنا.'],['Leur manière de travailler est différente de la nôtre.','طريقتهم في العمل مختلفة عن طريقتنا.']
+], [
+['«Aussi… que» exprime…',['مساواة في المقارنة','اختلافاً total','une obligation'],'مساواة في المقارنة','La structure compare deux éléments au même degré.'],
+['«Le meilleur» est…',['صيغة تفضيل','صيغة نفي','ضمير مفعول'],'صيغة تفضيل','Meilleur est le comparatif irrégulier de bon.'],
+['«Moins rapide que» signifie…',['أقل سرعة من','أكثر سرعة من','بنفس سرعة'],'أقل سرعة من','Moins… que exprime une infériorité.'],
+['Efficace décrit quelque chose qui…',['يحقق نتيجة جيدة','يستغرق وقتاً بلا فائدة','لا يعمل'],'يحقق نتيجة جيدة','Efficace signifie qui produit l’effet attendu.']
+]),
+L(76, "Parler de son enfance et de ses souvenirs", [
+['l’enfance','الطفولة'],['grandir','يكبر'],['un jouet','لعبة'],['un quartier','حيّ'],['se souvenir de','يتذكر'],['à l’époque','في ذلك الوقت'],['avoir l’habitude de','اعتاد أن'],['passer du temps avec','يقضي وقتاً مع']
+], [
+['Quand j’étais enfant, je jouais souvent dehors.','عندما كنت طفلاً، كنت ألعب في الخارج كثيراً.'],['Je me souviens de notre ancienne maison.','أتذكر منزلنا القديم.'],['À l’époque, nous passions les vacances chez nos grands-parents.','في ذلك الوقت كنا نقضي العطلات عند أجدادنا.'],['Mon frère avait l’habitude de construire des jouets.','كان أخي معتاداً على صنع الألعاب.']
+], [
+['L’enfance est…',['مرحلة الطفولة','مرحلة التقاعد','مرحلة الدراسة الجامعية'],'مرحلة الطفولة','L’enfance est la période où l’on est enfant.'],
+['«Se souvenir de» signifie…',['يتذكر','ينسى','يتخيل'],'يتذكر','Le verbe pronominal exprime le souvenir.'],
+['«À l’époque» situe…',['فترة في الماضي','موعداً في المستقبل','مكاناً محدداً'],'فترة في الماضي','L’expression renvoie à une période déjà évoquée.'],
+['«Avoir l’habitude de» exprime…',['عادة متكررة','أمراً لمرة واحدة','منعاً'],'عادة متكررة','La structure décrit une action habituelle.']
+]),
+L(77, "Écrire un courriel simple pour demander une solution", [
+['un courriel','بريد إلكتروني'],['l’objet du message','موضوع الرسالة'],['je vous contacte au sujet de','أتواصل معكم بخصوص'],['un problème rencontré','مشكلة واجهتها'],['pourriez-vous vérifier','هل يمكنكم التحقق'],['je vous remercie par avance','أشكركم مقدماً'],['dans l’attente de votre réponse','في انتظار ردكم'],['cordialement','مع التحية']
+], [
+['Je vous contacte au sujet de ma réservation.','أتواصل معكم بخصوص حجزي.'],['J’ai rencontré un problème lors du paiement.','واجهت مشكلة أثناء الدفع.'],['Pourriez-vous vérifier ma demande, s’il vous plaît ?','هل يمكنكم التحقق من طلبي من فضلكم؟'],['Je vous remercie par avance pour votre aide.','أشكركم مقدماً على مساعدتكم.']
+], [
+['«L’objet du message» désigne…',['موضوع الرسالة','اسم المرسل','كلمة المرور'],'موضوع الرسالة','L’objet résume le sujet du courriel.'],
+['«Je vous contacte au sujet de» introduit…',['سبب المراسلة','توقيع الرسالة','موعداً شخصياً'],'سبب المراسلة','La formule annonce le thème du message.'],
+['«Par avance» dans cette formule signifie…',['مقدماً','لاحقاً','بالمصادفة'],'مقدماً','La formule remercie avant de recevoir l’aide.'],
+['«Cordialement» se place généralement…',['في ختام الرسالة','في عنوان البريد','في أول كلمة من الموضوع'],'في ختام الرسالة','C’est une formule de politesse de fin de courriel.']
+]),
+L(78, "Envoyer un colis et utiliser les services postaux", [
+['un bureau de poste','مكتب بريد'],['un colis','طرد'],['un timbre','طابع بريدي'],['une adresse de livraison','عنوان التسليم'],['un envoi suivi','إرسال مع تتبع'],['un délai de livraison','مدة التوصيل'],['peser un paquet','يزن طرداً'],['un formulaire','استمارة']
+], [
+['Je voudrais envoyer ce colis à Marseille.','أود إرسال هذا الطرد إلى مرسيليا.'],['Combien coûte un envoi suivi ?','كم تبلغ تكلفة الإرسال مع التتبع؟'],['Il faut écrire l’adresse de livraison clairement.','يجب كتابة عنوان التسليم بوضوح.'],['Le délai de livraison est de trois jours ouvrables.','مدة التوصيل ثلاثة أيام عمل.']
+], [
+['Un colis est…',['طرد','طابع','رسالة نصية'],'طرد','Un colis est un paquet envoyé ou reçu.'],
+['Un envoi suivi permet de…',['تتبع الشحنة','إلغاء العنوان','تغيير وزن الطرد'],'تتبع الشحنة','Le suivi permet de connaître l’état de l’envoi.'],
+['Un timbre sert à…',['دفع رسوم إرسال البريد','تغليف الطرد','كتابة العنوان'],'دفع رسوم إرسال البريد','Le timbre prouve le paiement de l’affranchissement.'],
+['Un formulaire est…',['استمارة','فاتورة كهرباء','خريطة'],'استمارة','Un formulaire est un document à remplir.']
+]),
+L(79, "Organiser une fête ou une petite célébration", [
+['organiser une fête','ينظم حفلة'],['envoyer des invitations','يرسل دعوات'],['préparer des boissons','يجهز المشروبات'],['décorer la salle','يزين القاعة'],['apporter quelque chose','يحضر شيئاً معه'],['un gâteau d’anniversaire','كعكة عيد ميلاد'],['être chargé de','يكون مسؤولاً عن'],['annuler au dernier moment','يلغي في اللحظة الأخيرة']
+], [
+['Nous organisons une petite fête samedi soir.','ننظم حفلة صغيرة مساء السبت.'],['Peux-tu apporter quelque chose à boire ?','هل يمكنك إحضار شيء للشرب؟'],['Je suis chargé de décorer la salle.','أنا مسؤول عن تزيين القاعة.'],['Il a dû annuler au dernier moment.','اضطر إلى الإلغاء في اللحظة الأخيرة.']
+], [
+['«Apporter quelque chose» signifie…',['إحضار شيء','استعارة شيء','إصلاح شيء'],'إحضار شيء','Apporter indique qu’on vient avec un objet.'],
+['«Au dernier moment» signifie…',['في اللحظة الأخيرة','في بداية الشهر','في اليوم السابق دائماً'],'في اللحظة الأخيرة','L’expression indique juste avant l’échéance.'],
+['Être chargé de décorer signifie…',['أن يكون مسؤولاً عن التزيين','أن يشتري هدية','أن ينظف بعد الحفلة'],'أن يكون مسؤولاً عن التزيين','Être chargé de indique une responsabilité.'],
+['Une invitation sert à…',['دعوة شخص إلى مناسبة','إلغاء مناسبة','تغيير مكان العمل'],'دعوة شخص إلى مناسبة','Une invitation informe une personne qu’elle est conviée.']
+]),
+L(80, "Organiser son temps et respecter ses priorités", [
+['un emploi du temps','جدول زمني'],['une priorité','أولوية'],['planifier sa journée','يخطط ليومه'],['reporter une tâche','يؤجل مهمة'],['respecter une échéance','يلتزم بموعد نهائي'],['être en avance','يكون مبكراً'],['être en retard','يتأخر'],['prendre une pause','يأخذ استراحة']
+], [
+['Je planifie ma journée chaque matin.','أخطط ليومي كل صباح.'],['Cette tâche est prioritaire, je dois la terminer aujourd’hui.','هذه المهمة لها أولوية، ويجب أن أنهيها اليوم.'],['Nous avons reporté la réunion à jeudi.','أجلنا الاجتماع إلى الخميس.'],['Prendre une courte pause aide à rester concentré.','يساعد أخذ استراحة قصيرة على الحفاظ على التركيز.']
+], [
+['Une priorité est…',['أمر له أهمية قبل غيره','مهمة اختيارية دائماً','استراحة طويلة'],'أمر له أهمية قبل غيره','Une priorité doit être traitée avant d’autres tâches.'],
+['Reporter une tâche signifie…',['تأجيل مهمة','إنهاء مهمة','تقسيم مهمة'],'تأجيل مهمة','Reporter signifie remettre à plus tard.'],
+['Respecter une échéance signifie…',['الالتزام بالموعد النهائي','تغيير الموعد دون إخبار','نسيان المهمة'],'الالتزام بالموعد النهائي','Une échéance est la date limite d’une tâche.'],
+['«Être en avance» signifie…',['الوصول قبل الموعد','الوصول بعد الموعد','إلغاء الموعد'],'الوصول قبل الموعد','En avance indique qu’on arrive plus tôt que prévu.']
+])
 
 
 );
