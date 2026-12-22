@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_C1;
 assert.ok(Array.isArray(lessons), 'Spanish C1 must register LESSONS_C1');
-assert.equal(lessons.length, 40, 'Spanish C1 foundation batch must contain forty lessons');
+assert.equal(lessons.length, 50, 'Spanish C1 foundation batch must contain fifty lessons');
 const ids = new Set();
 let vocabulary = 0, examples = 0, checks = 0;
 for (const [i, lesson] of lessons.entries()) {
@@ -30,7 +30,7 @@ for (const [i, lesson] of lessons.entries()) {
   }
   vocabulary += lesson.w.length; examples += lesson.s.length; checks += lesson.c.length;
 }
-assert.equal(vocabulary, 320);
-assert.equal(examples, 160);
-assert.equal(checks, 160);
+assert.equal(vocabulary, 400);
+assert.equal(examples, 200);
+assert.equal(checks, 200);
 console.log('Spanish C1 structural validation passed: ' + lessons.length + ' lessons, ' + vocabulary + ' vocabulary entries, ' + examples + ' examples, ' + checks + ' explained checks.');
