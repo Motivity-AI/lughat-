@@ -22,6 +22,8 @@ jobs:
         run: node scripts/validate-courses.mjs
       - name: Validate app entry point and offline shell
         run: node scripts/validate-app-shell.mjs
+      - name: Validate browser entry, script syntax and PWA shell
+        run: node scripts/validate-browser-entry.mjs
       - name: Validate multilingual runtime integration
         run: node scripts/validate-runtime-integration.mjs
       - name: Validate speech locale selection and utterance safety
