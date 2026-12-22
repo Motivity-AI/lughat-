@@ -526,4 +526,109 @@ L(50, 'Les adjectifs et l’accord — الصفات والتوافق', [
 ])
 );
 
+
+/* Foundation batch 051–060: food, home, transport and everyday transactions. */
+window.LESSONS_A1.push(
+L(51, 'Les aliments et les boissons — الأطعمة والمشروبات', [
+['le pain','الخبز'],['le fromage','الجبن'],['le riz','الأرز'],['le poulet','الدجاج'],['les légumes','الخضروات'],['les fruits','الفواكه'],['l’eau','الماء'],['le jus','العصير']
+], [
+['Je mange du pain et du fromage.','آكل الخبز والجبن.'],['Nous préparons du riz avec du poulet.','نحضّر الأرز مع الدجاج.'],['Elle boit un verre d’eau.','تشرب كوباً من الماء.'],['Les fruits sont frais aujourd’hui.','الفواكه طازجة اليوم.']
+], [
+['« Le fromage » تعني…',['الجبن','الخبز','الأرز'],'الجبن','Fromage هو الجبن.'],
+['ماذا تشرب في المثال؟',['الماء','العصير','الحليب'],'الماء','Un verre d’eau تعني كوب ماء.'],
+['« Les légumes » تعني…',['الخضروات','الفواكه','الحلويات'],'الخضروات','Légumes هي الخضروات.'],
+['« Le poulet » هو…',['الدجاج','السمك','اللحم البقري'],'الدجاج','Poulet تعني الدجاج.']
+]),
+L(52, 'Au restaurant — في المطعم', [
+['une table','طاولة'],['le menu','قائمة الطعام'],['commander','يطلب'],['l’addition','الحساب'],['un plat','طبق'],['une boisson','مشروب'],['délicieux / délicieuse','لذيذ / لذيذة'],['réserver','يحجز']
+], [
+['Nous voudrions une table pour deux.','نود طاولة لشخصين.'],['Puis-je voir le menu, s’il vous plaît ?','هل يمكنني رؤية قائمة الطعام من فضلك؟'],['Je voudrais commander un plat de poisson.','أود طلب طبق سمك.'],['L’addition, s’il vous plaît.','الحساب من فضلك.']
+], [
+['« L’addition » تعني…',['الحساب','قائمة الطعام','الحجز'],'الحساب','L’addition هي فاتورة المطعم.'],
+['كيف تطلب قائمة الطعام بأدب؟',['Puis-je voir le menu ?','Où est la gare ?','Je ne sais pas.'],'Puis-je voir le menu ?','هذه صيغة مهذبة لطلب رؤية القائمة.'],
+['« Réserver une table » تعني…',['حجز طاولة','تنظيف طاولة','شراء طاولة'],'حجز طاولة','Réserver تعني إجراء حجز مسبق.'],
+['« Délicieux » تعني…',['لذيذ','بارد','باهظ'],'لذيذ','Délicieux تصف الطعام أو الشراب بأنه شهي.']
+]),
+L(53, 'Faire les courses — التسوق وشراء الاحتياجات', [
+['faire les courses','يتسوق لشراء الاحتياجات'],['un supermarché','سوبرماركت'],['un panier','سلة'],['un kilo','كيلوغرام'],['un litre','لتر'],['acheter','يشتري'],['payer','يدفع'],['une caisse','صندوق الدفع']
+], [
+['Je fais les courses au supermarché.','أتسوق في السوبرماركت.'],['Nous achetons un kilo de pommes.','نشتري كيلوغراماً من التفاح.'],['Elle paie à la caisse.','تدفع عند صندوق المحاسبة.'],['Il prend un litre de lait.','يأخذ لتراً من الحليب.']
+], [
+['« Un kilo de pommes » تعني…',['كيلوغرام من التفاح','لتر من الحليب','سلة تفاح'],'كيلوغرام من التفاح','Kilo وحدة وزن وتأتي هنا مع pommes.'],
+['أين تدفع؟',['عند صندوق الدفع','في الحديقة','في المحطة'],'عند صندوق الدفع','À la caisse تعني عند صندوق المحاسبة.'],
+['« Acheter » تعني…',['يشتري','يبيع','يستعير'],'يشتري','Acheter هو فعل الشراء.'],
+['« Faire les courses » تعني…',['التسوق للاحتياجات','ممارسة الرياضة','الذهاب للعمل'],'التسوق للاحتياجات','التعبير يشير إلى شراء حاجات المنزل والطعام.']
+]),
+L(54, 'La maison et les pièces — المنزل والغرف', [
+['une maison','منزل'],['un appartement','شقة'],['la cuisine','المطبخ'],['le salon','غرفة الجلوس'],['la chambre','غرفة النوم'],['la salle de bains','الحمّام'],['un balcon','شرفة'],['un jardin','حديقة']
+], [
+['Mon appartement a deux chambres.','شقتي فيها غرفتا نوم.'],['Nous mangeons dans la cuisine.','نأكل في المطبخ.'],['Le salon est lumineux.','غرفة الجلوس مضيئة.'],['Les enfants jouent dans le jardin.','يلعب الأطفال في الحديقة.']
+], [
+['« La chambre » تعني…',['غرفة النوم','المطبخ','الشرفة'],'غرفة النوم','Chambre تعني غرفة، وتستخدم هنا لغرفة النوم.'],
+['أين يأكلون؟',['في المطبخ','في الحديقة','في الحمام'],'في المطبخ','Dans la cuisine تعني في المطبخ.'],
+['« Un appartement » هو…',['شقة','منزل ريفي','حديقة'],'شقة','Appartement تعني شقة سكنية.'],
+['« Lumineux » تعني…',['مضيء','ضيق','قديم'],'مضيء','Lumineux تصف مكاناً تصله الإضاءة.']
+]),
+L(55, 'Les meubles et les objets — الأثاث والأغراض', [
+['une chaise','كرسي'],['une table','طاولة'],['un canapé','أريكة'],['un lit','سرير'],['une armoire','خزانة'],['une lampe','مصباح'],['un réfrigérateur','ثلاجة'],['une clé','مفتاح']
+], [
+['La lampe est sur la table.','المصباح فوق الطاولة.'],['Le canapé est devant la fenêtre.','الأريكة أمام النافذة.'],['Je cherche la clé de la maison.','أبحث عن مفتاح المنزل.'],['Le réfrigérateur est dans la cuisine.','الثلاجة في المطبخ.']
+], [
+['« Un lit » تعني…',['سرير','كرسي','مصباح'],'سرير','Lit هو السرير.'],
+['أين المصباح؟',['فوق الطاولة','تحت السرير','خلف الباب'],'فوق الطاولة','Sur تعني فوق أو على سطح الشيء.'],
+['« Une armoire » هي…',['خزانة','نافذة','ثلاجة'],'خزانة','Armoire تعني خزانة لحفظ الملابس أو الأشياء.'],
+['« La clé » تعني…',['المفتاح','النافذة','الأريكة'],'المفتاح','Clé هي الأداة التي تفتح القفل.']
+]),
+L(56, 'Les transports — وسائل النقل', [
+['le bus','الحافلة'],['le train','القطار'],['le métro','المترو'],['un taxi','سيارة أجرة'],['un billet','تذكرة'],['un aller simple','ذهاب فقط'],['un aller-retour','ذهاب وإياب'],['un arrêt','موقف']
+], [
+['Je prends le bus pour aller au travail.','أستقل الحافلة للذهاب إلى العمل.'],['Le train arrive à huit heures.','يصل القطار في الساعة الثامنة.'],['Je voudrais un billet aller-retour.','أريد تذكرة ذهاب وإياب.'],['L’arrêt de bus est devant la banque.','موقف الحافلة أمام البنك.']
+], [
+['« Un billet » تعني…',['تذكرة','حقيبة','مقعد'],'تذكرة','Billet تعني تذكرة سفر أو دخول.'],
+['ما معنى «aller-retour»؟',['ذهاب وإياب','ذهاب فقط','رحلة مجانية'],'ذهاب وإياب','Aller-retour تذكرة للذهاب والعودة.'],
+['بماذا يذهب إلى العمل؟',['بالحافلة','بالقطار','بسيارة أجرة'],'بالحافلة','Je prends le bus تعني أستقل الحافلة.'],
+['« Un arrêt » هو…',['موقف','محطة طعام','مطار'],'موقف','Arrêt هو مكان توقف وسيلة النقل.']
+]),
+L(57, 'Acheter un billet — شراء تذكرة', [
+['un guichet','شباك التذاكر'],['un départ','مغادرة'],['une arrivée','وصول'],['à quelle heure ?','في أي ساعة؟'],['complet','ممتلئ / مكتمل'],['disponible','متاح'],['coûter','يكلّف'],['un siège','مقعد']
+], [
+['À quelle heure est le prochain train ?','في أي ساعة ينطلق القطار القادم؟'],['Le départ est prévu à neuf heures.','المغادرة مقررة في التاسعة.'],['Combien coûte un billet pour Lyon ?','كم سعر تذكرة إلى ليون؟'],['Il reste deux sièges disponibles.','ما زال هناك مقعدان متاحان.']
+], [
+['« Un départ » تعني…',['مغادرة','وصول','توقف'],'مغادرة','Départ هو وقت أو حدث الانطلاق.'],
+['كيف تسأل عن السعر؟',['Combien coûte… ?','Où habitez-vous ?','Quel jour sommes-nous ?'],'Combien coûte… ?','Combien coûte تسأل عن تكلفة شيء.'],
+['« Disponible » تعني…',['متاح','ممتلئ','متأخر'],'متاح','Disponible تعني أن الشيء متوفر.'],
+['« Une arrivée » تعني…',['وصول','مغادرة','حجز'],'وصول','Arrivée هي الوصول إلى الوجهة.']
+]),
+L(58, 'Les vêtements — الملابس', [
+['un pantalon','بنطال'],['une chemise','قميص'],['une robe','فستان'],['une jupe','تنورة'],['des chaussures','أحذية'],['un manteau','معطف'],['la taille','المقاس'],['essayer','يجرّب / يقيس']
+], [
+['Je cherche une chemise blanche.','أبحث عن قميص أبيض.'],['Cette robe est très jolie.','هذا الفستان جميل جداً.'],['Puis-je essayer ce pantalon ?','هل يمكنني قياس هذا البنطال؟'],['Vous avez cette veste en quelle taille ?','بأي مقاس لديكم هذه السترة؟']
+], [
+['« Une robe » تعني…',['فستان','قميص','معطف'],'فستان','Robe هي الفستان.'],
+['كيف تطلب تجربة البنطال؟',['Puis-je essayer ce pantalon ?','Puis-je payer demain ?','Où est le bus ?'],'Puis-je essayer ce pantalon ?','Essayer تعني تجربة أو قياس الملابس.'],
+['« La taille » تعني في متجر الملابس…',['المقاس','اللون','السعر'],'المقاس','Taille تشير إلى مقاس الملابس.'],
+['« Des chaussures » تعني…',['أحذية','قبعات','جوارب'],'أحذية','Chaussures هي الأحذية.']
+]),
+L(59, 'La météo et les saisons — الطقس والفصول', [
+['le temps','الطقس'],['il fait chaud','الجو حار'],['il fait froid','الجو بارد'],['il pleut','إنها تمطر'],['il neige','تتساقط الثلوج'],['le printemps','الربيع'],['l’été','الصيف'],['l’hiver','الشتاء']
+], [
+['Aujourd’hui, il fait très chaud.','الجو حار جداً اليوم.'],['En hiver, il neige parfois.','في الشتاء تتساقط الثلوج أحياناً.'],['Il pleut depuis ce matin.','إنها تمطر منذ هذا الصباح.'],['Le printemps est ma saison préférée.','الربيع فصلي المفضل.']
+], [
+['« Il fait froid » تعني…',['الجو بارد','الجو حار','الجو مشمس'],'الجو بارد','Froid تعني بارد.'],
+['في أي فصل تتساقط الثلوج في المثال؟',['الشتاء','الصيف','الربيع'],'الشتاء','Hiver تعني الشتاء.'],
+['« Il pleut » تعني…',['إنها تمطر','إنها تثلج','إنها تشرق'],'إنها تمطر','Pleuvoir هو فعل هطول المطر.'],
+['« Le printemps » هو…',['الربيع','الخريف','الصيف'],'الربيع','Printemps هو فصل الربيع.']
+]),
+L(60, 'Les verbes pronominaux et la routine — الأفعال الانعكاسية والروتين', [
+['se réveiller','يستيقظ'],['se lever','ينهض'],['se laver','يغتسل'],['s’habiller','يرتدي ملابسه'],['se coucher','يذهب إلى الفراش'],['se dépêcher','يسرع'],['se promener','يتمشى'],['se préparer','يستعد']
+], [
+['Je me réveille à sept heures.','أستيقظ في الساعة السابعة.'],['Elle se lave avant le petit-déjeuner.','تغتسل قبل الإفطار.'],['Nous nous promenons après le dîner.','نتمشى بعد العشاء.'],['Ils se couchent tôt pendant la semaine.','يذهبون إلى الفراش مبكراً خلال الأسبوع.']
+], [
+['« Se réveiller » تعني…',['يستيقظ','ينام','يأكل'],'يستيقظ','Se réveiller هو الاستيقاظ من النوم.'],
+['ما الضمير مع «nous» في «se promener»؟',['nous','vous','se'],'nous','مع nous يصبح الضمير الانعكاسي nous: nous nous promenons.'],
+['« Se coucher » تعني…',['يذهب إلى الفراش','ينهض','يتمشى'],'يذهب إلى الفراش','Se coucher تعني الذهاب للنوم أو الاستلقاء للنوم.'],
+['متى يتمشون؟',['بعد العشاء','قبل الفجر','أثناء العمل'],'بعد العشاء','Après le dîner تعني بعد العشاء.']
+])
+);
+
 })();
