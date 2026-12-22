@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+
+const source = fs.readFileSync(new URL('../speech-engine.js', import.meta.url), 'utf8');
+const window = {};
+vm.runInNewContext(source, { window }, { timeout: 5000 });
+const voices = [
+  { name: 'English Voice', lang: 'en-US' },
+  { name: 'Spanish Mexico', lang: 'es-MX' },
+  { name: 'Spanish Spain', lang: 'es-ES' },
+  { name: 'French Voice', lang: 'fr-FR' }
+];
+class MockUtterance {
+  constructor(text) { this.text = text; this.lang = ''; this.rate = 1; this.voice = null; }
+}
+let currentVoices = voices;
+const engine = window.LUGHAT_SPEECH_ENGINE.create({
+  localeFor: code => ({ es: 'es-ES', en: 'en-US', fr: 'fr-FR' })[code] || 'en-US',
+  voicesFor: () => currentVoices,
+  Utterance: MockUtterance
+});
+
+assert.deepEqual(Array.from(engine.listVoices('es'), v => v.lang), ['es-ES', 'es-MX']);
+assert.equal(engine.selectVoice('es').lang, 'es-ES', 'Spanish (Spain) is the default exact match');
+assert.equal(engine.selectVoice('es', 'Spanish Mexico').lang, 'es-MX', 'a saved Spanish voice remains selectable');
+assert.equal(engine.selectVoice('es', 'English Voice').lang, 'es-ES', 'a saved voice from another language is rejected');
+
+const spanish = engine.createUtterance('El perro corre.', 'es', engine.selectVoice('es'), 0.68);
+assert.equal(spanish.lang, 'es-ES');
+assert.equal(spanish.voice.lang, 'es-ES');
+assert.equal(spanish.rate, 0.68);
+
+const safeFallback = engine.createUtterance('Hola', 'es', { name: 'Wrong', lang: 'en-US' }, 2);
+assert.equal(safeFallback.lang, 'es-ES', 'a mismatched voice must never override the requested language');
+assert.equal(safeFallback.voice, null);
+assert.equal(safeFallback.rate, 1.15);
+
+currentVoices = [voices[0], voices[3]];
+assert.equal(engine.listVoices('es').length, 0, 'no cross-language voice fallback is allowed');
+const noVoice = engine.createUtterance('Hola', 'es', null, 0.95);
+assert.equal(noVoice.lang, 'es-ES', 'the utterance locale remains Spanish when no Spanish voice is installed');
+assert.equal(noVoice.voice, null);
+
+assert.equal(engine.createUtterance('', 'es', null, 1), null);
+console.log('Speech engine passed Spanish locale, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
