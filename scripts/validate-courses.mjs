@@ -325,18 +325,19 @@ if (!fs.existsSync(placementPath)) {
     const engine = sandbox.window.LUGHAT_PLACEMENT_ENGINE;
     const groups = {};
     for (const level of ["A1", "A2", "B1", "B2", "C1"]) {
-      groups[level] = [{ id: "es-" + level.toLowerCase() + "-001", c: [
-        ["Question " + level + " one?", ["yes", "no"], "yes", "Explanation"],
-        ["Question " + level + " two?", ["up", "down"], "up", ""]
-      ] }];
+      groups[level] = Array.from({ length: 10 }, (_, index) => ({
+        id: "es-" + level.toLowerCase() + "-" + String(index + 1).padStart(3, "0"),
+        c: [["Question " + level + " " + index + "?", ["yes", "no", "maybe"], "yes", "Explanation"]]
+      }));
     }
-    const questions = engine.create(groups, { perLevel: 2 });
-    if (questions.length !== 10 || questions[0].level !== "A1" || questions[8].level !== "C1") {
-      fail("Placement engine did not build a balanced CEFR assessment");
+    const questions = engine.create(groups, { perLevel: 10, seed: 42 });
+    if (questions.length !== 50 || questions.filter(q => q.level === "A1").length !== 10 ||
+        questions.filter(q => q.level === "C1").length !== 10) {
+      fail("Placement engine did not build a sufficiently sampled balanced CEFR assessment");
     }
     const answers = questions.map(q => q.level === "A1" || q.level === "A2" ? q.answer : "incorrect");
     const result = engine.grade(questions, answers);
-    if (result.correct !== 4 || result.total !== 10 || result.recommendation !== "A2") {
+    if (result.correct !== 20 || result.total !== 50 || result.recommendation !== "A2") {
       fail("Placement engine produced an incorrect CEFR recommendation");
     }
 
