@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_C1;
 assert.ok(Array.isArray(lessons), 'Spanish C1 must register LESSONS_C1');
-assert.equal(lessons.length, 90, 'Spanish C1 foundation batch must contain ninety lessons');
+assert.equal(lessons.length, 100, 'Spanish C1 course must contain one hundred lessons');
 const ids = new Set();
 let vocabulary = 0, examples = 0, checks = 0;
 for (const [i, lesson] of lessons.entries()) {
@@ -30,9 +30,9 @@ for (const [i, lesson] of lessons.entries()) {
   }
   vocabulary += lesson.w.length; examples += lesson.s.length; checks += lesson.c.length;
 }
-assert.equal(vocabulary, 720);
-assert.equal(examples, 360);
-assert.equal(checks, 360);
+assert.equal(vocabulary, 800);
+assert.equal(examples, 400);
+assert.equal(checks, 400);
 
 const qualityBatch = lessons.slice(50, 60);
 assert.equal(qualityBatch.length, 10, 'C1 quality batch must include lessons 051–060');
@@ -63,3 +63,10 @@ const examples90 = batch90.flatMap(lesson => lesson.s.map(pair => pair[0].normal
 assert.equal(new Set(examples90).size, 40, 'C1 lessons 081–090 must contain forty distinct Spanish examples');
 const questions90 = batch90.flatMap(lesson => lesson.c.map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
 assert.equal(new Set(questions90).size, 40, 'C1 lessons 081–090 must contain forty distinct topic-specific prompts');
+
+const batch100 = lessons.slice(90, 100);
+assert.equal(batch100.length, 10, 'C1 quality batch must include lessons 091–100');
+const examples100 = batch100.flatMap(lesson => lesson.s.map(pair => pair[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
+assert.equal(new Set(examples100).size, 40, 'C1 lessons 091–100 must contain forty distinct Spanish examples');
+const questions100 = batch100.flatMap(lesson => lesson.c.map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
+assert.equal(new Set(questions100).size, 40, 'C1 lessons 091–100 must contain forty distinct topic-specific prompts');
