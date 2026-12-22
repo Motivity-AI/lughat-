@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_A1;
 assert.ok(Array.isArray(lessons), 'French A1 must register LESSONS_A1');
-assert.equal(lessons.length, 80, 'French A1 course must contain eighty validated lessons in current staged batch');
+assert.equal(lessons.length, 90, 'French A1 course must contain ninety validated lessons in current staged batch');
 const ids = new Set();
 for (const [i, lesson] of lessons.entries()) {
   assert.equal(lesson.id, 'fr-a1-' + String(i + 1).padStart(3, '0'));
