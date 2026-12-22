@@ -566,7 +566,109 @@ L(90, "Préparer un programme pour le week-end", [
 ['Une solution de rechange est…',['خيار بديل','حل نهائي إلزامي','فاتورة'],'خيار بديل','Elle remplace le plan initial si nécessaire.'],
 ['Réserver à l’avance signifie…',['الحجز مسبقاً','الحجز بعد الوصول','إلغاء الحجز'],'الحجز مسبقاً','À l’avance indique que l’action est faite avant le moment prévu.'],
 ['Profiter du temps libre signifie…',['الاستمتاع بوقت الفراغ','العمل طوال الوقت','تأجيل العطلة'],'الاستمتاع بوقت الفراغ','Profiter de signifie tirer un avantage agréable de quelque chose.']
+]),
+
+L(91, "Parler de la santé et prendre un rendez-vous", [
+['un cabinet médical','عيادة طبية'],['un médecin généraliste','طبيب عام'],['prendre rendez-vous','يحجز موعداً'],['un symptôme','عَرَض'],['avoir mal à','يشعر بألم في'],['une ordonnance','وصفة طبية'],['se reposer','يستريح'],['un traitement','علاج']
+], [
+['Je voudrais prendre rendez-vous avec un médecin généraliste.','أود حجز موعد مع طبيب عام.'],['J’ai mal à la gorge depuis hier.','أشعر بألم في الحلق منذ الأمس.'],['Le médecin m’a donné une ordonnance.','أعطاني الطبيب وصفة طبية.'],['Il faut se reposer pendant quelques jours.','يجب الراحة لبضعة أيام.']
+], [
+['Un symptôme est…',['عَرَض','موعد','دواء'],'عَرَض','Un symptôme est un signe qui peut indiquer un problème de santé.'],
+['Une ordonnance est…',['وصفة طبية','بطاقة هوية','facture'],'وصفة طبية','Le médecin peut rédiger une ordonnance pour un traitement.'],
+['«Avoir mal à la gorge» signifie…',['الشعور بألم في الحلق','الشعور بالجوع','الشعور بالبرد'],'الشعور بألم في الحلق','Avoir mal à indique une douleur dans une partie du corps.'],
+['Un médecin généraliste est…',['طبيباً عاماً','صيدلياً','ممرضاً مدرسياً'],'طبيباً عاماً','Il prend en charge les problèmes de santé courants.']
+]),
+L(92, "Comprendre les consignes et les notices", [
+['une consigne','تعليمات'],['une notice','نشرة إرشادات'],['lire attentivement','يقرأ بعناية'],['respecter une dose','يلتزم بجرعة'],['un avertissement','تحذير'],['avant utilisation','قبل الاستعمال'],['tenir hors de portée','يُبقي بعيداً عن متناول'],['en cas de besoin','عند الحاجة']
+], [
+['Lisez attentivement la notice avant utilisation.','اقرأ النشرة بعناية قبل الاستعمال.'],['Il est important de respecter les consignes.','من المهم الالتزام بالتعليمات.'],['Un avertissement signale un risque possible.','يشير التحذير إلى خطر محتمل.'],['Gardez ce produit hors de portée des enfants.','أبقوا هذا المنتج بعيداً عن متناول الأطفال.']
+], [
+['Une notice contient…',['إرشادات ومعلومات','des billets','une invitation'],'إرشادات ومعلومات','Une notice explique comment utiliser un produit ou un appareil.'],
+['Un avertissement sert à…',['التنبيه إلى خطر','annoncer une fête','décrire un paysage'],'التنبيه إلى خطر','Il attire l’attention sur un danger ou une précaution.'],
+['«Lire attentivement» signifie…',['القراءة بعناية','القراءة بسرعة دون فهم','الكتابة من الذاكرة'],'القراءة بعناية','Attentivement indique qu’il faut faire attention aux détails.'],
+['«Hors de portée» signifie…',['بعيداً عن متناول','قريباً من','à côté de'],'بعيداً عن متناول','L’objet doit être placé là où la personne concernée ne peut pas l’atteindre.']
+]),
+L(93, "Faire une réservation et modifier ses plans", [
+['une réservation','حجز'],['confirmer une réservation','يؤكد حجزاً'],['modifier une date','يغير تاريخاً'],['une disponibilité','توفر'],['une chambre double','غرفة مزدوجة'],['un acompte','دفعة مقدمة'],['des frais supplémentaires','رسوم إضافية'],['annuler sans frais','يلغي دون رسوم']
+], [
+['Je voudrais confirmer ma réservation pour deux nuits.','أود تأكيد حجزي لليلتين.'],['Avez-vous une chambre double disponible vendredi ?','هل لديكم غرفة مزدوجة متاحة يوم الجمعة؟'],['Est-il possible de modifier la date d’arrivée ?','هل من الممكن تغيير تاريخ الوصول؟'],['L’annulation est gratuite jusqu’à trois jours avant l’arrivée.','الإلغاء مجاني حتى ثلاثة أيام قبل الوصول.']
+], [
+['Une disponibilité indique…',['وجود مكان أو موعد متاح','سعراً نهائياً','une adresse'],'وجود مكان أو موعد متاح','Disponible signifie qu’un service ou une place peut être obtenu.'],
+['Un acompte est…',['دفعة مقدمة','المبلغ المسترد دائماً','رسوم de nettoyage'],'دفعة مقدمة','C’est une somme payée avant le règlement final.'],
+['«Modifier une date» signifie…',['تغيير تاريخ','تأكيد السعر','إلغاء كل الخدمات'],'تغيير تاريخ','Modifier signifie changer quelque chose.'],
+['«Sans frais» signifie…',['دون رسوم','مع ضريبة إضافية','بعد الدفع فقط'],'دون رسوم','Frais désigne ici les coûts supplémentaires.']
+]),
+L(94, "Décrire un objet et expliquer son fonctionnement", [
+['un appareil','جهاز'],['un bouton','زر'],['un écran tactile','شاشة لمس'],['brancher','يوصل بالكهرباء'],['allumer','يشغّل'],['éteindre','يطفئ'],['fonctionner correctement','يعمل بصورة صحيحة'],['un mode d’emploi','دليل استخدام']
+], [
+['Pour allumer l’appareil, appuyez sur ce bouton.','لتشغيل الجهاز، اضغط على هذا الزر.'],['Il faut brancher le câble avant de démarrer.','يجب توصيل الكابل قبل التشغيل.'],['L’écran tactile ne fonctionne plus correctement.','لم تعد شاشة اللمس تعمل بصورة صحيحة.'],['Le mode d’emploi explique les différentes fonctions.','يشرح دليل الاستخدام الوظائف المختلفة.']
+], [
+['Un écran tactile réagit…',['للمس','للرائحة','للصوت فقط'],'للمس','On utilise le doigt pour sélectionner des éléments sur cet écran.'],
+['«Brancher» signifie…',['توصيل بالكهرباء','إطفاء الجهاز','nettoyer l’écran'],'توصيل بالكهرباء','Brancher consiste à connecter un appareil à une source électrique ou à un câble.'],
+['«Éteindre» est le contraire de…',['allumer','ouvrir','réparer'],'allumer','Allumer met en marche ; éteindre arrête l’appareil.'],
+['Un mode d’emploi sert à…',['شرح طريقة الاستخدام','vendre un appareil','garantir un prix'],'شرح طريقة الاستخدام','Il présente les étapes et les fonctions d’un appareil.']
+]),
+L(95, "Parler de l’environnement et des gestes quotidiens", [
+['trier les déchets','يفرز النفايات'],['recycler le papier','يعيد تدوير الورق'],['économiser l’eau','يوفر الماء'],['réduire sa consommation','يقلل استهلاكه'],['les transports en commun','وسائل النقل العام'],['un sac réutilisable','كيس قابل لإعادة الاستخدام'],['la pollution','التلوث'],['protéger la nature','يحمي الطبيعة']
+], [
+['Nous trions les déchets à la maison.','نفرز النفايات في المنزل.'],['Prendre le bus permet de réduire l’usage de la voiture.','يساعد ركوب الحافلة على تقليل استخدام السيارة.'],['J’utilise un sac réutilisable pour faire les courses.','أستخدم كيساً قابلاً لإعادة الاستخدام للتسوق.'],['Économiser l’eau est un geste simple pour protéger la nature.','توفير الماء سلوك بسيط لحماية الطبيعة.']
+], [
+['Trier les déchets signifie…',['فرز النفايات','خلط كل النفايات','brûler les déchets'],'فرز النفايات','Trier consiste à séparer les déchets selon leur catégorie.'],
+['Un sac réutilisable peut être…',['استخدامه مرات عديدة','utilisé une seule fois','jeté avant les courses'],'استخدامه مرات عديدة','Réutilisable signifie qu’on peut l’utiliser de nouveau.'],
+['Les transports en commun comprennent…',['الحافلات والقطارات العامة','السيارات privées uniquement','les vélos personnels'],'الحافلات والقطارات العامة','Ils sont accessibles à plusieurs voyageurs.'],
+['Réduire sa consommation signifie…',['تقليل الاستهلاك','acheter davantage','gaspiller plus'],'تقليل الاستهلاك','Réduire veut dire diminuer une quantité.']
+]),
+L(96, "Exprimer une possibilité, une obligation et un conseil", [
+['il est possible de','من الممكن أن'],['il faut','يجب'],['on devrait','ينبغي لنا'],['il vaut mieux','من الأفضل'],['avoir le droit de','يحق له أن'],['être obligé de','يكون مضطراً إلى'],['éviter de','يتجنب أن'],['je te conseille de','أنصحك أن']
+], [
+['Il est possible de payer par carte.','من الممكن الدفع بالبطاقة.'],['Il faut présenter une pièce d’identité.','يجب إبراز وثيقة هوية.'],['On devrait vérifier les horaires avant de partir.','ينبغي أن نتحقق من المواعيد قبل المغادرة.'],['Je te conseille de réserver à l’avance.','أنصحك بالحجز مسبقاً.']
+], [
+['«Il faut» exprime…',['ضرورة أو إلزاماً','une préférence','un souvenir'],'ضرورة أو إلزاماً','Il faut introduit une nécessité.'],
+['«On devrait» sert souvent à donner…',['نصيحة','un ordre passé','une date'],'نصيحة','Le conditionnel devrait permet de formuler un conseil.'],
+['«Avoir le droit de» signifie…',['يحق له أن','يُمنع من','يُجبر على'],'يحق له أن','Cette expression indique une permission ou un droit.'],
+['«Éviter de» signifie…',['تجنب القيام بـ','commencer immédiatement','être obligé de'],'تجنب القيام بـ','Éviter consiste à ne pas faire quelque chose.']
+]),
+L(97, "Raconter un incident et expliquer ce qui s’est passé", [
+['un incident','حادث أو واقعة'],['se produire','يقع أو يحدث'],['tomber en panne','يتعطل'],['perdre ses affaires','يفقد أغراضه'],['prévenir quelqu’un','يبلغ شخصاً'],['demander de l’aide','يطلب المساعدة'],['heureusement','لحسن الحظ'],['finalement','في نهاية المطاف']
+], [
+['Un incident s’est produit dans le train.','وقعت حادثة في القطار.'],['Mon téléphone est tombé en panne pendant le voyage.','تعطل هاتفي أثناء الرحلة.'],['J’ai prévenu le responsable dès mon arrivée.','أبلغت المسؤول فور وصولي.'],['Heureusement, quelqu’un m’a aidé à retrouver mon sac.','لحسن الحظ ساعدني شخص في العثور على حقيبتي.']
+], [
+['Tomber en panne signifie…',['يتعطل','يُشحن بالكامل','يُباع'],'يتعطل','Cette expression décrit un appareil ou un véhicule qui ne fonctionne plus.'],
+['Prévenir quelqu’un signifie…',['إبلاغ شخص','تجاهل شخص','انتظار شخص'],'إبلاغ شخص','Prévenir signifie informer à l’avance ou signaler un événement.'],
+['Heureusement exprime…',['الارتياح أو الحظ الجيد','la colère','une obligation'],'الارتياح أو الحظ الجيد','L’adverbe introduit un élément positif dans une situation.'],
+['Un incident est…',['واقعة غير متوقعة','un rendez-vous régulier','un projet de vacances'],'واقعة غير متوقعة','Un incident est un événement inhabituel, souvent problématique.']
+]),
+L(98, "Comprendre un message et transmettre une information", [
+['un message vocal','رسالة صوتية'],['laisser un message','يترك رسالة'],['transmettre une information','ينقل معلومة'],['un destinataire','مستلم الرسالة'],['un expéditeur','مرسل الرسالة'],['être joignable','يمكن الاتصال به'],['rappeler plus tard','يعاود الاتصال لاحقاً'],['un numéro de contact','رقم للتواصل']
+], [
+['Je vous laisse un message car vous ne répondez pas.','أترك لكم رسالة لأنكم لا تردون.'],['Pouvez-vous transmettre cette information à Nadia ?','هل يمكنكم نقل هذه المعلومة إلى نادية؟'],['Le destinataire recevra une notification.','سيتلقى مستلم الرسالة إشعاراً.'],['Je serai joignable après quinze heures.','سأكون متاحاً للاتصال بعد الثالثة.']
+], [
+['Un destinataire est…',['مستلم الرسالة','مرسل الرسالة','موظف الاستقبال'],'مستلم الرسالة','Le destinataire reçoit le message.'],
+['Un expéditeur est…',['مرسل الرسالة','الشخص الذي يستلمها','le lieu de rendez-vous'],'مرسل الرسالة','L’expéditeur envoie le message.'],
+['Être joignable signifie…',['إمكانية الاتصال به','أن يكون مسافراً دائماً','أن يكون غير متاح'],'إمكانية الاتصال به','Une personne joignable peut être contactée.'],
+['Rappeler plus tard signifie…',['معاودة الاتصال لاحقاً','إرسال رسالة أولى','تغيير رقم الهاتف'],'معاودة الاتصال لاحقاً','Rappeler signifie téléphoner de nouveau.']
+]),
+L(99, "Préparer un entretien ou une rencontre", [
+['un entretien','مقابلة'],['se présenter','يعرّف بنفسه'],['une expérience professionnelle','خبرة مهنية'],['un point fort','نقطة قوة'],['un objectif','هدف'],['poser une question','يطرح سؤالاً'],['faire bonne impression','يترك انطباعاً جيداً'],['se renseigner sur','يستفسر عن']
+], [
+['Je prépare quelques exemples de mon expérience professionnelle.','أجهز بعض الأمثلة من خبرتي المهنية.'],['Présentez-vous en quelques phrases, s’il vous plaît.','عرّف بنفسك في بضع جمل من فضلك.'],['L’un de mes points forts est le travail en équipe.','إحدى نقاط قوتي هي العمل ضمن فريق.'],['Je voudrais me renseigner sur les missions du poste.','أود الاستفسار عن مهام الوظيفة.']
+], [
+['Un point fort est…',['نقطة قوة','un défaut obligatoire','une adresse'],'نقطة قوة','Un point fort est une qualité ou une compétence positive.'],
+['Se renseigner sur signifie…',['الاستفسار عن','ignorer','annuler'],'الاستفسار عن','Se renseigner consiste à chercher des informations.'],
+['Une expérience professionnelle concerne…',['الخبرة في العمل','les vacances scolaires','la météo'],'الخبرة في العمل','Elle désigne les activités et compétences acquises dans le travail.'],
+['Faire bonne impression signifie…',['ترك انطباع جيد','arriver en retard','refuser de parler'],'ترك انطباع جيد','L’expression décrit l’image positive que l’on donne aux autres.']
+]),
+L(100, "Réviser les acquis et communiquer dans des situations courantes", [
+['réviser une leçon','يراجع درساً'],['mettre en pratique','يطبق عملياً'],['une situation courante','موقف يومي شائع'],['s’exprimer clairement','يعبر بوضوح'],['demander une précision','يطلب توضيحاً'],['reformuler une phrase','يعيد صياغة جملة'],['faire le bilan','يقيّم الحصيلة'],['continuer à progresser','يواصل التقدم']
+], [
+['Je révise la leçon avant de faire les exercices.','أراجع الدرس قبل أداء التمارين.'],['Il est utile de mettre en pratique les expressions apprises.','من المفيد تطبيق التعبيرات التي تعلمناها عملياً.'],['Pouvez-vous reformuler votre question, s’il vous plaît ?','هل يمكنكم إعادة صياغة سؤالكم من فضلكم؟'],['À la fin du niveau, nous faisons le bilan de nos progrès.','في نهاية المستوى نقيّم حصيلة تقدمنا.']
+], [
+['Mettre en pratique signifie…',['التطبيق العملي','mémoriser sans utiliser','supprimer'],'التطبيق العملي','On utilise concrètement ce qu’on a appris.'],
+['Demander une précision signifie…',['طلب توضيح','donner un ordre','changer de sujet'],'طلب توضيح','Une précision apporte un détail qui rend une information plus claire.'],
+['Reformuler une phrase consiste à…',['إعادة صياغتها','la répéter sans changement uniquement','la supprimer'],'إعادة صياغتها','Reformuler signifie exprimer la même idée autrement.'],
+['Faire le bilan signifie…',['تقييم الحصيلة','commencer sans regarder','oublier les résultats'],'تقييم الحصيلة','Faire le bilan consiste à examiner les résultats et les progrès.']
 ])
+
 
 
 );
