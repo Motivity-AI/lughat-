@@ -233,15 +233,21 @@ if (!fs.existsSync(registryPath)) {
         registry.resolve(catalogue, "en", "C1") !== "c1.js") {
       fail("Course registry does not resolve published English courses");
     }
-    for (const code of ["es", "de", "fr", "tr", "ar"]) {
+    for (const code of ["de", "fr", "tr", "ar"]) {
       if (registry.resolve(catalogue, code, "A1") !== null) {
         fail("Course registry exposed a planned language: " + code);
       }
     }
+    for (const level of ["A1", "A2", "B1", "B2", "C1"]) {
+      if (registry.resolve(catalogue, "es", level) !== "es-" + level.toLowerCase() + ".js") {
+        fail("Course registry does not resolve the published Spanish " + level + " course");
+      }
+    }
     const availableLanguages = registry.available(catalogue).map(item => item.code);
-    if (availableLanguages.length !== 2 ||
-        !availableLanguages.includes("en") || !availableLanguages.includes("it")) {
-      fail("Course registry available-language list must contain English and Italian only");
+    if (availableLanguages.length !== 3 ||
+        !availableLanguages.includes("en") || !availableLanguages.includes("it") ||
+        !availableLanguages.includes("es")) {
+      fail("Course registry available-language list must contain English, Italian and Spanish");
     }
     if (registry.resolve(catalogue, "it", "A1") !== "it-a1.js" ||
         registry.resolve(catalogue, "it", "C1") !== "it-c1.js") {
@@ -252,7 +258,7 @@ if (!fs.existsSync(registryPath)) {
       fail("Course registry did not reuse the existing English lesson payload");
     }
     let plannedRejected = false;
-    try { await registry.loadCourse("es", "A1"); } catch (error) { plannedRejected = true; }
+    try { await registry.loadCourse("fr", "A1"); } catch (error) { plannedRejected = true; }
     if (!plannedRejected) fail("Course registry allowed loading a planned language");
     let malformedRejected = false;
     try {
