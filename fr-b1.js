@@ -415,8 +415,7 @@ L(40, "Synthétiser une discussion et formuler une recommandation", [
 ['«Au regard de» signifie…',['بالنظر إلى أو استناداً إلى','malgré toute information','avant de commencer'],'بالنظر إلى أو استناداً إلى','La locution introduit les éléments pris en considération pour juger une situation.'],
 ['Une synthèse doit…',['جمع الأفكار الأساسية بصورة منظمة ومختصرة','copier tous les détails','ajouter des informations sans rapport'],'جمع الأفكار الأساسية بصورة منظمة ومختصرة','Une synthèse sélectionne et organise les idées principales.'],
 ['«Il serait préférable de» exprime…',['توصية أو اقتراحاً مهذباً','une certitude passée','une interdiction absolue'],'توصية أو اقتراحاً مهذباً','Le conditionnel rend la recommandation plus nuancée et diplomatique.']
-])
-
+]),
 L(41,"Organiser un raisonnement avec des connecteurs",[
 ['tout d’abord','أولاً'],['ensuite','بعد ذلك'],['en revanche','في المقابل'],['par ailleurs','من جهة أخرى'],['en outre','فضلاً عن ذلك'],['dès lors','ومن ثم'],['en somme','وخلاصة القول'],['un enchaînement logique','تسلسل منطقي']
 ],[
