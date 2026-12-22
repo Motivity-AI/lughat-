@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_A1;
 assert.ok(Array.isArray(lessons), 'French A1 must register LESSONS_A1');
-assert.equal(lessons.length, 50, 'French A1 course must contain fifty validated lessons in current staged batch');
+assert.equal(lessons.length, 60, 'French A1 course must contain sixty validated lessons in current staged batch');
 const ids = new Set();
 for (const [i, lesson] of lessons.entries()) {
   assert.equal(lesson.id, 'fr-a1-' + String(i + 1).padStart(3, '0'));
@@ -26,4 +26,4 @@ for (const [i, lesson] of lessons.entries()) {
     assert.equal(new Set(q[1]).size, q[1].length, lesson.id + ': duplicate distractors');
   }
 }
-console.log('French A1 staged batch: 50 lessons, ' + lessons.reduce((n,l)=>n+l.w.length,0) + ' vocabulary entries, ' + lessons.reduce((n,l)=>n+l.s.length,0) + ' examples, ' + lessons.reduce((n,l)=>n+l.c.length,0) + ' explained checks.');
+console.log('French A1 staged batch: 60 lessons, ' + lessons.reduce((n,l)=>n+l.w.length,0) + ' vocabulary entries, ' + lessons.reduce((n,l)=>n+l.s.length,0) + ' examples, ' + lessons.reduce((n,l)=>n+l.c.length,0) + ' explained checks.');
