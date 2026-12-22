@@ -26,6 +26,8 @@ jobs:
         run: node scripts/validate-placement-calibration.mjs
       - name: Validate every published language and CEFR level
         run: node scripts/validate-published-courses.mjs
+      - name: Validate Spanish runtime integration through C1
+        run: node scripts/validate-spanish-runtime.mjs
       - name: Validate Italian A1 foundation batch
         run: node scripts/validate-italian-a1.mjs
       - name: Validate French A1 starter batch
