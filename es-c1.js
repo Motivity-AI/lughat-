@@ -35,7 +35,12 @@ L(20,'Proyecto C1: investigación original y defensa de una tesis — مشروع
 
 })();
 
-(function () {\n'use strict';\nconst L = (n, t, w, s, c) => ({ id: 'es-c1-' + String(n).padStart(3, '0'), t, w, s, c });\n\n/* LUGHAT GLOBAL — Español C1, bloque 021–030. */\nwindow.LESSONS_C1.push(
+(function () {
+'use strict';
+const L = (n, t, w, s, c) => ({ id: 'es-c1-' + String(n).padStart(3, '0'), t, w, s, c });
+
+/* LUGHAT GLOBAL — Español C1, bloque 021–030. */
+window.LESSONS_C1.push(
 L(21,'Evidencialidad y grados de certeza — الدليل ودرجات اليقين',[
 ['la evidencia indirecta','الدليل غير المباشر'],['la fuente primaria','المصدر الأولي'],['la inferencia plausible','الاستنتاج المعقول'],['a juzgar por','استناداً إلى'],['todo apunta a que','كل المؤشرات تدل على أن'],['no hay constancia de','لا يوجد ما يثبت'],['la hipótesis verosímil','الفرضية المعقولة'],['el margen de incertidumbre','هامش عدم اليقين']
 ],[
@@ -97,4 +102,5 @@ L(30,'Proyecto C1: síntesis, revisión por pares y publicación — مشروع 
 ],[
 ['La revisión por pares pretende…',['evaluar críticamente la calidad y pertinencia de un trabajo','garantizar que toda conclusión sea incuestionable','sustituir al autor'],'evaluar críticamente la calidad y pertinencia de un trabajo','La revisión aporta evaluación especializada, aunque no elimina toda incertidumbre.'],['Una respuesta a revisores eficaz debe…',['abordar cada comentario y justificar los cambios o desacuerdos','ignorar las observaciones difíciles','responder con ataques personales'],'abordar cada comentario y justificar los cambios o desacuerdos','La respuesta documenta cómo se atendieron las observaciones.'],['La integridad académica exige…',['atribuir fuentes y declarar límites con honestidad','ocultar datos contradictorios','presentar ideas ajenas como propias'],'atribuir fuentes y declarar límites con honestidad','La atribución y la transparencia protegen la fiabilidad del trabajo.'],['La difusión responsable evita…',['exagerar lo que los resultados permiten afirmar','explicar el método','reconocer limitaciones'],'exagerar lo que los resultados permiten afirmar','Las conclusiones deben guardar proporción con la evidencia disponible.']])
 );
-\n})();\n
+
+})();
