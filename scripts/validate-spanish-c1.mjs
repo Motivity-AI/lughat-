@@ -63,3 +63,10 @@ const examples90 = batch90.flatMap(lesson => lesson.s.map(pair => pair[0].normal
 assert.equal(new Set(examples90).size, 40, 'C1 lessons 081–090 must contain forty distinct Spanish examples');
 const questions90 = batch90.flatMap(lesson => lesson.c.map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
 assert.equal(new Set(questions90).size, 40, 'C1 lessons 081–090 must contain forty distinct topic-specific prompts');
+
+const batch100 = lessons.slice(90, 100);
+assert.equal(batch100.length, 10, 'C1 quality batch must include lessons 091–100');
+const examples100 = batch100.flatMap(lesson => lesson.s.map(pair => pair[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
+assert.equal(new Set(examples100).size, 40, 'C1 lessons 091–100 must contain forty distinct Spanish examples');
+const questions100 = batch100.flatMap(lesson => lesson.c.map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
+assert.equal(new Set(questions100).size, 40, 'C1 lessons 091–100 must contain forty distinct topic-specific prompts');
