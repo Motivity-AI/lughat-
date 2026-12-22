@@ -261,6 +261,108 @@ L(60, "Comparer des solutions et faire un choix", [
 ['«Cela dépend de» signifie…',['يعتمد ذلك على','أنا متأكد من','لا علاقة له بـ'],'يعتمد ذلك على','Cette expression introduit le facteur qui influence une situation.'],
 ['Comparer des solutions aide à…',['اختيار الأنسب','تجاهل الاحتياجات','تجنب المعلومات'],'اختيار الأنسب','La comparaison permet d’évaluer les points positifs et négatifs.']
 ])
+,
+
+L(61, "Décrire son logement et les pièces", [
+['un logement','مسكن'],['une pièce','غرفة'],['un couloir','ممر'],['un balcon','شرفة'],['un étage','طابق'],['spacieux','واسع'],['lumineux','مضيء'],['donner sur','يطل على']
+], [
+['Notre appartement donne sur un petit jardin.','تطل شقتنا على حديقة صغيرة.'],['La chambre est lumineuse et assez spacieuse.','الغرفة مضيئة وواسعة إلى حد ما.'],['La cuisine se trouve au bout du couloir.','يقع المطبخ في نهاية الممر.'],['Nous habitons au troisième étage.','نسكن في الطابق الثالث.']
+], [
+['Un logement désigne…',['مسكناً','أثاثاً','فاتورة'],'مسكناً','Logement désigne un lieu où l’on habite.'],
+['«Donner sur un jardin» signifie…',['يطل على حديقة','يدخل إلى الحديقة','يبني حديقة'],'يطل على حديقة','Donner sur indique ce que l’on voit depuis une fenêtre ou un lieu.'],
+['Lumineux décrit un endroit…',['مضيئاً','ضيقاً','صاخباً'],'مضيئاً','Lumineux signifie qui reçoit beaucoup de lumière.'],
+['Un couloir est…',['ممراً','شرفة','سقفاً'],'ممراً','Le couloir relie différentes pièces d’un logement.']
+]),
+L(62, "Signaler un problème dans son appartement", [
+['une fuite d’eau','تسرب مياه'],['un robinet','صنبور'],['une panne','عطل'],['le chauffage','التدفئة'],['un propriétaire','مالك العقار'],['un locataire','مستأجر'],['réparer','يصلح'],['prévenir','يُبلغ']
+], [
+['Il y a une fuite d’eau sous l’évier.','هناك تسرب مياه تحت حوض المطبخ.'],['Le chauffage ne fonctionne plus depuis hier.','لم تعد التدفئة تعمل منذ أمس.'],['Je vais prévenir le propriétaire.','سأبلغ مالك العقار.'],['Un technicien viendra réparer la panne demain.','سيأتي فني لإصلاح العطل غداً.']
+], [
+['Une fuite d’eau est…',['تسرب مياه','انقطاع كهرباء','باب مكسور'],'تسرب مياه','Une fuite désigne un liquide qui s’échappe involontairement.'],
+['Un locataire est…',['مستأجر','مالك العقار','فني صيانة'],'مستأجر','Le locataire habite un logement qu’il loue.'],
+['Prévenir le propriétaire signifie…',['إبلاغ مالك العقار','دفع الإيجار','تغيير الشقة'],'إبلاغ مالك العقار','Prévenir quelqu’un signifie l’informer.'],
+['Une panne est…',['عطل','إصلاح','فاتورة'],'عطل','Une panne est un arrêt ou un mauvais fonctionnement d’un appareil.']
+]),
+L(63, "Commander au restaurant", [
+['la carte','قائمة الطعام'],['un plat du jour','طبق اليوم'],['une entrée','مقبلات'],['un plat principal','طبق رئيسي'],['un dessert','حلوى'],['sans oignons','من دون بصل'],['bien cuit','مطهو جيداً'],['l’addition','الفاتورة']
+], [
+['Je voudrais le plat du jour, s’il vous plaît.','أريد طبق اليوم من فضلكم.'],['Est-ce que ce plat contient des noix ?','هل يحتوي هذا الطبق على مكسرات؟'],['Je préfère la viande bien cuite.','أفضل اللحم مطهواً جيداً.'],['Pourrions-nous avoir l’addition ?','هل يمكننا الحصول على الفاتورة؟']
+], [
+['Le plat du jour est…',['طبق اليوم','الحلوى','قائمة المشروبات'],'طبق اليوم','C’est un plat proposé spécialement ce jour-là.'],
+['«Sans oignons» signifie…',['من دون بصل','مع بصل إضافي','بصل مطهو'],'من دون بصل','Sans exprime l’absence de quelque chose.'],
+['L’addition est…',['الفاتورة','قائمة الطعام','الحجز'],'الفاتورة','On demande l’addition pour payer au restaurant.'],
+['Une entrée est servie généralement…',['قبل الطبق الرئيسي','après le dessert','à la fin du repas'],'قبل الطبق الرئيسي','L’entrée est le premier plat d’un repas.']
+]),
+L(64, "Réserver une chambre d’hôtel", [
+['une chambre simple','غرفة لشخص واحد'],['une chambre double','غرفة مزدوجة'],['la réception','الاستقبال'],['le petit-déjeuner compris','الإفطار مشمول'],['une nuit supplémentaire','ليلة إضافية'],['libérer la chambre','يخلي الغرفة'],['une clé magnétique','بطاقة مفتاح ممغنطة'],['le séjour','الإقامة']
+], [
+['J’ai réservé une chambre double pour deux nuits.','حجزت غرفة مزدوجة لليلتين.'],['Le petit-déjeuner est-il compris dans le prix ?','هل الإفطار مشمول في السعر؟'],['À quelle heure faut-il libérer la chambre ?','في أي ساعة يجب إخلاء الغرفة؟'],['Pourriez-vous ajouter une nuit à mon séjour ?','هل يمكنكم إضافة ليلة إلى إقامتي؟']
+], [
+['Une chambre double est prévue pour…',['deux personnes','une seule personne','six personnes'],'deux personnes','Une chambre double comporte généralement un lit pour deux personnes.'],
+['«Compris dans le prix» signifie…',['مشمول في السعر','يُدفع مرتين','غير متوفر'],'مشمول في السعر','Compris indique que le service est inclus.'],
+['Libérer la chambre signifie…',['إخلاء الغرفة','حجز الغرفة','تنظيف الغرفة'],'إخلاء الغرفة','Le client doit quitter la chambre avant l’heure indiquée.'],
+['Un séjour désigne…',['مدة الإقامة','وسيلة النقل','نوع الطعام'],'مدة الإقامة','Séjour désigne le temps passé dans un lieu.']
+]),
+L(65, "Acheter un billet et comprendre les horaires", [
+['un aller simple','ذهاب فقط'],['un aller-retour','ذهاب وإياب'],['un tarif réduit','سعر مخفض'],['un quai','رصيف محطة'],['l’heure de départ','وقت المغادرة'],['l’heure d’arrivée','وقت الوصول'],['un billet électronique','تذكرة إلكترونية'],['un justificatif','إثبات']
+], [
+['Je voudrais un aller-retour pour Lyon.','أريد تذكرة ذهاب وإياب إلى ليون.'],['Le train part du quai numéro quatre.','ينطلق القطار من الرصيف رقم أربعة.'],['Le tarif réduit est réservé aux étudiants.','السعر المخفض مخصص للطلاب.'],['Vous recevrez votre billet électronique par courriel.','ستتلقون تذكرتكم الإلكترونية عبر البريد الإلكتروني.']
+], [
+['Un aller simple comprend…',['رحلة باتجاه واحد','رحلة ذهاب وإياب','رحلتين دوليتين'],'رحلة باتجاه واحد','Simple indique un trajet sans retour inclus.'],
+['Un quai est…',['رصيف محطة','مكتب تذاكر','مقعد في القطار'],'رصيف محطة','Le quai est l’endroit où les voyageurs attendent le train.'],
+['Un tarif réduit est…',['سعراً مخفضاً','سعراً مضاعفاً','رسماً إضافياً'],'سعراً مخفضاً','Réduit signifie diminué ou moins élevé.'],
+['Un justificatif sert à…',['إثبات معلومة أو حق','حجز مطعم','تغيير موعد القطار'],'إثبات معلومة أو حق','Un justificatif est un document qui prouve une situation.']
+]),
+L(66, "Exprimer ses goûts et ses préférences", [
+['préférer','يفضل'],['avoir un faible pour','يميل إلى / يحب كثيراً'],['ne pas supporter','لا يطيق'],['être passionné par','شغوف بـ'],['ça me plaît','يعجبني ذلك'],['à mon goût','حسب ذوقي'],['plutôt','بالأحرى'],['avoir envie de','يرغب في']
+], [
+['Je préfère les documentaires aux films d’action.','أفضل الأفلام الوثائقية على أفلام الحركة.'],['À mon goût, ce café est un peu trop fort.','حسب ذوقي، هذه القهوة قوية أكثر من اللازم قليلاً.'],['Elle est passionnée par la photographie.','هي شغوفة بالتصوير.'],['J’ai envie de découvrir une nouvelle activité.','أرغب في اكتشاف نشاط جديد.']
+], [
+['«À mon goût» introduit…',['رأياً شخصياً','تعليمة رسمية','موعداً محدداً'],'رأياً شخصياً','L’expression présente une appréciation personnelle.'],
+['Ne pas supporter signifie…',['عدم احتمال شيء','تفضيل شيء','نسيان شيء'],'عدم احتمال شيء','Le verbe supporter peut exprimer la tolérance.'],
+['«Avoir envie de» exprime…',['رغبة','ندماً','حظراً'],'رغبة','Cette expression est suivie d’un nom ou d’un infinitif.'],
+['Être passionné par signifie…',['أن يكون شغوفاً بـ','أن يكون متعباً من','أن يكون مسؤولاً عن'],'أن يكون شغوفاً بـ','Passionné décrit un intérêt très fort.']
+]),
+L(67, "Parler de ses projets et de ses intentions", [
+['avoir l’intention de','ينوي أن'],['prévoir de','يخطط لـ'],['un projet','مشروع'],['bientôt','قريباً'],['à long terme','على المدى الطويل'],['se préparer à','يستعد لـ'],['espérer','يأمل'],['réussir à','ينجح في']
+], [
+['J’ai l’intention de suivre un cours de français.','أنوي متابعة دورة في اللغة الفرنسية.'],['Nous prévoyons de déménager l’année prochaine.','نخطط للانتقال إلى منزل آخر العام القادم.'],['Elle se prépare à passer son examen.','تستعد لأداء امتحانها.'],['J’espère réussir à terminer le projet à temps.','آمل أن أنجح في إنهاء المشروع في الوقت المحدد.']
+], [
+['Avoir l’intention de exprime…',['نية','ذكرى','شرطاً مستحيلاً'],'نية','L’expression indique ce qu’une personne compte faire.'],
+['À long terme signifie…',['على المدى الطويل','في اللحظة نفسها','في الماضي'],'على المدى الطويل','Elle situe un objectif dans une période éloignée.'],
+['Se préparer à signifie…',['الاستعداد لـ','التخلي عن','التأخر عن'],'الاستعداد لـ','Le verbe préparer indique une mise en condition avant une action.'],
+['Réussir à signifie…',['النجاح في','المحاولة دون نتيجة','رفض القيام بـ'],'النجاح في','Réussir à est suivi d’un infinitif ou d’un nom selon le contexte.']
+]),
+L(68, "Comprendre une consigne et demander une explication", [
+['une consigne','تعليمات'],['souligner','يضع خطاً تحت'],['entourer','يحيط بدائرة'],['cocher une case','يضع علامة في مربع'],['compléter une phrase','يكمل جملة'],['un exemple','مثال'],['une précision','توضيح'],['répéter lentement','يعيد ببطء']
+], [
+['Soulignez les verbes au passé composé.','ضعوا خطاً تحت الأفعال في الماضي المركب.'],['Cochez la bonne réponse.','ضعوا علامة أمام الإجابة الصحيحة.'],['Pourriez-vous répéter la consigne plus lentement ?','هل يمكنكم إعادة التعليمات ببطء أكثر؟'],['Je ne comprends pas cette phrase, pourriez-vous donner un exemple ?','لا أفهم هذه الجملة، هل يمكنكم إعطاء مثال؟']
+], [
+['Souligner signifie…',['وضع خط تحت','وضع دائرة حول','حذف'],'وضع خط تحت','Souligner consiste à tracer une ligne sous un mot.'],
+['Cocher une case signifie…',['وضع علامة في مربع','كتابة فقرة','قراءة بصوت مرتفع'],'وضع علامة في مربع','On coche une case pour indiquer un choix.'],
+['Une précision est…',['توضيح','خطأ مطبعي','استراحة'],'توضيح','Une précision rend une information plus claire.'],
+['«Répéter lentement» signifie…',['الإعادة ببطء','الإجابة بسرعة','التوقف عن الشرح'],'الإعادة ببطء','Répéter signifie dire ou faire une nouvelle fois.']
+]),
+L(69, "Faire des achats et demander un échange", [
+['un ticket de caisse','إيصال شراء'],['un article défectueux','سلعة معيبة'],['la politique de retour','سياسة الإرجاع'],['échanger contre','يستبدل بـ'],['rembourser','يرد المبلغ'],['la garantie','الضمان'],['l’emballage d’origine','العبوة الأصلية'],['un délai de retour','مهلة الإرجاع']
+], [
+['J’ai conservé le ticket de caisse.','احتفظت بإيصال الشراء.'],['Cet article est défectueux, je voudrais l’échanger.','هذه السلعة معيبة وأود استبدالها.'],['Quelle est votre politique de retour ?','ما سياسة الإرجاع لديكم؟'],['Le produit est encore sous garantie.','ما زال المنتج ضمن فترة الضمان.']
+], [
+['Un ticket de caisse est…',['إيصال شراء','بطاقة هوية','تذكرة سفر'],'إيصال شراء','Il prouve qu’un achat a été effectué.'],
+['Défectueux signifie…',['معيباً','جديداً تماماً','مخفض السعر'],'معيباً','Un produit défectueux ne fonctionne pas correctement.'],
+['La garantie est…',['الضمان','الإيصال','السعر الأصلي'],'الضمان','Elle couvre certains défauts pendant une période déterminée.'],
+['Échanger contre signifie…',['استبدال بشيء آخر','دفع نقدي فقط','إلغاء الضمان'],'استبدال بشيء آخر','La préposition contre introduit le produit reçu en échange.']
+]),
+L(70, "Réduire les déchets au quotidien", [
+['un emballage','غلاف / عبوة'],['éviter le gaspillage','يتجنب الهدر'],['un sac réutilisable','كيس قابل لإعادة الاستخدام'],['acheter en vrac','يشتري سائبا'],['réparer au lieu de jeter','يصلح بدلاً من الرمي'],['un produit local','منتج محلي'],['économiser l’eau','يوفر المياه'],['une habitude écologique','عادة صديقة للبيئة']
+], [
+['J’utilise un sac réutilisable pour faire les courses.','أستخدم كيساً قابلاً لإعادة الاستخدام للتسوق.'],['Acheter en vrac permet de réduire les emballages.','يساعد الشراء السائب على تقليل العبوات.'],['Nous réparons les objets au lieu de les jeter.','نصلح الأشياء بدلاً من رميها.'],['Économiser l’eau est une habitude écologique importante.','توفير المياه عادة بيئية مهمة.']
+], [
+['Acheter en vrac signifie…',['الشراء دون عبوات فردية كثيرة','الشراء عبر الإنترنت','الشراء بكميات صغيرة معبأة'],'الشراء دون عبوات فردية كثيرة','En vrac désigne des produits vendus sans emballage individuel.'],
+['Réutilisable signifie…',['قابل لإعادة الاستخدام','مخصص للاستعمال مرة واحدة','غير قابل للإصلاح'],'قابل لإعادة الاستخدام','On peut utiliser l’objet plusieurs fois.'],
+['«Au lieu de» introduit…',['بديلاً عن شيء','سبباً مؤكداً','مكاناً بعيداً'],'بديلاً عن شيء','L’expression compare deux actions et indique celle qu’on choisit.'],
+['Une habitude écologique vise à…',['تقليل الأثر على البيئة','زيادة النفايات','إهدار الموارد'],'تقليل الأثر على البيئة','Elle favorise des gestes qui protègent les ressources et l’environnement.']
+])
 
 
 );
