@@ -226,6 +226,20 @@ const placementResult = placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(italianPla
 assert.equal(placementResult.recommendation, 'C1');
 assert.equal(placementResult.passedLevels, 5);
 
+// Regression: five mistakes spread across the 50-question assessment must
+// not collapse a strong learner to A2. Each CEFR band still reaches 90%.
+const fiveMistakes = italianPlacement.map((item, index) =>
+  index % 10 === 0 ? '__intentionally_wrong__' : item.answer
+);
+const fiveMistakesResult = placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(italianPlacement, fiveMistakes);
+assert.equal(fiveMistakesResult.correct, 45);
+assert.equal(fiveMistakesResult.total, 50);
+assert.equal(fiveMistakesResult.percentage, 90);
+assert.equal(fiveMistakesResult.recommendation, 'C1');
+assert.equal(fiveMistakesResult.passedLevels, 5);
+assert.ok(fiveMistakesResult.levelAssessment.every(item => item.percentage === 90 && item.passed));
+
+
 
 // Exercise the real course registry and its serialized dynamic script loader.
 const dynamicWindow = {};
