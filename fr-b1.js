@@ -213,6 +213,108 @@ L(20, "Rédiger une réclamation claire et structurée", [
 ['Une réclamation bien structurée doit…',['عرض الوقائع والطلب بوضوح','insulter le destinataire','éviter toute précision'],'عرض الوقائع والطلب بوضوح','Une demande claire expose le problème, les éléments utiles et la solution souhaitée.'],
 ['«Un délai raisonnable» est…',['مهلة مناسبة ومعقولة','un délai impossible','une absence de date'],'مهلة مناسبة ومعقولة','Raisonnable signifie adapté aux circonstances.']
 ])
+,
+
+L(21, "Le subjonctif après les expressions de nécessité et de sentiment", [
+['il faut que','من الضروري أن'],['il est essentiel que','من الأساسي أن'],['je souhaite que','أتمنى أن'],['je suis heureux que','أنا سعيد بأن'],['il est dommage que','من المؤسف أن'],['une nécessité','ضرورة'],['un souhait','أمنية'],['un sentiment','شعور']
+], [
+['Il faut que nous trouvions une solution rapidement.','من الضروري أن نجد حلاً بسرعة.'],['Je souhaite que tu réussisses ton examen.','أتمنى أن تنجح في امتحانك.'],['Elle est heureuse que son équipe ait gagné.','هي سعيدة بأن فريقها قد فاز.'],['Il est essentiel que chacun participe.','من الأساسي أن يشارك الجميع.']
+], [
+['«Il faut que» est suivi normalement du…',['subjonctif','futur simple','infinitif passé'],'subjonctif','Il faut que exprime une nécessité et introduit le subjonctif.'],
+['Quelle forme complète «Il faut que vous…» ?',['fassiez attention','faites attention','faire attention'],'fassiez attention','Le subjonctif de faire avec vous est fassiez.'],
+['«Je suis heureux que» introduit…',['شعوراً أو حكماً شخصياً','une certitude scientifique neutre','une date'],'شعوراً أو حكماً شخصياً','Les expressions de sentiment sont suivies du subjonctif.'],
+['Le subjonctif exprime souvent…',['الإرادة أو الشعور أو الضرورة','une action passée certaine uniquement','une quantité'],'الإرادة أو الشعور أو الضرورة','Il apparaît après des expressions de volonté, de sentiment, de doute ou de nécessité.']
+]),
+L(22, "Les verbes suivis de prépositions et de l’infinitif", [
+['décider de','يقرر أن'],['réussir à','ينجح في'],['essayer de','يحاول أن'],['s’occuper de','يهتم بـ'],['participer à','يشارك في'],['renoncer à','يتخلى عن'],['avoir envie de','يرغب في'],['être chargé de','يكون مسؤولاً عن']
+], [
+['Nous avons décidé de reporter la réunion.','قررنا تأجيل الاجتماع.'],['Elle a réussi à résoudre le problème.','نجحت في حل المشكلة.'],['Il essaie de comprendre les nouvelles règles.','يحاول فهم القواعد الجديدة.'],['Je m’occupe de préparer les documents.','أتولى إعداد المستندات.']
+], [
+['«Réussir à» est suivi de…',['infinitif','subjonctif obligatoire','nom sans préposition'],'infinitif','Réussir à + infinitif exprime le fait de parvenir à faire quelque chose.'],
+['Quelle construction est correcte ?',['décider de partir','décider à partir','décider partir'],'décider de partir','Le verbe décider se construit ici avec de avant l’infinitif.'],
+['«Renoncer à» signifie…',['يتخلى عن','يبدأ في','يؤكد على'],'يتخلى عن','Renoncer à signifie abandonner un projet ou une possibilité.'],
+['«S’occuper de» signifie…',['يتولى أو يهتم بـ','يتجاهل','يؤجل دون سبب'],'يتولى أو يهتم بـ','Cette expression indique une responsabilité ou une attention portée à quelque chose.']
+]),
+L(23, "Les connecteurs pour structurer une argumentation", [
+['d’une part','من ناحية'],['d’autre part','ومن ناحية أخرى'],['en outre','علاوة على ذلك'],['de plus','بالإضافة إلى ذلك'],['néanmoins','مع ذلك'],['en effet','في الواقع'],['par ailleurs','فضلاً عن ذلك'],['en somme','خلاصة القول']
+], [
+['D’une part, cette solution est économique ; d’autre part, elle est facile à utiliser.','من ناحية، هذا الحل اقتصادي؛ ومن ناحية أخرى، يسهل استخدامه.'],['En outre, le service est disponible le week-end.','علاوة على ذلك، الخدمة متاحة في عطلة نهاية الأسبوع.'],['Le projet est ambitieux ; néanmoins, il reste réalisable.','المشروع طموح؛ ومع ذلك لا يزال قابلاً للتنفيذ.'],['En somme, les avantages sont plus nombreux que les inconvénients.','خلاصة القول، المزايا أكثر من العيوب.']
+], [
+['«D’une part… d’autre part» sert à…',['عرض جانبين من الموضوع','exprimer une date','donner un ordre'],'عرض جانبين من الموضوع','Cette structure organise une présentation en deux aspects.'],
+['«En outre» ajoute…',['معلومة أو حجة إضافية','une opposition obligatoire','une conclusion finale'],'معلومة أو حجة إضافية','En outre est un connecteur d’addition.'],
+['«Néanmoins» exprime…',['تعارضاً أو تحفظاً','une cause','une quantité'],'تعارضاً أو تحفظاً','Néanmoins introduit une nuance ou une opposition.'],
+['«En somme» introduit…',['خلاصة','un exemple initial','une condition'],'خلاصة','En somme résume les idées principales.']
+]),
+L(24, "Exprimer la probabilité, le doute et la certitude", [
+['il est probable que','من المحتمل أن'],['il se peut que','قد يكون'],['je doute que','أشك في أن'],['être certain que','متأكد من أن'],['apparemment','على ما يبدو'],['sans doute','على الأرجح'],['une hypothèse','فرضية'],['une preuve','دليل']
+], [
+['Il est probable que le magasin ferme plus tôt aujourd’hui.','من المحتمل أن يغلق المتجر أبكر اليوم.'],['Je doute qu’il connaisse déjà la réponse.','أشك في أنه يعرف الإجابة بالفعل.'],['Apparemment, le vol a été retardé.','على ما يبدو، تأخرت الرحلة.'],['Nous sommes certains que les documents sont complets.','نحن متأكدون من أن المستندات مكتملة.']
+], [
+['«Je doute que» est normalement suivi du…',['subjonctif','futur simple uniquement','infinitif sans sujet'],'subjonctif','Le doute déclenche généralement l’emploi du subjonctif.'],
+['«Être certain que» exprime…',['يقيناً','شكاً','une interdiction'],'يقيناً','Cette expression affirme une certitude et se construit normalement à l’indicatif.'],
+['«Apparemment» signifie…',['على ما يبدو','بالتأكيد المطلق','على الرغم من'],'على ما يبدو','Apparemment présente une information selon les apparences ou les indices disponibles.'],
+['Une preuve est…',['دليل','احتمال ضعيف','رغبة'],'دليل','Une preuve permet d’établir ou de soutenir un fait.']
+]),
+L(25, "Les expressions de quantité et les proportions", [
+['la plupart de','معظم'],['une minorité de','أقلية من'],['un tiers de','ثلث'],['la moitié de','نصف'],['la totalité de','كامل'],['une quantité importante','كمية كبيرة'],['environ','حوالي'],['près de','قرابة']
+], [
+['La plupart des participants sont arrivés à l’heure.','وصل معظم المشاركين في الوقت المحدد.'],['Un tiers des employés travaille à distance.','يعمل ثلث الموظفين عن بعد.'],['Près de la moitié des réponses sont correctes.','قرابة نصف الإجابات صحيحة.'],['La totalité du budget a été utilisée.','استُخدمت الميزانية بالكامل.']
+], [
+['«La plupart de» signifie…',['معظم','قليل جداً من','لا شيء من'],'معظم','L’expression désigne la majorité d’un ensemble.'],
+['«Un tiers» représente…',['ثلثاً','نصفاً','ربعاً'],'ثلثاً','Un tiers correspond à une partie sur trois.'],
+['«Environ» indique…',['تقريباً','بالضبط دائماً','أقل من صفر'],'تقريباً','Environ introduit une estimation.'],
+['«La totalité» désigne…',['الكامل أو المجموع كله','جزءاً صغيراً','نصف الكمية'],'الكامل أو المجموع كله','La totalité correspond à l’ensemble sans exception.']
+]),
+L(26, "Les pronoms démonstratifs et les comparaisons", [
+['celui-ci','هذا'],['celle-là','تلك'],['ceux qui','أولئك الذين'],['celles dont','أولئك اللواتي'],['le même que','نفس الذي'],['un modèle','طراز أو نموذج'],['une différence','اختلاف'],['un choix similaire','اختيار مشابه']
+], [
+['Ce modèle est moins cher que celui que nous avons vu hier.','هذا الطراز أقل سعراً من الذي رأيناه أمس.'],['Je préfère cette proposition à celle-là.','أفضل هذا الاقتراح على ذلك.'],['Ceux qui arrivent tôt pourront choisir leur place.','أولئك الذين يصلون مبكراً سيتمكنون من اختيار مقاعدهم.'],['Les solutions dont nous parlons sont similaires.','الحلول التي نتحدث عنها متشابهة.']
+], [
+['«Celui-ci» remplace…',['اسماً مذكراً مفرداً','اسم مؤنث جمعاً','فعلاً'],'اسماً مذكراً مفرداً','Celui-ci est un pronom démonstratif masculin singulier.'],
+['«Celles-là» correspond à…',['اسم مؤنث جمع','اسم مذكر مفرد','فعل في الماضي'],'اسم مؤنث جمع','Celles reprend un nom féminin pluriel.'],
+['Les pronoms démonstratifs servent à…',['تجنب تكرار الاسم والإشارة إليه','exprimer le futur','indiquer une cause'],'تجنب تكرار الاسم والإشارة إليه','Ils remplacent un nom déjà connu et permettent de désigner un élément.'],
+['Dans «celui que nous avons vu», «que» introduit…',['جملة صلة','une cause','une condition'],'جملة صلة','Que relie le pronom démonstratif à une proposition relative.']
+]),
+L(27, "Exprimer les changements et les évolutions", [
+['augmenter','يزداد'],['diminuer','ينخفض'],['se développer','يتطور'],['se transformer','يتحول'],['une tendance','اتجاه أو نزعة'],['une évolution','تطور'],['progressivement','تدريجياً'],['au fil du temps','مع مرور الوقت']
+], [
+['Le nombre de visiteurs a augmenté cette année.','ازداد عدد الزوار هذا العام.'],['Les habitudes de consommation se transforment progressivement.','تتحول عادات الاستهلاك تدريجياً.'],['Au fil du temps, le quartier s’est développé.','تطور الحي مع مرور الوقت.'],['Cette tendance devrait continuer dans les prochaines années.','من المتوقع أن يستمر هذا الاتجاه في السنوات المقبلة.']
+], [
+['«Diminuer» signifie…',['ينخفض أو يقل','يزداد','يبقى ثابتاً'],'ينخفض أو يقل','Diminuer signifie devenir moins important ou moins nombreux.'],
+['«Au fil du temps» indique…',['مع مرور الوقت','قبل البداية','في لحظة واحدة'],'مع مرور الوقت','L’expression présente une évolution sur une période.'],
+['Une tendance est…',['اتجاهاً أو نمطاً عاماً','une erreur isolée','un rendez-vous'],'اتجاهاً أو نمطاً عاماً','Une tendance est une direction générale observée.'],
+['«Progressivement» signifie…',['تدريجياً','فجأة','بلا تغيير'],'تدريجياً','Progressivement indique un changement par étapes.']
+]),
+L(28, "Présenter un problème et proposer des solutions", [
+['un obstacle','عائق'],['une difficulté','صعوبة'],['une mesure','إجراء'],['mettre en place','يطبق أو ينشئ'],['une amélioration','تحسين'],['résoudre','يحل'],['tenir compte de','يأخذ في الحسبان'],['une priorité','أولوية']
+], [
+['Le principal obstacle est le manque de temps.','العائق الرئيسي هو نقص الوقت.'],['Nous devons mettre en place une solution durable.','يجب أن نطبق حلاً مستداماً.'],['Cette mesure tient compte des besoins des habitants.','يراعي هذا الإجراء احتياجات السكان.'],['Une meilleure organisation pourrait résoudre une partie du problème.','يمكن لتنظيم أفضل أن يحل جزءاً من المشكلة.']
+], [
+['Mettre en place une mesure signifie…',['تطبيق إجراء أو إنشاؤه','إلغاء كل الخطط','تأجيل القرار فقط'],'تطبيق إجراء أو إنشاؤه','Mettre en place signifie organiser ou commencer à appliquer quelque chose.'],
+['«Tenir compte de» signifie…',['أخذ شيء في الحسبان','تجاهله','الاعتراض عليه دائماً'],'أخذ شيء في الحسبان','L’expression signifie considérer un élément dans une décision.'],
+['Un obstacle est…',['عائق','نتيجة نهائية','مكافأة'],'عائق','Un obstacle empêche ou ralentit une action.'],
+['Une solution durable vise à…',['الاستمرار على المدى الطويل','être utilisée une seule minute','créer un nouveau problème'],'الاستمرار على المدى الطويل','Durable signifie qui peut continuer dans le temps.']
+]),
+L(29, "Comprendre les annonces et les informations publiques", [
+['un communiqué','بيان رسمي'],['une annonce officielle','إعلان رسمي'],['une mise à jour','تحديث'],['un usager','مستخدم خدمة عامة'],['un accès temporaire','دخول مؤقت'],['être reporté','يؤجل'],['être maintenu','يبقى قائماً'],['des travaux','أعمال صيانة أو إنشاء']
+], [
+['La mairie a publié un communiqué concernant les travaux.','نشرت البلدية بياناً بشأن أعمال الصيانة.'],['L’accès au bâtiment sera temporairement limité.','سيكون الدخول إلى المبنى محدوداً مؤقتاً.'],['La réunion est maintenue malgré le changement de salle.','سيظل الاجتماع قائماً رغم تغيير القاعة.'],['Le service sera interrompu pendant deux heures.','ستتوقف الخدمة لمدة ساعتين.']
+], [
+['Un communiqué est…',['بياناً رسمياً أو إعلامياً','une conversation privée','un reçu de paiement'],'بياناً رسمياً أو إعلامياً','Un communiqué transmet une information à un public.'],
+['«Être maintenu» signifie…',['يبقى قائماً','يُلغى','يُنسى'],'يبقى قائماً','Maintenir signifie conserver ou garder en vigueur.'],
+['«Temporairement» signifie…',['مؤقتاً','نهائياً','بشكل دائم'],'مؤقتاً','Temporaire indique une durée limitée.'],
+['Un usager est…',['مستخدم خدمة أو مرفق','الموظف الذي يعلن فقط','صاحب المبنى دائماً'],'مستخدم خدمة أو مرفق','Un usager utilise un service public ou un équipement.']
+]),
+L(30, "Préparer et présenter un exposé structuré", [
+['une introduction','مقدمة'],['un développement','عرض أو متن'],['une conclusion','خاتمة'],['un support visuel','وسيلة بصرية'],['illustrer un propos','يدعم فكرة بمثال'],['un plan détaillé','خطة مفصلة'],['prendre la parole','يتحدث أمام الآخرين'],['s’adresser au public','يخاطب الجمهور']
+], [
+['Je commencerai par une courte introduction.','سأبدأ بمقدمة قصيرة.'],['Un graphique permet d’illustrer les résultats.','يسمح الرسم البياني بتوضيح النتائج.'],['Il est utile de suivre un plan détaillé.','من المفيد اتباع خطة مفصلة.'],['Pour conclure, je résumerai les idées principales.','في الختام، سألخص الأفكار الرئيسية.']
+], [
+['Un exposé structuré comprend généralement…',['مقدمة وعرضاً وخاتمة','une liste de mots sans ordre','une conclusion uniquement'],'مقدمة وعرضاً وخاتمة','Une présentation organisée guide le public du sujet vers les conclusions.'],
+['Illustrer un propos signifie…',['توضيح فكرة بمثال أو صورة','cacher une information','changer de sujet'],'توضيح فكرة بمثال أو صورة','Illustrer rend une idée plus claire grâce à un exemple ou un support.'],
+['«Prendre la parole» signifie…',['التحدث أمام الآخرين','écouter sans intervenir','écrire un rapport'],'التحدث أمام الآخرين','L’expression signifie commencer à parler dans un groupe ou devant un public.'],
+['Une conclusion sert à…',['تلخيص الأفكار وإنهاء العرض','introduire un nouveau sujet sans lien','présenter les salutations initiales'],'تلخيص الأفكار وإنهاء العرض','La conclusion clôt l’exposé et rappelle les points essentiels.']
+])
 
 );
 })();
