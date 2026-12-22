@@ -22,7 +22,7 @@ L(1, "Les pronoms relatifs simples : qui, que et où", [
 ['Choisissez la phrase correcte.',['Le projet qui commence demain est important.','Le projet que commence demain est important.','Le projet où commence demain est important.'],'Le projet qui commence demain est important.','Le projet est le sujet du verbe commencer : on utilise qui.']
 ]),
 L(2, "Imparfait et passé composé dans un récit", [
-['autrefois','في الماضي',''],['à ce moment-là','في تلك اللحظة'],['pendant que','بينما'],['soudain','فجأة'],['un souvenir','ذكرى'],['un événement','حدث'],['avoir lieu','يقع أو يُقام'],['se rendre compte','يدرك']
+['autrefois','في الماضي'],['à ce moment-là','في تلك اللحظة'],['pendant que','بينما'],['soudain','فجأة'],['un souvenir','ذكرى'],['un événement','حدث'],['avoir lieu','يقع أو يُقام'],['se rendre compte','يدرك']
 ], [
 ['Quand j’étais étudiant, je prenais le bus tous les jours.','عندما كنت طالباً، كنت أستقل الحافلة كل يوم.'],['Hier, je marchais dans la rue quand il a commencé à pleuvoir.','بالأمس كنت أمشي في الشارع عندما بدأ المطر.'],['Pendant que nous parlions, le directeur est arrivé.','بينما كنا نتحدث، وصل المدير.'],['Je me suis rendu compte que j’avais oublié mon portefeuille.','أدركت أنني نسيت محفظتي.']
 ], [
