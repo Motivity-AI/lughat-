@@ -1008,6 +1008,14 @@ function vLesson(){
 }
 
 function vPlace(){
+  if(place.error){
+    return `<div class="res"><div class="em">🛡️</div>
+      <h1>لم نتمكن من تقييم مستواك بدقة</h1>
+      <p style="color:var(--mute);line-height:1.9">${esc(place.error)}</p>
+      <button class="go" data-a="place">إعادة المحاولة</button>
+      <button class="go secondary" style="margin-top:8px" data-a="home">العودة للرئيسية</button>
+    </div>`;
+  }
   const total=place.questions.length;
   if(place.done){
     const lv=S.recLv,pct=Math.round(place.score/total*100);
@@ -1201,17 +1209,19 @@ const A={
   },
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
-    let questions=PLACEMENT.map((q,i)=>({q:q.q,o:q.o,a:q.a,level:ORD[Math.floor(i/5)]}));
-    if(window.LUGHAT_PLACEMENT_ENGINE){
-      try{
-        const groups=Object.fromEntries(ORD.map(level=>[level,ALL.filter(item=>item.lv===level)]));
-        questions=window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:10})
-          .map(item=>({q:item.q,o:shuffle(item.options),a:item.answer,level:item.level,lessonId:item.lessonId}));
-      }catch(error){
-        console.warn('تعذر بناء اختبار المنهج؛ سيتم استخدام الاختبار الاحتياطي:',error);
-      }
+    let questions=[];
+    let error='';
+    try{
+      if(!window.LUGHAT_PLACEMENT_ENGINE)throw new Error('محرك تحديد المستوى غير متاح');
+      const groups=Object.fromEntries(ORD.map(level=>[level,ALL.filter(item=>item.lv===level)]));
+      questions=window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:10})
+        .map(item=>({q:item.q,o:shuffle(item.options),a:item.answer,level:item.level,lessonId:item.lessonId}));
+      if(questions.length!==ORD.length*10)throw new Error('الاختبار لا يحتوي على عينة كافية لكل مستوى');
+    }catch(cause){
+      console.error('Placement assessment unavailable:',cause);
+      error='تعذر إعداد اختبار موثوق لجميع المستويات. لم نحدد مستواك ولن نستخدم اختباراً مختصراً قد يعطي نتيجة مضللة. حاول مجدداً بعد تحديث المنهج.';
     }
-    place={i:0,score:0,done:false,answers:[],questions};
+    place={i:0,score:0,done:false,answers:[],questions,error};
     sel=null;view='place';render();
   },
   pickp(v){sel=place.questions[place.i].o[+v];render()},
@@ -1223,15 +1233,9 @@ const A={
     if(place.i+1<place.questions.length)place.i++;
     else{
       place.done=true;
-      if(window.LUGHAT_PLACEMENT_ENGINE){
-        try{
-          place.levelResult=window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers);
-          S.recLv=place.levelResult.recommendation;
-        }catch(error){
-          console.warn('تعذر تحليل نتائج تحديد المستوى:',error);
-          S.recLv=ORD[Math.min(4,Math.floor(place.score/5))];
-        }
-      }else S.recLv=ORD[Math.min(4,Math.floor(place.score/5))];
+      if(!window.LUGHAT_PLACEMENT_ENGINE)throw new Error('Placement engine unavailable');
+      place.levelResult=window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers);
+      S.recLv=place.levelResult.recommendation;
       S.activeLv=S.recLv;
       addXP(place.score*6);
     }
