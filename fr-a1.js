@@ -946,4 +946,109 @@ L(90, 'Décrire une personne — وصف الأشخاص', [
 ])
 );
 
+
+/* Foundation batch 091–100: useful services, feelings and integrated A1 communication. */
+window.LESSONS_A1.push(
+L(91, 'Les verbes faire, prendre et mettre — أفعال faire و prendre و mettre', [
+['faire','يفعل / يصنع'],['prendre','يأخذ'],['mettre','يضع / يرتدي'],['je fais','أفعل'],['je prends','آخذ'],['je mets','أضع'],['un choix','اختيار'],['ensemble','معاً']
+], [
+['Je fais mes devoirs après le cours.','أؤدي واجباتي بعد الدرس.'],['Nous prenons le métro à huit heures.','نستقل المترو في الثامنة.'],['Elle met son manteau avant de sortir.','ترتدي معطفها قبل الخروج.'],['Ils font du sport ensemble.','يمارسون الرياضة معاً.']
+], [
+['« Prendre le métro » تعني…',['يستقل المترو','يشتري المترو','ينظف المترو'],'يستقل المترو','Prendre le métro تعبير شائع لاستخدام المترو.'],
+['ما معنى «mettre»؟',['يضع / يرتدي','يأخذ','يفعل'],'يضع / يرتدي','Mettre تعني وضع شيء أو ارتداءه بحسب السياق.'],
+['« Je fais mes devoirs » تعني…',['أؤدي واجباتي','أشتري كتبي','أذهب إلى المدرسة'],'أؤدي واجباتي','Faire mes devoirs تعني القيام بالواجبات الدراسية.'],
+['« Ensemble » تعني…',['معاً','وحدي','غداً'],'معاً','Ensemble تعني القيام بشيء مع الآخرين.']
+]),
+L(92, 'Chez le coiffeur — عند الحلاق', [
+['un coiffeur','حلاق'],['une coiffeuse','مصففة شعر'],['les cheveux','الشعر'],['couper','يقص'],['court','قصير'],['long','طويل'],['une coupe','قَصّة شعر'],['un rendez-vous','موعد']
+], [
+['Je voudrais couper mes cheveux.','أود قص شعري.'],['J’ai rendez-vous chez le coiffeur à dix heures.','لدي موعد عند الحلاق في العاشرة.'],['Je préfère les cheveux courts.','أفضل الشعر القصير.'],['Cette coupe me plaît beaucoup.','تعجبني قصة الشعر هذه كثيراً.']
+], [
+['« Les cheveux » تعني…',['الشعر','الوجه','اليدين'],'الشعر','Cheveux هي كلمة الشعر في الفرنسية.'],
+['كيف تقول «أود قص شعري»؟',['Je voudrais couper mes cheveux.','Je voudrais acheter un billet.','Je voudrais fermer la porte.'],'Je voudrais couper mes cheveux.','Couper تعني يقص، وmes cheveux تعني شعري.'],
+['« Court » تعني…',['قصير','طويل','مبلل'],'قصير','Court هو المذكر من صفة قصير.'],
+['أين لديه موعد؟',['عند الحلاق','في البنك','في المطار'],'عند الحلاق','Chez le coiffeur تعني عند الحلاق.']
+]),
+L(93, 'Au magasin : échanger et retourner — الاستبدال والإرجاع في المتجر', [
+['échanger','يستبدل'],['retourner','يعيد / يرجع'],['un reçu','إيصال'],['un remboursement','استرداد المال'],['la taille','المقاس'],['la couleur','اللون'],['défectueux / défectueuse','معيب'],['garder','يحتفظ']
+], [
+['Je voudrais échanger cette chemise.','أود استبدال هذا القميص.'],['Voici le reçu de mon achat.','هذا إيصال مشترياتي.'],['La fermeture est défectueuse.','السحّاب معيب.'],['Est-ce que je peux obtenir un remboursement ?','هل يمكنني استرداد المبلغ؟']
+], [
+['« Un reçu » تعني…',['إيصال','حقيبة','مقاس'],'إيصال','Reçu هو مستند يثبت عملية الشراء.'],
+['« Échanger » تعني…',['يستبدل','يحتفظ','يستريح'],'يستبدل','Échanger تعني استبدال شيء بآخر.'],
+['ما معنى «défectueux»؟',['معيب','جديد','مجاني'],'معيب','Défectueux يصف شيئاً لا يعمل كما ينبغي.'],
+['« Un remboursement » هو…',['استرداد المال','خصم إضافي','إيصال شراء'],'استرداد المال','Remboursement تعني إعادة المبلغ المدفوع.']
+]),
+L(94, 'Les émotions et les sentiments — المشاعر والأحاسيس', [
+['content / contente','راضٍ / راضية'],['heureux / heureuse','سعيد / سعيدة'],['triste','حزين'],['fatigué / fatiguée','متعب / متعبة'],['inquiet / inquiète','قلق / قلقة'],['surpris / surprise','متفاجئ / متفاجئة'],['avoir peur','يخاف'],['être en colère','غاضب']
+], [
+['Je suis très heureux aujourd’hui.','أنا سعيد جداً اليوم.'],['Elle est fatiguée après le travail.','هي متعبة بعد العمل.'],['Nous sommes inquiets pour notre ami.','نحن قلقون على صديقنا.'],['Il a peur des chiens.','هو يخاف من الكلاب.']
+], [
+['« Fatiguée » تعني…',['متعبة','سعيدة','متفاجئة'],'متعبة','Fatiguée هي صيغة المؤنث من fatigué.'],
+['كيف نقول «يخاف»؟',['avoir peur','être content','être surpris'],'avoir peur','Avoir peur تعبير يعني الشعور بالخوف.'],
+['« En colère » تعني…',['غاضب','هادئ','سعيد'],'غاضب','Être en colère تعني أن الشخص غاضب.'],
+['« Inquiet » تعني…',['قلق','مرتاح','مندهش'],'قلق','Inquiet تصف شخصاً يشعر بالقلق.']
+]),
+L(95, 'Demander de l’aide — طلب المساعدة', [
+['au secours !','النجدة!'],['aidez-moi','ساعدوني'],['un problème','مشكلة'],['perdu / perdue','تائه / تائهة'],['une adresse','عنوان'],['un téléphone','هاتف'],['la police','الشرطة'],['un hôpital','مستشفى']
+], [
+['Excusez-moi, je suis perdu.','عذراً، أنا تائه.'],['Pouvez-vous m’aider à trouver cette adresse ?','هل يمكنكم مساعدتي في العثور على هذا العنوان؟'],['Appelez la police, s’il vous plaît.','اتصلوا بالشرطة من فضلكم.'],['Où se trouve l’hôpital le plus proche ?','أين يقع أقرب مستشفى؟']
+], [
+['« Aidez-moi » تعني…',['ساعدوني','اتبعوني','انتظروني'],'ساعدوني','Aidez-moi صيغة أمر مهذبة للجمع مع طلب المساعدة.'],
+['« Perdu » تعني…',['تائه','سعيد','مشغول'],'تائه','Perdu تصف شخصاً لا يعرف مكانه أو طريقه.'],
+['كيف تسأل عن أقرب مستشفى؟',['Où se trouve l’hôpital le plus proche ?','Combien coûte ce livre ?','Quand arrive le train ?'],'Où se trouve l’hôpital le plus proche ?','Le plus proche تعني الأقرب.'],
+['« Au secours ! » تستخدم عند…',['طلب النجدة','الترحيب بصديق','شراء تذكرة'],'طلب النجدة','Au secours صيحة طلب المساعدة العاجلة.']
+]),
+L(96, 'Les petits messages — الرسائل القصيرة', [
+['un message','رسالة'],['bonjour','مرحباً'],['à bientôt','إلى اللقاء قريباً'],['merci','شكراً'],['désolé','آسف'],['je suis en retard','أنا متأخر'],['j’arrive','أنا قادم'],['à demain','إلى الغد']
+], [
+['Bonjour, je suis en retard de dix minutes.','مرحباً، سأتأخر عشر دقائق.'],['Désolé, je ne peux pas venir ce soir.','آسف، لا أستطيع المجيء هذا المساء.'],['Merci pour ton message !','شكراً على رسالتك!'],['J’arrive dans cinq minutes.','سأصل خلال خمس دقائق.']
+], [
+['« Je suis en retard » تعني…',['أنا متأخر','أنا مبكر','أنا مريض'],'أنا متأخر','En retard تعني متأخراً عن الموعد.'],
+['« J’arrive » تعني…',['أنا قادم / سأصل','أنا أغادر غداً','أنا أنتظر'],'أنا قادم / سأصل','Arriver تعني الوصول، وj’arrive تعني أنا في الطريق أو سأصل.'],
+['« À demain » تعني…',['إلى الغد','إلى الأبد','إلى المساء'],'إلى الغد','Demain تعني غداً.'],
+['ما العبارة المناسبة للاعتذار؟',['Désolé','À bientôt','Bonjour'],'Désolé','Désolé تعني آسف وتستخدم للاعتذار.']
+]),
+L(97, 'Organiser une sortie — تنظيم نزهة أو لقاء', [
+['une sortie','نزهة / خرجة'],['un parc','حديقة عامة'],['un cinéma','سينما'],['se retrouver','يلتقي'],['proposer','يقترح'],['samedi soir','مساء السبت'],['à quelle heure ?','في أي ساعة؟'],['ça marche','اتفقنا / مناسب']
+], [
+['On se retrouve au parc samedi ?','هل نلتقي في الحديقة يوم السبت؟'],['Je te propose d’aller au cinéma.','أقترح عليك الذهاب إلى السينما.'],['À quelle heure est-ce qu’on se retrouve ?','في أي ساعة نلتقي؟'],['D’accord, ça marche !','حسناً، اتفقنا!']
+], [
+['« Une sortie » تعني…',['نزهة أو خرجة','امتحان','فاتورة'],'نزهة أو خرجة','Sortie تعني نشاطاً خارج المنزل أو لقاءً ترفيهياً.'],
+['« Se retrouver » تعني…',['يلتقي','يستيقظ','يشتري'],'يلتقي','Se retrouver تعني الالتقاء في مكان أو وقت متفق عليه.'],
+['« Ça marche » في الحوار تعني…',['اتفقنا','لا أفهم','أنا متعب'],'اتفقنا','Ça marche تعبير غير رسمي للموافقة.'],
+['أين سيلتقيان؟',['في الحديقة','في البنك','في المطار'],'في الحديقة','Au parc تعني في الحديقة العامة.']
+]),
+L(98, 'Les verbes irréguliers essentiels — أهم الأفعال غير المنتظمة', [
+['être','يكون'],['avoir','يملك / لديه'],['aller','يذهب'],['faire','يفعل'],['venir','يأتي'],['prendre','يأخذ'],['vouloir','يريد'],['pouvoir','يستطيع']
+], [
+['Je suis étudiant et j’ai vingt ans.','أنا طالب وعمري عشرون عاماً.'],['Nous allons au marché et nous faisons les courses.','نذهب إلى السوق ونتسوق.'],['Elle vient avec nous et prend le bus.','تأتي معنا وتستقل الحافلة.'],['Ils veulent apprendre et peuvent étudier ici.','يريدون التعلم ويستطيعون الدراسة هنا.']
+], [
+['« Nous allons » من الفعل…',['aller','venir','avoir'],'aller','Allons هو تصريف aller مع nous.'],
+['« J’ai vingt ans » تعني…',['عمري عشرون عاماً','لدي عشرون كتاباً','أنا في العشرين من الشهر'],'عمري عشرون عاماً','في الفرنسية نستخدم avoir للتعبير عن العمر.'],
+['« Elle vient » تعني…',['هي تأتي','هي تذهب','هي تأخذ'],'هي تأتي','Vient هو تصريف venir مع elle.'],
+['« Ils peuvent » تعني…',['هم يستطيعون','هم يريدون','هم يملكون'],'هم يستطيعون','Peuvent هو تصريف pouvoir مع ils.']
+]),
+L(99, 'Un dialogue au quotidien — حوار يومي متكامل', [
+['bonjour','مرحباً'],['comment allez-vous ?','كيف حالكم؟'],['je voudrais','أود'],['s’il vous plaît','من فضلكم'],['combien','كم'],['où','أين'],['merci beaucoup','شكراً جزيلاً'],['bonne journée','يوماً سعيداً']
+], [
+['Bonjour, je voudrais un café, s’il vous plaît.','مرحباً، أود قهوة من فضلك.'],['Combien coûte ce café ?','كم سعر هذه القهوة؟'],['Où sont les toilettes, s’il vous plaît ?','أين دورة المياه من فضلك؟'],['Merci beaucoup et bonne journée !','شكراً جزيلاً ويوماً سعيداً!']
+], [
+['« Je voudrais » تعني…',['أود','لا أستطيع','أنا أذهب'],'أود','Je voudrais صيغة مهذبة لطلب شيء.'],
+['كيف تسأل عن السعر؟',['Combien coûte… ?','Où sont… ?','Comment allez-vous ?'],'Combien coûte… ?','Combien coûte تسأل عن ثمن شيء.'],
+['« Où » تعني…',['أين','متى','لماذا'],'أين','Où تستخدم للسؤال عن المكان.'],
+['ما العبارة المناسبة لإنهاء الحوار بأدب؟',['Bonne journée','Au secours','Je suis perdu'],'Bonne journée','Bonne journée تعني يوماً سعيداً وتستخدم عند الوداع.']
+]),
+L(100, 'Bilan A1 : communiquer avec confiance — مراجعة A1 والتواصل بثقة', [
+['se présenter','يعرّف بنفسه'],['poser une question','يطرح سؤالاً'],['comprendre','يفهم'],['répondre','يجيب'],['demander','يطلب / يسأل'],['expliquer','يشرح'],['répéter','يعيد'],['communiquer','يتواصل']
+], [
+['Bonjour, je m’appelle Lina et j’habite à Lyon.','مرحباً، اسمي لينا وأسكن في ليون.'],['Je voudrais un billet pour Paris, s’il vous plaît.','أود تذكرة إلى باريس من فضلك.'],['Pouvez-vous répéter plus lentement ?','هل يمكنكم الإعادة ببطء أكثر؟'],['Merci, j’ai compris. Bonne journée !','شكراً، لقد فهمت. يوماً سعيداً!']
+], [
+['كيف تبدأ بتقديم نفسك؟',['Bonjour, je m’appelle…','Combien coûte… ?','Où est la gare ?'],'Bonjour, je m’appelle…','Je m’appelle هي صيغة أساسية لذكر الاسم.'],
+['ما العبارة التي تطلب بها الإعادة ببطء؟',['Pouvez-vous répéter plus lentement ?','Je prends le train.','Il fait beau.'],'Pouvez-vous répéter plus lentement ?','Répéter تعني الإعادة، وplus lentement تعني ببطء أكثر.'],
+['« J’ai compris » تعني…',['لقد فهمت','لقد نسيت','أنا متأخر'],'لقد فهمت','Compris هو اسم المفعول من comprendre.'],
+['ما الذي يعبّر عن تواصل مهذب؟',['s’il vous plaît','jamais','en colère'],'s’il vous plaît','S’il vous plaît تضيف الأدب والاحترام إلى الطلب.']
+])
+);
+
 })();
