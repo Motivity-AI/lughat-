@@ -3,11 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>لغات | Languages</title>
+<title>لغات | LUGHAT GLOBAL — تعلّم اللغات</title>
+<meta name="description" content="LUGHAT GLOBAL منصة تفاعلية لتعلّم اللغات من A1 إلى C1، مع دروس ومفردات وتمارين ونطق صوتي وتتبع للتقدم.">
+<meta name="application-name" content="LUGHAT GLOBAL">
+<meta name="apple-mobile-web-app-title" content="LUGHAT">
 <meta name="theme-color" content="#1F5FBF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1726" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://motivity-ai.github.io/lughat-/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LUGHAT GLOBAL">
+<meta property="og:title" content="LUGHAT GLOBAL — تعلّم اللغات">
+<meta property="og:description" content="تعلّم اللغات خطوة بخطوة عبر مناهج CEFR، وتمارين تفاعلية، ونطق صوتي، وتتبع لتقدمك.">
+<meta property="og:url" content="https://motivity-ai.github.io/lughat-/">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LUGHAT GLOBAL — تعلّم اللغات">
+<meta name="twitter:description" content="منصة تفاعلية لتعلّم اللغات من A1 إلى C1.">
 <link rel="manifest" href="./manifest.webmanifest">
-
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -24,6 +41,8 @@ button:disabled{cursor:not-allowed}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* ===== LOGO ===== */
+.skip-link{position:fixed;top:8px;right:8px;z-index:10000;transform:translateY(-160%);background:var(--s);color:var(--ink);border:2px solid var(--pri);border-radius:10px;padding:10px 14px;font-weight:800;text-decoration:none}.skip-link:focus{transform:translateY(0)}
+#app:focus{outline:none}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:26px;color:var(--pri);line-height:1}
 .logo-mark{width:44px;height:44px;flex-shrink:0;border-radius:12px;box-shadow:0 5px 0 var(--prid);animation:logoPulse 3.5s ease-in-out infinite}
 @keyframes logoPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
@@ -193,7 +212,9 @@ h1{font-size:21px;margin:0 0 16px}
 </style>
 </head>
 <body>
-<div id="app"></div>
+<a class="skip-link" href="#app">تجاوز إلى المحتوى الرئيسي</a>
+<main id="app" tabindex="-1" aria-label="منصة لغات لتعلّم اللغات"></main>
+<noscript><div lang="ar" dir="rtl" style="max-width:540px;margin:24px auto;padding:18px;font-family:Tahoma,sans-serif;line-height:1.9"><h1>لغات | LUGHAT GLOBAL</h1><p>لتشغيل الدروس والتدريبات وحفظ التقدم، يرجى تفعيل JavaScript في المتصفح.</p></div></noscript>
 
 <script src="a1.js"></script>
 <script src="a2.js"></script>

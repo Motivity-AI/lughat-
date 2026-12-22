@@ -1,0 +1,37 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+
+const root = new URL('../', import.meta.url);
+const read = path => fs.readFileSync(new URL(path, root), 'utf8');
+const html = read('index.html');
+const catalogue = JSON.parse(read('languages.json'));
+const sw = read('sw.js');
+
+for (const [label, pattern] of [
+  ['Arabic document language and direction', /<html lang="ar" dir="rtl">/],
+  ['descriptive page title', /<title>[^<]*LUGHAT GLOBAL/],
+  ['search description', /<meta name="description" content="[^"]{40,}">/],
+  ['canonical URL', /<link rel="canonical" href="https:\/\/motivity-ai\.github\.io\/lughat-\/">/],
+  ['Open Graph title and description', /<meta property="og:title"/],
+  ['social preview URL', /<meta property="og:url"/],
+  ['font preconnect', /<link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin>/],
+  ['accessible skip link', /<a class="skip-link" href="#app">/],
+  ['main landmark', /<main id="app" tabindex="-1" aria-label=/],
+  ['no-script fallback', /<noscript>[\s\S]*?JavaScript[\s\S]*?<\/noscript>/]
+]) assert.match(html, pattern, `Missing ${label}`);
+
+const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
+assert.ok(appShell, 'Service worker app shell must be declared');
+const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
+assert.match(sw, /const CACHE_NAME = 'lughat-app-v\d+';/, 'Cache version must be explicit');
+for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'manifest.webmanifest', 'icon.svg']) {
+  assert.ok(cached.has(shared), `Offline shell is missing shared asset: ${shared}`);
+}
+for (const language of catalogue.languages.filter(item => item.status === 'available')) {
+  for (const file of Object.values(language.courseFiles || {})) {
+    assert.ok(cached.has(file), `Offline shell is missing published course file: ${file}`);
+    assert.ok(fs.existsSync(new URL(file, root)), `Published course file does not exist: ${file}`);
+  }
+}
+assert.ok(cached.has('es-a1.js') && cached.has('es-c1.js'), 'All Spanish course levels must be pre-cached');
+console.log(`App shell validated: ${cached.size} assets, ${catalogue.languages.filter(item => item.status === 'available').length} published languages.`);
