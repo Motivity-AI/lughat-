@@ -211,4 +211,109 @@ L(20, 'Demander son chemin — السؤال عن الطريق', [
 ['« Traverser » تعني…',['يعبر','ينعطف','يتوقف'],'يعبر','Traverser تعني عبور شارع أو مكان.']
 ])
 );
+
+/* Foundation batch 021–030: everyday routines, family, food and practical communication. */
+window.LESSONS_A1.push(
+L(21, 'La famille et les proches — الأسرة والأقارب', [
+['la famille','الأسرة'],['les parents','الوالدان'],['le père','الأب'],['la mère','الأم'],['le frère','الأخ'],['la sœur','الأخت'],['le fils','الابن'],['la fille','الابنة']
+], [
+['Ma famille habite à Lyon.','تعيش أسرتي في ليون.'],['Mon père travaille à l’hôpital.','يعمل أبي في المستشفى.'],['J’ai deux sœurs et un frère.','لدي أختان وأخ واحد.'],['Leur fille va à l’école.','ابنتهما تذهب إلى المدرسة.']
+], [
+['« La mère » تعني…',['الأم','الأخت','الابنة'],'الأم','Mère هي الأم.'],
+['كيف تقول «أخي»؟',['mon frère','ma sœur','mon père'],'mon frère','Frère اسم مذكر، ومع mon نقول mon frère.'],
+['« Les parents » تعني…',['الوالدان','الأطفال','الأصدقاء'],'الوالدان','Parents تعني الأب والأم معاً.'],
+['« J’ai deux sœurs » تعني…',['لدي أختان','لدي أخوان','لدي ابنتان'],'لدي أختان','Deux تعني اثنين وsœurs تعني أخوات.']
+]),
+L(22, 'La routine quotidienne — الروتين اليومي', [
+['se réveiller','يستيقظ'],['se lever','ينهض من السرير'],['se laver','يغتسل'],['s’habiller','يرتدي ملابسه'],['prendre le petit-déjeuner','يتناول الإفطار'],['partir','يغادر'],['rentrer','يعود إلى المنزل'],['se coucher','يذهب إلى النوم']
+], [
+['Je me réveille à sept heures.','أستيقظ في الساعة السابعة.'],['Elle prend le petit-déjeuner avec ses enfants.','تتناول الإفطار مع أطفالها.'],['Nous rentrons à la maison après le travail.','نعود إلى المنزل بعد العمل.'],['Ils se couchent assez tôt.','يذهبون إلى النوم مبكراً إلى حد ما.']
+], [
+['« Se réveiller » تعني…',['يستيقظ','يعمل','يطبخ'],'يستيقظ','Se réveiller هو الاستيقاظ من النوم.'],
+['متى يتناول الشخص الإفطار في المثال؟',['مع أطفاله','بعد منتصف الليل','في المدرسة'],'مع أطفاله','الجملة تقول avec ses enfants أي مع أطفاله.'],
+['« Rentrer à la maison » تعني…',['العودة إلى المنزل','مغادرة المدينة','فتح الباب'],'العودة إلى المنزل','Rentrer تعني الرجوع، وmaison تعني المنزل.'],
+['« Se coucher » تعني…',['الذهاب إلى النوم','الاستيقاظ','ارتداء الملابس'],'الذهاب إلى النوم','Se coucher تعبير عن الذهاب إلى الفراش.']
+]),
+L(23, 'Les repas et les aliments — الوجبات والأطعمة', [
+['le petit-déjeuner','وجبة الإفطار'],['le déjeuner','وجبة الغداء'],['le dîner','وجبة العشاء'],['le pain','الخبز'],['le fromage','الجبن'],['les légumes','الخضروات'],['les fruits','الفواكه'],['l’eau','الماء']
+], [
+['Je mange du pain et du fromage le matin.','آكل الخبز والجبن صباحاً.'],['Nous prenons le déjeuner à midi.','نتناول الغداء عند الظهر.'],['Elle achète des fruits au marché.','تشتري الفواكه من السوق.'],['Pour le dîner, je voudrais de la soupe.','أود حساءً على العشاء.']
+], [
+['« Le déjeuner » هو…',['الغداء','الإفطار','العشاء'],'الغداء','Déjeuner تعني وجبة الغداء.'],
+['ما معنى «les légumes»؟',['الخضروات','الفواكه','الحلويات'],'الخضروات','Légumes هي الخضروات.'],
+['« Je voudrais de l’eau » تعني…',['أود بعض الماء','أنا أبيع الماء','الماء بارد'],'أود بعض الماء','Je voudrais صيغة مهذبة للتعبير عن الرغبة.'],
+['متى يتناولون الغداء في المثال؟',['عند الظهر','في المساء','عند الفجر'],'عند الظهر','À midi تعني عند الظهر.']
+]),
+L(24, 'Au café et au restaurant — في المقهى والمطعم', [
+['la carte','قائمة الطعام'],['une table','طاولة'],['une réservation','حجز'],['commander','يطلب'],['l’addition','الفاتورة'],['un serveur','نادل'],['une boisson','مشروب'],['le pourboire','إكرامية']
+], [
+['Une table pour deux, s’il vous plaît.','طاولة لشخصين من فضلك.'],['Nous avons une réservation à huit heures.','لدينا حجز في الساعة الثامنة.'],['Je voudrais commander un café.','أود طلب قهوة.'],['L’addition, s’il vous plaît.','الفاتورة من فضلك.']
+], [
+['« L’addition » تعني…',['الفاتورة','قائمة الطعام','الحجز'],'الفاتورة','Addition هي الفاتورة في المطعم.'],
+['كيف تطلب طاولة لشخصين؟',['Une table pour deux','Deux cafés à emporter','La carte, merci'],'Une table pour deux','Pour deux تعني لشخصين.'],
+['« Commander » تعني…',['يطلب','يدفع','يحجز'],'يطلب','Commander تُستخدم لطلب الطعام أو الشراب.'],
+['« Une réservation » هي…',['حجز','وجبة','إكرامية'],'حجز','Réservation تعني حجز طاولة أو موعد.']
+]),
+L(25, 'Les vêtements et les couleurs — الملابس والألوان', [
+['un pantalon','بنطال'],['une chemise','قميص'],['une robe','فستان'],['une veste','سترة'],['des chaussures','أحذية'],['noir / noire','أسود / سوداء'],['blanc / blanche','أبيض / بيضاء'],['rouge','أحمر']
+], [
+['Je porte une chemise blanche.','أرتدي قميصاً أبيض.'],['Elle achète une robe rouge.','تشتري فستاناً أحمر.'],['Mes chaussures sont noires.','حذائي أسود.'],['Il met une veste avant de sortir.','يرتدي سترة قبل الخروج.']
+], [
+['« Une robe » تعني…',['فستان','قميص','حذاء'],'فستان','Robe اسم مؤنث معناه فستان.'],
+['ما لون «rouge»؟',['أحمر','أبيض','أسود'],'أحمر','Rouge تعني اللون الأحمر.'],
+['« Je porte » تعني…',['أرتدي','أشتري','أغسل'],'أرتدي','Porter تعني يرتدي أو يحمل بحسب السياق.'],
+['لماذا جاءت «noires» في المثال؟',['لأن chaussures جمع مؤنث','لأن pantalon مفرد','لأن اللون لا يتغير'],'لأن chaussures جمع مؤنث','الصفة تتوافق مع الاسم في الجنس والعدد.']
+]),
+L(26, 'La météo et les saisons — الطقس والفصول', [
+['le temps','الطقس'],['il fait chaud','الجو حار'],['il fait froid','الجو بارد'],['il pleut','تمطر'],['il neige','تتساقط الثلوج'],['le soleil','الشمس'],['le printemps','الربيع'],['l’hiver','الشتاء']
+], [
+['Aujourd’hui, il fait très chaud.','الجو حار جداً اليوم.'],['En hiver, il neige parfois.','في الشتاء تتساقط الثلوج أحياناً.'],['Il pleut, prends ton parapluie.','إنها تمطر، خذ مظلتك.'],['Le printemps commence en mars.','يبدأ الربيع في مارس.']
+], [
+['« Il pleut » تعني…',['إنها تمطر','إنها تثلج','الشمس مشرقة'],'إنها تمطر','Pleuvoir هو فعل هطول المطر.'],
+['ما الفصل الذي يأتي بعد الشتاء؟',['الربيع','الخريف','الصيف'],'الربيع','Le printemps هو الربيع.'],
+['« Il fait froid » تصف…',['الطقس البارد','الطقس الحار','الطقس المشمس'],'الطقس البارد','Froid تعني بارد.'],
+['متى يبدأ الربيع في المثال؟',['في مارس','في ديسمبر','في أغسطس'],'في مارس','الجملة تذكر en mars أي في مارس.']
+]),
+L(27, 'Les transports et les déplacements — المواصلات والتنقل', [
+['le bus','الحافلة'],['le train','القطار'],['le métro','مترو الأنفاق'],['un billet','تذكرة'],['un arrêt','موقف'],['la station','محطة'],['partir','يغادر'],['arriver','يصل']
+], [
+['Je prends le bus pour aller au travail.','أستقل الحافلة للذهاب إلى العمل.'],['Le train arrive à neuf heures.','يصل القطار في الساعة التاسعة.'],['Où est la station de métro ?','أين محطة المترو؟'],['J’achète un billet aller-retour.','أشتري تذكرة ذهاب وإياب.']
+], [
+['« Un billet » تعني…',['تذكرة','حافلة','محطة'],'تذكرة','Billet هو تذكرة السفر أو الدخول.'],
+['كيف يذهب المتحدث إلى العمل؟',['بالحافلة','بالطائرة','سيراً فقط'],'بالحافلة','Prendre le bus تعني استقلال الحافلة.'],
+['« Arriver » تعني…',['يصل','يغادر','ينتظر'],'يصل','Arriver هو الوصول إلى مكان.'],
+['« Aller-retour » تعني…',['ذهاب وإياب','ذهاب فقط','تأخير'],'ذهاب وإياب','Aller-retour تعني رحلة ذهاب وعودة.']
+]),
+L(28, 'La maison et les meubles — المنزل والأثاث', [
+['la cuisine','المطبخ'],['la chambre','غرفة النوم'],['le salon','غرفة الجلوس'],['la salle de bains','الحمّام'],['une fenêtre','نافذة'],['une porte','باب'],['une chaise','كرسي'],['une table','طاولة']
+], [
+['La cuisine est à côté du salon.','المطبخ بجانب غرفة الجلوس.'],['Il y a une fenêtre dans ma chambre.','توجد نافذة في غرفة نومي.'],['Les clés sont sur la table.','المفاتيح على الطاولة.'],['La salle de bains est au bout du couloir.','الحمّام في نهاية الممر.']
+], [
+['« La chambre » تعني…',['غرفة النوم','المطبخ','الحديقة'],'غرفة النوم','Chambre تعني غرفة، وغالباً غرفة النوم في هذا السياق.'],
+['أين المفاتيح في المثال؟',['على الطاولة','تحت السرير','قرب الباب'],'على الطاولة','Sur la table تعني على الطاولة.'],
+['« À côté de » تعني…',['بجانب','بعيداً عن','داخل'],'بجانب','À côté de تدل على القرب والمجاورة.'],
+['« Une fenêtre » هي…',['نافذة','باب','كرسي'],'نافذة','Fenêtre اسم مؤنث معناه نافذة.']
+]),
+L(29, 'Les loisirs et les activités — الهوايات والأنشطة', [
+['lire','يقرأ'],['écouter de la musique','يستمع إلى الموسيقى'],['regarder un film','يشاهد فيلماً'],['jouer au football','يلعب كرة القدم'],['nager','يسبح'],['danser','يرقص'],['dessiner','يرسم'],['se promener','يتنزه']
+], [
+['J’aime lire avant de dormir.','أحب القراءة قبل النوم.'],['Le samedi, nous jouons au football.','نلعب كرة القدم يوم السبت.'],['Elle écoute de la musique dans le bus.','تستمع إلى الموسيقى في الحافلة.'],['Ils se promènent dans le parc.','يتنزهون في الحديقة.']
+], [
+['« Nager » تعني…',['يسبح','يرسم','يرقص'],'يسبح','Nager هو السباحة.'],
+['ماذا يفعلون يوم السبت؟',['يلعبون كرة القدم','يشاهدون فيلماً','يطبخون'],'يلعبون كرة القدم','La phrase indique jouent au football.'],
+['« Se promener » تعني…',['يتنزه','ينام','يكتب'],'يتنزه','Se promener تعني القيام بنزهة أو المشي للترفيه.'],
+['« J’aime lire » تعني…',['أحب القراءة','أحب السباحة','أحب الطبخ'],'أحب القراءة','Aimer + infinitif يُستخدم للتعبير عن الإعجاب بنشاط.']
+]),
+L(30, 'Les rendez-vous et l’heure — المواعيد والوقت', [
+['un rendez-vous','موعد'],['être en retard','يتأخر'],['être à l’heure','يكون في الموعد'],['quelle heure ?','كم الساعة؟'],['à midi','عند الظهر'],['à minuit','عند منتصف الليل'],['demain','غداً'],['la semaine prochaine','الأسبوع القادم']
+], [
+['J’ai un rendez-vous chez le médecin.','لدي موعد عند الطبيب.'],['Le bus est en retard de dix minutes.','الحافلة متأخرة عشر دقائق.'],['Le cours commence à neuf heures précises.','يبدأ الدرس في التاسعة تماماً.'],['Nous partirons la semaine prochaine.','سنغادر الأسبوع القادم.']
+], [
+['« Un rendez-vous » تعني…',['موعد','عطلة','عنوان'],'موعد','Rendez-vous هو موعد محدد مع شخص أو جهة.'],
+['« Être en retard » تعني…',['يتأخر','يصل مبكراً','يكون مستعداً'],'يتأخر','En retard تعني متأخراً عن الوقت المحدد.'],
+['« À minuit » تعني…',['عند منتصف الليل','عند الظهر','في الصباح'],'عند منتصف الليل','Minuit هو منتصف الليل.'],
+['متى سيغادرون في المثال؟',['الأسبوع القادم','أمس','الآن'],'الأسبوع القادم','La semaine prochaine تعني الأسبوع القادم.']
+])
+);
+
 })();
