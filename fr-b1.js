@@ -111,6 +111,108 @@ L(10, "Construire un récit cohérent avec des connecteurs", [
 ['«En conclusion» sert à…',['إنهاء العرض وتلخيصه','commencer un récit','présenter une condition'],'إنهاء العرض وتلخيصه','Ce connecteur annonce la conclusion d’un raisonnement ou d’un texte.'],
 ['«Par la suite» signifie…',['لاحقاً','قبل ذلك','في الوقت نفسه'],'لاحقاً','Par la suite indique un moment ultérieur.']
 ])
+,
+
+L(11, "La voix passive au présent et au passé", [
+['être construit','يُبنى'],['être organisé','يُنظّم'],['être publié','يُنشر'],['un règlement','لائحة أو نظام'],['une décision','قرار'],['un bâtiment','مبنى'],['une enquête','تحقيق أو استطلاع'],['un résultat','نتيجة']
+], [
+['Le nouveau centre est construit près de la gare.','يُبنى المركز الجديد بالقرب من محطة القطار.'],['La réunion a été organisée par les étudiants.','نُظّم الاجتماع بواسطة الطلاب.'],['Les résultats seront publiés demain.','ستُنشر النتائج غداً.'],['Cette décision a été prise après une longue discussion.','اتُخذ هذا القرار بعد نقاش طويل.']
+], [
+['La voix passive met souvent l’accent sur…',['الفعل أو المتأثر بالفعل','الشخص الذي يتحدث فقط','الزمن دون الفعل'],'الفعل أو المتأثر بالفعل','La voix passive place le sujet qui subit l’action au premier plan.'],
+['Quelle phrase est à la voix passive ?',['Le rapport a été publié hier.','Le journaliste a publié le rapport.','Le journaliste publiera le rapport.'],'Le rapport a été publié hier.','Le sujet rapport reçoit l’action de publier.'],
+['Dans «a été organisée», le temps est…',['passé composé passif','présent actif','futur simple'],'passé composé passif','La forme combine l’auxiliaire être au passé composé et le participe passé.'],
+['Le complément introduit par «par» indique souvent…',['من قام بالفعل','مكان الحدث دائماً','سبباً زمنياً'],'من قام بالفعل','Dans une phrase passive, par peut introduire l’agent.']
+]),
+L(12, "Le plus-que-parfait pour situer un événement antérieur", [
+['déjà','بالفعل'],['avant de partir','قبل المغادرة'],['un retard','تأخير'],['rater','يفوّت'],['s’apercevoir','يلاحظ أو يدرك'],['un rendez-vous','موعد'],['un imprévu','أمر غير متوقع'],['à temps','في الوقت المناسب']
+], [
+['Quand je suis arrivé, le film avait déjà commencé.','عندما وصلت، كان الفيلم قد بدأ بالفعل.'],['Elle avait oublié son passeport avant de partir.','كانت قد نسيت جواز سفرها قبل المغادرة.'],['Nous avions réservé une table, mais le restaurant était fermé.','كنا قد حجزنا طاولة، لكن المطعم كان مغلقاً.'],['Il s’est aperçu qu’il avait pris le mauvais bus.','لاحظ أنه كان قد استقل الحافلة الخطأ.']
+], [
+['Le plus-que-parfait exprime…',['حدثاً وقع قبل حدث آخر في الماضي','une action future','une habitude actuelle'],'حدثاً وقع قبل حدث آخر في الماضي','Il marque l’antériorité par rapport à un autre moment passé.'],
+['Dans «Le train était parti quand nous sommes arrivés», quel événement est antérieur ?',['مغادرة القطار','وصولنا','كلاهما في المستقبل'],'مغادرة القطار','Était parti est au plus-que-parfait et précède sommes arrivés.'],
+['Le plus-que-parfait se forme avec…',['imparfait de avoir ou être + participe passé','présent + infinitif','futur + participe présent'],'imparfait de avoir ou être + participe passé','L’auxiliaire est conjugué à l’imparfait.'],
+['«S’apercevoir» signifie…',['يلاحظ أو يدرك','يقرر السفر','يطلب المساعدة'],'يلاحظ أو يدرك','S’apercevoir de quelque chose signifie le remarquer ou en prendre conscience.']
+]),
+L(13, "Le gérondif pour exprimer la manière et la simultanéité", [
+['en travaillant','أثناء العمل'],['en apprenant','أثناء التعلم'],['en traversant','أثناء العبور'],['un comportement','سلوك'],['une habitude','عادة'],['améliorer','يحسّن'],['éviter','يتجنب'],['simultanément','في الوقت نفسه']
+], [
+['On apprend du vocabulaire en lisant régulièrement.','نتعلم المفردات من خلال القراءة بانتظام.'],['Elle a répondu au téléphone en conduisant.','ردت على الهاتف أثناء القيادة.'],['En comparant les offres, nous avons trouvé un meilleur prix.','بمقارنة العروض وجدنا سعراً أفضل.'],['Il a amélioré son accent en écoutant des podcasts.','حسّن لكنته بالاستماع إلى البودكاست.']
+], [
+['Le gérondif se forme généralement avec…',['en + participe présent','avoir + participe passé','de + infinitif'],'en + participe présent','Le gérondif utilise la préposition en suivie du participe présent.'],
+['Dans «Elle apprend en pratiquant», le gérondif exprime…',['الطريقة','الملكية','المستقبل'],'الطريقة','Il précise comment elle apprend.'],
+['Le gérondif peut indiquer deux actions…',['متزامنتين','إحداهما مستحيلة','وقعتا في المستقبل'],'متزامنتين','Il peut montrer que deux actions se déroulent en même temps.'],
+['«En comparant les offres» signifie…',['عند مقارنة العروض','قبل إنشاء العروض','دون رؤية العروض'],'عند مقارنة العروض','Le gérondif présente ici l’action qui accompagne le résultat.']
+]),
+L(14, "Les pronoms compléments indirects et leur place", [
+['lui répondre','يرد عليه أو عليها'],['leur téléphoner','يتصل بهم'],['un destinataire','متلقٍ'],['un interlocuteur','طرف في المحادثة'],['faire confiance à','يثق بـ'],['parler à','يتحدث إلى'],['écrire à','يكتب إلى'],['rendre service à','يقدم خدمة لـ']
+], [
+['Je lui ai répondu dès que j’ai reçu son message.','رددت عليه فور استلام رسالته.'],['Nous leur téléphonerons après la réunion.','سنتصل بهم بعد الاجتماع.'],['Tu peux lui faire confiance.','يمكنك أن تثق به.'],['Elle leur a écrit pour confirmer les détails.','كتبت إليهم لتأكيد التفاصيل.']
+], [
+['Le pronom «lui» remplace généralement…',['à + une personne au singulier','à + un lieu','de + une quantité'],'à + une personne au singulier','Lui remplace un complément indirect désignant une personne au singulier.'],
+['Le pronom «leur» est utilisé pour…',['عدة أشخاص','شخص واحد فقط','مكان واحد'],'عدة أشخاص','Leur remplace un complément indirect pluriel.'],
+['Dans «Je lui parle», le pronom se place…',['قبل le verbe conjugué','après le nom','à la fin de la phrase'],'قبل le verbe conjugué','Le pronom complément précède normalement le verbe conjugué.'],
+['«Faire confiance à quelqu’un» signifie…',['يثق بشخص','يطلب من شخص المغادرة','ينتظر شخصاً'],'يثق بشخص','L’expression signifie croire en la fiabilité d’une personne.']
+]),
+L(15, "Les pronoms relatifs dont et lequel", [
+['dont','الذي منه أو التي عنه'],['lequel','أيّ واحد أو الذي'],['auquel','الذي إليه'],['duquel','الذي منه'],['un sujet de discussion','موضوع نقاش'],['une proposition','مقترح'],['un partenaire','شريك'],['une référence','مرجع']
+], [
+['C’est un sujet dont nous avons déjà parlé.','هذا موضوع سبق أن تحدثنا عنه.'],['Voici le document auquel je fais référence.','هذا هو المستند الذي أشير إليه.'],['La collègue avec laquelle je travaille est très organisée.','الزميلة التي أعمل معها منظمة جداً.'],['Le projet duquel il est responsable avance bien.','المشروع الذي هو مسؤول عنه يتقدم جيداً.']
+], [
+['«Dont» remplace généralement un complément introduit par…',['de','à','sur uniquement'],'de','Dont reprend un complément construit avec la préposition de.'],
+['«Avec laquelle» s’accorde avec…',['اسماً مؤنثاً مفرداً','un nom masculin pluriel','un verbe'],'اسماً مؤنثاً مفرداً','Laquelle prend le genre et le nombre de son antécédent.'],
+['Dans «le sujet dont je parle», «dont» remplace…',['de ce sujet','à ce sujet','sur ce sujet'],'de ce sujet','On dit parler de quelque chose ; dont reprend le complément en de.'],
+['«Auquel» correspond à…',['à + lequel','de + lequel','avec + lequel'],'à + lequel','Auquel est la contraction de à et lequel.']
+]),
+L(16, "Exprimer le regret et l’hypothèse irréelle dans le passé", [
+['j’aurais dû','كان ينبغي لي'],['si j’avais su','لو كنت أعلم'],['regretter','يندم'],['une occasion manquée','فرصة ضائعة'],['un choix','اختيار'],['une conséquence','نتيجة'],['malheureusement','للأسف'],['revenir sur une décision','يعيد النظر في قرار']
+], [
+['J’aurais dû vérifier l’adresse avant de partir.','كان ينبغي أن أتحقق من العنوان قبل المغادرة.'],['Si j’avais su, je serais venu plus tôt.','لو كنت أعلم، لجئت أبكر.'],['Elle regrette de ne pas avoir accepté l’offre.','هي تندم على عدم قبول العرض.'],['Nous aurions pu éviter ce problème avec plus de temps.','كان بإمكاننا تجنب هذه المشكلة لو توفر وقت أكثر.']
+], [
+['«J’aurais dû» exprime…',['ندماً أو واجباً لم يتحقق في الماضي','une certitude future','une habitude actuelle'],'ندماً أو واجباً لم يتحقق في الماضي','Le conditionnel passé avec dû exprime souvent un reproche ou un regret.'],
+['La structure «Si j’avais su, je serais venu» exprime…',['فرضية غير واقعة في الماضي','une condition réelle actuelle','une promesse'],'فرضية غير واقعة في الماضي','Si + plus-que-parfait peut être suivi du conditionnel passé pour une hypothèse passée irréelle.'],
+['«Une occasion manquée» est…',['فرصة ضائعة','une invitation confirmée','un résultat attendu'],'فرصة ضائعة','C’est une possibilité qui n’a pas été saisie.'],
+['«Regretter» signifie…',['يندم','يوافق','يتوقع'],'يندم','Regretter exprime une tristesse ou une insatisfaction liée à un choix.']
+]),
+L(17, "Exprimer la concession et l’opposition", [
+['bien que','رغم أن'],['même si','حتى لو'],['malgré','على الرغم من'],['tandis que','بينما أو في حين'],['pourtant','ومع ذلك'],['une contradiction','تناقض'],['un point de vue','وجهة نظر'],['reconnaître','يعترف أو يقر']
+], [
+['Bien qu’il soit fatigué, il continue à travailler.','رغم أنه متعب، فإنه يواصل العمل.'],['Même si le trajet est long, nous prendrons le train.','حتى لو كانت الرحلة طويلة، سنستقل القطار.'],['Malgré les difficultés, le projet a avancé.','على الرغم من الصعوبات، تقدم المشروع.'],['Elle préfère la ville, tandis que son frère choisit la campagne.','هي تفضل المدينة، بينما يختار أخوها الريف.']
+], [
+['«Bien que» est généralement suivi du…',['subjonctif','futur simple','infinitif sans sujet toujours'],'subjonctif','Bien que introduit une concession et demande normalement le subjonctif.'],
+['«Malgré» est suivi directement de…',['اسم أو groupe nominal','une phrase conjuguée complète','un infinitif conjugué'],'اسم أو groupe nominal','Malgré est une préposition qui introduit un nom ou un groupe nominal.'],
+['«Tandis que» peut exprimer…',['مقابلة بين فكرتين','une conséquence obligatoire','une date'],'مقابلة بين فكرتين','Tandis que met ici deux situations en contraste.'],
+['«Même si» exprime…',['تنازلاً أو شرطاً لا يمنع النتيجة','une cause certaine','une interdiction'],'تنازلاً أو شرطاً لا يمنع النتيجة','Même si introduit une situation qui ne change pas le résultat annoncé.']
+]),
+L(18, "Exprimer le but et l’intention", [
+['afin de','بهدف أن'],['dans le but de','بغرض'],['pour que','لكي'],['de façon à','على نحو يسمح بـ'],['un objectif précis','هدف محدد'],['une démarche','إجراء أو مسعى'],['atteindre','يحقق أو يصل إلى'],['faciliter','يسهّل']
+], [
+['Nous avons créé ce guide afin de faciliter les démarches.','أنشأنا هذا الدليل لتسهيل الإجراءات.'],['Je répète la consigne pour que tout le monde comprenne.','أكرر التعليمات لكي يفهم الجميع.'],['Elle suit une formation dans le but de changer de métier.','تتابع تدريباً بهدف تغيير مهنتها.'],['Le formulaire est simplifié de façon à réduire les erreurs.','تم تبسيط الاستمارة على نحو يقلل الأخطاء.']
+], [
+['«Afin de» est suivi de…',['infinitif','subjonctif conjugué','passé composé'],'infinitif','Afin de exprime le but et se construit avec un infinitif.'],
+['«Pour que» est normalement suivi du…',['subjonctif','futur antérieur','nom seul'],'subjonctif','Pour que introduit une proposition de but avec un verbe au subjonctif.'],
+['«Atteindre un objectif» signifie…',['تحقيق هدف','تجنب هدف','تغيير الماضي'],'تحقيق هدف','Atteindre signifie parvenir à un résultat visé.'],
+['Le but répond à la question…',['لماذا نفعل ذلك؟','متى حدث ذلك؟','من فعل ذلك؟'],'لماذا نفعل ذلك؟','Le but exprime l’intention ou le résultat recherché.']
+]),
+L(19, "Le discours indirect au passé et la concordance des temps", [
+['il a affirmé que','أكد أن'],['elle a précisé que','أوضحت أن'],['un témoignage','شهادة'],['un événement précédent','حدث سابق'],['la veille','في اليوم السابق'],['le lendemain','في اليوم التالي'],['un changement de temps','تغير في الزمن'],['rapporter une information','ينقل معلومة']
+], [
+['Il a dit qu’il avait terminé le rapport.','قال إنه كان قد أنهى التقرير.'],['Elle a expliqué qu’elle viendrait le lendemain.','أوضحت أنها ستأتي في اليوم التالي.'],['Le témoin a précisé qu’il avait vu la voiture la veille.','أوضح الشاهد أنه رأى السيارة في اليوم السابق.'],['Ils ont annoncé que le magasin fermerait plus tôt.','أعلنوا أن المتجر سيغلق أبكر.']
+], [
+['La concordance des temps sert à…',['تناسق الأزمنة في الكلام المنقول','décrire une personne','former le pluriel'],'تناسق الأزمنة في الكلام المنقول','Elle adapte le temps du verbe lorsque le verbe introducteur est au passé.'],
+['Dans un récit au passé, «demain» peut devenir…',['le lendemain','la veille','maintenant'],'le lendemain','Le lendemain situe le jour suivant par rapport au moment passé.'],
+['«Il avait terminé» est au…',['plus-que-parfait','présent','futur simple'],'plus-que-parfait','Cette forme indique une action antérieure à un autre moment passé.'],
+['«La veille» signifie…',['في اليوم السابق','في اليوم التالي','في اللحظة نفسها'],'في اليوم السابق','La veille est le jour qui précède un moment de référence.']
+]),
+L(20, "Rédiger une réclamation claire et structurée", [
+['un dysfonctionnement','خلل في التشغيل'],['une commande','طلب شراء'],['un remboursement','استرداد المبلغ'],['un échange','استبدال'],['joindre une preuve','يرفق دليلاً'],['décrire les faits','يصف الوقائع'],['un délai raisonnable','مهلة معقولة'],['une solution adaptée','حل مناسب']
+], [
+['Je vous écris au sujet d’un dysfonctionnement de l’appareil.','أكتب إليكم بخصوص خلل في الجهاز.'],['Vous trouverez en pièce jointe une copie de la facture.','ستجدون مرفقاً نسخة من الفاتورة.'],['Je souhaiterais obtenir un remboursement ou un échange.','أود الحصول على استرداد للمبلغ أو استبدال.'],['Je vous remercie de me proposer une solution dans un délai raisonnable.','أشكركم على اقتراح حل خلال مهلة معقولة.']
+], [
+['Un dysfonctionnement est…',['خلل في عمل جهاز أو خدمة','une amélioration','une réservation'],'خلل في عمل جهاز أو خدمة','Le mot désigne un problème dans le fonctionnement.'],
+['«En pièce jointe» signifie…',['في المرفقات','في عنوان الرسالة','في نهاية المكالمة'],'في المرفقات','La pièce jointe est un fichier ajouté au courriel.'],
+['Une réclamation bien structurée doit…',['عرض الوقائع والطلب بوضوح','insulter le destinataire','éviter toute précision'],'عرض الوقائع والطلب بوضوح','Une demande claire expose le problème, les éléments utiles et la solution souhaitée.'],
+['«Un délai raisonnable» est…',['مهلة مناسبة ومعقولة','un délai impossible','une absence de date'],'مهلة مناسبة ومعقولة','Raisonnable signifie adapté aux circonstances.']
+])
 
 );
 })();
