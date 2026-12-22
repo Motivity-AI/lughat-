@@ -925,6 +925,108 @@ L(90, 'Proyecto A2: colaborar y comunicar con claridad — مشروع A2: الت
   ['«Aclarar un malentendido» تعني…',['يوضح سوء فهم','يخلق مشكلة','ينهي مشروعاً'],'يوضح سوء فهم','Aclarar تعني إزالة الالتباس أو توضيح المقصود.'],
   ['«Alcanzar un objetivo» تعني…',['يحقق هدفاً','يغير الهدف','يؤجل الهدف'],'يحقق هدفاً','Alcanzar تعني الوصول إلى نتيجة أو هدف.']
 ])
+,
+
+L(91, 'En la estación y los cambios de viaje — في المحطة وتغييرات السفر', [
+  ['el panel de salidas','لوحة مواعيد المغادرة'], ['el andén','رصيف القطار'], ['el retraso','التأخير'], ['la cancelación','الإلغاء'], ['el transbordo','تغيير وسيلة أو قطار'], ['el billete de ida y vuelta','تذكرة ذهاب وإياب'], ['reclamar el importe','يطالب باسترداد المبلغ'], ['la conexión','رحلة الربط']
+], [
+  ['El panel de salidas indica que nuestro tren tiene veinte minutos de retraso.','توضح لوحة المغادرة أن قطارنا متأخر عشرين دقيقة.'], ['Tenemos que cambiar de andén para hacer el transbordo.','علينا تغيير الرصيف لإجراء الانتقال إلى القطار الآخر.'], ['Si cancelan el servicio, podemos reclamar el importe del billete.','إذا ألغوا الخدمة، يمكننا المطالبة باسترداد قيمة التذكرة.'], ['La conexión sale de la estación central a las seis.','تنطلق رحلة الربط من المحطة المركزية في السادسة.']
+], [
+  ['«El andén» es…',['el lugar donde se espera el tren','la oficina de equipaje','la salida de emergencia'],'el lugar donde se espera el tren','El andén es la plataforma junto a la vía.'],
+  ['«El retraso» significa…',['que algo llega más tarde','que algo cuesta menos','que algo está reservado'],'que algo llega más tarde','Un retraso ocurre cuando el servicio no llega a la hora prevista.'],
+  ['«Hacer un transbordo» es…',['cambiar de tren o de transporte durante el viaje','comprar comida','perder el equipaje'],'cambiar de tren o de transporte durante el viaje','El transbordo conecta dos trayectos o servicios.'],
+  ['¿Qué podemos hacer si cancelan el servicio?',['reclamar el importe del billete','cambiar el nombre de la estación','cerrar la maleta'],'reclamar el importe del billete','Reclamar el importe es pedir que devuelvan el dinero pagado.']
+]),
+L(92, 'Reservas y servicios de alojamiento — الحجوزات وخدمات الإقامة', [
+  ['la reserva','الحجز'], ['la recepción','الاستقبال'], ['la habitación doble','غرفة مزدوجة'], ['la disponibilidad','التوفر'], ['el desayuno incluido','الإفطار مشمول'], ['hacer el registro de entrada','إنهاء إجراءات تسجيل الوصول'], ['hacer el registro de salida','إنهاء إجراءات المغادرة'], ['la fianza','مبلغ التأمين']
+], [
+  ['Tenemos una reserva a nombre de García para tres noches.','لدينا حجز باسم غارسيا لثلاث ليالٍ.'], ['¿Está incluido el desayuno en el precio de la habitación?','هل الإفطار مشمول في سعر الغرفة؟'], ['La recepción está abierta durante toda la noche.','الاستقبال مفتوح طوال الليل.'], ['Al hacer el registro de salida, nos devolvieron la fianza.','عند تسجيل المغادرة أعادوا إلينا مبلغ التأمين.']
+], [
+  ['«La disponibilidad» indica…',['si hay habitaciones o servicios libres','el precio final','la hora de salida'],'si hay habitaciones o servicios libres','Disponibilidad se refiere a lo que está libre para reservar.'],
+  ['«La habitación doble» suele ser…',['una habitación para dos personas','una habitación sin ventana','una habitación individual'],'una habitación para dos personas','Doble indica una habitación preparada para dos personas.'],
+  ['¿Qué pregunta sirve para confirmar el desayuno?',['¿Está incluido el desayuno?','¿Dónde está la estación?','¿Cuánto pesa la maleta?'],'¿Está incluido el desayuno?','Incluido pregunta si el servicio forma parte del precio.'],
+  ['«Hacer el registro de salida» significa…',['completar el proceso de dejar el alojamiento','reservar otra habitación','pedir una mesa'],'completar el proceso de dejar el alojamiento','El registro de salida se realiza al terminar la estancia.']
+]),
+L(93, 'Dar instrucciones y consejos prácticos — إعطاء التعليمات والنصائح العملية', [
+  ['siga todo recto','تابع السير إلى الأمام'], ['gire a la derecha','انعطف يميناً'], ['cruce la calle','اعبر الشارع'], ['tenga cuidado','انتبه'], ['no se olvide de','لا تنسَ'], ['es recomendable','من المستحسن'], ['conviene llevar','من الأفضل اصطحاب'], ['la señal','اللافتة / الإشارة']
+], [
+  ['Siga todo recto y gire a la derecha después del banco.','تابع السير إلى الأمام وانعطف يميناً بعد البنك.'], ['Tenga cuidado al cruzar la calle.','انتبه عند عبور الشارع.'], ['Es recomendable llevar una copia del documento.','من المستحسن اصطحاب نسخة من الوثيقة.'], ['No se olvide de comprobar la señal de la entrada.','لا تنسَ التحقق من لافتة المدخل.']
+], [
+  ['«Siga todo recto» es…',['una instrucción para continuar en línea recta','una invitación a sentarse','una pregunta sobre el precio'],'una instrucción para continuar en línea recta','Siga es el imperativo formal de seguir.'],
+  ['«Tenga cuidado» significa…',['preste atención para evitar un peligro','llegue más tarde','cambie de opinión'],'preste atención para evitar un peligro','Tener cuidado es actuar con atención.'],
+  ['¿Cuál es un consejo?',['Es recomendable llevar agua.','Ayer compré un billete.','La tienda está cerrada.'],'Es recomendable llevar agua.','Es recomendable introduce un consejo o sugerencia.'],
+  ['«No se olvide de» expresa…',['un recordatorio','una comparación','una cantidad'],'un recordatorio','La expresión recuerda una acción que no debe olvidarse.']
+]),
+L(94, 'Expresar probabilidad y hablar del futuro — التعبير عن الاحتمال والحديث عن المستقبل', [
+  ['quizá','ربما'], ['probablemente','على الأرجح'], ['seguramente','بالتأكيد على الأرجح'], ['dentro de unos días','خلال بضعة أيام'], ['la previsión','التوقع'], ['tener pensado','ينوي'], ['es posible que','من الممكن أن'], ['a lo mejor','ربما']
+], [
+  ['Quizá lleguemos un poco más tarde por el tráfico.','ربما نصل متأخرين قليلاً بسبب حركة المرور.'], ['Probablemente tendremos noticias dentro de unos días.','على الأرجح ستصلنا أخبار خلال بضعة أيام.'], ['Tengo pensado visitar a mis amigos el próximo fin de semana.','أنوي زيارة أصدقائي في عطلة نهاية الأسبوع القادمة.'], ['A lo mejor cambiamos los planes si llueve.','ربما نغير الخطط إذا هطلت الأمطار.']
+], [
+  ['«Dentro de unos días» se refiere a…',['un momento futuro','un momento pasado','una hora exacta'],'un momento futuro','Dentro de indica un periodo contado desde ahora.'],
+  ['«A lo mejor» expresa…',['posibilidad','obligación','prohibición'],'posibilidad','A lo mejor introduce una posibilidad o una conjetura.'],
+  ['¿Qué frase expresa un plan personal?',['Tengo pensado estudiar esta tarde.','Ayer estudié dos horas.','Nunca he visto ese lugar.'],'Tengo pensado estudiar esta tarde.','Tener pensado + infinitivo expresa una intención.'],
+  ['«Probablemente» significa…',['con bastante posibilidad','sin ninguna duda matemática','nunca'],'con bastante posibilidad','Probablemente presenta algo como posible o muy probable.']
+]),
+L(95, 'Comparar opciones y tomar decisiones — مقارنة الخيارات واتخاذ القرارات', [
+  ['la ventaja','الميزة'], ['la desventaja','العيب'], ['más económico','أوفر'], ['más cómodo','أكثر راحة'], ['estar cerca de','يقع بالقرب من'], ['estar lejos de','يقع بعيداً عن'], ['elegir una opción','يختار خياراً'], ['preferir','يفضل']
+], [
+  ['La primera opción es más económica, pero está lejos del centro.','الخيار الأول أوفر، لكنه بعيد عن وسط المدينة.'], ['Prefiero el tren porque es más cómodo.','أفضل القطار لأنه أكثر راحة.'], ['Una ventaja del hotel es que está cerca de la estación.','إحدى مزايا الفندق أنه قريب من المحطة.'], ['Después de comparar las opciones, elegimos la más práctica.','بعد مقارنة الخيارات اخترنا الأكثر عملية.']
+], [
+  ['«La ventaja» es…',['un aspecto positivo','un problema','un precio obligatorio'],'un aspecto positivo','Una ventaja es algo que favorece una opción.'],
+  ['¿Qué frase expresa una preferencia?',['Prefiero viajar en tren.','El tren salió ayer.','La estación está abierta.'],'Prefiero viajar en tren.','Preferir indica la opción que una persona considera mejor.'],
+  ['«Más económico» significa…',['que cuesta menos','que está más lejos','que dura más'],'que cuesta menos','Económico describe algo que requiere menos dinero.'],
+  ['¿Qué conector introduce una desventaja?',['pero','porque','también'],'pero','Pero introduce un contraste entre dos características.']
+]),
+L(96, 'Trámites y servicios administrativos — المعاملات والخدمات الإدارية', [
+  ['el formulario','الاستمارة'], ['el documento de identidad','وثيقة الهوية'], ['la cita previa','موعد مسبق'], ['la ventanilla','شباك الخدمة'], ['el turno','الدور'], ['rellenar un formulario','يملأ استمارة'], ['entregar una copia','يسلم نسخة'], ['recoger un documento','يستلم وثيقة']
+], [
+  ['Para este trámite necesita una cita previa.','تحتاج إلى موعد مسبق لهذه المعاملة.'], ['Rellene el formulario y entregue una copia de su documento.','املأ الاستمارة وسلم نسخة من وثيقتك.'], ['Espere su turno cerca de la ventanilla número cuatro.','انتظر دورك بالقرب من الشباك رقم أربعة.'], ['Puede recoger el documento el jueves por la mañana.','يمكنك استلام الوثيقة صباح الخميس.']
+], [
+  ['«La cita previa» es…',['una cita que se organiza antes de ir','una reunión que ya terminó','un documento de identidad'],'una cita que se organiza antes de ir','Cita previa significa que hay que reservar una hora antes.'],
+  ['«Rellenar un formulario» significa…',['escribir la información solicitada','romper un documento','esperar en la calle'],'escribir la información solicitada','Rellenar es completar los espacios de un formulario.'],
+  ['¿Dónde se atiende normalmente al público?',['en la ventanilla','en el andén','en el dormitorio'],'en la ventanilla','La ventanilla es el lugar de atención en una oficina.'],
+  ['«Recoger un documento» significa…',['ir a buscarlo y recibirlo','enviarlo por correo','cambiar su contenido'],'ir a buscarlo y recibirlo','Recoger un documento es retirarlo cuando está preparado.']
+]),
+L(97, 'Compras por internet y devoluciones — التسوق عبر الإنترنت والإرجاع', [
+  ['el pedido','الطلب'], ['el envío','الشحن'], ['el seguimiento','التتبع'], ['la talla','المقاس'], ['la devolución','الإرجاع'], ['el reembolso','استرداد المال'], ['la garantía','الضمان'], ['confirmar la compra','يؤكد الشراء']
+], [
+  ['Mi pedido todavía está en camino; puedo consultar el seguimiento.','طلبي ما زال في الطريق؛ يمكنني مراجعة التتبع.'], ['Quiero devolver la camisa porque la talla no es correcta.','أريد إرجاع القميص لأن المقاس غير مناسب.'], ['La tienda ofrece un reembolso si el producto llega dañado.','يوفر المتجر استرداداً للمال إذا وصل المنتج تالفاً.'], ['Antes de confirmar la compra, revisa la dirección de envío.','قبل تأكيد الشراء، راجع عنوان الشحن.']
+], [
+  ['«El seguimiento» permite…',['consultar dónde está un pedido','cambiar el color de una tienda','reservar una habitación'],'consultar dónde está un pedido','El seguimiento muestra el estado y el recorrido del envío.'],
+  ['«El reembolso» es…',['la devolución del dinero','un descuento futuro','el coste del envío'],'la devolución del dinero','Reembolso significa que se devuelve el dinero pagado.'],
+  ['¿Por qué se puede pedir una devolución?',['porque la talla no es correcta','porque la tienda está cerca','porque el pedido tiene seguimiento'],'porque la talla no es correcta','Una talla incorrecta puede ser motivo para devolver una prenda.'],
+  ['«La garantía» ofrece…',['protección según las condiciones del producto','un billete de tren','una cita previa'],'protección según las condiciones del producto','La garantía cubre ciertos problemas durante un periodo establecido.']
+]),
+L(98, 'Salud y bienestar en la vida cotidiana — الصحة والعافية في الحياة اليومية', [
+  ['el síntoma','العَرَض'], ['pedir una cita médica','يطلب موعداً طبياً'], ['la receta','الوصفة الطبية'], ['descansar','يرتاح'], ['la fiebre','الحمى'], ['el dolor de garganta','ألم الحلق'], ['sentirse mejor','يشعر بتحسن'], ['el centro de salud','المركز الصحي']
+], [
+  ['He pedido una cita médica porque tengo dolor de garganta.','طلبت موعداً طبياً لأن لدي ألماً في الحلق.'], ['La médica me explicó la receta con claridad.','شرحت لي الطبيبة الوصفة بوضوح.'], ['Hoy voy a descansar porque tengo fiebre.','سأرتاح اليوم لأن لدي حمى.'], ['Si los síntomas continúan, volveré al centro de salud.','إذا استمرت الأعراض فسأعود إلى المركز الصحي.']
+], [
+  ['«El síntoma» es…',['una señal de un problema de salud','una parte de una estación','un tipo de reserva'],'una señal de un problema de salud','Síntoma describe una manifestación que puede acompañar una enfermedad.'],
+  ['«Pedir una cita médica» significa…',['solicitar una hora para hablar con un profesional de salud','comprar un billete','cancelar una reserva de hotel'],'solicitar una hora para hablar con un profesional de salud','Una cita médica es una consulta programada.'],
+  ['«Descansar» significa…',['parar la actividad para recuperarse','trabajar más horas','hacer una compra'],'parar la actividad para recuperarse','Descansar es dejar de hacer esfuerzos durante un tiempo.'],
+  ['¿Qué frase habla de una mejoría?',['Hoy me siento mejor.','Ayer perdí el tren.','La tienda está cerrada.'],'Hoy me siento mejor.','Sentirse mejor expresa una evolución positiva del estado personal.']
+]),
+L(99, 'Comunicación digital y seguridad básica — التواصل الرقمي والأمان الأساسي', [
+  ['la contraseña','كلمة المرور'], ['la cuenta','الحساب'], ['el enlace','الرابط'], ['el archivo adjunto','الملف المرفق'], ['verificar el remitente','يتحقق من المرسل'], ['los datos personales','البيانات الشخصية'], ['el mensaje sospechoso','الرسالة المشبوهة'], ['cerrar sesión','يسجل الخروج']
+], [
+  ['No compartas tu contraseña con otras personas.','لا تشارك كلمة مرورك مع الآخرين.'], ['Antes de abrir un enlace, verifica quién lo ha enviado.','قبل فتح رابط، تحقق ممن أرسله.'], ['El archivo adjunto no se abre porque el formato no es compatible.','لا يفتح الملف المرفق لأن التنسيق غير متوافق.'], ['Cuando termines, recuerda cerrar sesión en tu cuenta.','عندما تنتهي، تذكر تسجيل الخروج من حسابك.']
+], [
+  ['«La contraseña» sirve para…',['proteger el acceso a una cuenta','comprar un billete','reservar una mesa'],'proteger el acceso a una cuenta','La contraseña ayuda a controlar quién puede entrar en una cuenta.'],
+  ['¿Qué conviene hacer antes de abrir un enlace inesperado?',['verificar el remitente','compartirlo con todos','responder con datos personales'],'verificar el remitente','Comprobar el remitente ayuda a reconocer mensajes sospechosos.'],
+  ['«Cerrar sesión» significa…',['salir de una cuenta','crear una cuenta nueva','cambiar el idioma'],'salir de una cuenta','Cerrar sesión termina el acceso activo a una cuenta.'],
+  ['«Los datos personales» son…',['información que identifica o describe a una persona','los horarios de tren','los precios de una tienda'],'información que identifica o describe a una persona','Los datos personales deben compartirse con cuidado.']
+]),
+L(100, 'Proyecto final A2: organizar un viaje y resolver imprevistos — المشروع الختامي A2: تنظيم رحلة وحل الطوارئ', [
+  ['comparar itinerarios','يقارن مسارات الرحلة'], ['confirmar una reserva','يؤكد حجزاً'], ['consultar los horarios','يراجع المواعيد'], ['resolver un retraso','يتعامل مع تأخير'], ['buscar una alternativa','يبحث عن بديل'], ['explicar una dificultad','يشرح صعوبة'], ['solicitar ayuda','يطلب المساعدة'], ['llegar a un acuerdo','يتوصل إلى اتفاق']
+], [
+  ['Primero comparamos los itinerarios y confirmamos la reserva.','أولاً نقارن مسارات الرحلة ونؤكد الحجز.'], ['Cuando consultamos los horarios, descubrimos que el tren tenía un retraso.','عندما راجعنا المواعيد اكتشفنا أن القطار كان متأخراً.'], ['Buscamos una alternativa y explicamos la dificultad en recepción.','بحثنا عن بديل وشرحنا الصعوبة في الاستقبال.'], ['Finalmente solicitamos ayuda y llegamos a un acuerdo con la compañía.','أخيراً طلبنا المساعدة وتوصلنا إلى اتفاق مع الشركة.']
+], [
+  ['¿Qué se hace antes de viajar?',['comparar itinerarios y confirmar la reserva','cerrar todas las estaciones','ignorar los horarios'],'comparar itinerarios y confirmar la reserva','La planificación incluye comparar opciones y confirmar los servicios.'],
+  ['«Buscar una alternativa» significa…',['encontrar otra opción','repetir el mismo error','cancelar toda comunicación'],'encontrar otra opción','Una alternativa es una opción diferente que puede resolver una dificultad.'],
+  ['¿Qué expresión sirve para explicar un problema?',['Tenemos una dificultad con la reserva.','La habitación es azul.','Mañana es jueves.'],'Tenemos una dificultad con la reserva.','La frase comunica claramente una dificultad relacionada con la reserva.'],
+  ['«Llegar a un acuerdo» significa…',['alcanzar una solución aceptada por las partes','perder un documento','cambiar de estación'],'alcanzar una solución aceptada por las partes','Un acuerdo es una decisión aceptada por quienes participan.']
+])
 
 );
 })();
