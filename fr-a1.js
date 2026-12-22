@@ -421,4 +421,109 @@ L(40, 'Les questions simples — تكوين الأسئلة البسيطة', [
 ])
 );
 
+
+/* Foundation batch 041–050: daily communication, services and essential grammar. */
+window.LESSONS_A1.push(
+L(41, 'Les jours et les dates — الأيام والتواريخ', [
+['lundi','الاثنين'],['mardi','الثلاثاء'],['mercredi','الأربعاء'],['jeudi','الخميس'],['vendredi','الجمعة'],['samedi','السبت'],['dimanche','الأحد'],['la date','التاريخ']
+], [
+['Nous avons un cours le lundi.','لدينا درس يوم الاثنين.'],['Le magasin est fermé le dimanche.','المتجر مغلق يوم الأحد.'],['Quelle est la date aujourd’hui ?','ما تاريخ اليوم؟'],['Mon anniversaire est le quinze juin.','عيد ميلادي في الخامس عشر من يونيو.']
+], [
+['« Mercredi » هو…',['الأربعاء','الخميس','الجمعة'],'الأربعاء','Mercredi هو يوم الأربعاء.'],
+['أي يوم يأتي بعد vendredi؟',['samedi','jeudi','mardi'],'samedi','Samedi يأتي بعد vendredi.'],
+['كيف تسأل عن تاريخ اليوم؟',['Quelle est la date aujourd’hui ?','Quel âge as-tu ?','Où est la date ?'],'Quelle est la date aujourd’hui ?','هذه صيغة السؤال عن تاريخ اليوم.'],
+['« Le dimanche » تعني…',['يوم الأحد','يوم الاثنين','يوم السبت'],'يوم الأحد','Dimanche هو الأحد.']
+]),
+L(42, 'Les mois et les anniversaires — الشهور وأعياد الميلاد', [
+['janvier','يناير'],['février','فبراير'],['mars','مارس'],['avril','أبريل'],['mai','مايو'],['juin','يونيو'],['juillet','يوليو'],['août','أغسطس']
+], [
+['L’année commence en janvier.','تبدأ السنة في يناير.'],['Mon anniversaire est en avril.','عيد ميلادي في أبريل.'],['Nous partons en juillet.','نسافر في يوليو.'],['Il fait souvent chaud en août.','غالباً ما يكون الجو حاراً في أغسطس.']
+], [
+['ما الشهر الذي يأتي بعد mars؟',['avril','mai','février'],'avril','Avril يأتي بعد mars.'],
+['« En janvier » تعني…',['في يناير','في يونيو','في أكتوبر'],'في يناير','En مع الشهر تعني في ذلك الشهر.'],
+['ما معنى «anniversaire»؟',['عيد ميلاد / ذكرى','عطلة أسبوعية','موعد طبي'],'عيد ميلاد / ذكرى','Anniversaire تشير إلى عيد الميلاد أو ذكرى سنوية.'],
+['« Juillet » هو…',['يوليو','أغسطس','مارس'],'يوليو','Juillet هو الشهر السابع.']
+]),
+L(43, 'Les nombres de 20 à 100 — الأعداد من 20 إلى 100', [
+['vingt','عشرون'],['trente','ثلاثون'],['quarante','أربعون'],['cinquante','خمسون'],['soixante','ستون'],['soixante-dix','سبعون'],['quatre-vingts','ثمانون'],['cent','مئة']
+], [
+['Ce livre coûte trente euros.','سعر هذا الكتاب ثلاثون يورو.'],['Mon grand-père a quatre-vingts ans.','جدي عمره ثمانون عاماً.'],['La salle accueille cent personnes.','تستوعب القاعة مئة شخص.'],['Il y a soixante élèves dans l’école.','يوجد ستون تلميذاً في المدرسة.']
+], [
+['« Quarante » تعني…',['أربعون','أربعون؟','خمسون'],'أربعون','Quarante هو العدد 40.'],
+['« Cent » تعني…',['مئة','عشرة','ألف'],'مئة','Cent هو العدد 100.'],
+['كم يساوي «soixante»؟',['60','70','80'],'60','Soixante هو العدد 60.'],
+['« Quatre-vingts » تعني…',['80','40','90'],'80','Quatre-vingts هو العدد 80.']
+]),
+L(44, 'Les professions — المهن', [
+['un professeur','معلّم / أستاذ'],['un étudiant','طالب'],['un ingénieur','مهندس'],['un médecin','طبيب'],['un vendeur','بائع'],['une infirmière','ممرضة'],['un chauffeur','سائق'],['un cuisinier','طاهٍ']
+], [
+['Mon frère est ingénieur.','أخي مهندس.'],['Elle travaille comme infirmière.','هي تعمل ممرضة.'],['Le professeur explique la leçon.','يشرح الأستاذ الدرس.'],['Mon père est chauffeur de bus.','أبي سائق حافلة.']
+], [
+['« Un ingénieur » تعني…',['مهندس','ممرضة','سائق'],'مهندس','Ingénieur هو المهندس.'],
+['من تعمل كممرضة في المثال؟',['هي','أخي','الأستاذ'],'هي','Elle تشير إلى هي.'],
+['« Un cuisinier » هو…',['طاهٍ','بائع','طالب'],'طاهٍ','Cuisinier هو الشخص الذي يطبخ مهنياً.'],
+['« Un professeur » تعني…',['أستاذ','طبيب','سائق'],'أستاذ','Professeur هو المعلم أو الأستاذ.']
+]),
+L(45, 'Les lieux en ville — الأماكن في المدينة', [
+['la mairie','مبنى البلدية'],['la poste','مكتب البريد'],['la banque','البنك'],['la pharmacie','الصيدلية'],['la gare','محطة القطار'],['le marché','السوق'],['le musée','المتحف'],['le parc','الحديقة العامة']
+], [
+['La pharmacie est près de la banque.','الصيدلية قريبة من البنك.'],['Je vais à la poste pour envoyer une lettre.','أذهب إلى مكتب البريد لإرسال رسالة.'],['La gare est au centre-ville.','محطة القطار في وسط المدينة.'],['Les enfants jouent dans le parc.','يلعب الأطفال في الحديقة العامة.']
+], [
+['« La gare » تعني…',['محطة القطار','الصيدلية','المتحف'],'محطة القطار','Gare هي محطة القطار.'],
+['أين يلعب الأطفال؟',['في الحديقة','في البنك','في البريد'],'في الحديقة','Dans le parc تعني في الحديقة العامة.'],
+['« La mairie » هي…',['مبنى البلدية','السوق','المحطة'],'مبنى البلدية','Mairie هي مقر إدارة البلدية.'],
+['لماذا يذهب المتحدث إلى البريد؟',['لإرسال رسالة','لشراء دواء','لرؤية لوحة فنية'],'لإرسال رسالة','Envoyer une lettre تعني إرسال رسالة.']
+]),
+L(46, 'Demander son chemin — السؤال عن الطريق', [
+['à gauche','إلى اليسار'],['à droite','إلى اليمين'],['tout droit','إلى الأمام مباشرة'],['près de','قريب من'],['loin de','بعيد عن'],['au coin de','عند ناصية'],['traverser','يعبر'],['tourner','ينعطف']
+], [
+['Tournez à droite au prochain carrefour.','انعطف يميناً عند التقاطع القادم.'],['Continuez tout droit pendant cinq minutes.','واصل السير مباشرة خمس دقائق.'],['La banque est près de la gare.','البنك قريب من محطة القطار.'],['Traversez la rue avec prudence.','اعبر الشارع بحذر.']
+], [
+['« À gauche » تعني…',['إلى اليسار','إلى اليمين','إلى الخلف'],'إلى اليسار','Gauche تعني اليسار.'],
+['ما معنى «tout droit»؟',['مباشرة إلى الأمام','إلى اليسار','إلى الخلف'],'مباشرة إلى الأمام','Tout droit تعني السير دون انعطاف.'],
+['« Traverser la rue » تعني…',['عبور الشارع','إغلاق الشارع','تسمية الشارع'],'عبور الشارع','Traverser تعني العبور من جانب إلى آخر.'],
+['« Loin de » تعني…',['بعيد عن','قريب من','داخل'],'بعيد عن','Loin de تدل على المسافة والبعد.']
+]),
+L(47, 'Les loisirs du week-end — أنشطة عطلة نهاية الأسبوع', [
+['le week-end','عطلة نهاية الأسبوع'],['se reposer','يستريح'],['visiter','يزور'],['rencontrer','يقابل'],['inviter','يدعو'],['une sortie','نزهة / خرجة'],['un concert','حفل موسيقي'],['un match','مباراة']
+], [
+['Le week-end, je me repose à la maison.','في عطلة نهاية الأسبوع أستريح في المنزل.'],['Nous visitons nos grands-parents dimanche.','نزور أجدادنا يوم الأحد.'],['Elle invite ses amis à dîner.','تدعو أصدقاءها لتناول العشاء.'],['Ils vont voir un match samedi.','سيذهبون لمشاهدة مباراة يوم السبت.']
+], [
+['« Se reposer » تعني…',['يستريح','يسافر','يشتري'],'يستريح','Se reposer هو أخذ قسط من الراحة.'],
+['متى يزورون الأجداد؟',['يوم الأحد','يوم الاثنين','يوم الجمعة'],'يوم الأحد','Dimanche تعني يوم الأحد.'],
+['« Inviter ses amis » تعني…',['يدعو أصدقاءه','يودع أصدقاءه','يبحث عن أصدقائه'],'يدعو أصدقاءه','Inviter تعني دعوة شخص إلى مناسبة أو مكان.'],
+['« Un match » تعني…',['مباراة','حفلة','رحلة'],'مباراة','Match تعني مباراة رياضية.']
+]),
+L(48, 'Les goûts et les préférences — الأذواق والتفضيلات', [
+['préférer','يفضّل'],['détester','يكره'],['adorer','يعشق'],['aimer bien','يحب / يستلطف'],['la musique classique','الموسيقى الكلاسيكية'],['le sport','الرياضة'],['la cuisine','الطبخ'],['à mon avis','في رأيي']
+], [
+['Je préfère le thé au café.','أفضل الشاي على القهوة.'],['Elle adore la musique classique.','هي تعشق الموسيقى الكلاسيكية.'],['Nous aimons bien voyager.','نحب السفر.'],['À mon avis, ce film est intéressant.','في رأيي، هذا الفيلم ممتع.']
+], [
+['« Préférer » تعني…',['يفضّل','يكره','ينسى'],'يفضّل','Préférer تعني اختيار شيء على آخر.'],
+['« Détester » تعني…',['يكره','يعشق','يحتاج'],'يكره','Détester تعبر عن عدم الإعجاب الشديد.'],
+['كيف تقول «في رأيي»؟',['à mon avis','à bientôt','à côté'],'à mon avis','À mon avis تستخدم لإبداء الرأي.'],
+['« Elle adore la musique » تعني…',['هي تعشق الموسيقى','هي تكره الموسيقى','هي تعزف الموسيقى'],'هي تعشق الموسيقى','Adorer تعني يحب بشدة أو يعشق.']
+]),
+L(49, 'La négation avec ne…pas — النفي باستخدام ne…pas', [
+['ne…pas','لا / ليس'],['ne… jamais','لا… أبداً'],['ne… plus','لم يعد'],['ne… rien','لا شيء'],['ne… personne','لا أحد'],['oui','نعم'],['non','لا'],['pas du tout','أبداً / إطلاقاً']
+], [
+['Je ne parle pas allemand.','أنا لا أتحدث الألمانية.'],['Il ne travaille jamais le dimanche.','هو لا يعمل يوم الأحد أبداً.'],['Nous ne mangeons plus ici.','لم نعد نأكل هنا.'],['Elle ne connaît personne dans cette ville.','هي لا تعرف أحداً في هذه المدينة.']
+], [
+['أين تأتي «pas» في النفي المعتاد؟',['بعد الفعل داخل ne…pas','قبل الفاعل دائماً','في نهاية الفقرة فقط'],'بعد الفعل داخل ne…pas','في المضارع يحيط ne وpas بالفعل المصرف.'],
+['« Je ne parle pas » تعني…',['أنا لا أتحدث','أنا أتحدث كثيراً','أنا لا أسمع'],'أنا لا أتحدث','Ne…pas تنفي الفعل parler.'],
+['« Jamais » تعني…',['أبداً','دائماً','أحياناً'],'أبداً','Ne…jamais تنفي حدوث الفعل في أي وقت.'],
+['« Ne…plus » تعني…',['لم يعد','ليس بعد','لا أحد'],'لم يعد','Ne…plus تدل على توقف حالة أو فعل كان يحدث سابقاً.']
+]),
+L(50, 'Les adjectifs et l’accord — الصفات والتوافق', [
+['grand / grande','كبير / كبيرة'],['petit / petite','صغير / صغيرة'],['beau / belle','جميل / جميلة'],['nouveau / nouvelle','جديد / جديدة'],['heureux / heureuse','سعيد / سعيدة'],['facile','سهل / سهلة'],['difficile','صعب / صعبة'],['intéressant / intéressante','ممتع / ممتعة']
+], [
+['C’est un grand bâtiment.','إنه مبنى كبير.'],['Elle habite dans une petite maison.','تسكن في منزل صغير.'],['Nous avons une nouvelle voiture.','لدينا سيارة جديدة.'],['Les exercices sont faciles.','التمارين سهلة.']
+], [
+['ما مؤنث «petit»؟',['petite','petits','petit'],'petite','غالباً نضيف e لتكوين المؤنث في هذه الصفة.'],
+['« Une nouvelle voiture » تعني…',['سيارة جديدة','سيارة صغيرة','سيارة جميلة'],'سيارة جديدة','Nouvelle صفة مؤنثة توافق voiture.'],
+['لماذا «faciles» في المثال؟',['لأنها جمع','لأنها مؤنث مفرد','لأنها فعل'],'لأنها جمع','Faciles توافق exercices في الجمع.'],
+['« Beau / belle » تعني…',['جميل / جميلة','كبير / كبيرة','سهل / سهلة'],'جميل / جميلة','Beau للمذكر وbelle للمؤنث.']
+])
+);
+
 })();
