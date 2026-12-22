@@ -492,8 +492,8 @@ L(83, "Demander des informations à l’office de tourisme", [
 ], [
 ['Pourriez-vous me donner un plan de la ville ?','هل يمكنكم إعطائي خريطة للمدينة؟'],['Quels sites conseillez-vous de visiter avec des enfants ?','ما الأماكن التي تنصحون بزيارتها مع الأطفال؟'],['Le musée propose-t-il une activité gratuite ?','هل يقدم المتحف نشاطاً مجانياً؟'],['Existe-t-il un circuit à pied dans le centre ?','هل يوجد مسار للمشي في وسط المدينة؟']
 ], [
-['Un office de tourisme fournit…',['معلومات للvisiteurs','des billets de banque','des soins médicaux'],'معلومات للvisiteurs','Il aide les visiteurs à découvrir une ville ou une région.'],
-['Un circuit à pied se fait…',['مشياً على الأقدام','بالطائرة','en bateau'],'مشياً على الأقدام','À pied signifie en marchant.'],
+['Un office de tourisme fournit…',['معلومات للزوار','أوراق نقدية','رعاية طبية'],'معلومات للvisiteurs','Il aide les visiteurs à découvrir une ville ou une région.'],
+['Un circuit à pied se fait…',['مشياً على الأقدام','بالطائرة','بالقارب'],'مشياً على الأقدام','À pied signifie en marchant.'],
 ['Les horaires d’ouverture indiquent…',['مواعيد فتح المكان','أسعار التذاكر','عدد الزوار'],'مواعيد فتح المكان','Ils précisent quand un lieu accueille le public.'],
 ['Un point de vue est…',['مكاناً يوفر إطلالة','مكتب استقبال','قاعة اجتماعات'],'مكاناً يوفر إطلالة','Un point de vue permet d’observer un paysage.']
 ]),
@@ -512,7 +512,7 @@ L(85, "Partager les tâches à la maison", [
 ], [
 ['Nous faisons la vaisselle à tour de rôle.','نغسل الأطباق بالتناوب.'],['Mon frère sort les poubelles chaque soir.','يخرج أخي القمامة كل مساء.'],['Il faut se répartir les tâches équitablement.','يجب تقاسم المهام بعدل.'],['Je passe l’aspirateur pendant qu’elle fait la lessive.','أكنس بالمكنسة الكهربائية بينما تغسل هي الملابس.']
 ], [
-['À tour de rôle signifie…',['بالتناوب','في الوقت نفسه دائماً','مرة واحدة par an'],'بالتناوب','Les personnes effectuent la tâche l’une après l’autre.'],
+['À tour de rôle signifie…',['بالتناوب','في الوقت نفسه دائماً','مرة واحدة سنوياً'],'بالتناوب','Les personnes effectuent la tâche l’une après l’autre.'],
 ['Faire la lessive signifie…',['غسل الملابس','غسل الأطباق','تنظيف النوافذ'],'غسل الملابس','La lessive concerne le lavage des vêtements.'],
 ['Se répartir les tâches signifie…',['تقسيم المهام بين الأشخاص','إلغاء المهام','تكرار مهمة واحدة'],'تقسيم المهام بين الأشخاص','Répartir signifie distribuer entre plusieurs personnes.'],
 ['Sortir les poubelles signifie…',['إخراج القمامة','شراء سلة جديدة','تنظيف الثلاجة'],'إخراج القمامة','On sort les poubelles pour les déposer au lieu de collecte.']
@@ -532,7 +532,7 @@ L(87, "Parler de ses horaires et de sa disponibilité", [
 ], [
 ['Mon horaire est flexible le mercredi.','جدولي مرن يوم الأربعاء.'],['Je suis de service jusqu’à dix-huit heures.','أنا في مناوبة العمل حتى السادسة مساءً.'],['Est-ce que cet horaire vous convient ?','هل يناسبكم هذا الموعد؟'],['Je peux commencer plus tôt et finir plus tôt.','يمكنني البدء أبكر والانتهاء أبكر.']
 ], [
-['Un horaire flexible permet…',['تغيير وقت العمل ضمن شروط','ne jamais travailler','arriver sans prévenir'],'تغيير وقت العمل ضمن شروط','Flexible signifie qu’on peut adapter les horaires.'],
+['Un horaire flexible permet…',['تغيير وقت العمل ضمن شروط','ألا يعمل أبداً','يصل دون إبلاغ'],'تغيير وقت العمل ضمن شروط','Flexible signifie qu’on peut adapter les horaires.'],
 ['Être de service signifie…',['أن يكون في مناوبة العمل','أن يكون في إجازة','أن يكون عميلاً'],'أن يكون في مناوبة العمل','La personne est prévue pour travailler à ce moment-là.'],
 ['«Cela vous convient ?» demande…',['هل يناسبكم؟','هل فهمتم؟','هل انتهى؟'],'هل يناسبكم؟','Convenir à signifie être adapté à une personne.'],
 ['Une pause déjeuner est…',['استراحة الغداء','اجتماع صباحي','نهاية الأسبوع'],'استراحة الغداء','C’est le moment de pause autour du repas de midi.']
@@ -555,15 +555,15 @@ L(89, "Comprendre les règles dans les lieux publics", [
 ['«Il est interdit de» exprime…',['منعاً','اقتراحاً','تفضيلاً'],'منعاً','La structure indique qu’une action n’est pas autorisée.'],
 ['«Il est obligatoire de» exprime…',['إلزاماً','اختياراً','احتمالاً ضعيفاً'],'إلزاماً','Obligatoire indique une règle à respecter.'],
 ['Une file d’attente est…',['طابور انتظار','مخرج طوارئ','مكتب استقبال'],'طابور انتظار','Les personnes attendent les unes derrière les autres.'],
-['Un espace réservé est…',['مكان مخصص لفئة معينة','مكان مغلق définitivement','مكان sans règle'],'مكان مخصص لفئة معينة','Réservé indique que l’espace est destiné à certains usagers.']
+['Un espace réservé est…',['مكان مخصص لفئة معينة','مكان مغلق نهائياً','مكان بلا قواعد'],'مكان مخصص لفئة معينة','Réservé indique que l’espace est destiné à certains usagers.']
 ]),
 L(90, "Préparer un programme pour le week-end", [
 ['une activité en plein air','نشاط في الهواء الطلق'],['consulter la météo','يتحقق من الطقس'],['réserver à l’avance','يحجز مسبقاً'],['un budget limité','ميزانية محدودة'],['une solution de rechange','خيار بديل'],['annuler en cas de pluie','يلغي في حالة المطر'],['se retrouver à','يلتقي في'],['profiter du temps libre','يستمتع بوقت الفراغ']
 ], [
 ['Nous allons consulter la météo avant de partir.','سنتحقق من الطقس قبل المغادرة.'],['Avec notre budget limité, nous choisirons une activité gratuite.','بميزانيتنا المحدودة سنختار نشاطاً مجانياً.'],['Il vaut mieux réserver à l’avance pour le musée.','من الأفضل الحجز مسبقاً للمتحف.'],['Si le temps change, nous avons une solution de rechange.','إذا تغير الطقس، لدينا خيار بديل.']
 ], [
-['Une activité en plein air se déroule…',['في الهواء الطلق','dans une salle fermée','uniquement la nuit'],'في الهواء الطلق','Plein air signifie à l’extérieur.'],
-['Une solution de rechange est…',['خيار بديل','حل نهائي obligatoire','une facture'],'خيار بديل','Elle remplace le plan initial si nécessaire.'],
+['Une activité en plein air se déroule…',['في الهواء الطلق','داخل قاعة مغلقة','ليلاً فقط'],'في الهواء الطلق','Plein air signifie à l’extérieur.'],
+['Une solution de rechange est…',['خيار بديل','حل نهائي إلزامي','فاتورة'],'خيار بديل','Elle remplace le plan initial si nécessaire.'],
 ['Réserver à l’avance signifie…',['الحجز مسبقاً','الحجز بعد الوصول','إلغاء الحجز'],'الحجز مسبقاً','À l’avance indique que l’action est faite avant le moment prévu.'],
 ['Profiter du temps libre signifie…',['الاستمتاع بوقت الفراغ','العمل طوال الوقت','تأجيل العطلة'],'الاستمتاع بوقت الفراغ','Profiter de signifie tirer un avantage agréable de quelque chose.']
 ])
