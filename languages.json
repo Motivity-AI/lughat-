@@ -32,8 +32,21 @@
       "nativeName": "Español",
       "speechLocale": "es-ES",
       "direction": "ltr",
-      "status": "planned",
-      "levels": []
+      "status": "available",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "courseFiles": {
+        "A1": "es-a1.js",
+        "A2": "es-a2.js",
+        "B1": "es-b1.js",
+        "B2": "es-b2.js",
+        "C1": "es-c1.js"
+      }
     },
     {
       "code": "it",
@@ -42,7 +55,13 @@
       "speechLocale": "it-IT",
       "direction": "ltr",
       "status": "available",
-      "levels": ["A1", "A2", "B1", "B2", "C1"],
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
       "courseFiles": {
         "A1": "it-a1.js",
         "A2": "it-a2.js",
