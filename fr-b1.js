@@ -314,7 +314,109 @@ L(30, "Préparer et présenter un exposé structuré", [
 ['Illustrer un propos signifie…',['توضيح فكرة بمثال أو صورة','cacher une information','changer de sujet'],'توضيح فكرة بمثال أو صورة','Illustrer rend une idée plus claire grâce à un exemple ou un support.'],
 ['«Prendre la parole» signifie…',['التحدث أمام الآخرين','écouter sans intervenir','écrire un rapport'],'التحدث أمام الآخرين','L’expression signifie commencer à parler dans un groupe ou devant un public.'],
 ['Une conclusion sert à…',['تلخيص الأفكار وإنهاء العرض','introduire un nouveau sujet sans lien','présenter les salutations initiales'],'تلخيص الأفكار وإنهاء العرض','La conclusion clôt l’exposé et rappelle les points essentiels.']
+]),
+
+L(31, "Le discours indirect au présent et au passé", [
+['rapporter des propos','ينقل كلاماً'],['affirmer que','يؤكد أن'],['préciser que','يوضح أن'],['annoncer que','يعلن أن'],['demander si','يسأل ما إذا'],['un témoignage','شهادة أو إفادة'],['selon lui','بحسب قوله'],['un compte rendu','محضر أو تقرير موجز']
+], [
+['Elle affirme qu’elle connaît déjà la procédure.','تؤكد أنها تعرف الإجراء بالفعل.'],['Il a expliqué qu’il avait perdu son dossier.','شرح أنه كان قد أضاع ملفه.'],['Le responsable a annoncé que le service serait fermé.','أعلن المسؤول أن الخدمة ستكون مغلقة.'],['La journaliste demande si les témoins sont disponibles.','تسأل الصحفية ما إذا كان الشهود متاحين.']
+], [
+['«Elle dit : “Je suis prête”» devient…',['Elle dit qu’elle est prête.','Elle dit qu’elle était prête hier.','Elle dit si elle est prête.'],'Elle dit qu’elle est prête.','Au discours indirect au présent, le présent reste généralement au présent.'],
+['Après «Il a expliqué que», on emploie souvent…',['un temps adapté au décalage temporel','toujours le présent sans changement','uniquement l’impératif'],'un temps adapté au décalage temporel','Quand le verbe introducteur est au passé, les temps peuvent se décaler selon le contexte.'],
+['«Demander si» sert à rapporter…',['سؤالاً مغلقاً','un ordre direct','une comparaison'],'سؤالاً مغلقاً','Si introduit une question indirecte à réponse oui ou non.'],
+['Un compte rendu est…',['تقرير موجز عما جرى','une invitation personnelle','une promesse'],'تقرير موجز عما جرى','Un compte rendu restitue les faits ou les échanges de manière organisée.']
+]),
+L(32, "La voix passive dans les informations et les rapports", [
+['être publié','يُنشر'],['être annoncé','يُعلن عنه'],['être organisé','يُنظّم'],['être remplacé','يُستبدل'],['une décision','قرار'],['une procédure','إجراء'],['un responsable','مسؤول'],['un bénéficiaire','مستفيد']
+], [
+['La nouvelle procédure sera publiée demain.','سيُنشر الإجراء الجديد غداً.'],['Les travaux ont été organisés par la municipalité.','نظمت البلدية أعمال الصيانة.'],['Le document a été remplacé par une version plus récente.','استُبدلت الوثيقة بنسخة أحدث.'],['Les bénéficiaires seront informés par courrier.','سيُبلّغ المستفيدون عبر البريد.']
+], [
+['La voix passive met souvent en valeur…',['المفعول به أو نتيجة الفعل','uniquement la personne qui agit','une question'],'المفعول به أو نتيجة الفعل','Le sujet de la phrase passive reçoit l’action et devient le point de départ du message.'],
+['Quelle phrase est au passif ?',['Le rapport a été publié.','Le directeur publie le rapport.','Le directeur publiera le rapport.'],'Le rapport a été publié.','Être + participe passé forme ici le passif au passé composé.'],
+['Dans «par la municipalité», «par» introduit…',['الجهة التي قامت بالفعل','la date de publication','le destinataire'],'الجهة التي قامت بالفعل','Le complément d’agent indique qui réalise l’action.'],
+['Au passif, le participe passé s’accorde généralement avec…',['الفاعل النحوي الجديد','le complément d’agent uniquement','le temps du verbe'],'الفاعل النحوي الجديد','Le participe passé s’accorde avec le sujet du verbe passif.']
+]),
+L(33, "Exprimer la cause, la conséquence et le résultat", [
+['étant donné que','نظراً لأن'],['dans la mesure où','بما أن'],['faute de','بسبب عدم وجود'],['entraîner','يؤدي إلى'],['provoquer','يسبب'],['par conséquent','وبناءً على ذلك'],['d’où','ومن هنا'],['un impact','تأثير']
+], [
+['Étant donné que le train est annulé, nous prendrons le bus.','نظراً لإلغاء القطار، سنستقل الحافلة.'],['Le manque de personnel a entraîné des retards.','أدى نقص الموظفين إلى تأخيرات.'],['La demande a augmenté ; par conséquent, les délais sont plus longs.','ازداد الطلب؛ وبناءً على ذلك أصبحت المهل أطول.'],['Faute de preuves suffisantes, l’enquête se poursuit.','لعدم كفاية الأدلة، يستمر التحقيق.']
+], [
+['«Étant donné que» introduit…',['سبباً','une conséquence','une opposition'],'سبباً','Cette locution présente la raison qui explique la situation.'],
+['«Par conséquent» annonce…',['نتيجة','une condition','un exemple'],'نتيجة','Par conséquent relie une situation à ce qui en découle.'],
+['«Faute de temps» signifie…',['بسبب عدم توفر الوقت','grâce au temps disponible','après avoir pris son temps'],'بسبب عدم توفر الوقت','Faute de indique l’absence de quelque chose nécessaire.'],
+['Un impact est…',['تأثير أو أثر','une intention','un rendez-vous'],'تأثير أو أثر','Un impact est l’effet produit par une action ou un événement.']
+]),
+L(34, "La concession et les nuances dans un débat", [
+['bien que','رغم أن'],['quoique','مع أن'],['même si','حتى لو'],['malgré','بالرغم من'],['avoir beau','يفعل دون أن ينجح في'],['toutefois','ومع ذلك'],['certes','صحيح أن'],['une réserve','تحفظ']
+], [
+['Bien que le trajet soit long, elle vient chaque semaine.','رغم أن الطريق طويل، فإنها تأتي كل أسبوع.'],['Même si le budget est limité, le projet reste possible.','حتى لو كانت الميزانية محدودة، يظل المشروع ممكناً.'],['Il a beau expliquer la situation, personne ne l’écoute.','مهما شرح الوضع، لا أحد يستمع إليه.'],['Certes, cette option est coûteuse ; toutefois, elle est fiable.','صحيح أن هذا الخيار مكلف؛ ومع ذلك فهو موثوق.']
+], [
+['«Bien que» est normalement suivi du…',['subjonctif','futur antérieur','conditionnel passé'],'subjonctif','Bien que introduit une concession et demande normalement le subjonctif.'],
+['«Même si» peut être suivi de…',['l’indicatif','le subjonctif obligatoire','un nom sans verbe'],'l’indicatif','Même si se construit normalement avec l’indicatif.'],
+['«Il a beau essayer» signifie…',['يحاول دون أن يحقق النتيجة المرجوة','il refuse d’essayer','il a déjà réussi'],'يحاول دون أن يحقق النتيجة المرجوة','Avoir beau + infinitif exprime un effort qui ne change pas le résultat.'],
+['«Certes… toutefois» sert à…',['عرض إقرار ثم تقديم تحفظ','annoncer deux dates','exprimer une obligation'],'عرض إقرار ثم تقديم تحفظ','Certes reconnaît un point avant que toutefois n’introduise une nuance.']
+]),
+L(35, "Les hypothèses avec si et les conséquences possibles", [
+['à condition que','بشرط أن'],['pourvu que','على أن'],['dans le cas où','في حالة أن'],['au cas où','تحسباً لأن'],['une éventualité','احتمال وارد'],['prévoir','يتوقع أو يخطط'],['une condition','شرط'],['une conséquence','نتيجة']
+], [
+['Si nous recevons la confirmation, nous réserverons la salle.','إذا تلقينا التأكيد، فسنحجز القاعة.'],['À condition que chacun participe, nous terminerons à temps.','بشرط أن يشارك الجميع، سننتهي في الوقت المحدد.'],['Dans le cas où le paiement serait refusé, contactez le service client.','في حال رُفض الدفع، اتصلوا بخدمة العملاء.'],['Au cas où vous auriez besoin d’aide, voici mon numéro.','تحسباً لاحتياجكم إلى المساعدة، هذا رقمي.']
+], [
+['«Si + présent» peut être suivi de…',['futur simple','subjonctif passé obligatoire','plus-que-parfait uniquement'],'futur simple','Une condition réelle peut associer le présent dans la proposition en si au futur dans la conséquence.'],
+['«À condition que» est suivi du…',['subjonctif','passé composé obligatoire','infinitif sans sujet'],'subjonctif','À condition que introduit une condition et demande le subjonctif.'],
+['«Au cas où» est souvent suivi du…',['conditionnel','impératif obligatoire','présent du subjonctif'],'conditionnel','Au cas où présente une éventualité et se construit couramment avec le conditionnel.'],
+['Une éventualité est…',['احتمال ممكن الحدوث','une certitude absolue','un fait déjà terminé'],'احتمال ممكن الحدوث','Une éventualité est une possibilité envisagée.']
+]),
+L(36, "Les pronoms doubles et l’ordre des compléments", [
+['le lui donner','يعطيه إياه'],['la leur envoyer','يرسلها إليهم'],['me les présenter','يقدمهم لي'],['nous y rendre','نذهب إلى هناك'],['s’en souvenir','يتذكره'],['un complément direct','مفعول به مباشر'],['un complément indirect','مفعول به غير مباشر'],['un ordre des pronoms','ترتيب الضمائر']
+], [
+['Je vais le lui expliquer après la réunion.','سأشرح الأمر له بعد الاجتماع.'],['Elle nous les a envoyés hier.','أرسلتها إلينا أمس.'],['Peux-tu me la présenter ?','هل يمكنك تقديمها لي؟'],['Ils veulent s’en souvenir pour plus tard.','يريدون تذكر ذلك لاحقاً.']
+], [
+['Dans «Je le lui donne», «le» représente…',['المفعول المباشر','المتلقي','المكان'],'المفعول المباشر','Le remplace ici la chose donnée ; lui représente la personne qui la reçoit.'],
+['Quelle phrase est correcte ?',['Je vais la leur envoyer.','Je vais leur la envoyer.','Je vais envoyer leur la.'],'Je vais la leur envoyer.','À l’infinitif, les pronoms se placent devant le verbe et suivent l’ordre grammatical attendu.'],
+['Dans «Elle nous les a montrés», «nous» indique…',['لمن تم العرض','ما الذي عُرض','أين وقع العرض'],'لمن تم العرض','Nous est le complément indirect qui indique les destinataires.'],
+['«S’en souvenir» signifie…',['يتذكر ذلك','يبيعه','يبتعد عنه'],'يتذكر ذلك','Se souvenir de quelque chose est repris par le pronom en.']
+]),
+L(37, "Le futur antérieur et l’antériorité dans le futur", [
+['d’ici là','بحلول ذلك الوقت'],['une fois que','بمجرد أن'],['avoir terminé','يكون قد أنهى'],['être arrivé','يكون قد وصل'],['une échéance','موعد نهائي'],['achever','يُتم'],['auparavant','قبل ذلك'],['une étape préalable','خطوة سابقة لازمة']
+], [
+['D’ici vendredi, nous aurons terminé le rapport.','بحلول الجمعة سنكون قد أنهينا التقرير.'],['Quand vous serez arrivés, nous commencerons la visite.','عندما تكونون قد وصلتم، سنبدأ الجولة.'],['Une fois que le paiement aura été confirmé, la commande sera expédiée.','بمجرد تأكيد الدفع، سيُرسل الطلب.'],['Elle aura achevé cette étape avant la réunion.','ستكون قد أتمت هذه المرحلة قبل الاجتماع.']
+], [
+['Le futur antérieur exprime souvent…',['حدثاً سيكتمل قبل حدث مستقبلي آخر','une habitude passée','un ordre immédiat'],'حدثاً سيكتمل قبل حدث مستقبلي آخر','Le futur antérieur marque une action future considérée comme déjà accomplie à un moment donné.'],
+['Quelle forme est au futur antérieur ?',['nous aurons fini','nous finissions','nous finirons'],'nous aurons fini','Le futur antérieur se forme avec avoir ou être au futur simple et le participe passé.'],
+['«D’ici vendredi» indique…',['موعداً أقصى في المستقبل','une date passée','une durée sans limite'],'موعداً أقصى في المستقبل','D’ici fixe une limite temporelle à atteindre.'],
+['Avec un verbe pronominal, l’auxiliaire du futur antérieur est généralement…',['être','avoir uniquement','aller'],'être','Les verbes pronominaux se conjuguent avec être dans les temps composés.']
+]),
+L(38, "Rédiger une demande formelle et diplomatique", [
+['je me permets de','أسمح لنفسي بأن'],['je vous saurais gré de','أكون شاكراً لكم إذا'],['veuillez trouver','يرجى الاطلاع على'],['dans les meilleurs délais','في أقرب وقت ممكن'],['une suite favorable','استجابة إيجابية'],['un justificatif','مستند إثبات'],['une démarche','إجراء أو مسعى'],['une formule de politesse','عبارة مجاملة وختام']
+], [
+['Je me permets de vous contacter au sujet de ma demande.','أسمح لنفسي بالتواصل معكم بشأن طلبي.'],['Je vous saurais gré de bien vouloir confirmer la réception du dossier.','أكون شاكراً لكم إذا تفضلتم بتأكيد استلام الملف.'],['Veuillez trouver ci-joint le justificatif demandé.','يرجى الاطلاع على مستند الإثبات المطلوب المرفق.'],['Je vous remercie par avance de votre réponse dans les meilleurs délais.','أشكركم مقدماً على ردكم في أقرب وقت ممكن.']
+], [
+['«Je me permets de vous contacter» est une formule…',['مهذبة ورسمية','familière et agressive','réservée aux amis proches'],'مهذبة ورسمية','Cette formule atténue la demande et convient à une correspondance professionnelle.'],
+['«Ci-joint» signifie…',['مرفقاً','في الأسفل دائماً','بعد شهر'],'مرفقاً','Ci-joint annonce un document transmis avec le message.'],
+['«Je vous saurais gré de» introduit…',['طلباً مهذباً','une menace','une information passée'],'طلباً مهذباً','Cette expression est une manière formelle et courtoise de demander quelque chose.'],
+['Une formule de politesse sert à…',['إنهاء الرسالة بأسلوب لائق','présenter les chiffres uniquement','remplacer le sujet'],'إنهاء الرسالة بأسلوب لائق','La formule de politesse clôt une lettre ou un courriel avec le registre approprié.']
+]),
+L(39, "Comparer des sources et distinguer les points de vue", [
+['selon cette source','وفقاً لهذا المصدر'],['contrairement à','على خلاف'],['mettre en évidence','يبرز'],['souligner','يشدد على'],['nuancer','يضيف تمييزاً أو تحفظاً'],['un point de vue','وجهة نظر'],['une donnée fiable','بيان موثوق'],['une divergence','اختلاف في الرأي']
+], [
+['Selon cette source, les coûts ont diminué de manière régulière.','وفقاً لهذا المصدر، انخفضت التكاليف بصورة منتظمة.'],['Contrairement au premier rapport, la seconde étude souligne les risques.','على خلاف التقرير الأول، تشدد الدراسة الثانية على المخاطر.'],['Les deux articles mettent en évidence des aspects différents.','يبرز المقالان جوانب مختلفة.'],['Il faut nuancer cette conclusion en tenant compte de la période étudiée.','ينبغي تدقيق هذا الاستنتاج مع أخذ الفترة المدروسة في الحسبان.']
+], [
+['«Contrairement à» introduit…',['اختلافاً أو تعارضاً','une conséquence certaine','une date'],'اختلافاً أو تعارضاً','Cette expression compare deux éléments en soulignant leur différence.'],
+['«Mettre en évidence» signifie…',['إبراز أو توضيح','cacher volontairement','supprimer une donnée'],'إبراز أو توضيح','Mettre en évidence consiste à rendre un élément particulièrement visible ou clair.'],
+['Nuancer une conclusion consiste à…',['تقديمها بدقة مع ذكر الحدود أو التحفظات','la répéter sans explication','la transformer en question'],'تقديمها بدقة مع ذكر الحدود أو التحفظات','Nuancer évite une affirmation trop générale et précise les conditions de validité.'],
+['Une divergence est…',['اختلاف أو تباين','un accord total','une preuve définitive'],'اختلاف أو تباين','Une divergence est une différence entre des opinions, des résultats ou des positions.']
+]),
+L(40, "Synthétiser une discussion et formuler une recommandation", [
+['en définitive','في نهاية المطاف'],['il ressort que','يتضح أن'],['au regard de','بالنظر إلى'],['il serait préférable de','من الأفضل أن'],['recommander','يوصي'],['une synthèse','خلاصة مركزة'],['un critère de choix','معيار للاختيار'],['une recommandation','توصية']
+], [
+['Il ressort de la discussion que le calendrier doit être adapté.','يتضح من النقاش أن الجدول الزمني يجب تعديله.'],['Au regard des résultats, il serait préférable de reporter le lancement.','بالنظر إلى النتائج، من الأفضل تأجيل الإطلاق.'],['En définitive, nous recommandons la solution la plus durable.','في نهاية المطاف، نوصي بالحل الأكثر استدامة.'],['Cette synthèse reprend les arguments essentiels sans répéter chaque détail.','تعرض هذه الخلاصة الحجج الأساسية دون تكرار كل تفصيل.']
+], [
+['«Il ressort que» sert à introduire…',['استنتاجاً مستخلصاً من المعلومات','une salutation','une hypothèse sans indice'],'استنتاجاً مستخلصاً من المعلومات','Cette expression présente ce qui apparaît clairement après examen des éléments.'],
+['«Au regard de» signifie…',['بالنظر إلى أو استناداً إلى','malgré toute information','avant de commencer'],'بالنظر إلى أو استناداً إلى','La locution introduit les éléments pris en considération pour juger une situation.'],
+['Une synthèse doit…',['جمع الأفكار الأساسية بصورة منظمة ومختصرة','copier tous les détails','ajouter des informations sans rapport'],'جمع الأفكار الأساسية بصورة منظمة ومختصرة','Une synthèse sélectionne et organise les idées principales.'],
+['«Il serait préférable de» exprime…',['توصية أو اقتراحاً مهذباً','une certitude passée','une interdiction absolue'],'توصية أو اقتراحاً مهذباً','Le conditionnel rend la recommandation plus nuancée et diplomatique.']
 ])
+
 
 );
 })();
