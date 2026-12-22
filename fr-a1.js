@@ -316,4 +316,109 @@ L(30, 'Les rendez-vous et l’heure — المواعيد والوقت', [
 ])
 );
 
+
+/* Foundation batch 031–040: shopping, health, grammar and useful interactions. */
+window.LESSONS_A1.push(
+L(31, 'Faire les courses — التسوق وشراء الحاجيات', [
+['faire les courses','يتسوق لشراء الحاجيات'],['un magasin','متجر'],['un supermarché','سوبرماركت'],['un panier','سلة'],['un prix','سعر'],['coûter','يكلّف'],['payer','يدفع'],['la monnaie','النقود المعدنية / الباقي']
+], [
+['Je fais les courses au supermarché.','أتسوق لشراء الحاجيات من السوبرماركت.'],['Combien coûte ce panier ?','كم سعر هذه السلة؟'],['Je paie par carte bancaire.','أدفع بالبطاقة المصرفية.'],['Le magasin ferme à vingt heures.','يغلق المتجر في الساعة الثامنة مساءً.']
+], [
+['« Un magasin » تعني…',['متجر','مستشفى','محطة'],'متجر','Magasin هو متجر أو محل.'],
+['كيف تسأل عن السعر؟',['Combien ça coûte ?','Où habitez-vous ?','Quelle heure est-il ?'],'Combien ça coûte ?','Combien ça coûte تعني كم يكلف هذا؟'],
+['« Payer par carte » تعني…',['الدفع بالبطاقة','الدفع نقداً فقط','طلب بطاقة جديدة'],'الدفع بالبطاقة','Par carte تعني باستخدام البطاقة.'],
+['« La monnaie » قد تعني في المتجر…',['الباقي النقدي','قائمة الطعام','المقعد'],'الباقي النقدي','Monnaie تشير إلى النقود المعدنية أو الباقي المعاد.']
+]),
+L(32, 'Les quantités et les achats — الكميات والمشتريات', [
+['un kilo','كيلوغرام واحد'],['un litre','لتر واحد'],['une bouteille','زجاجة'],['un morceau','قطعة'],['un peu de','قليل من'],['beaucoup de','الكثير من'],['assez de','كمية كافية من'],['combien de ?','كم عدد / كمية؟']
+], [
+['Je voudrais un kilo de pommes.','أريد كيلوغراماً من التفاح.'],['Nous achetons deux bouteilles d’eau.','نشتري زجاجتين من الماء.'],['Il reste un peu de fromage.','تبقى قليل من الجبن.'],['Combien de personnes viennent ce soir ?','كم شخصاً سيأتي هذا المساء؟']
+], [
+['« Un litre » وحدة لقياس…',['السوائل','المسافة','الوقت'],'السوائل','Litre وحدة قياس الحجم والسوائل.'],
+['« Deux bouteilles » تعني…',['زجاجتان','زجاجة واحدة','ثلاث زجاجات'],'زجاجتان','Deux تعني اثنين وbouteilles جمع زجاجة.'],
+['« Un peu de » تعني…',['قليل من','الكثير من','لا شيء من'],'قليل من','Un peu de تدل على كمية صغيرة.'],
+['« Combien de personnes ? » تسأل عن…',['عدد الأشخاص','مكان الأشخاص','أعمار الأشخاص'],'عدد الأشخاص','Combien de تسأل عن العدد أو الكمية.']
+]),
+L(33, 'Le corps humain — جسم الإنسان', [
+['la tête','الرأس'],['le visage','الوجه'],['les yeux','العينان'],['le nez','الأنف'],['la bouche','الفم'],['la main','اليد'],['le bras','الذراع'],['la jambe','الساق']
+], [
+['J’ai mal à la tête.','أشعر بألم في رأسي.'],['Elle a les yeux marron.','عيناها بنيتان.'],['L’enfant se lave les mains.','يغسل الطفل يديه.'],['Il lève le bras pour poser une question.','يرفع ذراعه لطرح سؤال.']
+], [
+['« La tête » تعني…',['الرأس','اليد','الساق'],'الرأس','Tête هي الرأس.'],
+['كيف تقول «يدي»؟',['ma main','mon nez','mes yeux'],'ma main','Main اسم مؤنث، لذا نقول ma main.'],
+['« J’ai mal à la tête » تعني…',['أشعر بصداع','أشعر بالجوع','أشعر بالبرد'],'أشعر بصداع','J’ai mal à تعبير يستخدم لوصف الألم.'],
+['« Les yeux » تعني…',['العينان','الأذنان','القدمان'],'العينان','Yeux هي صيغة الجمع غير المنتظمة لكلمة œil.']
+]),
+L(34, 'Chez le médecin — عند الطبيب', [
+['un médecin','طبيب'],['un rendez-vous','موعد'],['une douleur','ألم'],['la fièvre','حمّى'],['tousser','يسعل'],['être malade','يكون مريضاً'],['un médicament','دواء'],['une ordonnance','وصفة طبية']
+], [
+['J’ai de la fièvre depuis hier.','أعاني من الحمى منذ أمس.'],['Le médecin arrive dans cinq minutes.','سيصل الطبيب خلال خمس دقائق.'],['Je tousse beaucoup la nuit.','أسعل كثيراً في الليل.'],['Prenez ce médicament après le repas.','تناول هذا الدواء بعد الوجبة.']
+], [
+['« La fièvre » تعني…',['الحمّى','السعال','الوصفة'],'الحمّى','Fièvre هي ارتفاع درجة حرارة الجسم.'],
+['من يكتب الوصفة الطبية؟',['الطبيب','السائق','النادل'],'الطبيب','Le médecin هو الطبيب الذي يقيّم الحالة ويصف العلاج.'],
+['« Depuis hier » تعني…',['منذ أمس','غداً','قبل أسبوع'],'منذ أمس','Depuis يحدد بداية فترة مستمرة حتى الآن.'],
+['متى يؤخذ الدواء في المثال؟',['بعد الوجبة','قبل النوم فقط','قبل الإفطار'],'بعد الوجبة','Après le repas تعني بعد الوجبة.']
+]),
+L(35, 'Les verbes du premier groupe en -ER — أفعال المجموعة الأولى', [
+['parler','يتحدث'],['travailler','يعمل'],['habiter','يسكن'],['aimer','يحب'],['écouter','يستمع'],['regarder','يشاهد'],['chercher','يبحث'],['trouver','يجد']
+], [
+['Je parle français avec mes collègues.','أتحدث الفرنسية مع زملائي.'],['Nous travaillons dans une école.','نعمل في مدرسة.'],['Tu habites près du centre-ville.','تسكن قرب وسط المدينة.'],['Elles regardent un documentaire.','يشاهدن فيلماً وثائقياً.']
+], [
+['ما نهاية الفعل parler مع je؟',['-e','-ons','-ez'],'-e','أفعال المجموعة الأولى تأخذ غالباً النهاية e مع je.'],
+['« Nous travaillons » تعني…',['نحن نعمل','أنا أعمل','أنتم تعملون'],'نحن نعمل','Nous مع أفعال -er تأخذ النهاية -ons.'],
+['اختر تصريف habiter مع tu.',['tu habites','tu habitez','tu habitons'],'tu habites','النهاية مع tu في أفعال -er هي -es.'],
+['« Elles regardent » تعني…',['هنّ يشاهدن','هم يشاهدون','أنت تشاهد'],'هنّ يشاهدن','Elles جمع مؤنث، وتصريف -er معها ينتهي بـ -ent.']
+]),
+L(36, 'Le verbe être au présent — تصريف être في المضارع', [
+['je suis','أنا أكون'],['tu es','أنت تكون'],['il est','هو يكون'],['elle est','هي تكون'],['nous sommes','نحن نكون'],['vous êtes','أنتم / حضرتك تكونون'],['ils sont','هم يكونون'],['elles sont','هنّ يكنّ']
+], [
+['Je suis étudiant à Paris.','أنا طالب في باريس.'],['Vous êtes très aimable.','حضرتك لطيف جداً.'],['Nous sommes prêts pour le cours.','نحن مستعدون للدرس.'],['Elles sont dans le jardin.','هنّ في الحديقة.']
+], [
+['ما التصريف الصحيح مع nous؟',['nous sommes','nous êtes','nous sont'],'nous sommes','Sommes هو تصريف être مع nous.'],
+['« Tu es gentil » تعني…',['أنت لطيف','هو لطيف','أنا لطيف'],'أنت لطيف','Es هو تصريف être مع tu.'],
+['اختر التصريف المناسب: «Ils ___ ici».',['sont','sommes','êtes'],'sont','Sont هو تصريف être مع ils.'],
+['« Vous êtes » تستخدم مع…',['أنتم أو المخاطب الرسمي','أنا فقط','هي فقط'],'أنتم أو المخاطب الرسمي','Vous تأخذ êtes في المضارع.']
+]),
+L(37, 'Le verbe avoir au présent — تصريف avoir في المضارع', [
+['j’ai','لديّ'],['tu as','لديك'],['il a','لديه'],['elle a','لديها'],['nous avons','لدينا'],['vous avez','لديكم / لديك'],['ils ont','لديهم'],['elles ont','لديهنّ']
+], [
+['J’ai vingt ans.','عمري عشرون عاماً.'],['Tu as un nouveau téléphone.','لديك هاتف جديد.'],['Nous avons deux billets.','لدينا تذكرتان.'],['Ils ont beaucoup de travail.','لديهم الكثير من العمل.']
+], [
+['ما معنى «J’ai vingt ans»؟',['عمري عشرون عاماً','لدي عشرون كتاباً','أنا في العشرين من الشهر'],'عمري عشرون عاماً','في الفرنسية يستخدم avoir للتعبير عن العمر.'],
+['اختر التصريف مع nous.',['nous avons','nous avez','nous ont'],'nous avons','Avons هو تصريف avoir مع nous.'],
+['«Elle a un frère» تعني…',['لديها أخ','لديها أخت','هي أخ'],'لديها أخ','A هو تصريف avoir مع elle.'],
+['ما التصريف الصحيح مع vous؟',['vous avez','vous avons','vous ont'],'vous avez','Avez هو تصريف avoir مع vous.']
+]),
+L(38, 'Les prépositions de lieu — حروف الجر المكانية', [
+['dans','داخل / في'],['sur','على'],['sous','تحت'],['devant','أمام'],['derrière','خلف'],['entre','بين'],['à côté de','بجانب'],['en face de','مقابل']
+], [
+['Le livre est sur la table.','الكتاب على الطاولة.'],['Le chat dort sous la chaise.','تنام القطة تحت الكرسي.'],['La banque est en face de la poste.','البنك مقابل مكتب البريد.'],['Le vélo est entre les deux voitures.','الدراجة بين السيارتين.']
+], [
+['« Sous » تعني…',['تحت','فوق','أمام'],'تحت','Sous تدل على موقع أسفل شيء.'],
+['أين الكتاب في المثال؟',['على الطاولة','تحت الكرسي','داخل الحقيبة'],'على الطاولة','Sur la table تعني على الطاولة.'],
+['« En face de » تعني…',['مقابل','خلف','بين'],'مقابل','En face de تصف موقعاً مقابلاً لشيء آخر.'],
+['« Entre » تعني…',['بين','داخل','بجانب'],'بين','Entre تستخدم لبيان الموقع بين عنصرين أو أكثر.']
+]),
+L(39, 'Les pronoms personnels sujets — ضمائر الفاعل', [
+['je','أنا'],['tu','أنت'],['il','هو'],['elle','هي'],['on','نحن / المرء'],['nous','نحن'],['vous','أنتم / حضرتك'],['ils / elles','هم / هنّ']
+], [
+['Je travaille et tu étudies.','أنا أعمل وأنت تدرس.'],['Elle habite ici, mais il habite loin.','هي تسكن هنا لكنه يسكن بعيداً.'],['On parle français en classe.','نتحدث الفرنسية في الصف.'],['Vous êtes prêts ?','هل أنتم مستعدون؟']
+], [
+['أي ضمير يعني «هي»؟',['elle','il','ils'],'elle','Elle ضمير الفاعل للمؤنث المفرد.'],
+['« On » قد تعني في الحديث اليومي…',['نحن','أنتن فقط','هم فقط'],'نحن','On كثيراً ما تستخدم بمعنى نحن في الفرنسية المحكية.'],
+['أي ضمير يناسب «___ étudions»؟',['nous','elle','tu'],'nous','Étudions هو تصريف الفعل مع nous.'],
+['« Vous » يمكن أن تكون…',['جمعاً أو مفرداً رسمياً','مفرداً غير رسمي فقط','ضمير غائب'],'جمعاً أو مفرداً رسمياً','Vous تستخدم للجمع وللمخاطبة الرسمية المفردة.']
+]),
+L(40, 'Les questions simples — تكوين الأسئلة البسيطة', [
+['qui ?','من؟'],['que / qu’est-ce que ?','ماذا؟'],['où ?','أين؟'],['quand ?','متى؟'],['pourquoi ?','لماذا؟'],['comment ?','كيف؟'],['combien ?','كم؟'],['quel / quelle ?','أيّ؟']
+], [
+['Qui est votre professeur ?','من هو أستاذكم؟'],['Où est la bibliothèque ?','أين المكتبة؟'],['Pourquoi apprends-tu le français ?','لماذا تتعلم الفرنسية؟'],['Comment allez-vous aujourd’hui ?','كيف حالك اليوم؟']
+], [
+['« Quand ? » تسأل عن…',['الوقت','المكان','السبب'],'الوقت','Quand تستخدم للسؤال عن الزمن أو الموعد.'],
+['كيف تسأل «أين المحطة؟»؟',['Où est la station ?','Qui est la station ?','Quand est la station ?'],'Où est la station ?','Où هي أداة السؤال عن المكان.'],
+['« Pourquoi ? » تعني…',['لماذا؟','كيف؟','كم؟'],'لماذا؟','Pourquoi تسأل عن السبب.'],
+['« Combien ? » تعني…',['كم؟','من؟','أين؟'],'كم؟','Combien تستخدم للسؤال عن العدد أو الكمية.']
+])
+);
+
 })();
