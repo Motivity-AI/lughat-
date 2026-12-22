@@ -314,7 +314,7 @@ L(30, "Préparer et présenter un exposé structuré", [
 ['Illustrer un propos signifie…',['توضيح فكرة بمثال أو صورة','cacher une information','changer de sujet'],'توضيح فكرة بمثال أو صورة','Illustrer rend une idée plus claire grâce à un exemple ou un support.'],
 ['«Prendre la parole» signifie…',['التحدث أمام الآخرين','écouter sans intervenir','écrire un rapport'],'التحدث أمام الآخرين','L’expression signifie commencer à parler dans un groupe ou devant un public.'],
 ['Une conclusion sert à…',['تلخيص الأفكار وإنهاء العرض','introduire un nouveau sujet sans lien','présenter les salutations initiales'],'تلخيص الأفكار وإنهاء العرض','La conclusion clôt l’exposé et rappelle les points essentiels.']
-])
+]),
 
 L(31, "Le discours indirect au présent et au passé", [
 ['rapporter des propos','ينقل كلاماً'],['affirmer que','يؤكد أن'],['préciser que','يوضح أن'],['annoncer que','يعلن أن'],['demander si','يسأل ما إذا'],['un témoignage','شهادة أو إفادة'],['selon lui','بحسب قوله'],['un compte rendu','محضر أو تقرير موجز']
