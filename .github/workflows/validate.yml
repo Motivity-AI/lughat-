@@ -22,6 +22,8 @@ jobs:
         run: node scripts/validate-courses.mjs
       - name: Validate multilingual runtime integration
         run: node scripts/validate-runtime-integration.mjs
+      - name: Validate speech locale selection and utterance safety
+        run: node scripts/validate-speech-engine.mjs
       - name: Validate placement calibration and evidence thresholds
         run: node scripts/validate-placement-calibration.mjs
       - name: Validate every published language and CEFR level
