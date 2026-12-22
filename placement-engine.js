@@ -1,6 +1,7 @@
 (function (root) {
   'use strict';
   const LEVELS = Object.freeze(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+  const PASS_THRESHOLD = 0.8;
 
   function normalizeQuestion(raw, level, lessonId) {
     if (!Array.isArray(raw) || raw.length < 3) return null;
@@ -86,7 +87,7 @@
     for (const level of LEVELS) {
       const result = byLevel[level];
       if (!result || result.total === 0) break;
-      if (result.correct / result.total >= 0.7) recommendation = level;
+      if (result.correct / result.total >= PASS_THRESHOLD) recommendation = level;
       else break;
     }
     const correct = questions.reduce((sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0), 0);
@@ -98,7 +99,7 @@
         correct: result.correct,
         total: result.total,
         percentage: Math.round(ratio * 100),
-        passed: ratio >= 0.7
+        passed: ratio >= PASS_THRESHOLD
       });
     });
     const firstNotPassed = levelAssessment.find(item => !item.passed);
@@ -110,7 +111,7 @@
       passedLevels,
       firstNotPassed: firstNotPassed ? firstNotPassed.level : null,
       nextLevel: firstNotPassed ? firstNotPassed.level : null,
-      threshold: 0.7
+      threshold: PASS_THRESHOLD
     });
   }
 
