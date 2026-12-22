@@ -33,4 +33,4 @@ for (const [i, lesson] of lessons.entries()) {
 assert.equal(vocabulary, 240);
 assert.equal(examples, 120);
 assert.equal(checks, 120);
-console.log('Spanish C1 foundation: ' + lessons.length + ' lessons, ' + vocabulary + ' vocabulary entries, ' + examples + ' examples, ' + checks + ' explained checks.');
+console.log('Spanish C1 structural validation passed: ' + lessons.length + ' lessons, ' + vocabulary + ' vocabulary entries, ' + examples + ' examples, ' + checks + ' explained checks.');
