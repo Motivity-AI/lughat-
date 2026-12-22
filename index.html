@@ -201,7 +201,6 @@ h1{font-size:21px;margin:0 0 16px}
 <script src="b2.js"></script>
 <script src="c1.js"></script>
 <script src="locale-core.js"></script>
-<script src="speech-engine.js"></script>
 <script src="course-registry.js"></script>
 <script src="learner-store.js"></script>
 <script src="course-session.js"></script>
@@ -461,12 +460,24 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 let VOICE=null;
 let SPEECH_TOKEN=0;
 function languageVoices(){
-  if(!('speechSynthesis' in window)||!window.LUGHAT_SPEECH_ENGINE)return [];
-  return window.LUGHAT_SPEECH_ENGINE.listVoices(ACTIVE_LANGUAGE);
+  if(!('speechSynthesis' in window))return [];
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  const prefix=locale.split('-')[0].toLowerCase();
+  const available=window.LUGHAT_LOCALE_CORE
+    ?window.LUGHAT_LOCALE_CORE.getVoices(speechSynthesis,ACTIVE_LANGUAGE)
+    :speechSynthesis.getVoices().filter(x=>String(x.lang||'').toLowerCase().split('-')[0]===prefix);
+  const exact=available.filter(x=>String(x.lang||'').toLowerCase()===locale.toLowerCase());
+  return exact.concat(available.filter(x=>!exact.includes(x)));
 }
 function pickVoice(){
-  if(!('speechSynthesis' in window)||!window.LUGHAT_SPEECH_ENGINE){VOICE=null;return;}
-  VOICE=window.LUGHAT_SPEECH_ENGINE.selectVoice(ACTIVE_LANGUAGE,S.voice);
+  if(!('speechSynthesis' in window)){VOICE=null;return;}
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  const v=languageVoices();
+  VOICE=v.find(x=>x.name===S.voice)
+    ||v.find(x=>String(x.lang||'').toLowerCase()===locale.toLowerCase())
+    ||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name)&&String(x.lang||'').toLowerCase()===locale.toLowerCase())
+    ||v.find(x=>/natural|neural|google|enhanced|premium/i.test(x.name))
+    ||v[0]||null;
 }
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
@@ -475,17 +486,20 @@ function voiceSel(){
   return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)} — ${esc(x.lang||'')}</option>`).join('')}</select>`;
 }
 function speechTestPhrase(){
-  return ({it:'Ciao, come stai?',es:'Hola. El perro de Ramón corre cerca de cinco cerezas.',fr:'Bonjour, comment ça va?',de:'Hallo, wie geht es dir?',tr:'Merhaba, nasılsın?',ar:'مرحباً، كيف حالك؟',en:'Hello, how are you?'})[ACTIVE_LANGUAGE]||'Hello, how are you?';
+  return ({it:'Ciao, come stai?',es:'Hola, ¿cómo estás?',fr:'Bonjour, comment ça va?',de:'Hallo, wie geht es dir?',tr:'Merhaba, nasılsın?',ar:'مرحباً، كيف حالك؟',en:'Hello, how are you?'})[ACTIVE_LANGUAGE]||'Hello, how are you?';
 }
 function speak(t,r=.95){
   if(!t)return;
   const url=(window.AUDIO||{})[t];
   if(url&&/^https:/.test(url)){try{const a=new Audio(url);a.playbackRate=r<.8?.75:1;a.play();return}catch(e){}}
-  if(!('speechSynthesis' in window)||!window.LUGHAT_SPEECH_ENGINE)return;
+  if(!('speechSynthesis' in window))return;
   const token=++SPEECH_TOKEN;
   speechSynthesis.cancel();
-  const u=window.LUGHAT_SPEECH_ENGINE.createUtterance(t,ACTIVE_LANGUAGE,VOICE,r);
-  if(!u)return;
+  const u=new SpeechSynthesisUtterance(t);
+  const locale=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.get(ACTIVE_LANGUAGE).speech:'en-US';
+  u.lang=VOICE&&VOICE.lang?VOICE.lang:locale;
+  u.rate=Math.max(.65,Math.min(1.15,Number(r)||.95));
+  if(VOICE)u.voice=VOICE;
   // A short pause after cancel avoids dropped utterances in some mobile browsers.
   setTimeout(()=>{if(token===SPEECH_TOKEN)speechSynthesis.speak(u)},60);
 }

@@ -21,7 +21,7 @@ const engine = window.LUGHAT_SPEECH_ENGINE.create({
   Utterance: MockUtterance
 });
 
-assert.deepEqual(engine.listVoices('es').map(v => v.lang), ['es-ES', 'es-MX']);
+assert.deepEqual(Array.from(engine.listVoices('es'), v => v.lang), ['es-ES', 'es-MX']);
 assert.equal(engine.selectVoice('es').lang, 'es-ES', 'Spanish (Spain) is the default exact match');
 assert.equal(engine.selectVoice('es', 'Spanish Mexico').lang, 'es-MX', 'a saved Spanish voice remains selectable');
 assert.equal(engine.selectVoice('es', 'English Voice').lang, 'es-ES', 'a saved voice from another language is rejected');
@@ -37,7 +37,7 @@ assert.equal(safeFallback.voice, null);
 assert.equal(safeFallback.rate, 1.15);
 
 currentVoices = [voices[0], voices[3]];
-assert.deepEqual(engine.listVoices('es'), [], 'no cross-language voice fallback is allowed');
+assert.equal(engine.listVoices('es').length, 0, 'no cross-language voice fallback is allowed');
 const noVoice = engine.createUtterance('Hola', 'es', null, 0.95);
 assert.equal(noVoice.lang, 'es-ES', 'the utterance locale remains Spanish when no Spanish voice is installed');
 assert.equal(noVoice.voice, null);
