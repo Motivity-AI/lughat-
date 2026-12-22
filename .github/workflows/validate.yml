@@ -38,6 +38,8 @@ jobs:
         run: node scripts/validate-french-a1.mjs
       - name: Validate French A2 foundation batch
         run: node scripts/validate-french-a2.mjs
+      - name: Validate French B1 foundation batch
+        run: node scripts/validate-french-b1.mjs
       - name: Validate Spanish A1 foundation batch
         run: node scripts/validate-spanish-a1.mjs
       - name: Validate Spanish A2 foundation batch
