@@ -25,4 +25,4 @@ for (const [i, lesson] of lessons.entries()) {
     assert.equal(new Set(q[1]).size, q[1].length, id + ': duplicate distractors');
   }
 }
-console.log('French A2 staged foundation: 10 lessons, ' + lessons.reduce((n,l)=>n+l.w.length,0) + ' vocabulary entries, ' + lessons.reduce((n,l)=>n+l.s.length,0) + ' examples and ' + lessons.reduce((n,l)=>n+l.c.length,0) + ' explained checks.');
+console.log('French A2 staged foundation: ' + lessons.length + ' lessons, ' + lessons.reduce((n,l)=>n+l.w.length,0) + ' vocabulary entries, ' + lessons.reduce((n,l)=>n+l.s.length,0) + ' examples and ' + lessons.reduce((n,l)=>n+l.c.length,0) + ' explained checks.');
