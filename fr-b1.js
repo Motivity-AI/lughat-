@@ -415,6 +415,106 @@ L(40, "Synthétiser une discussion et formuler une recommandation", [
 ['«Au regard de» signifie…',['بالنظر إلى أو استناداً إلى','malgré toute information','avant de commencer'],'بالنظر إلى أو استناداً إلى','La locution introduit les éléments pris en considération pour juger une situation.'],
 ['Une synthèse doit…',['جمع الأفكار الأساسية بصورة منظمة ومختصرة','copier tous les détails','ajouter des informations sans rapport'],'جمع الأفكار الأساسية بصورة منظمة ومختصرة','Une synthèse sélectionne et organise les idées principales.'],
 ['«Il serait préférable de» exprime…',['توصية أو اقتراحاً مهذباً','une certitude passée','une interdiction absolue'],'توصية أو اقتراحاً مهذباً','Le conditionnel rend la recommandation plus nuancée et diplomatique.']
+]),
+L(41,"Organiser un raisonnement avec des connecteurs",[
+['tout d’abord','أولاً'],['ensuite','بعد ذلك'],['en revanche','في المقابل'],['par ailleurs','من جهة أخرى'],['en outre','فضلاً عن ذلك'],['dès lors','ومن ثم'],['en somme','وخلاصة القول'],['un enchaînement logique','تسلسل منطقي']
+],[
+['Tout d’abord, définissons le problème ; ensuite, comparons les solutions.','أولاً لنحدد المشكلة، ثم نقارن الحلول.'],['Le dispositif est coûteux ; en revanche, il réduit les délais.','الجهاز مكلف، لكنه في المقابل يقلل المدد الزمنية.'],['Par ailleurs, plusieurs usagers ont signalé la même difficulté.','ومن جهة أخرى، أبلغ عدة مستخدمين عن الصعوبة نفسها.'],['Les données concordent ; dès lors, cette hypothèse mérite une étude.','البيانات متوافقة، ومن ثم يستحق هذا الافتراض دراسة.']
+],[
+['«En revanche» introduit…',['مقابلة أو تباين','une chronologie','une cause'],'مقابلة أو تباين','En revanche introduit un élément qui contraste avec ce qui précède.'],
+['Quel connecteur ajoute une information ?',['En outre','Malgré','Afin que'],'En outre','En outre ajoute un argument supplémentaire.'],
+['«Dès lors» peut annoncer…',['نتيجة','une salutation','une quantité'],'نتيجة','Dès lors marque une conséquence tirée des éléments précédents.'],
+['Un raisonnement cohérent exige…',['ترابط الأفكار','des phrases sans lien','la répétition'],'ترابط الأفكار','Les connecteurs rendent explicites les relations entre les idées.']
+]),
+L(42,"Maîtriser les verbes suivis de prépositions",[
+['s’intéresser à','يهتم بـ'],['dépendre de','يعتمد على'],['participer à','يشارك في'],['renoncer à','يتخلى عن'],['se méfier de','يحذر من'],['contribuer à','يساهم في'],['aspirer à','يطمح إلى'],['être responsable de','يكون مسؤولاً عن']
+],[
+['Elle s’intéresse aux politiques publiques.','تهتم بالسياسات العامة.'],['La réussite dépend de la préparation.','يعتمد النجاح على التحضير.'],['Nous voulons participer à la consultation.','نريد المشاركة في المشاورة.'],['Cette mesure contribue à améliorer la sécurité.','يساهم هذا الإجراء في تحسين السلامة.']
+],[
+['On dit «dépendre…»',['de','à','sur'],'de','Le verbe dépendre se construit avec de.'],
+['Quelle phrase est correcte ?',['Elle participe au projet.','Elle participe le projet.','Elle participe du projet à.'],'Elle participe au projet.','Participer se construit avec à.'],
+['«Se méfier de» signifie…',['يحذر من','يوافق تلقائياً','يستفيد من'],'يحذر من','Se méfier exprime la prudence ou le manque de confiance.'],
+['«Contribuer à» exprime…',['المساهمة في','الانسحاب من','الاعتماد على'],'المساهمة في','Contribuer à indique une participation à un résultat.']
+]),
+L(43,"Le subjonctif après la nécessité et le jugement",[
+['il est indispensable que','من الضروري أن'],['il vaut mieux que','من الأفضل أن'],['il est regrettable que','من المؤسف أن'],['il est possible que','من الممكن أن'],['exiger que','يشترط أن'],['souhaiter que','يتمنى أن'],['un impératif','أمر لا بد منه'],['une appréciation','تقييم أو حكم']
+],[
+['Il est indispensable que chaque dossier soit complet.','من الضروري أن يكون كل ملف مكتملاً.'],['Il vaut mieux que vous preniez rendez-vous.','من الأفضل أن تحجزوا موعداً.'],['La direction exige que les consignes soient respectées.','تشترط الإدارة الالتزام بالتعليمات.'],['Il est regrettable que la réponse arrive si tard.','من المؤسف أن يصل الرد متأخراً جداً.']
+],[
+['Après «Il est indispensable que», on emploie…',['le subjonctif','le futur uniquement','l’infinitif passé'],'le subjonctif','Une nécessité suivie de que appelle normalement le subjonctif.'],
+['«Il faut que tu…»',['viennes','viens','viendras'],'viennes','Venir au subjonctif présent donne que tu viennes.'],
+['«Il est regrettable que» exprime…',['حكماً أو شعوراً','une certitude mathématique','un lieu'],'حكماً أو شعوراً','Cette expression présente une appréciation et se construit avec le subjonctif.'],
+['«Exiger que» signifie…',['يشترط أن','يتردد في','يتذكر أن'],'يشترط أن','Exiger que introduit une demande ferme.']
+]),
+L(44,"Employer les pronoms relatifs composés",[
+['auquel','الذي إليه'],['à laquelle','التي إليها'],['auxquels','الذين إليهم'],['duquel','الذي منه أو عنه'],['de laquelle','التي منها'],['desquels','الذين منهم'],['un antécédent','اسم سابق'],['une préposition','حرف جر']
+],[
+['Le sujet auquel nous réfléchissons est complexe.','الموضوع الذي نفكر فيه معقد.'],['Voici la règle à laquelle vous devez vous référer.','هذه القاعدة التي يجب أن ترجعوا إليها.'],['Les partenaires avec lesquels nous travaillons sont expérimentés.','الشركاء الذين نعمل معهم ذوو خبرة.'],['Le bâtiment près duquel se trouve la gare sera rénové.','سيُرمم المبنى الذي تقع المحطة بالقرب منه.']
+],[
+['«Auquel» correspond à…',['à + lequel','de + lequel','pour + qui'],'à + lequel','Auquel est la contraction de à et lequel.'],
+['«La décision… je fais référence»',['à laquelle','auquel','duquel'],'à laquelle','Décision est féminin et faire référence se construit avec à.'],
+['«Avec lesquels» renvoie à…',['مرجع مذكر جمع','مرجع مؤنث مفرد','مرجع محايد'],'مرجع مذكر جمع','Lesquels s’accorde avec un antécédent masculin pluriel.'],
+['On emploie «duquel» lorsque…',['التعبير يتطلب de','الاسم مؤنث دائماً','الجملة سؤال'],'التعبير يتطلب de','Duquel reprend un antécédent après la préposition de.']
+]),
+L(45,"Atténuer une demande avec le conditionnel",[
+['pourriez-vous','هل يمكنكم'],['je souhaiterais','أود'],['il semblerait que','يبدو أن'],['à mon avis','في رأيي'],['sous réserve de','رهناً بـ'],['éventuellement','عند الاقتضاء'],['une formulation atténuée','صياغة مخففة'],['une réserve','تحفظ']
+],[
+['Pourriez-vous transmettre la version définitive ?','هل يمكنكم إرسال النسخة النهائية؟'],['Je souhaiterais obtenir quelques précisions.','أود الحصول على بعض التوضيحات.'],['Il semblerait que le calendrier doive être révisé.','يبدو أن الجدول الزمني يحتاج إلى مراجعة.'],['Nous accepterions cette proposition sous réserve de modifications.','سنقبل هذا المقترح رهناً بالتعديلات.']
+],[
+['«Pourriez-vous… ?» sert à…',['تلطيف الطلب','donner un ordre','décrire une habitude'],'تلطيف الطلب','Le conditionnel rend la demande plus courtoise.'],
+['«Je souhaiterais» exprime…',['رغبة مهذبة','un passé composé','une interdiction'],'رغبة مهذبة','Le conditionnel atténue l’expression du souhait.'],
+['«Sous réserve de» signifie…',['مع مراعاة شرط','sans condition','à cause de'],'مع مراعاة شرط','Cette locution indique qu’un accord dépend de conditions.'],
+['Une formulation atténuée vise à…',['تقليل حدة العبارة','rendre le message agressif','supprimer le sens'],'تقليل حدة العبارة','L’atténuation permet de communiquer avec tact.']
+]),
+L(46,"Utiliser la nominalisation dans les rapports",[
+['une amélioration','تحسين'],['la mise en œuvre','التنفيذ'],['un renouvellement','تجديد'],['une réduction','خفض'],['l’élargissement','توسيع'],['une évaluation','تقييم'],['une hausse','ارتفاع'],['un transfert','نقل أو تحويل']
+],[
+['La mise en œuvre du programme commencera en juin.','سيبدأ تنفيذ البرنامج في يونيو.'],['La réduction des délais est une priorité.','تقليل المدد الزمنية أولوية.'],['Une évaluation indépendante sera publiée chaque année.','سيُنشر تقييم مستقل كل عام.'],['L’élargissement du réseau facilitera l’accès aux services.','سيسهل توسيع الشبكة الوصول إلى الخدمات.']
+],[
+['La nominalisation consiste à…',['تحويل الفعل أو الصفة إلى اسم','transformer une phrase en question','supprimer le sujet'],'تحويل الفعل أو الصفة إلى اسم','La nominalisation présente une action ou une qualité sous forme nominale.'],
+['Le nom de «évaluer» est…',['une évaluation','un évaluage','une évaluante'],'une évaluation','Le nom courant dérivé est évaluation.'],
+['Elle est fréquente dans les rapports pour…',['تركيز المعلومات وتكثيفها','rendre le texte familier','éviter toute précision'],'تركيز المعلومات وتكثيفها','Elle permet de condenser l’information et de mettre l’accent sur les processus.'],
+['«La mise en œuvre» signifie…',['التطبيق والتنفيذ','la suppression','une intention'],'التطبيق والتنفيذ','La mise en œuvre désigne le passage à l’action.']
+]),
+L(47,"Exprimer la durée et les limites temporelles",[
+['depuis lors','منذ ذلك الحين'],['jusqu’à présent','حتى الآن'],['au fil des années','على مر السنين'],['à long terme','على المدى الطويل'],['à court terme','على المدى القصير'],['désormais','من الآن فصاعداً'],['ponctuellement','على نحو متقطع'],['une période de référence','فترة مرجعية']
+],[
+['Depuis lors, les procédures ont été simplifiées.','منذ ذلك الحين، بُسّطت الإجراءات.'],['Jusqu’à présent, aucune solution durable n’a été retenue.','حتى الآن لم يُعتمد حل مستدام.'],['Au fil des années, les habitudes ont évolué.','تطورت العادات على مر السنين.'],['À long terme, cette mesure pourrait réduire les coûts.','على المدى الطويل قد يقلل هذا الإجراء التكاليف.']
+],[
+['«Depuis lors» renvoie à…',['بداية سابقة واستمرار التطور','un événement futur','une fréquence obligatoire'],'بداية سابقة واستمرار التطور','Depuis lors situe une évolution à partir d’un moment déjà mentionné.'],
+['Le contraire de «à long terme» est…',['à court terme','à cette époque','de temps en temps'],'à court terme','À court terme désigne une période proche.'],
+['«Désormais» signifie…',['ابتداءً من الآن','avant toute chose','hier seulement'],'ابتداءً من الآن','Désormais marque un changement à partir du présent.'],
+['Une action ponctuelle est…',['مرتبطة بمناسبة محددة','continue sans interruption','répétée constamment'],'مرتبطة بمناسبة محددة','Ponctuellement indique une action occasionnelle ou circonstancielle.']
+]),
+L(48,"Décrire une évolution statistique",[
+['augmenter de','يزداد بمقدار'],['augmenter à','يرتفع ليصل إلى'],['diminuer de moitié','ينخفض إلى النصف'],['se stabiliser','يستقر'],['connaître un recul','يشهد تراجعاً'],['une tendance','اتجاه أو منحى'],['un écart','فارق'],['une proportion','نسبة']
+],[
+['Le taux a augmenté de trois points en un an.','ارتفع المعدل ثلاث نقاط في عام.'],['La production est passée de 800 à 950 unités.','ارتفع الإنتاج من 800 إلى 950 وحدة.'],['Après une forte baisse, les ventes se sont stabilisées.','بعد انخفاض حاد، استقرت المبيعات.'],['L’écart entre les régions reste limité.','لا يزال الفارق بين المناطق محدوداً.']
+],[
+['«Augmenter de 10 %» indique…',['مقدار الزيادة','la valeur finale uniquement','une baisse'],'مقدار الزيادة','De introduit la quantité de variation.'],
+['«Passer de 20 à 30» exprime…',['قيمة البداية والنهاية','une durée','une proportion inconnue'],'قيمة البداية والنهاية','La construction de…à… présente le départ et l’arrivée.'],
+['Se stabiliser signifie…',['يستقر بعد تغير','augmenter sans limite','disparaître'],'يستقر بعد تغير','Se stabiliser indique que les variations cessent ou deviennent faibles.'],
+['Un écart est…',['فرق بين قيمتين','une moyenne','une date'],'فرق بين قيمتين','Un écart mesure une différence entre deux valeurs.']
+]),
+L(49,"Défendre une position avec tact",[
+['je comprends votre point de vue','أتفهم وجهة نظركم'],['je ne partage pas entièrement','لا أوافق تماماً'],['cela dit','ومع ذلك'],['il convient de rappeler que','يجدر التذكير بأن'],['un argument solide','حجة قوية'],['étayer une position','يدعم موقفاً بالأدلة'],['un désaccord constructif','اختلاف بنّاء'],['une objection','اعتراض']
+],[
+['Je comprends votre point de vue ; cela dit, les chiffres indiquent une autre tendance.','أتفهم وجهة نظركم، ومع ذلك تشير الأرقام إلى اتجاه آخر.'],['Je ne partage pas entièrement cette conclusion.','لا أوافق تماماً على هذا الاستنتاج.'],['Il convient de rappeler que cette mesure était provisoire.','يجدر التذكير بأن هذا الإجراء كان مؤقتاً.'],['Nous pouvons étayer notre position avec les résultats de l’enquête.','يمكننا دعم موقفنا بنتائج الاستطلاع.']
+],[
+['«Je comprends votre point de vue» permet de…',['الاعتراف برأي الآخر قبل الرد','rejeter toute discussion','changer de sujet'],'الاعتراف برأي الآخر قبل الرد','Cette formule montre que l’on a entendu l’autre personne.'],
+['«Étayer un argument» signifie…',['دعمه بالأدلة','le répéter plus fort','le retirer'],'دعمه بالأدلة','Étayer consiste à apporter des éléments qui renforcent une affirmation.'],
+['Quel connecteur introduit une réserve ?',['Cela dit','Parce que','Afin de'],'Cela dit','Cela dit permet d’ajouter une nuance ou une réserve.'],
+['Un désaccord constructif cherche à…',['مناقشة الفكرة باحترام','humilier l’interlocuteur','éviter les raisons'],'مناقشة الفكرة باحترام','Il porte sur les arguments et vise une meilleure compréhension.']
+]),
+L(50,"Rédiger une synthèse comparative",[
+['un point commun','نقطة مشتركة'],['une différence majeure','اختلاف جوهري'],['tandis que','بينما'],['alors que','في حين أن'],['contrairement à','على خلاف'],['dans l’ensemble','بوجه عام'],['un bilan comparatif','حصيلة مقارنة'],['une conclusion nuancée','خلاصة متوازنة']
+],[
+['Les deux propositions poursuivent le même objectif, tandis que leurs méthodes diffèrent.','يسعى المقترحان إلى الهدف نفسه، بينما تختلف طرقهما.'],['Contrairement au premier scénario, le second prévoit une mise en œuvre progressive.','على خلاف السيناريو الأول، يتوقع الثاني تنفيذاً تدريجياً.'],['Dans l’ensemble, les résultats confirment les avantages de la seconde approche.','بوجه عام، تؤكد النتائج مزايا النهج الثاني.'],['Une conclusion nuancée tient compte des limites de chaque option.','تأخذ الخلاصة المتوازنة حدود كل خيار في الحسبان.']
+],[
+['«Tandis que» sert à…',['مقارنة عنصرين','exprimer une conséquence','annoncer une date'],'مقارنة عنصرين','Tandis que met en parallèle deux faits ou situations.'],
+['Un point commun est…',['عنصر مشترك','une différence de prix','une conclusion'],'عنصر مشترك','Un point commun est une caractéristique partagée.'],
+['Une synthèse comparative doit…',['عرض التشابه والاختلاف بمعايير واضحة','présenter une opinion seule','juxtaposer des chiffres'],'عرض التشابه والاختلاف بمعايير واضحة','La comparaison repose sur des critères explicites.'],
+['Une conclusion nuancée évite…',['التعميم المفرط','toute prise de position','la mention des limites'],'التعميم المفرط','Une conclusion nuancée reconnaît les limites des éléments disponibles.']
 ])
 
 
