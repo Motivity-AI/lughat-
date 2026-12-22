@@ -159,7 +159,109 @@ L(46, "Suivre une recette simple", [["une recette","وصفة"],["les ingrédient
 L(47, "Préparer un voyage", [["un itinéraire","مسار الرحلة"],["un hébergement","مكان الإقامة"],["une escale","محطة توقف"],["un bagage à main","حقيبة يد"],["une assurance voyage","تأمين سفر"],["un document de voyage","وثيقة سفر"],["une réservation confirmée","حجز مؤكد"],["prévoir un budget","يحدد ميزانية"]], [["Nous avons préparé l’itinéraire avant le départ.","جهزنا مسار الرحلة قبل المغادرة."],["Notre vol comprend une escale à Rome.","رحلتنا تتضمن توقفاً في روما."],["N’oubliez pas votre bagage à main.","لا تنسوا حقيبة اليد."],["Il faut prévoir un budget pour les imprévus.","يجب تخصيص ميزانية للأمور الطارئة."]], [["Une escale est…",["توقف أثناء الرحلة","مكان الإقامة","وثيقة سفر"],"توقف أثناء الرحلة","تكون عادة بين رحلتين جويتين."],["Un hébergement désigne…",["مكان الإقامة","وسيلة النقل","برنامج الزيارة"],"مكان الإقامة","يشير إلى الفندق أو مكان المبيت."],["Un bagage à main est…",["حقيبة يصطحبها المسافر معه","حقيبة شحن كبيرة","حقيبة أدوات"],"حقيبة يصطحبها المسافر معه","تظل مع المسافر داخل وسيلة النقل."],["Prévoir un budget signifie…",["تحديد ميزانية","إلغاء التكاليف","تأجيل الرحلة"],"تحديد ميزانية","تقدير الأموال اللازمة مسبقاً."]]),
 L(48, "Les études et les formations", [["une formation","دورة تدريبية"],["un diplôme","شهادة"],["s’inscrire à","يسجل في"],["un établissement","مؤسسة تعليمية"],["un cours en ligne","دورة عبر الإنترنت"],["un examen final","امتحان نهائي"],["acquérir une compétence","يكتسب مهارة"],["un emploi du temps","جدول دراسي"]], [["Je souhaite m’inscrire à une formation en informatique.","أرغب في التسجيل بدورة في الحاسوب."],["Ce diplôme est reconnu par plusieurs établissements.","هذه الشهادة معترف بها لدى عدة مؤسسات."],["Les cours en ligne offrent plus de flexibilité.","توفر الدورات عبر الإنترنت مرونة أكبر."],["Elle a acquis de nouvelles compétences professionnelles.","اكتسبت مهارات مهنية جديدة."]], [["S’inscrire à une formation signifie…",["التسجيل في دورة","اجتياز امتحان","تدريس دورة"],"التسجيل في دورة","الفعل الانعكاسي يعني طلب الالتحاق."],["Un diplôme est…",["شهادة","جدول","واجب منزلي"],"شهادة","وثيقة تثبت إكمال دراسة أو تأهيلاً."],["Acquérir une compétence signifie…",["اكتساب مهارة","فقدان خبرة","تغيير موعد"],"اكتساب مهارة","Acquérir تعني الحصول على معرفة أو قدرة."],["Un emploi du temps est…",["جدول","شهادة","مكتبة"],"جدول","ينظم أوقات الدروس والأنشطة."]]),
 L(49, "Les règles de sécurité", [["une consigne de sécurité","تعليمات السلامة"],["un équipement de protection","معدات وقاية"],["un extincteur","طفاية حريق"],["une sortie de secours","مخرج طوارئ"],["un panneau","لافتة"],["porter un casque","يرتدي خوذة"],["évacuer les lieux","يخلي المكان"],["signaler un danger","يبلغ عن خطر"]], [["Veuillez respecter les consignes de sécurité.","يرجى الالتزام بتعليمات السلامة."],["La sortie de secours se trouve à gauche.","يقع مخرج الطوارئ على اليسار."],["Il faut signaler immédiatement tout danger.","يجب الإبلاغ فوراً عن أي خطر."],["En cas d’incendie, évacuez les lieux calmement.","في حالة الحريق، أخلوا المكان بهدوء."]], [["Une sortie de secours sert à…",["الخروج في الطوارئ","دخول الموظفين","تخزين المعدات"],"الخروج في الطوارئ","تستخدم للإخلاء عند وقوع خطر."],["Un extincteur permet de…",["إطفاء حريق","قياس الحرارة","إغلاق باب"],"إطفاء حريق","جهاز مخصص لمكافحة الحرائق."],["Signaler un danger signifie…",["الإبلاغ عن خطر","تجاهل الخطر","إخفاء لافتة"],"الإبلاغ عن خطر","إخطار المسؤولين بوجود وضع خطير."],["Un équipement de protection est…",["معدات وقاية","أداة ترفيه","مستند إداري"],"معدات وقاية","معدات تقلل التعرض للمخاطر."]]),
-L(50, "Faire le bilan de son apprentissage", [["faire le bilan","يقيّم الحصيلة"],["un progrès","تقدم"],["un point faible","نقطة ضعف"],["un point fort","نقطة قوة"],["réviser régulièrement","يراجع بانتظام"],["améliorer sa prononciation","يحسن نطقه"],["fixer une priorité","يحدد أولوية"],["mesurer ses progrès","يقيس تقدمه"]], [["Je fais le bilan de mes progrès chaque mois.","أقيّم تقدمي كل شهر."],["Mon point faible reste la compréhension orale.","ما زال الاستماع نقطة ضعفي."],["Je dois réviser régulièrement le vocabulaire.","يجب أن أراجع المفردات بانتظام."],["Mesurer ses progrès aide à rester motivé.","يساعد قياس التقدم على الحفاظ على الحافز."]], [["Faire le bilan signifie…",["تقييم الحصيلة","بدء امتحان","تغيير اللغة"],"تقييم الحصيلة","تعبير عن مراجعة النتائج وما تحقق."],["Un point faible est…",["نقطة ضعف","إنجاز كبير","هدف نهائي"],"نقطة ضعف","جانب يحتاج إلى تحسين."],["Réviser régulièrement signifie…",["المراجعة بانتظام","الدراسة مرة واحدة","تجنب التمارين"],"المراجعة بانتظام","التكرار المستمر يساعد على تثبيت التعلم."],["Mesurer ses progrès permet de…",["متابعة التحسن","نسيان الأخطاء","إلغاء الخطة"],"متابعة التحسن","قياس النتائج يوضح مقدار التطور."]])
+L(50, "Faire le bilan de son apprentissage", [["faire le bilan","يقيّم الحصيلة"],["un progrès","تقدم"],["un point faible","نقطة ضعف"],["un point fort","نقطة قوة"],["réviser régulièrement","يراجع بانتظام"],["améliorer sa prononciation","يحسن نطقه"],["fixer une priorité","يحدد أولوية"],["mesurer ses progrès","يقيس تقدمه"]], [["Je fais le bilan de mes progrès chaque mois.","أقيّم تقدمي كل شهر."],["Mon point faible reste la compréhension orale.","ما زال الاستماع نقطة ضعفي."],["Je dois réviser régulièrement le vocabulaire.","يجب أن أراجع المفردات بانتظام."],["Mesurer ses progrès aide à rester motivé.","يساعد قياس التقدم على الحفاظ على الحافز."]], [["Faire le bilan signifie…",["تقييم الحصيلة","بدء امتحان","تغيير اللغة"],"تقييم الحصيلة","تعبير عن مراجعة النتائج وما تحقق."],["Un point faible est…",["نقطة ضعف","إنجاز كبير","هدف نهائي"],"نقطة ضعف","جانب يحتاج إلى تحسين."],["Réviser régulièrement signifie…",["المراجعة بانتظام","الدراسة مرة واحدة","تجنب التمارين"],"المراجعة بانتظام","التكرار المستمر يساعد على تثبيت التعلم."],["Mesurer ses progrès permet de…",["متابعة التحسن","نسيان الأخطاء","إلغاء الخطة"],"متابعة التحسن","قياس النتائج يوضح مقدار التطور."]]),
+
+L(51, "Prendre rendez-vous et décrire un problème de santé", [
+['prendre rendez-vous','يحجز موعداً'],['un médecin généraliste','طبيب عام'],['une consultation','استشارة طبية'],['avoir mal à','يشعر بألم في'],['un symptôme','عَرَض'],['une ordonnance','وصفة طبية'],['se reposer','يستريح'],['depuis trois jours','منذ ثلاثة أيام']
+], [
+['Je voudrais prendre rendez-vous avec un médecin.','أود حجز موعد مع طبيب.'],['J’ai mal à la gorge depuis trois jours.','أعاني من ألم في الحلق منذ ثلاثة أيام.'],['La consultation est prévue pour demain matin.','الاستشارة مقررة صباح الغد.'],['Le médecin m’a conseillé de me reposer.','نصحني الطبيب بالراحة.']
+], [
+['Prendre rendez-vous signifie…',['حجز موعد','إلغاء زيارة','شراء دواء'],'حجز موعد','يستخدم التعبير لتحديد وقت للقاء أو الاستشارة.'],
+['«J’ai mal à la gorge» exprime…',['ألماً في الحلق','ألماً في الظهر','حمّى'],'ألماً في الحلق','Avoir mal à يحدد موضع الألم.'],
+['Une consultation est…',['استشارة','وصفة','راحة'],'استشارة','هي مقابلة مع مختص للحصول على رأي أو فحص.'],
+['«Depuis trois jours» indique…',['مدة بدأت في الماضي وما زالت مستمرة','موعداً في المستقبل','حدثاً لمرة واحدة'],'مدة بدأت في الماضي وما زالت مستمرة','Depuis يربط بداية الحالة بالحاضر.']
+]),
+L(52, "Utiliser les transports en commun", [
+['un arrêt de bus','موقف حافلات'],['une ligne de métro','خط مترو'],['un billet aller-retour','تذكرة ذهاب وإياب'],['valider un billet','يُفعّل التذكرة'],['un retard','تأخير'],['une correspondance','تبديل وسيلة النقل'],['descendre à','ينزل في'],['un abonnement','اشتراك']
+], [
+['Où se trouve l’arrêt de bus le plus proche ?','أين يقع أقرب موقف للحافلات؟'],['Je dois changer à la station centrale.','يجب أن أبدّل في المحطة المركزية.'],['N’oubliez pas de valider votre billet.','لا تنسوا تفعيل تذكرتكم.'],['Le train a dix minutes de retard.','القطار متأخر عشر دقائق.']
+], [
+['Une correspondance est…',['تبديل وسيلة النقل','تذكرة سنوية','موقف سيارات'],'تبديل وسيلة النقل','Correspondance تعني الانتقال من خط أو وسيلة إلى أخرى.'],
+['Valider un billet signifie…',['تفعيله','تمزيقه','حجزه للأسبوع القادم'],'تفعيله','يجب أحياناً تمرير التذكرة قبل استعمال وسيلة النقل.'],
+['Un abonnement permet généralement…',['استخدام خدمة خلال مدة محددة','السفر مرة واحدة فقط','إلغاء الرحلات'],'استخدام خدمة خلال مدة محددة','Abonnement اشتراك صالح وفق شروط ومدة معينة.'],
+['«Descendre à la prochaine station» signifie…',['النزول في المحطة القادمة','الصعود إلى القطار','تغيير الاتجاه'],'النزول في المحطة القادمة','Descendre تعني النزول من وسيلة النقل.']
+]),
+L(53, "Décrire la météo et choisir ses vêtements", [
+['un bulletin météo','نشرة الطقس'],['une averse','زخة مطر'],['un orage','عاصفة رعدية'],['un ciel couvert','سماء ملبدة بالغيوم'],['une température douce','درجة حرارة معتدلة'],['un imperméable','معطف واقٍ من المطر'],['une écharpe','وشاح'],['être trempé','يبتل تماماً']
+], [
+['Le bulletin météo annonce de fortes pluies.','تعلن نشرة الطقس أمطاراً غزيرة.'],['Prends un imperméable, le ciel est couvert.','خذ معطفاً واقياً من المطر، فالسماء ملبدة بالغيوم.'],['Nous avons été surpris par une averse.','فاجأتنا زخة مطر.'],['Il fait doux, tu n’as pas besoin d’un manteau épais.','الجو معتدل، لا تحتاج إلى معطف سميك.']
+], [
+['Une averse est…',['زخة مطر','رياح جافة','ثلج كثيف'],'زخة مطر','Averse désigne une pluie soudaine et souvent courte.'],
+['Un ciel couvert signifie…',['سماء ملبدة بالغيوم','سماء صافية','سماء مليئة بالنجوم'],'سماء ملبدة بالغيوم','Couvert décrit un ciel caché par les nuages.'],
+['Un imperméable sert à…',['الحماية من المطر','الحماية من البرد فقط','حمل الطعام'],'الحماية من المطر','Un imperméable protège des pluies.'],
+['«Il fait doux» indique…',['طقساً معتدلاً','حرارة شديدة','برداً قارساً'],'طقساً معتدلاً','Doux décrit une température agréable et modérée.']
+]),
+L(54, "Inviter quelqu’un et répondre poliment", [
+['inviter quelqu’un','يدعو شخصاً'],['une invitation','دعوة'],['être disponible','يكون متاحاً'],['accepter avec plaisir','يقبل بسرور'],['décliner une invitation','يعتذر عن دعوة'],['proposer une autre date','يقترح موعداً آخر'],['ça te dit de…','ما رأيك أن…'],['une occasion','مناسبة']
+], [
+['Ça te dit de dîner avec nous samedi ?','ما رأيك أن تتناول العشاء معنا يوم السبت؟'],['Merci pour l’invitation, j’accepte avec plaisir.','شكراً على الدعوة، أقبل بسرور.'],['Je suis désolé, je ne suis pas disponible ce soir.','آسف، لست متاحاً هذا المساء.'],['Pourrions-nous proposer une autre date ?','هل يمكننا اقتراح موعد آخر؟']
+], [
+['«Ça te dit de…» sert à…',['اقتراح نشاط بطريقة ودية','رفض طلب رسمي','demander un prix'],'اقتراح نشاط بطريقة ودية','هذا التعبير شائع لاقتراح نشاط على شخص.'],
+['Décliner une invitation signifie…',['الاعتذار عن قبول دعوة','إرسال دعوة','تأكيد الحضور'],'الاعتذار عن قبول دعوة','Décliner تعني رفضاً مهذباً في هذا السياق.'],
+['«Avec plaisir» exprime…',['قبولاً سعيداً','غضباً','تردداً'],'قبولاً سعيداً','تستخدم العبارة للتعبير عن الموافقة بسرور.'],
+['«Je ne suis pas disponible» signifie…',['لست متاحاً','أنا في الطريق','أنا متأكد'],'لست متاحاً','Disponible تعني متاحاً أو قادراً على الحضور.']
+]),
+L(55, "Parler de ses tâches au travail", [
+['une tâche','مهمة'],['une réunion d’équipe','اجتماع فريق'],['un délai','مهلة زمنية'],['terminer à temps','ينهي في الوقت المحدد'],['demander de l’aide','يطلب المساعدة'],['un responsable','مسؤول'],['un collègue','زميل'],['être chargé de','يكون مكلفاً بـ']
+], [
+['Je suis chargé de préparer le rapport.','أنا مكلف بإعداد التقرير.'],['Nous devons terminer cette tâche avant vendredi.','يجب أن ننهي هذه المهمة قبل الجمعة.'],['J’ai demandé de l’aide à mon collègue.','طلبت المساعدة من زميلي.'],['La réunion d’équipe commence à neuf heures.','يبدأ اجتماع الفريق في التاسعة.']
+], [
+['Un délai est…',['مهلة زمنية','مكتب','راتب'],'مهلة زمنية','Délai يحدد الوقت المتاح لإنجاز عمل.'],
+['Être chargé de signifie…',['يكون مكلفاً بـ','يكون غائباً عن','يكون رافضاً لـ'],'يكون مكلفاً بـ','التعبير يحدد مسؤولية أو مهمة شخص.'],
+['Terminer à temps signifie…',['الإنهاء في الوقت المحدد','الإنهاء بعد الموعد','عدم الإنهاء'],'الإنهاء في الوقت المحدد','À temps يعني قبل انتهاء المهلة أو عندها.'],
+['Un collègue est…',['زميل عمل','عميل','مدير مدرسة'],'زميل عمل','Collègue désigne une personne avec qui on travaille.']
+]),
+L(56, "Utiliser les services numériques", [
+['créer un compte','ينشئ حساباً'],['un mot de passe','كلمة مرور'],['se connecter','يسجل الدخول'],['télécharger un fichier','ينزّل ملفاً'],['mettre à jour','يحدّث'],['un code de vérification','رمز تحقق'],['une pièce jointe','مرفق'],['protéger ses données','يحمي بياناته']
+], [
+['Je n’arrive pas à me connecter à mon compte.','لا أستطيع تسجيل الدخول إلى حسابي.'],['Vous devez créer un mot de passe sécurisé.','يجب إنشاء كلمة مرور آمنة.'],['J’ai téléchargé le fichier en pièce jointe.','نزّلت الملف المرفق.'],['Pensez à mettre à jour votre application.','تذكروا تحديث تطبيقكم.']
+], [
+['Se connecter signifie…',['تسجيل الدخول','حذف الحساب','إيقاف الجهاز'],'تسجيل الدخول','Se connecter تعني الوصول إلى حساب أو خدمة.'],
+['Une pièce jointe est…',['ملف مرفق','كلمة مرور','صفحة رئيسية'],'ملف مرفق','Pièce jointe ملف يرسل مع رسالة إلكترونية.'],
+['Mettre à jour signifie…',['التحديث','إعادة البيع','إغلاق الحساب'],'التحديث','L’expression indique l’installation d’une version récente.'],
+['Un code de vérification sert à…',['التحقق من الهوية أو العملية','تغيير اللغة','زيادة سرعة الإنترنت'],'التحقق من الهوية أو العملية','يستخدم الرمز للتأكد من صحة تسجيل الدخول أو الإجراء.']
+]),
+L(57, "Demander et expliquer un itinéraire en ville", [
+['un carrefour','تقاطع طرق'],['un feu rouge','إشارة مرور حمراء'],['un passage piéton','ممر مشاة'],['tourner à gauche','ينعطف يساراً'],['continuer tout droit','يواصل مباشرة'],['traverser la rue','يعبر الشارع'],['au coin de','عند زاوية'],['en face de','مقابل']
+], [
+['Au carrefour, tournez à gauche.','عند التقاطع، انعطفوا يساراً.'],['Continuez tout droit jusqu’au feu rouge.','واصلوا مباشرة حتى إشارة المرور.'],['La pharmacie se trouve en face de la banque.','تقع الصيدلية مقابل البنك.'],['Traversez au passage piéton, s’il vous plaît.','اعبروا من ممر المشاة من فضلكم.']
+], [
+['Un carrefour est…',['تقاطع طرق','محطة قطار','موقف حافلات'],'تقاطع طرق','Carrefour désigne un lieu où plusieurs voies se croisent.'],
+['«En face de» signifie…',['مقابل','بجانب','بعيداً عن'],'مقابل','L’expression indique une position opposée.'],
+['«Continuer tout droit» signifie…',['مواصلة السير مباشرة','الانعطاف يميناً','العودة en arrière'],'مواصلة السير مباشرة','Tout droit indique une direction sans tourner.'],
+['Un passage piéton est destiné…',['لعبور المشاة','لوقوف الحافلات','لركن الدراجات'],'لعبور المشاة','Il permet aux piétons de traverser la chaussée.']
+]),
+L(58, "Participer à une activité bénévole", [
+['le bénévolat','العمل التطوعي'],['une association','جمعية'],['un bénévole','متطوع'],['aider les personnes âgées','يساعد كبار السن'],['collecter des vêtements','يجمع الملابس'],['organiser une collecte','ينظم حملة جمع'],['donner de son temps','يخصص من وقته'],['une action solidaire','مبادرة تضامنية']
+], [
+['Je fais du bénévolat dans une association locale.','أعمل متطوعاً في جمعية محلية.'],['Les bénévoles aident les personnes âgées.','يساعد المتطوعون كبار السن.'],['Nous organisons une collecte de vêtements.','ننظم حملة لجمع الملابس.'],['Cette action solidaire réunit plusieurs habitants.','تجمع هذه المبادرة التضامنية عدداً من السكان.']
+], [
+['Le bénévolat est…',['عمل تطوعي','عمل بأجر فقط','عطلة رسمية'],'عمل تطوعي','Le bénévolat est une activité réalisée sans rémunération.'],
+['Un bénévole est…',['متطوع','زبون','موظف استقبال بالضرورة'],'متطوع','Une personne qui donne de son temps librement.'],
+['Une collecte consiste à…',['جمع تبرعات أو أشياء','بيع تذاكر','توزيع امتحانات'],'جمع تبرعات أو أشياء','Collecter signifie réunir des objets ou des contributions.'],
+['Une association est…',['جمعية أو منظمة','محطة نقل','متجر إلكتروني'],'جمعية أو منظمة','Une association réunit des personnes autour d’un objectif commun.']
+]),
+L(59, "Raconter une expérience récente", [
+['une expérience','تجربة'],['la première fois','المرة الأولى'],['être impressionné par','ينبهر بـ'],['se sentir à l’aise','يشعر بالارتياح'],['faire connaissance avec','يتعرف على'],['un souvenir','ذكرى'],['avoir l’occasion de','تتاح له فرصة'],['apprendre quelque chose','يتعلم شيئاً']
+], [
+['C’était la première fois que je prenais le train seul.','كانت تلك المرة الأولى التي أستقل فيها القطار وحدي.'],['J’ai fait connaissance avec des personnes très gentilles.','تعرفت على أشخاص لطفاء جداً.'],['Je me suis senti à l’aise dès le début.','شعرت بالارتياح منذ البداية.'],['Cette expérience m’a beaucoup impressionné.','تركت هذه التجربة أثراً كبيراً في نفسي.']
+], [
+['Faire connaissance avec quelqu’un signifie…',['التعرف على شخص','نسيان شخص','الاتصال بشخص معروف'],'التعرف على شخص','L’expression signifie rencontrer quelqu’un et commencer à le connaître.'],
+['Un souvenir est…',['ذكرى','موعد','فاتورة'],'ذكرى','Un souvenir est quelque chose qu’on garde en mémoire.'],
+['«La première fois» indique…',['المرة الأولى','المرة الأخيرة','كل مرة'],'المرة الأولى','Cette expression situe une expérience initiale.'],
+['Se sentir à l’aise signifie…',['الشعور بالارتياح','الشعور بالخوف','الشعور بالتعب فقط'],'الشعور بالارتياح','À l’aise décrit un état de confort et de confiance.']
+]),
+L(60, "Comparer des solutions et faire un choix", [
+['une solution','حل'],['un avantage','ميزة'],['un inconvénient','عيب'],['moins cher que','أقل سعراً من'],['plus pratique que','أكثر عملية من'],['choisir entre','يختار بين'],['cela dépend de','يعتمد ذلك على'],['faire le meilleur choix','يتخذ أفضل اختيار']
+], [
+['Cette solution est moins chère que l’autre.','هذا الحل أقل تكلفة من الآخر.'],['Le train est plus pratique que la voiture en ville.','القطار أكثر عملية من السيارة داخل المدينة.'],['Cela dépend de votre budget et de vos besoins.','يعتمد ذلك على ميزانيتكم واحتياجاتكم.'],['Nous avons comparé les avantages et les inconvénients.','قارنّا المزايا والعيوب.']
+], [
+['Un inconvénient est…',['عيب أو جانب سلبي','ميزة إضافية','نتيجة مؤكدة'],'عيب أو جانب سلبي','Inconvénient désigne un aspect défavorable.'],
+['«Moins cher que» exprime…',['سعراً أقل مقارنة بشيء آخر','سعراً أعلى','السعر نفسه'],'سعراً أقل مقارنة بشيء آخر','Moins… que sert à établir une comparaison d’infériorité.'],
+['«Cela dépend de» signifie…',['يعتمد ذلك على','أنا متأكد من','لا علاقة له بـ'],'يعتمد ذلك على','Cette expression introduit le facteur qui influence une situation.'],
+['Comparer des solutions aide à…',['اختيار الأنسب','تجاهل الاحتياجات','تجنب المعلومات'],'اختيار الأنسب','La comparaison permet d’évaluer les points positifs et négatifs.']
+])
+
 
 );
 })();
