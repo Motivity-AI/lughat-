@@ -416,7 +416,7 @@ try {
     "window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers)",
     "place.levelResult.levelAssessment",
     "questions.length!==ORD.length*10",
-    "لم نستخدم اختباراً مختصراً قد يعطي نتيجة مضللة"
+    "تعذر إعداد اختبار موثوق لجميع المستويات"
   ]) {
     if (!appSource.includes(required)) fail("Placement UI integration is missing: " + required);
   }
