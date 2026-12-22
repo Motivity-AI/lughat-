@@ -34,6 +34,3 @@ L(20,'Proyecto C1: investigación original y defensa de una tesis — مشروع
 );
 
 })();
-);
-
-})();
