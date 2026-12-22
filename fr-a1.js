@@ -631,4 +631,109 @@ L(60, 'Les verbes pronominaux et la routine — الأفعال الانعكاس�
 ])
 );
 
+
+/* Foundation batch 061–070: practical requests, plans, past events and daily services. */
+window.LESSONS_A1.push(
+L(61, 'Les demandes polies — الطلبات المهذبة', [
+['s’il vous plaît','من فضلك'],['excusez-moi','عذراً'],['pourriez-vous… ?','هل يمكنكم…؟'],['aider','يساعد'],['répéter','يعيد'],['expliquer','يشرح'],['un renseignement','معلومة'],['bien sûr','بالتأكيد']
+], [
+['Excusez-moi, pourriez-vous m’aider ?','عذراً، هل يمكنكم مساعدتي؟'],['Pourriez-vous répéter, s’il vous plaît ?','هل يمكنكم الإعادة من فضلكم؟'],['Je voudrais un renseignement.','أود الحصول على معلومة.'],['Bien sûr, je peux vous expliquer.','بالتأكيد، يمكنني أن أشرح لكم.']
+], [
+['« Excusez-moi » تُستخدم من أجل…',['لفت الانتباه بأدب','إنهاء الطعام','تحديد السعر'],'لفت الانتباه بأدب','Excusez-moi صيغة مهذبة لبدء السؤال أو الاعتذار.'],
+['كيف تطلب إعادة الكلام بأدب؟',['Pourriez-vous répéter ?','Où est la sortie ?','Je prends le bus.'],'Pourriez-vous répéter ?','Pourriez-vous صيغة مهذبة لطلب شيء.'],
+['« Un renseignement » تعني…',['معلومة','موعد','هدية'],'معلومة','Renseignement تعني معلومة أو استفساراً.'],
+['« Bien sûr » تعني…',['بالتأكيد','ربما','مطلقاً'],'بالتأكيد','Bien sûr تعبر عن الموافقة أو التأكيد.']
+]),
+L(62, 'Téléphoner et communiquer — الاتصال والتواصل', [
+['téléphoner','يتصل هاتفياً'],['un téléphone','هاتف'],['un numéro','رقم'],['appeler','يتصل / ينادي'],['un message','رسالة'],['laisser un message','يترك رسالة'],['rappeler','يعاود الاتصال'],['être disponible','يكون متاحاً']
+], [
+['Je vous appelle demain matin.','سأتصل بكم صباح الغد.'],['Quel est votre numéro de téléphone ?','ما رقم هاتفكم؟'],['Elle laisse un message après le signal.','تترك رسالة بعد الإشارة.'],['Je ne suis pas disponible maintenant.','لست متاحاً الآن.']
+], [
+['« Rappeler » تعني…',['يعاود الاتصال','يرسل طرداً','يشتري هاتفاً'],'يعاود الاتصال','Rappeler تعني الاتصال بشخص مرة أخرى.'],
+['كيف تسأل عن رقم الهاتف؟',['Quel est votre numéro ?','Quelle est votre adresse ?','À quelle heure partez-vous ?'],'Quel est votre numéro ?','Numéro تعني رقم، والسؤال يطلب رقم الشخص.'],
+['« Laisser un message » تعني…',['يترك رسالة','يحذف رقماً','يجيب فوراً'],'يترك رسالة','Laisser تعني يترك، وmessage تعني رسالة.'],
+['« Je ne suis pas disponible » تعني…',['لست متاحاً','أنا في المنزل','سأتصل الآن'],'لست متاحاً','Ne…pas تنفي être disponible.']
+]),
+L(63, 'Le futur proche — المستقبل القريب', [
+['aller','يذهب'],['je vais','سوف / أنا ذاهب'],['tu vas','سوف / أنت ذاهب'],['il va','سوف / هو ذاهب'],['nous allons','سوف / نحن ذاهبون'],['visiter','يزور'],['bientôt','قريباً'],['la semaine prochaine','الأسبوع القادم']
+], [
+['Je vais visiter Paris demain.','سأزور باريس غداً.'],['Nous allons apprendre le français.','سنتعلم الفرنسية.'],['Elle va téléphoner à sa sœur.','ستتصل بأختها.'],['Ils vont partir la semaine prochaine.','سيغادرون الأسبوع القادم.']
+], [
+['كيف نكوّن المستقبل القريب؟',['aller في المضارع + مصدر الفعل','être + اسم','avoir + صفة'],'aller في المضارع + مصدر الفعل','يتكوّن futur proche من aller المصرف ثم مصدر الفعل.'],
+['« Nous allons apprendre » تعني…',['سنتعلم','تعلمنا','نحن نتعلم الآن فقط'],'سنتعلم','Allons + apprendre يدل على المستقبل القريب.'],
+['ما مصدر الفعل بعد «va»؟',['visiter','visite','visités'],'visiter','بعد va نستخدم مصدر الفعل دون تصريف.'],
+['« La semaine prochaine » تعني…',['الأسبوع القادم','الأسبوع الماضي','كل أسبوع'],'الأسبوع القادم','Prochaine تعني القادمة.']
+]),
+L(64, 'Le passé composé avec avoir — الماضي المركب مع avoir', [
+['hier','أمس'],['la semaine dernière','الأسبوع الماضي'],['j’ai mangé','أكلت'],['j’ai regardé','شاهدت'],['j’ai acheté','اشتريت'],['j’ai travaillé','عملت'],['un film','فيلم'],['un repas','وجبة']
+], [
+['Hier, j’ai regardé un film.','شاهدت فيلماً أمس.'],['Nous avons mangé au restaurant.','أكلنا في المطعم.'],['Elle a acheté du pain.','اشترت خبزاً.'],['Ils ont travaillé lundi.','عملوا يوم الاثنين.']
+], [
+['ما المساعد المستخدم في هذه الأمثلة؟',['avoir','être','aller'],'avoir','الأفعال هنا تستخدم avoir في الماضي المركب.'],
+['« J’ai regardé » تعني…',['شاهدت','سأشاهد','أشاهد'],'شاهدت','J’ai + participe passé يعبّر عن حدث ماضٍ مكتمل.'],
+['ما صيغة participe passé من regarder؟',['regardé','regarder','regardez'],'regardé','أفعال -ER تأخذ غالباً النهاية é في اسم المفعول.'],
+['« Hier » تعني…',['أمس','غداً','اليوم'],'أمس','Hier تشير إلى اليوم السابق.']
+]),
+L(65, 'Raconter une journée passée — الحديث عن يوم مضى', [
+['d’abord','أولاً'],['ensuite','بعد ذلك'],['puis','ثم'],['enfin','أخيراً'],['se lever','ينهض'],['prendre le petit-déjeuner','يتناول الإفطار'],['rentrer','يعود إلى المنزل'],['se reposer','يستريح']
+], [
+['D’abord, j’ai pris le petit-déjeuner.','أولاً، تناولت الإفطار.'],['Ensuite, nous avons visité le musée.','بعد ذلك، زرنا المتحف.'],['Puis, elle est rentrée à la maison.','ثم عادت إلى المنزل.'],['Enfin, ils se sont reposés.','أخيراً، استراحوا.']
+], [
+['« Ensuite » تُستخدم من أجل…',['ترتيب الحدث التالي','التعبير عن السبب','السؤال عن السعر'],'ترتيب الحدث التالي','Ensuite أداة ربط لترتيب الأحداث.'],
+['« Enfin » تعني…',['أخيراً','أولاً','غداً'],'أخيراً','Enfin تشير إلى الخطوة الأخيرة.'],
+['« Rentrer à la maison » تعني…',['العودة إلى المنزل','مغادرة المدينة','تنظيف المنزل'],'العودة إلى المنزل','Rentrer تعني الرجوع أو العودة.'],
+['أي تعبير يبدأ تسلسل الأحداث؟',['D’abord','Enfin','Jamais'],'D’abord','D’abord تعني أولاً وتبدأ السرد.']
+]),
+L(66, 'À la pharmacie — في الصيدلية', [
+['une pharmacie','صيدلية'],['un médicament','دواء'],['une ordonnance','وصفة طبية'],['un comprimé','قرص دواء'],['la fièvre','الحمّى'],['un mal de tête','صداع'],['une douleur','ألم'],['un pansement','ضمادة']
+], [
+['Où se trouve la pharmacie ?','أين تقع الصيدلية؟'],['J’ai mal à la tête.','أعاني من صداع.'],['Voici mon ordonnance.','هذه وصفتي الطبية.'],['Je voudrais un médicament, s’il vous plaît.','أريد دواءً من فضلك.']
+], [
+['« Une ordonnance » تعني…',['وصفة طبية','ضمادة','فاتورة'],'وصفة طبية','Ordonnance هي الوصفة التي يكتبها الطبيب.'],
+['« J’ai mal à la tête » تعني…',['أعاني من صداع','أعاني من ألم في القدم','أشعر بالجوع'],'أعاني من صداع','L’expression avoir mal à تعني الشعور بالألم في موضع ما.'],
+['« Un comprimé » هو…',['قرص دواء','شراب','ضمادة'],'قرص دواء','Comprimé هو شكل من أشكال الدواء الصلب.'],
+['أين تشتري الدواء؟',['في الصيدلية','في محطة القطار','في المكتبة'],'في الصيدلية','Pharmacie تعني صيدلية.']
+]),
+L(67, 'À la poste — في مكتب البريد', [
+['la poste','مكتب البريد'],['une lettre','رسالة'],['un colis','طرد'],['un timbre','طابع بريدي'],['une adresse','عنوان'],['envoyer','يرسل'],['un formulaire','استمارة'],['signer','يوقّع']
+], [
+['Je voudrais envoyer cette lettre.','أود إرسال هذه الرسالة.'],['Le colis arrive demain.','يصل الطرد غداً.'],['Écrivez votre adresse ici.','اكتبوا عنوانكم هنا.'],['Il faut signer le formulaire.','يجب توقيع الاستمارة.']
+], [
+['« Un colis » تعني…',['طرد','طابع','عنوان'],'طرد','Colis تعني طرداً بريدياً.'],
+['ما معنى « envoyer »؟',['يرسل','يستلم','يوقّع'],'يرسل','Envoyer هو فعل الإرسال.'],
+['« Un timbre » هو…',['طابع بريدي','استمارة','رسالة إلكترونية'],'طابع بريدي','Timbre هنا يعني الطابع المستخدم لإرسال الرسائل.'],
+['ماذا يجب أن يفعل بالاستمارة؟',['يوقّعها','يمزقها','يرسلها فارغة'],'يوقّعها','Signer تعني يوقّع.']
+]),
+L(68, 'Inviter et célébrer — الدعوات والاحتفالات', [
+['inviter','يدعو'],['une invitation','دعوة'],['un anniversaire','عيد ميلاد'],['une fête','حفلة'],['un cadeau','هدية'],['venir','يأتي'],['avec plaisir','بكل سرور'],['désolé / désolée','آسف / آسفة']
+], [
+['Je t’invite à mon anniversaire.','أدعوك إلى عيد ميلادي.'],['Tu peux venir samedi ?','هل يمكنك المجيء يوم السبت؟'],['Avec plaisir, merci pour l’invitation !','بكل سرور، شكراً على الدعوة!'],['Désolé, je ne peux pas venir.','آسف، لا أستطيع المجيء.']
+], [
+['« Une invitation » تعني…',['دعوة','هدية','حفلة'],'دعوة','Invitation هي الدعوة إلى مناسبة.'],
+['كيف تقبل الدعوة؟',['Avec plaisir !','Je ne sais pas.','À quelle heure ferme-t-il ?'],'Avec plaisir !','Avec plaisir تعبير طبيعي لقبول الدعوة.'],
+['« Un cadeau » تعني…',['هدية','تذكرة','رسالة'],'هدية','Cadeau هو الشيء الذي نقدمه لشخص.'],
+['« Je ne peux pas venir » تعني…',['لا أستطيع المجيء','سآتي بالتأكيد','أنا في الطريق'],'لا أستطيع المجيء','Pouvoir في صيغة peux مع ne…pas يدل على عدم الاستطاعة.']
+]),
+L(69, 'Comparer des choses — المقارنة بين الأشياء', [
+['plus… que','أكثر… من'],['moins… que','أقل… من'],['aussi… que','بقدر… مثل'],['cher / chère','غالٍ / غالية'],['bon / bonne','جيد / جيدة'],['rapide','سريع'],['lent / lente','بطيء / بطيئة'],['confortable','مريح']
+], [
+['Ce sac est moins cher que l’autre.','هذه الحقيبة أقل سعراً من الأخرى.'],['Le train est plus rapide que le bus.','القطار أسرع من الحافلة.'],['Ma chambre est aussi grande que la tienne.','غرفتي كبيرة بقدر غرفتك.'],['Cette chaise est plus confortable.','هذا الكرسي أكثر راحة.']
+], [
+['« Plus… que » تُستخدم للتعبير عن…',['زيادة الصفة في المقارنة','النفي','الماضي'],'زيادة الصفة في المقارنة','Plus…que تعني أكثر من عند مقارنة صفتين.'],
+['« Moins cher » تعني…',['أقل سعراً','أكثر سرعة','أكبر حجماً'],'أقل سعراً','Moins تخفّض درجة الصفة في المقارنة.'],
+['كيف نقول «بقدر… مثل»؟',['aussi… que','plus… que','ne…pas'],'aussi… que','Aussi…que تدل على المساواة في الصفة.'],
+['« Le train est plus rapide que le bus » تعني…',['القطار أسرع من الحافلة','الحافلة أسرع من القطار','القطار أبطأ من الحافلة'],'القطار أسرع من الحافلة','Plus rapide que تعني أسرع من.']
+]),
+L(70, 'Les consignes et l’impératif — التعليمات وصيغة الأمر', [
+['écouter','يستمع'],['regarder','ينظر'],['ouvrir','يفتح'],['fermer','يغلق'],['attendre','ينتظر'],['tourner','ينعطف'],['prendre','يأخذ / يسلك'],['continuer','يواصل']
+], [
+['Écoutez le professeur, s’il vous plaît.','استمعوا إلى المعلم من فضلكم.'],['Ouvrez le livre à la page dix.','افتحوا الكتاب على الصفحة العاشرة.'],['Tournez à gauche au prochain carrefour.','انعطفوا يساراً عند التقاطع القادم.'],['Continuez tout droit.','واصلوا السير إلى الأمام.']
+], [
+['« Ouvrez ! » تعني…',['افتحوا!','أغلقوا!','انتظروا!'],'افتحوا!','Ouvrez هي صيغة الأمر من ouvrir مع vous.'],
+['« À gauche » تعني…',['إلى اليسار','إلى اليمين','إلى الأمام'],'إلى اليسار','Gauche تعني اليسار.'],
+['أي صيغة تستخدم لإعطاء تعليمات؟',['l’impératif','le passé composé','le futur proche'],'l’impératif','L’impératif يستخدم للأوامر والتعليمات والطلبات المباشرة.'],
+['« Continuez tout droit » تعني…',['واصلوا إلى الأمام','توقفوا هنا','انعطفوا يميناً'],'واصلوا إلى الأمام','Tout droit تعني مباشرة إلى الأمام.']
+])
+);
+
 })();
