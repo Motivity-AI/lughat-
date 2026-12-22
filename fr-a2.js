@@ -492,7 +492,7 @@ L(83, "Demander des informations à l’office de tourisme", [
 ], [
 ['Pourriez-vous me donner un plan de la ville ?','هل يمكنكم إعطائي خريطة للمدينة؟'],['Quels sites conseillez-vous de visiter avec des enfants ?','ما الأماكن التي تنصحون بزيارتها مع الأطفال؟'],['Le musée propose-t-il une activité gratuite ?','هل يقدم المتحف نشاطاً مجانياً؟'],['Existe-t-il un circuit à pied dans le centre ?','هل يوجد مسار للمشي في وسط المدينة؟']
 ], [
-['Un office de tourisme fournit…',['معلومات للزوار','أوراق نقدية','رعاية طبية'],'معلومات للvisiteurs','Il aide les visiteurs à découvrir une ville ou une région.'],
+['Un office de tourisme fournit…',['معلومات للزوار','أوراق نقدية','رعاية طبية'],'معلومات للزوار','Il aide les visiteurs à découvrir une ville ou une région.'],
 ['Un circuit à pied se fait…',['مشياً على الأقدام','بالطائرة','بالقارب'],'مشياً على الأقدام','À pied signifie en marchant.'],
 ['Les horaires d’ouverture indiquent…',['مواعيد فتح المكان','أسعار التذاكر','عدد الزوار'],'مواعيد فتح المكان','Ils précisent quand un lieu accueille le public.'],
 ['Un point de vue est…',['مكاناً يوفر إطلالة','مكتب استقبال','قاعة اجتماعات'],'مكاناً يوفر إطلالة','Un point de vue permet d’observer un paysage.']
