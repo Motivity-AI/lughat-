@@ -412,14 +412,17 @@ if (!fs.existsSync(placementPath)) {
 try {
   const appSource = fs.readFileSync(path.join(root, "index.html"), "utf8");
   for (const required of [
-    "place.answers.push(sel)",
+    "window.LUGHAT_PLACEMENT_ENGINE.create(groups,{perLevel:10})",
     "window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers)",
-    "place.levelResult.levelAssessment"
+    "place.levelResult.levelAssessment",
+    "questions.length!==ORD.length*10",
+    "تعذر إعداد اختبار موثوق لجميع المستويات"
   ]) {
     if (!appSource.includes(required)) fail("Placement UI integration is missing: " + required);
   }
-  if (!appSource.includes("level:ORD[Math.floor(i/5)]")) {
-    fail("Placement UI does not map its five-question groups to CEFR levels");
+  if (appSource.includes("ORD[Math.floor(i/5)]") ||
+      appSource.includes("Math.floor(place.score/5)")) {
+    fail("Placement UI still contains an uncalibrated legacy score fallback");
   }
 } catch (error) {
   fail("Could not verify placement UI integration: " + error.message);
