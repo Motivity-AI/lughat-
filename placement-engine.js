@@ -2,6 +2,8 @@
   'use strict';
   const LEVELS = Object.freeze(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
   const PASS_THRESHOLD = 0.8;
+  // Eight responses per CEFR band are the minimum evidence for a level decision.
+  const MIN_QUESTIONS_PER_LEVEL = 8;
 
   function normalizeQuestion(raw, level, lessonId) {
     if (!Array.isArray(raw) || raw.length < 3) return null;
@@ -39,6 +41,9 @@
     const questions = [];
     const random = randomSource(options && options.seed);
     for (const level of LEVELS) {
+      const hasLevel = Object.prototype.hasOwnProperty.call(groups, level) ||
+        Object.prototype.hasOwnProperty.call(groups, level.toLowerCase());
+      if (!hasLevel) continue;
       const lessons = groups[level] || groups[level.toLowerCase()] || [];
       if (!Array.isArray(lessons)) throw new Error('Lessons for ' + level + ' must be an array');
       const pool = [];
@@ -66,6 +71,9 @@
           }
         }
       }
+      if (selected < perLevel) {
+        throw new Error('Insufficient valid placement questions for ' + level + ': expected ' + perLevel + ', found ' + selected);
+      }
     }
     if (!questions.length) throw new Error('No valid placement questions in this course');
     return questions;
@@ -87,8 +95,8 @@
     for (const level of LEVELS) {
       const result = byLevel[level];
       if (!result || result.total === 0) break;
-      if (result.correct / result.total >= PASS_THRESHOLD) recommendation = level;
-      else break;
+      if (result.total < MIN_QUESTIONS_PER_LEVEL || result.correct / result.total < PASS_THRESHOLD) break;
+      recommendation = level;
     }
     const correct = questions.reduce((sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0), 0);
     const levelAssessment = LEVELS.filter(level => byLevel[level]).map(level => {
@@ -99,7 +107,8 @@
         correct: result.correct,
         total: result.total,
         percentage: Math.round(ratio * 100),
-        passed: ratio >= PASS_THRESHOLD
+        evidenceSufficient: result.total >= MIN_QUESTIONS_PER_LEVEL,
+        passed: result.total >= MIN_QUESTIONS_PER_LEVEL && ratio >= PASS_THRESHOLD
       });
     });
     const firstNotPassed = levelAssessment.find(item => !item.passed);
@@ -111,9 +120,10 @@
       passedLevels,
       firstNotPassed: firstNotPassed ? firstNotPassed.level : null,
       nextLevel: firstNotPassed ? firstNotPassed.level : null,
-      threshold: PASS_THRESHOLD
+      threshold: PASS_THRESHOLD,
+      minQuestionsPerLevel: MIN_QUESTIONS_PER_LEVEL
     });
   }
 
-  root.LUGHAT_PLACEMENT_ENGINE = Object.freeze({ levels: LEVELS, create, grade });
+  root.LUGHAT_PLACEMENT_ENGINE = Object.freeze({ levels: LEVELS, create, grade, minQuestionsPerLevel: MIN_QUESTIONS_PER_LEVEL });
 })(window);
