@@ -33,4 +33,12 @@ for (const [i, lesson] of lessons.entries()) {
 assert.equal(vocabulary, 480);
 assert.equal(examples, 240);
 assert.equal(checks, 240);
+
+const qualityBatch = lessons.slice(50, 60);
+assert.equal(qualityBatch.length, 10, 'C1 quality batch must include lessons 051–060');
+const normalizedExamples = qualityBatch.flatMap(lesson => lesson.s.map(pair => pair[0].normalize('NFKC').toLocaleLowerCase().replace(/\\s+/g, ' ').trim()));
+assert.equal(new Set(normalizedExamples).size, 40, 'C1 lessons 051–060 must contain forty distinct Spanish examples');
+const topicQuestions = qualityBatch.flatMap(lesson => lesson.c.slice(0, 2).map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\\s+/g, ' ').trim()));
+assert.equal(new Set(topicQuestions).size, 20, 'C1 lessons 051–060 must contain two distinct topic-specific checks per lesson');
+
 console.log('Spanish C1 structural validation passed: ' + lessons.length + ' lessons, ' + vocabulary + ' vocabulary entries, ' + examples + ' examples, ' + checks + ' explained checks.');
