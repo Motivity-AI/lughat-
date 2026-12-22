@@ -34,6 +34,8 @@ jobs:
         run: node scripts/validate-spanish-b1.mjs
       - name: Validate Spanish B2 foundation batch
         run: node scripts/validate-spanish-b2.mjs
+      - name: Validate Spanish C1 foundation batch
+        run: node scripts/validate-spanish-c1.mjs
       - name: Validate Italian A2 foundation batch
         run: node scripts/validate-italian-a2.mjs
       - name: Validate Italian B1 foundation batch
