@@ -360,17 +360,29 @@ if (!fs.existsSync(placementPath)) {
       fail("Placement engine sampling is not deterministic");
     }
 
-    // A level is passed at 70% or higher; 6/10 is not enough, 7/10 is.
+    // A level now requires 80% mastery: 7/10 fails and 8/10 passes.
     const ten = Array.from({ length: 10 }, (_, index) => ({ q: "Q" + index, answer: "yes", level: "A1" }));
-    const six = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","no","no","no","no"]);
     const seven = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","yes","no","no","no"]);
-    if (six.recommendation !== "A1" || six.byLevel.A1.correct !== 6 || six.threshold !== 0.7) {
-      fail("Placement engine did not expose the 70% mastery threshold");
+    const eight = engine.grade(ten, ["yes","yes","yes","yes","yes","yes","yes","yes","no","no"]);
+    if (seven.recommendation !== "A1" || seven.byLevel.A1.correct !== 7 || seven.threshold !== 0.8) {
+      fail("Placement engine did not expose the 80% mastery threshold");
     }
-    if (six.levelAssessment?.[0]?.passed !== false || six.firstNotPassed !== "A1" ||
-        six.passedLevels !== 0 || seven.levelAssessment?.[0]?.passed !== true ||
-        seven.firstNotPassed !== null || seven.passedLevels !== 1) {
+    if (seven.levelAssessment?.[0]?.passed !== false || seven.firstNotPassed !== "A1" ||
+        seven.passedLevels !== 0 || eight.levelAssessment?.[0]?.passed !== true ||
+        eight.firstNotPassed !== null || eight.passedLevels !== 1) {
       fail("Placement engine did not expose accurate level-by-level mastery diagnostics");
+    }
+    // Five mistakes distributed across A1 and A2 must not yield A2.
+    const firstTwoLevels = [
+      ...Array.from({length:10},(_,n)=>({q:"A1-"+n,answer:"yes",level:"A1"})),
+      ...Array.from({length:10},(_,n)=>({q:"A2-"+n,answer:"yes",level:"A2"}))
+    ];
+    const fiveMistakes = firstTwoLevels.map((q,n)=> (q.level === "A1" && n < 3) || (q.level === "A2" && n >= 10 && n < 12) ? "no" : "yes");
+    const fiveMistakeResult = engine.grade(firstTwoLevels,fiveMistakes);
+    if (fiveMistakeResult.correct !== 15 || fiveMistakeResult.recommendation !== "A1" ||
+        fiveMistakeResult.levelAssessment[0].percentage !== 70 ||
+        fiveMistakeResult.levelAssessment[1].percentage !== 80) {
+      fail("Placement engine promoted a learner to A2 despite five mistakes across A1 and A2");
     }
     const sequential = [
       ...Array.from({length:10},(_,n)=>({q:"A1-"+n,answer:"yes",level:"A1"})),
@@ -379,7 +391,7 @@ if (!fs.existsSync(placementPath)) {
     ];
     const sequentialAnswers = sequential.map((q,n)=> q.level === "B1" && n%10 >= 4 ? "no" : "yes");
     const ceiling = engine.grade(sequential,sequentialAnswers);
-    if (seven.recommendation !== "A1" || ceiling.recommendation !== "A2") {
+    if (eight.recommendation !== "A1" || ceiling.recommendation !== "A2") {
       fail("Placement engine did not apply sequential level mastery correctly");
     }
 
