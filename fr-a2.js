@@ -465,6 +465,108 @@ L(80, "Organiser son temps et respecter ses priorités", [
 ['Respecter une échéance signifie…',['الالتزام بالموعد النهائي','تغيير الموعد دون إخبار','نسيان المهمة'],'الالتزام بالموعد النهائي','Une échéance est la date limite d’une tâche.'],
 ['«Être en avance» signifie…',['الوصول قبل الموعد','الوصول بعد الموعد','إلغاء الموعد'],'الوصول قبل الموعد','En avance indique qu’on arrive plus tôt que prévu.']
 ])
+,
+
+L(81, "Faire les courses et parler des quantités", [
+['un kilo de','كيلوغرام من'],['une bouteille de','زجاجة من'],['un paquet de','عبوة من'],['une boîte de','علبة من'],['une tranche de','شريحة من'],['il en faut combien','كم نحتاج منها'],['un produit frais','منتج طازج'],['la date limite','تاريخ انتهاء الصلاحية']
+], [
+['Il me faut un kilo de pommes et une bouteille de lait.','أحتاج إلى كيلوغرام من التفاح وزجاجة حليب.'],['Combien de tranches de fromage voulez-vous ?','كم شريحة من الجبن تريدون؟'],['Vérifiez la date limite avant d’acheter ce produit.','تحققوا من تاريخ الصلاحية قبل شراء هذا المنتج.'],['Nous avons acheté des produits frais au marché.','اشترينا منتجات طازجة من السوق.']
+], [
+['«Un paquet de» sert à indiquer…',['كمية أو عبوة من منتج','مكان الشراء','تاريخ الرحلة'],'كمية أو عبوة من منتج','Le mot paquet désigne un emballage contenant un produit.'],
+['Une date limite indique…',['آخر موعد للاستهلاك أو الاستخدام','تاريخ التصنيع فقط','موعد التسوق'],'آخر موعد للاستهلاك أو الاستخدام','La date limite précise jusqu’à quand le produit peut être utilisé ou consommé.'],
+['Un produit frais est généralement…',['طازجاً','مجمداً منذ سنوات','معلباً دائماً'],'طازجاً','Frais indique un produit récent, non conservé longtemps.'],
+['«Il en faut combien ?» demande…',['عن الكمية المطلوبة','عن السعر النهائي فقط','عن مكان المتجر'],'عن الكمية المطلوبة','En reprend le produit déjà mentionné.']
+]),
+L(82, "Décrire une ville ou une région", [
+['un centre historique','مركز تاريخي'],['un quartier animé','حي حيوي'],['un paysage','منظر طبيعي'],['une région côtière','منطقة ساحلية'],['être situé près de','يقع بالقرب من'],['un habitant','ساكن'],['une spécialité locale','طبق أو منتج محلي مميز'],['un endroit calme','مكان هادئ']
+], [
+['Mon village est situé près d’un grand lac.','تقع قريتي بالقرب من بحيرة كبيرة.'],['Le centre historique attire beaucoup de visiteurs.','يجذب المركز التاريخي كثيراً من الزوار.'],['Cette région côtière est connue pour ses plages.','تشتهر هذه المنطقة الساحلية بشواطئها.'],['Les habitants sont fiers de leurs spécialités locales.','يفتخر السكان بمنتجاتهم المحلية المميزة.']
+], [
+['Un quartier animé est…',['حياً حيوياً','مكاناً خالياً دائماً','منطقة صناعية فقط'],'حياً حيوياً','Animé décrit un lieu où il y a beaucoup d’activité.'],
+['Une région côtière se trouve…',['بالقرب من الساحل','في الصحراء دائماً','au sommet d’une montagne'],'بالقرب من الساحل','Côtier est lié à la côte ou au bord de la mer.'],
+['Un habitant est…',['ساكن','سائح عابر','موظف بريد بالضرورة'],'ساكن','Un habitant vit dans un lieu.'],
+['Une spécialité locale est…',['منتجاً أو طبقاً مميزاً للمنطقة','وسيلة نقل','نوعاً من الوثائق'],'منتجاً أو طبقاً مميزاً للمنطقة','Une spécialité est typique d’un lieu.']
+]),
+L(83, "Demander des informations à l’office de tourisme", [
+['un office de tourisme','مكتب سياحي'],['un plan de la ville','خريطة المدينة'],['un site à visiter','مكان يستحق الزيارة'],['un circuit à pied','مسار مشي'],['les horaires d’ouverture','ساعات العمل'],['une activité gratuite','نشاط مجاني'],['un point de vue','نقطة إطلالة'],['conseiller une visite','ينصح بزيارة']
+], [
+['Pourriez-vous me donner un plan de la ville ?','هل يمكنكم إعطائي خريطة للمدينة؟'],['Quels sites conseillez-vous de visiter avec des enfants ?','ما الأماكن التي تنصحون بزيارتها مع الأطفال؟'],['Le musée propose-t-il une activité gratuite ?','هل يقدم المتحف نشاطاً مجانياً؟'],['Existe-t-il un circuit à pied dans le centre ?','هل يوجد مسار للمشي في وسط المدينة؟']
+], [
+['Un office de tourisme fournit…',['معلومات للvisiteurs','des billets de banque','des soins médicaux'],'معلومات للvisiteurs','Il aide les visiteurs à découvrir une ville ou une région.'],
+['Un circuit à pied se fait…',['مشياً على الأقدام','بالطائرة','en bateau'],'مشياً على الأقدام','À pied signifie en marchant.'],
+['Les horaires d’ouverture indiquent…',['مواعيد فتح المكان','أسعار التذاكر','عدد الزوار'],'مواعيد فتح المكان','Ils précisent quand un lieu accueille le public.'],
+['Un point de vue est…',['مكاناً يوفر إطلالة','مكتب استقبال','قاعة اجتماعات'],'مكاناً يوفر إطلالة','Un point de vue permet d’observer un paysage.']
+]),
+L(84, "Organiser une sortie avec plusieurs personnes", [
+['se mettre d’accord','يتفق'],['fixer un lieu de rendez-vous','يحدد مكان اللقاء'],['chacun','كل شخص'],['partager les frais','يتقاسم التكاليف'],['prévoir le transport','يرتب المواصلات'],['être disponible','يكون متاحاً'],['confirmer sa présence','يؤكد حضوره'],['changer les plans','يغير الخطط']
+], [
+['Nous devons nous mettre d’accord sur l’heure.','يجب أن نتفق على الوقت.'],['Chacun peut apporter quelque chose à manger.','يمكن لكل شخص إحضار شيء للأكل.'],['Nous allons partager les frais de transport.','سنتقاسم تكاليف المواصلات.'],['Merci de confirmer votre présence avant jeudi.','يرجى تأكيد حضوركم قبل الخميس.']
+], [
+['Se mettre d’accord signifie…',['الاتفاق','الاعتراض دون نقاش','تأجيل كل شيء'],'الاتفاق','L’expression indique que plusieurs personnes acceptent une décision.'],
+['Partager les frais signifie…',['تقاسم التكاليف','دفع شخص واحد كل شيء','إلغاء المصروفات'],'تقاسم التكاليف','Partager indique une répartition entre plusieurs personnes.'],
+['Confirmer sa présence signifie…',['تأكيد الحضور','تغيير المكان','طلب دعوة جديدة'],'تأكيد الحضور','La personne indique qu’elle viendra.'],
+['Chacun signifie…',['كل شخص','شخص واحد محدد','لا أحد'],'كل شخص','Chacun désigne chaque personne d’un groupe.']
+]),
+L(85, "Partager les tâches à la maison", [
+['faire la vaisselle','يغسل الأطباق'],['passer l’aspirateur','يكنس بالمكنسة الكهربائية'],['faire la lessive','يغسل الملابس'],['ranger sa chambre','يرتب غرفته'],['sortir les poubelles','يخرج القمامة'],['mettre la table','يجهز المائدة'],['à tour de rôle','بالتناوب'],['se répartir les tâches','يتقاسم المهام']
+], [
+['Nous faisons la vaisselle à tour de rôle.','نغسل الأطباق بالتناوب.'],['Mon frère sort les poubelles chaque soir.','يخرج أخي القمامة كل مساء.'],['Il faut se répartir les tâches équitablement.','يجب تقاسم المهام بعدل.'],['Je passe l’aspirateur pendant qu’elle fait la lessive.','أكنس بالمكنسة الكهربائية بينما تغسل هي الملابس.']
+], [
+['À tour de rôle signifie…',['بالتناوب','في الوقت نفسه دائماً','مرة واحدة par an'],'بالتناوب','Les personnes effectuent la tâche l’une après l’autre.'],
+['Faire la lessive signifie…',['غسل الملابس','غسل الأطباق','تنظيف النوافذ'],'غسل الملابس','La lessive concerne le lavage des vêtements.'],
+['Se répartir les tâches signifie…',['تقسيم المهام بين الأشخاص','إلغاء المهام','تكرار مهمة واحدة'],'تقسيم المهام بين الأشخاص','Répartir signifie distribuer entre plusieurs personnes.'],
+['Sortir les poubelles signifie…',['إخراج القمامة','شراء سلة جديدة','تنظيف الثلاجة'],'إخراج القمامة','On sort les poubelles pour les déposer au lieu de collecte.']
+]),
+L(86, "Parler de ses méthodes pour apprendre", [
+['apprendre par cœur','يحفظ عن ظهر قلب'],['prendre des notes','يدون ملاحظات'],['relire un texte','يعيد قراءة نص'],['s’entraîner à l’oral','يتدرب شفهياً'],['faire une erreur','يرتكب خطأ'],['corriger ses fautes','يصحح أخطاءه'],['progresser à son rythme','يتقدم وفق وتيرته'],['retenir une expression','يتذكر تعبيراً']
+], [
+['Je prends des notes pendant le cours.','أدون ملاحظات أثناء الدرس.'],['Il vaut mieux s’entraîner à l’oral chaque jour.','من الأفضل التدرب شفهياً كل يوم.'],['Je relis le texte pour retenir les nouvelles expressions.','أعيد قراءة النص لتذكر التعبيرات الجديدة.'],['Faire des erreurs aide parfois à progresser.','يساعد ارتكاب الأخطاء أحياناً على التقدم.']
+], [
+['Apprendre par cœur signifie…',['الحفظ عن ظهر قلب','القراءة بسرعة','ترجمة كل كلمة'],'الحفظ عن ظهر قلب','On mémorise exactement une information.'],
+['Prendre des notes signifie…',['تدوين ملاحظات','حذف فقرة','طرح سؤال فقط'],'تدوين ملاحظات','On écrit les informations importantes pour les retrouver.'],
+['À son rythme signifie…',['وفق وتيرته الخاصة','بسرعة الآخرين دائماً','دون خطة'],'وفق وتيرته الخاصة','Chaque personne avance à une vitesse qui lui convient.'],
+['Retenir une expression signifie…',['تذكر تعبير','تغيير معنى التعبير','نسيان التعبير'],'تذكر تعبير','Retenir signifie garder en mémoire.']
+]),
+L(87, "Parler de ses horaires et de sa disponibilité", [
+['un horaire flexible','جدول مرن'],['être de service','يكون في مناوبة العمل'],['une pause déjeuner','استراحة الغداء'],['commencer plus tôt','يبدأ أبكر'],['finir plus tard','ينهي في وقت متأخر'],['échanger un jour de travail','يبدل يوم عمل'],['être libre après','يكون متفرغاً بعد'],['convenir à quelqu’un','يناسب شخصاً']
+], [
+['Mon horaire est flexible le mercredi.','جدولي مرن يوم الأربعاء.'],['Je suis de service jusqu’à dix-huit heures.','أنا في مناوبة العمل حتى السادسة مساءً.'],['Est-ce que cet horaire vous convient ?','هل يناسبكم هذا الموعد؟'],['Je peux commencer plus tôt et finir plus tôt.','يمكنني البدء أبكر والانتهاء أبكر.']
+], [
+['Un horaire flexible permet…',['تغيير وقت العمل ضمن شروط','ne jamais travailler','arriver sans prévenir'],'تغيير وقت العمل ضمن شروط','Flexible signifie qu’on peut adapter les horaires.'],
+['Être de service signifie…',['أن يكون في مناوبة العمل','أن يكون في إجازة','أن يكون عميلاً'],'أن يكون في مناوبة العمل','La personne est prévue pour travailler à ce moment-là.'],
+['«Cela vous convient ?» demande…',['هل يناسبكم؟','هل فهمتم؟','هل انتهى؟'],'هل يناسبكم؟','Convenir à signifie être adapté à une personne.'],
+['Une pause déjeuner est…',['استراحة الغداء','اجتماع صباحي','نهاية الأسبوع'],'استراحة الغداء','C’est le moment de pause autour du repas de midi.']
+]),
+L(88, "Faire une réclamation à propos d’un service", [
+['un service insatisfaisant','خدمة غير مرضية'],['un rendez-vous manqué','موعد لم يتم'],['attendre longtemps','ينتظر طويلاً'],['un problème de réservation','مشكلة في الحجز'],['demander un geste commercial','يطلب تعويضاً أو تسوية تجارية'],['expliquer calmement','يشرح بهدوء'],['une réponse rapide','رد سريع'],['résoudre un problème','يحل مشكلة']
+], [
+['Je souhaite signaler un service insatisfaisant.','أرغب في الإبلاغ عن خدمة غير مرضية.'],['J’ai attendu longtemps, mais personne n’est venu.','انتظرت طويلاً، لكن لم يأت أحد.'],['Pourriez-vous m’aider à résoudre ce problème ?','هل يمكنكم مساعدتي في حل هذه المشكلة؟'],['Je vous remercie de me donner une réponse rapide.','أشكركم على تزويدي برد سريع.']
+], [
+['Insatisfaisant signifie…',['غير مرضٍ','ممتاز','مجاني'],'غير مرضٍ','Le service ne répond pas aux attentes.'],
+['Résoudre un problème signifie…',['حل مشكلة','تجاهل مشكلة','تأجيل كل الحلول'],'حل مشكلة','Résoudre veut dire trouver une solution.'],
+['Expliquer calmement signifie…',['الشرح بهدوء','رفع الصوت','رفض الاستماع'],'الشرح بهدوء','Calmement indique une manière tranquille de parler.'],
+['Un geste commercial peut être…',['تعويضاً أو تخفيضاً','موعداً طبياً','وثيقة سفر'],'تعويضاً أو تخفيضاً','C’est une mesure proposée pour satisfaire un client.']
+]),
+L(89, "Comprendre les règles dans les lieux publics", [
+['il est interdit de','يُمنع'],['il est obligatoire de','من الإلزامي'],['respecter la file d’attente','يحترم طابور الانتظار'],['garder le silence','يلتزم الصمت'],['défense de fumer','ممنوع التدخين'],['un espace réservé','مساحة مخصصة'],['laisser sa place','يترك مقعده'],['suivre les indications','يتبع الإرشادات']
+], [
+['Il est interdit de stationner devant cette entrée.','يُمنع الوقوف أمام هذا المدخل.'],['Il est obligatoire de présenter un billet.','من الإلزامي إبراز تذكرة.'],['Merci de respecter la file d’attente.','يرجى احترام طابور الانتظار.'],['Cet espace est réservé aux familles.','هذه المساحة مخصصة للعائلات.']
+], [
+['«Il est interdit de» exprime…',['منعاً','اقتراحاً','تفضيلاً'],'منعاً','La structure indique qu’une action n’est pas autorisée.'],
+['«Il est obligatoire de» exprime…',['إلزاماً','اختياراً','احتمالاً ضعيفاً'],'إلزاماً','Obligatoire indique une règle à respecter.'],
+['Une file d’attente est…',['طابور انتظار','مخرج طوارئ','مكتب استقبال'],'طابور انتظار','Les personnes attendent les unes derrière les autres.'],
+['Un espace réservé est…',['مكان مخصص لفئة معينة','مكان مغلق définitivement','مكان sans règle'],'مكان مخصص لفئة معينة','Réservé indique que l’espace est destiné à certains usagers.']
+]),
+L(90, "Préparer un programme pour le week-end", [
+['une activité en plein air','نشاط في الهواء الطلق'],['consulter la météo','يتحقق من الطقس'],['réserver à l’avance','يحجز مسبقاً'],['un budget limité','ميزانية محدودة'],['une solution de rechange','خيار بديل'],['annuler en cas de pluie','يلغي في حالة المطر'],['se retrouver à','يلتقي في'],['profiter du temps libre','يستمتع بوقت الفراغ']
+], [
+['Nous allons consulter la météo avant de partir.','سنتحقق من الطقس قبل المغادرة.'],['Avec notre budget limité, nous choisirons une activité gratuite.','بميزانيتنا المحدودة سنختار نشاطاً مجانياً.'],['Il vaut mieux réserver à l’avance pour le musée.','من الأفضل الحجز مسبقاً للمتحف.'],['Si le temps change, nous avons une solution de rechange.','إذا تغير الطقس، لدينا خيار بديل.']
+], [
+['Une activité en plein air se déroule…',['في الهواء الطلق','dans une salle fermée','uniquement la nuit'],'في الهواء الطلق','Plein air signifie à l’extérieur.'],
+['Une solution de rechange est…',['خيار بديل','حل نهائي obligatoire','une facture'],'خيار بديل','Elle remplace le plan initial si nécessaire.'],
+['Réserver à l’avance signifie…',['الحجز مسبقاً','الحجز بعد الوصول','إلغاء الحجز'],'الحجز مسبقاً','À l’avance indique que l’action est faite avant le moment prévu.'],
+['Profiter du temps libre signifie…',['الاستمتاع بوقت الفراغ','العمل طوال الوقت','تأجيل العطلة'],'الاستمتاع بوقت الفراغ','Profiter de signifie tirer un avantage agréable de quelque chose.']
+])
 
 
 );
