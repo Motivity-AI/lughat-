@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_C1;
 assert.ok(Array.isArray(lessons), 'Spanish C1 must register LESSONS_C1');
-assert.equal(lessons.length, 70, 'Spanish C1 foundation batch must contain seventy lessons');
+assert.equal(lessons.length, 80, 'Spanish C1 foundation batch must contain seventy lessons');
 const ids = new Set();
 let vocabulary = 0, examples = 0, checks = 0;
 for (const [i, lesson] of lessons.entries()) {
@@ -30,9 +30,9 @@ for (const [i, lesson] of lessons.entries()) {
   }
   vocabulary += lesson.w.length; examples += lesson.s.length; checks += lesson.c.length;
 }
-assert.equal(vocabulary, 560);
-assert.equal(examples, 280);
-assert.equal(checks, 280);
+assert.equal(vocabulary, 640);
+assert.equal(examples, 320);
+assert.equal(checks, 320);
 
 const qualityBatch = lessons.slice(50, 60);
 assert.equal(qualityBatch.length, 10, 'C1 quality batch must include lessons 051–060');
@@ -49,3 +49,10 @@ const advancedExamples = advancedBatch.flatMap(lesson => lesson.s.map(pair => pa
 assert.equal(new Set(advancedExamples).size, 40, 'C1 lessons 061–070 must contain forty distinct Spanish examples');
 const advancedQuestions = advancedBatch.flatMap(lesson => lesson.c.map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
 assert.equal(new Set(advancedQuestions).size, 40, 'C1 lessons 061–070 must contain forty distinct topic-specific prompts');
+
+const advancedBatch80 = lessons.slice(70, 80);
+assert.equal(advancedBatch80.length, 10, 'C1 quality batch must include lessons 071–080');
+const examples80 = advancedBatch80.flatMap(lesson => lesson.s.map(pair => pair[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
+assert.equal(new Set(examples80).size, 40, 'C1 lessons 071–080 must contain forty distinct Spanish examples');
+const questions80 = advancedBatch80.flatMap(lesson => lesson.c.map(question => question[0].normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim()));
+assert.equal(new Set(questions80).size, 40, 'C1 lessons 071–080 must contain forty distinct topic-specific prompts');
