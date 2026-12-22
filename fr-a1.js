@@ -841,4 +841,109 @@ L(80, 'Les prépositions avec les villes et les pays — حروف الجر مع 
 ])
 );
 
+
+/* Foundation batch 081–090: communication, obligations, everyday services and descriptions. */
+window.LESSONS_A1.push(
+L(81, 'Les pronoms toniques — الضمائر المنفصلة', [
+['moi','أنا'],['toi','أنت'],['lui','هو'],['elle','هي'],['nous','نحن'],['vous','أنتم / حضرتك'],['eux','هم'],['elles','هن']
+], [
+['Moi, j’habite à Paris.','أما أنا فأسكن في باريس.'],['Tu viens avec moi ?','هل تأتي معي؟'],['Ce cadeau est pour elle.','هذه الهدية لها.'],['Eux, ils préfèrent le train.','أما هم فيفضلون القطار.']
+], [
+['« Moi » تعني…',['أنا','أنت','هو'],'أنا','Moi ضمير منفصل يُستخدم للتأكيد أو بعد بعض حروف الجر.'],
+['ما الضمير المنفصل الذي يعني «هي»؟',['elle','lui','eux'],'elle','Elle تعني هي، وتستخدم أيضاً كضمير منفصل.'],
+['« Avec toi » تعني…',['معك','معي','معه'],'معك','Toi هو الضمير المنفصل للمخاطب المفرد.'],
+['« Eux » تشير إلى…',['مجموعة مذكر أو مختلطة','امرأة واحدة','المتكلم وحده'],'مجموعة مذكر أو مختلطة','Eux هو الضمير المنفصل لجمع المذكر أو المجموعة المختلطة.']
+]),
+L(82, 'Les mots interrogatifs — كلمات الاستفهام', [
+['qui ?','من؟'],['que / qu’est-ce que ?','ماذا؟'],['où ?','أين؟'],['quand ?','متى؟'],['pourquoi ?','لماذا؟'],['comment ?','كيف؟'],['combien ?','كم؟'],['quel / quelle ?','أيّ؟ / ما؟']
+], [
+['Qui est votre professeur ?','من معلمكم؟'],['Où est la station de métro ?','أين محطة المترو؟'],['Pourquoi tu apprends le français ?','لماذا تتعلم الفرنسية؟'],['Combien coûte ce billet ?','كم ثمن هذه التذكرة؟']
+], [
+['أي كلمة نسأل بها عن المكان؟',['où','qui','quand'],'où','Où تسأل عن المكان.'],
+['« Pourquoi ? » تعني…',['لماذا؟','متى؟','كم؟'],'لماذا؟','Pourquoi تسأل عن السبب.'],
+['كيف نسأل عن السعر؟',['Combien coûte… ?','Qui est-ce ?','Où vas-tu ?'],'Combien coûte… ?','Combien تسأل عن الكمية أو السعر.'],
+['« Quand ? » تسأل عن…',['الوقت','الشخص','الطريقة'],'الوقت','Quand تعني متى وتسأل عن الزمن.']
+]),
+L(83, 'Les expressions du temps — تعبيرات الزمن', [
+['avant','قبل'],['après','بعد'],['pendant','أثناء / لمدة'],['depuis','منذ'],['bientôt','قريباً'],['tôt','مبكراً'],['tard','متأخراً'],['à l’heure','في الموعد']
+], [
+['Je prends un café avant le travail.','أشرب قهوة قبل العمل.'],['Après le cours, je rentre chez moi.','بعد الدرس أعود إلى المنزل.'],['Il habite ici depuis deux ans.','يسكن هنا منذ سنتين.'],['Nous étudions pendant une heure.','ندرس لمدة ساعة.']
+], [
+['« Avant » تعني…',['قبل','بعد','أثناء'],'قبل','Avant تحدد وقتاً يسبق حدثاً آخر.'],
+['« Depuis deux ans » تعني…',['منذ سنتين','لمدة ساعتين فقط','بعد سنتين'],'منذ سنتين','Depuis تربط بداية حالة مستمرة بالوقت الحالي.'],
+['« Pendant une heure » تعني…',['لمدة ساعة','قبل ساعة','بعد ساعة'],'لمدة ساعة','Pendant تحدد مدة زمنية.'],
+['« À l’heure » تعني…',['في الموعد','متأخراً','مبكراً جداً'],'في الموعد','À l’heure تعني في الوقت المحدد.']
+]),
+L(84, 'Pouvoir, vouloir et devoir — أفعال الاستطاعة والرغبة والوجوب', [
+['pouvoir','يستطيع'],['vouloir','يريد'],['devoir','يجب عليه'],['je peux','أستطيع'],['je veux','أريد'],['je dois','يجب عليّ'],['il faut','من الضروري'],['un rendez-vous','موعد']
+], [
+['Je peux venir demain.','أستطيع المجيء غداً.'],['Nous voulons apprendre le français.','نريد تعلم الفرنسية.'],['Tu dois arriver à l’heure.','يجب أن تصل في الموعد.'],['Il faut réserver une table.','من الضروري حجز طاولة.']
+], [
+['« Je peux » تعني…',['أستطيع','أريد','يجب عليّ'],'أستطيع','Peux هو تصريف pouvoir مع je.'],
+['أي فعل يعبّر عن الرغبة؟',['vouloir','devoir','pouvoir'],'vouloir','Vouloir يعني يريد أو يرغب.'],
+['« Tu dois arriver » تعني…',['يجب أن تصل','يمكنك المغادرة','تريد أن تنام'],'يجب أن تصل','Devoir يعبر عن الواجب أو الضرورة.'],
+['بعد «il faut» نستخدم عادة…',['مصدر الفعل','صفة مؤنثة فقط','ضمير ملكية'],'مصدر الفعل','Il faut + infinitif تعبر عن ضرورة عامة.']
+]),
+L(85, 'Le sport et les activités — الرياضة والأنشطة', [
+['faire du sport','يمارس الرياضة'],['jouer au football','يلعب كرة القدم'],['nager','يسبح'],['courir','يجري'],['danser','يرقص'],['faire du vélo','يركب الدراجة'],['une équipe','فريق'],['un match','مباراة']
+], [
+['Je fais du sport trois fois par semaine.','أمارس الرياضة ثلاث مرات في الأسبوع.'],['Elle joue au football avec son équipe.','تلعب كرة القدم مع فريقها.'],['Nous aimons nager en été.','نحب السباحة في الصيف.'],['Ils regardent un match samedi.','يشاهدون مباراة يوم السبت.']
+], [
+['« Nager » تعني…',['يسبح','يجري','يرقص'],'يسبح','Nager هو فعل السباحة.'],
+['كيف نقول «يلعب كرة القدم»؟',['jouer au football','faire du vélo','courir vite'],'jouer au football','مع كرة القدم نستخدم jouer au football.'],
+['« Une équipe » تعني…',['فريق','مباراة','دراجة'],'فريق','Équipe تعني فريقاً رياضياً أو مجموعة عمل.'],
+['« Faire du vélo » تعني…',['يركب الدراجة','يلعب كرة القدم','يسبح'],'يركب الدراجة','Vélo تعني دراجة، والتعبير يعني ركوبها.']
+]),
+L(86, 'Les tâches ménagères — الأعمال المنزلية', [
+['faire le ménage','ينظف المنزل'],['faire la vaisselle','يغسل الأطباق'],['faire la lessive','يغسل الملابس'],['ranger','يرتب'],['nettoyer','ينظف'],['cuisiner','يطبخ'],['sortir les poubelles','يخرج القمامة'],['repasser','يكوي']
+], [
+['Je fais la vaisselle après le dîner.','أغسل الأطباق بعد العشاء.'],['Elle fait la lessive le samedi.','تغسل الملابس يوم السبت.'],['Nous rangeons le salon ensemble.','نرتب غرفة الجلوس معاً.'],['Il sort les poubelles le soir.','يخرج القمامة مساءً.']
+], [
+['« Faire la vaisselle » تعني…',['غسل الأطباق','كي الملابس','طبخ الطعام'],'غسل الأطباق','Vaisselle تعني الأواني والأطباق.'],
+['« Repasser » تعني…',['يكوي','يرتب','يكنس'],'يكوي','Repasser تعني كي الملابس بالمكواة.'],
+['متى تغسل الملابس في المثال؟',['يوم السبت','كل صباح','يوم الاثنين'],'يوم السبت','Le samedi تعني يوم السبت.'],
+['« Sortir les poubelles » تعني…',['إخراج القمامة','تنظيف النافذة','ترتيب السرير'],'إخراج القمامة','Poubelles تعني حاويات أو أكياس القمامة.']
+]),
+L(87, 'À la banque et au distributeur — في البنك والصراف الآلي', [
+['une banque','بنك'],['un compte','حساب'],['une carte bancaire','بطاقة مصرفية'],['un distributeur','صراف آلي'],['retirer de l’argent','يسحب نقوداً'],['déposer','يودع'],['un code secret','رقم سري'],['un billet de banque','ورقة نقدية']
+], [
+['Je voudrais ouvrir un compte bancaire.','أود فتح حساب مصرفي.'],['Je retire de l’argent au distributeur.','أسحب نقوداً من الصراف الآلي.'],['Ma carte bancaire ne fonctionne pas.','بطاقتي المصرفية لا تعمل.'],['N’oubliez pas votre code secret.','لا تنسوا رقمكم السري.']
+], [
+['« Un compte bancaire » تعني…',['حساب مصرفي','بطاقة هوية','تذكرة سفر'],'حساب مصرفي','Compte bancaire هو حساب لدى البنك.'],
+['« Retirer de l’argent » تعني…',['يسحب نقوداً','يودع رسالة','يفتح حقيبة'],'يسحب نقوداً','Retirer تعني سحب المال من الحساب.'],
+['أين يسحب المال في المثال؟',['من الصراف الآلي','من مكتب البريد','من الفندق'],'من الصراف الآلي','Distributeur تعني الصراف الآلي في هذا السياق.'],
+['« Un code secret » هو…',['رقم سري','رقم هاتف عام','عنوان المنزل'],'رقم سري','Code secret هو الرقم الشخصي الذي يحمي البطاقة.']
+]),
+L(88, 'Louer un logement — استئجار سكن', [
+['louer','يستأجر'],['un logement','مسكن'],['un loyer','إيجار'],['les charges','رسوم الخدمات'],['un propriétaire','مالك العقار'],['un locataire','مستأجر'],['une visite','زيارة / معاينة'],['un contrat','عقد']
+], [
+['Je cherche un appartement à louer.','أبحث عن شقة للإيجار.'],['Le loyer est de huit cents euros par mois.','الإيجار ثمانمئة يورو شهرياً.'],['Quand pouvons-nous visiter le logement ?','متى يمكننا معاينة المسكن؟'],['Le propriétaire prépare le contrat.','يجهز مالك العقار العقد.']
+], [
+['« Un loyer » تعني…',['إيجار','ملكية','مفتاح'],'إيجار','Loyer هو المبلغ المدفوع مقابل استئجار السكن.'],
+['« Un locataire » هو…',['مستأجر','مالك العقار','جار'],'مستأجر','Locataire هو الشخص الذي يستأجر المكان.'],
+['« À louer » تعني…',['للإيجار','للبيع','مغلق'],'للإيجار','Louer تعني الاستئجار أو التأجير بحسب السياق.'],
+['« Une visite » في هذا السياق تعني…',['معاينة السكن','دفع الإيجار','توقيع العقد'],'معاينة السكن','Visite هي زيارة المكان لمشاهدته قبل الاستئجار.']
+]),
+L(89, 'L’école et l’emploi du temps — المدرسة والجدول الدراسي', [
+['une matière','مادة دراسية'],['les mathématiques','الرياضيات'],['l’histoire','التاريخ'],['les sciences','العلوم'],['un cours','درس'],['un emploi du temps','جدول زمني'],['une pause','استراحة'],['un examen','امتحان']
+], [
+['Mon cours de français commence à neuf heures.','يبدأ درس الفرنسية في التاسعة.'],['Les mathématiques sont difficiles pour moi.','الرياضيات صعبة بالنسبة لي.'],['Nous avons une pause à midi.','لدينا استراحة عند الظهر.'],['L’examen est vendredi matin.','الامتحان صباح الجمعة.']
+], [
+['« Une matière » تعني…',['مادة دراسية','استراحة','حقيبة'],'مادة دراسية','Matière تشير إلى مادة يتعلمها الطالب.'],
+['« Un emploi du temps » هو…',['جدول زمني','امتحان','كتاب'],'جدول زمني','Emploi du temps هو جدول الدروس أو المواعيد.'],
+['متى تبدأ حصة الفرنسية؟',['في التاسعة','عند الظهر','في المساء'],'في التاسعة','À neuf heures تعني في الساعة التاسعة.'],
+['« Une pause » تعني…',['استراحة','مادة','نتيجة'],'استراحة','Pause هي فترة توقف قصيرة.']
+]),
+L(90, 'Décrire une personne — وصف الأشخاص', [
+['grand / grande','طويل / طويلة'],['petit / petite','قصير / قصيرة'],['jeune','شاب / شابة'],['âgé / âgée','كبير في السن'],['sympathique','لطيف'],['gentil / gentille','طيب / طيبة'],['sérieux / sérieuse','جاد / جادة'],['drôle','مرح']
+], [
+['Mon frère est grand et sympathique.','أخي طويل ولطيف.'],['Elle est jeune et très gentille.','هي شابة وطيبة جداً.'],['Notre professeur est sérieux mais drôle.','معلمنا جاد لكنه مرح.'],['Mes grands-parents sont âgés.','أجدادي كبار في السن.']
+], [
+['« Sympathique » تعني…',['لطيف','غاضب','متعب'],'لطيف','Sympathique تصف شخصاً ودوداً ومحبوباً.'],
+['ما مؤنث «gentil»؟',['gentille','gentils','gentil'],'gentille','Gentille هي صيغة المؤنث من gentil.'],
+['« Drôle » تعني…',['مرح / مضحك','جاد','قصير'],'مرح / مضحك','Drôle تصف شخصاً أو شيئاً مضحكاً.'],
+['« Âgé » تعني…',['كبير في السن','شاب','طويل'],'كبير في السن','Âgé تعني متقدم العمر.']
+])
+);
+
 })();
