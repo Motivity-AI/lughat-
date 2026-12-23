@@ -367,5 +367,57 @@ L(35, "La reformulation, la paraphrase et l’intégrité des sources", [
 ["Le plagiat involontaire peut être évité en…",["notant précisément les sources pendant la recherche","supprimant toutes les références","présentant toute idée consultée comme personnelle"],"notant précisément les sources pendant la recherche","Une traçabilité rigoureuse des sources réduit le risque d’attribution incorrecte."]
 ])
 
+,
+L(36, "Les nominalisations et le style abstrait", [
+["la mise en œuvre","التنفيذ"],["l’approfondissement","التعمق"],["la prise en charge","التكفل / المعالجة"],["la remise en question","إعادة النظر / التشكيك"],["la concrétisation","التجسيد العملي"],["un allègement","تخفيف"],["un renforcement","تعزيز"],["une rationalisation","ترشيد / تنظيم أكثر كفاءة"]
+], [
+["La mise en œuvre de la réforme nécessitera une coordination étroite.","سيتطلب تنفيذ الإصلاح تنسيقاً وثيقاً."],["L’approfondissement du dialogue a permis de clarifier les désaccords.","أتاح تعميق الحوار توضيح نقاط الخلاف."],["La prise en charge des demandes sera centralisée afin d’éviter les doublons.","ستتم معالجة الطلبات مركزياً لتجنب التكرار."],["La rationalisation des procédures devrait réduire les délais de traitement.","من المتوقع أن يؤدي ترشيد الإجراءات إلى تقليل فترات المعالجة."]
+], [
+["La nominalisation consiste notamment à…",["transformer une action ou une qualité en nom","remplacer tous les noms par des verbes","supprimer les relations logiques"],"transformer une action ou une qualité en nom","Elle permet de condenser une information autour d’un nom abstrait."],
+["Quel nom correspond à «mettre en œuvre» ?",["la mise en œuvre","la mise en place de faire","le mettre œuvre"],"la mise en œuvre","La locution nominale courante est la mise en œuvre."],
+["La nominalisation peut rendre un texte…",["plus dense et institutionnel","toujours plus familier","nécessairement plus court et plus clair"],"plus dense et institutionnel","Elle favorise la concision, mais un excès peut alourdir le style."],
+["Quel est le risque d’un excès de nominalisations ?",["un style abstrait et difficile à lire","une disparition de tous les noms","une meilleure oralité automatique"],"un style abstrait et difficile à lire","Il faut équilibrer noms abstraits et verbes d’action."]
+]),
+L(37, "Le conditionnel passé et les hypothèses irréelles", [
+["j’aurais souhaité","كنت أودّ"],["il aurait fallu","كان ينبغي"],["une hypothèse non réalisée","فرضية لم تتحقق"],["un regret rétrospectif","ندم بأثر رجعي"],["si j’avais su","لو كنت أعلم"],["à défaut de","في غياب / بدلاً من"],["faute d’avoir","لعدم"],["une possibilité passée","احتمال في الماضي"]
+], [
+["Si nous avions reçu les données plus tôt, nous aurions pu éviter ce retard.","لو تلقينا البيانات مبكراً، لتمكنا من تجنب هذا التأخير."],["Il aurait fallu vérifier les références avant la publication.","كان ينبغي التحقق من المراجع قبل النشر."],["J’aurais souhaité que les parties soient consultées en amont.","كنت أود أن تتم استشارة الأطراف مسبقاً."],["Faute d’avoir obtenu une réponse, le comité a suspendu la procédure.","لعدم تلقي رد، علقت اللجنة الإجراءات."]
+], [
+["Dans une hypothèse irréelle du passé, la structure classique est…",["si + plus-que-parfait, conditionnel passé","si + futur, présent","si + présent, impératif passé"],"si + plus-que-parfait, conditionnel passé","La condition non réalisée est au plus-que-parfait et sa conséquence au conditionnel passé."],
+["«Il aurait fallu» exprime souvent…",["un conseil ou une nécessité non satisfaite dans le passé","une certitude future","un ordre actuel direct"],"un conseil ou une nécessité non satisfaite dans le passé","Cette forme permet notamment de formuler un reproche ou un regret atténué."],
+["Après «si» hypothétique, on évite…",["le conditionnel dans la proposition introduite par si","le plus-que-parfait","l’imparfait"],"le conditionnel dans la proposition introduite par si","On dit si j’avais su, et non si j’aurais su."],
+["«Faute d’avoir reçu» signifie…",["parce qu’on n’a pas reçu","bien qu’on ait reçu","dès qu’on recevra"],"parce qu’on n’a pas reçu","Faute de indique ici l’absence d’un élément nécessaire."]
+]),
+L(38, "Les registres de langue et l’adaptation au destinataire", [
+["un registre soutenu","مستوى لغوي رفيع"],["un registre courant","مستوى لغوي مألوف"],["une tournure familière","صياغة عامية / مألوفة"],["un destinataire institutionnel","مخاطَب مؤسسي"],["une formule de courtoisie","عبارة مجاملة"],["une atténuation","تلطيف"],["un ton péremptoire","نبرة جازمة متسلطة"],["une formulation inclusive","صياغة جامعة"]
+], [
+["Nous vous saurions gré de bien vouloir nous transmettre les pièces requises.","نكون شاكرين لو تفضلتم بإرسال المستندات المطلوبة."],["Pourriez-vous nous indiquer les suites envisagées à cet égard ?","هل يمكنكم إبلاغنا بالإجراءات المزمع اتخاذها بهذا الشأن؟"],["La formulation doit être adaptée au statut du destinataire et à la situation.","ينبغي تكييف الصياغة مع صفة المخاطَب والموقف."],["Une demande atténuée peut rester ferme tout en préservant la relation professionnelle.","يمكن للطلب الملطف أن يظل حازماً مع الحفاظ على العلاقة المهنية."]
+], [
+["Un registre soutenu convient particulièrement…",["à une correspondance officielle ou académique","à tous les échanges entre amis","uniquement aux messages publicitaires"],"à une correspondance officielle ou académique","Le registre soutenu répond à des situations formelles et à des destinataires institutionnels."],
+["Une atténuation sert à…",["exprimer une demande ou une critique avec tact","rendre le propos insultant","supprimer le contenu de la demande"],"exprimer une demande ou une critique avec tact","Elle réduit la brutalité de la formulation sans nécessairement affaiblir le fond."],
+["Quel énoncé est le plus adapté à un courrier formel ?",["Nous vous saurions gré de nous répondre.","Répondez-nous vite, merci.","Alors, vous faites quoi ?"],"Nous vous saurions gré de nous répondre.","La formule est polie et adaptée à un échange institutionnel."],
+["Un ton péremptoire risque de…",["fermer le dialogue en imposant une affirmation","renforcer automatiquement la coopération","marquer une hésitation"],"fermer le dialogue en imposant une affirmation","Une formulation trop catégorique peut être perçue comme autoritaire."]
+]),
+L(39, "Les adverbes de degré, de fréquence et de portée", [
+["à peine","بالكاد"],["guère","نادراً / ليس كثيراً"],["nullement","مطلقاً"],["sensiblement","بشكل ملحوظ"],["considérablement","بدرجة كبيرة"],["respectivement","على التوالي"],["globalement","بوجه عام"],["systématiquement","بصورة منهجية / دائماً"]
+], [
+["Les délais ont sensiblement diminué depuis la réorganisation.","انخفضت المدد بشكل ملحوظ منذ إعادة التنظيم."],["Les deux équipes comptent respectivement huit et onze membres.","يضم الفريقان ثمانية وأحد عشر عضواً على التوالي."],["Cette mesure ne remet nullement en cause les engagements antérieurs.","لا يقوض هذا الإجراء مطلقاً الالتزامات السابقة."],["Les demandes incomplètes sont systématiquement renvoyées pour correction.","تُعاد الطلبات غير المكتملة بصورة منهجية للتصحيح."]
+], [
+["«Respectivement» sert à…",["associer des éléments dans le même ordre","exprimer une négation absolue","indiquer une fréquence quotidienne"],"associer des éléments dans le même ordre","L’adverbe établit une correspondance terme à terme dans l’ordre donné."],
+["«Nullement» renforce…",["la négation","la comparaison","la concession"],"la négation","Il signifie aucunement ou pas du tout."],
+["«Sensiblement» signifie ici…",["de manière perceptible ou notable","sans aucune différence","à intervalles réguliers"],"de manière perceptible ou notable","L’adverbe indique une variation suffisamment importante pour être remarquée."],
+["Dans un rapport, «globalement» introduit…",["une appréciation d’ensemble","un détail isolé uniquement","une citation exacte"],"une appréciation d’ensemble","Il présente une tendance générale sans détailler chaque cas."]
+]),
+L(40, "La lecture critique des données et des graphiques", [
+["une tendance à la hausse","اتجاه تصاعدي"],["une baisse marginale","انخفاض طفيف"],["un écart significatif","فارق ذو دلالة"],["une donnée brute","بيان خام"],["un échantillon représentatif","عينة ممثلة"],["un biais de sélection","تحيز في اختيار العينة"],["une corrélation","ارتباط"],["un lien de causalité","علاقة سببية"]
+], [
+["Le graphique révèle une tendance à la hausse, mais ne permet pas à lui seul d’établir une causalité.","يكشف الرسم البياني اتجاهاً تصاعدياً، لكنه لا يكفي وحده لإثبات علاقة سببية."],["L’écart observé doit être interprété en tenant compte de la taille de l’échantillon.","ينبغي تفسير الفارق المرصود مع مراعاة حجم العينة."],["Un biais de sélection peut limiter la représentativité des résultats.","قد يحد تحيز اختيار العينة من تمثيل النتائج للمجتمع."],["La corrélation entre deux variables ne prouve pas que l’une provoque l’autre.","لا يثبت الارتباط بين متغيرين أن أحدهما يسبب الآخر."]
+], [
+["Une corrélation démontre-t-elle à elle seule une causalité ?",["non, d’autres explications peuvent exister","oui, dans tous les cas","seulement si le graphique est coloré"],"non, d’autres explications peuvent exister","Une association statistique ne suffit pas à établir un mécanisme causal."],
+["Un échantillon représentatif doit…",["refléter les caractéristiques pertinentes de la population étudiée","être composé uniquement de volontaires proches","être choisi après lecture des résultats souhaités"],"refléter les caractéristiques pertinentes de la population étudiée","La représentativité dépend de la méthode d’échantillonnage et de la population cible."],
+["Une baisse marginale est…",["une diminution faible","une disparition totale","une augmentation rapide"],"une diminution faible","Marginal qualifie ici une variation limitée."],
+["Face à un graphique, il faut d’abord vérifier…",["les unités, l’échelle, la période et la source","uniquement le titre","la couleur préférée du lecteur"],"les unités, l’échelle, la période et la source","Ces éléments conditionnent l’interprétation correcte des données."]
+])
+
 );
 })();
