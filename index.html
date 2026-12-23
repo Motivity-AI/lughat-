@@ -223,7 +223,15 @@ h1{font-size:21px;margin:0 0 16px}
     app.innerHTML='<section role="alert" style="max-width:520px;margin:10vh auto;padding:24px;text-align:center;font-family:Tahoma,sans-serif;line-height:1.9;color:#eaf0fb;background:#18233a;border:1px solid #435574;border-radius:18px"><div style="font-size:42px">⚠️</div><h1>تعذّر تشغيل المنصة</h1><p>حدث خطأ أثناء تحميل التطبيق. لم نحذف تقدمك أو بياناتك.</p><p dir="ltr" style="font-size:12px;overflow-wrap:anywhere;color:#f2b35a">'+detail.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})+'</p><button id="lughat-retry" style="padding:12px 20px;border:0;border-radius:10px;background:#5c93f0;color:#081326;font-weight:bold">إعادة تحميل الصفحة</button><p style="font-size:12px">إذا تكرر الخطأ، أرسل لنا صورة هذه الرسالة.</p></section>';
     var b=document.getElementById('lughat-retry'); if(b)b.addEventListener('click',function(){location.reload()});
   }
-  window.addEventListener('error',function(e){showError(e.message||'تعذر تحميل أحد ملفات JavaScript')});
+  // Capture phase is required: failed <script> resource errors do not bubble to window.
+  window.addEventListener('error',function(e){
+    var target=e.target;
+    if(target && target.tagName==='SCRIPT'){
+      showError('تعذر تحميل ملف JavaScript: '+(target.src||target.getAttribute('src')||'ملف غير معروف'));
+      return;
+    }
+    showError(e.message||'حدث خطأ أثناء تشغيل JavaScript');
+  },true);
   window.addEventListener('unhandledrejection',function(e){showError(e.reason||'تعذر إكمال تهيئة التطبيق')});
   window.setTimeout(function(){if(!failed&&document.getElementById('lughat-loading'))showError('لم تبدأ واجهة التطبيق خلال 12 ثانية. تحقق من اتصال الشبكة أو تحديث ملفات الموقع، ثم أعد المحاولة.')},12000);
   window.LUGHAT_BOOT_DIAGNOSTICS={showError:showError};
