@@ -1,0 +1,114 @@
+(function () {
+'use strict';
+
+/* LUGHAT GLOBAL — Français B2
+   Upper-intermediate foundation batch 001–010. French remains unpublished until A1–C1 and runtime integration are complete. */
+window.LESSONS_B2 = [];
+const L = (n, t, w, s, c) => ({
+  id: 'fr-b2-' + String(n).padStart(3, '0'),
+  t, w, s, c
+});
+
+window.LESSONS_B2.push(
+L(1, "Le subjonctif dans les propositions complexes", [
+["à condition que","بشرط أن"],["pourvu que","على أن / شريطة أن"],["à moins que","ما لم"],["bien que","رغم أن"],["quoique","مع أن"],["il est peu probable que","من غير المرجح أن"],["il est essentiel que","من الضروري أن"],["une éventualité","احتمال"]
+], [
+["Le projet aboutira à condition que les partenaires respectent leurs engagements.","سينجح المشروع بشرط أن يلتزم الشركاء بتعهداتهم."],["Bien que les délais soient serrés, l’équipe maintient la qualité.","رغم ضيق المواعيد، يحافظ الفريق على الجودة."],["Il est essentiel que chaque proposition soit examinée attentivement.","من الضروري أن يُدرس كل مقترح بعناية."],["Nous poursuivrons les négociations, à moins qu’un obstacle majeur ne survienne.","سنواصل المفاوضات ما لم يظهر عائق كبير."]
+], [
+["Après «à condition que», on emploie généralement…",["le subjonctif","l’indicatif futur","l’infinitif passé"],"le subjonctif","Cette locution introduit une condition et demande le subjonctif."],
+["Choisissez la forme correcte : «Bien que les résultats… encourageants»",["soient","sont","seront"],"soient","Bien que est suivi du subjonctif : que les résultats soient."],
+["«À moins que» exprime…",["une exception ou une condition restrictive","une certitude passée","une comparaison"],"une exception ou une condition restrictive","La locution présente ce qui pourrait empêcher la réalisation de l’action."],
+["Complétez : «Il faut que cette mesure… appliquée.»",["soit","est","sera"],"soit","Après une expression de nécessité, le subjonctif est attendu."]
+]),
+L(2, "Le conditionnel passé et les regrets", [
+["j’aurais préféré","كنت أفضل"],["un regret","ندم"],["une occasion manquée","فرصة ضائعة"],["si j’avais su","لو كنت أعلم"],["une conséquence irréelle","نتيجة غير واقعية"],["reprocher","يلوم"],["un choix rétrospectif","اختيار عند مراجعة الماضي"],["il aurait fallu","كان ينبغي"]
+], [
+["Si nous avions reçu l’information plus tôt, nous aurions évité ce retard.","لو تلقينا المعلومة مبكراً، لتجنبنا هذا التأخير."],["Il aurait fallu vérifier les chiffres avant de publier le rapport.","كان ينبغي التحقق من الأرقام قبل نشر التقرير."],["J’aurais préféré que la décision soit expliquée plus clairement.","كنت أفضل أن يُشرح القرار بصورة أوضح."],["Elle regrette de ne pas avoir saisi cette occasion.","تندم على عدم اغتنام تلك الفرصة."]
+], [
+["Le conditionnel passé se forme avec…",["l’auxiliaire au conditionnel présent et le participe passé","l’imparfait et l’infinitif","le présent et le gérondif"],"l’auxiliaire au conditionnel présent et le participe passé","On utilise aurais ou serais suivi du participe passé."],
+["Dans «Si j’avais su, je serais venu», la proposition avec si est…",["à l’imparfait plus-que-parfait","au conditionnel passé","au futur antérieur"],"à l’imparfait plus-que-parfait","Une hypothèse irréelle du passé se construit avec si + plus-que-parfait."],
+["«Il aurait fallu» exprime…",["une nécessité non réalisée ou envisagée après coup","une obligation actuelle certaine","une action habituelle"],"une nécessité non réalisée ou envisagée après coup","Cette forme présente rétrospectivement ce qui aurait été nécessaire."],
+["Choisissez la phrase correcte.",["Nous aurions accepté si les conditions avaient été claires.","Nous aurions accepté si les conditions seraient claires.","Nous accepterions si les conditions avaient été claires hier."],"Nous aurions accepté si les conditions avaient été claires.","La structure standard associe si + plus-que-parfait et conditionnel passé."]
+]),
+L(3, "La voix passive et les tournures impersonnelles", [
+["être tenu de","يكون ملزماً بـ"],["faire l’objet de","يكون موضوعاً لـ"],["une décision est prise","يُتخذ قرار"],["il est admis que","من المسلم به أن"],["il convient de","ينبغي أن"],["une procédure est engagée","يُباشر إجراء"],["une responsabilité est assumée","تُتحمل مسؤولية"],["un point est soulevé","تُثار نقطة"]
+], [
+["La proposition sera examinée par une commission indépendante.","سيدرس مقترح لجنة مستقلة."],["Il est admis que cette réforme nécessite un suivi régulier.","من المسلم به أن هذا الإصلاح يتطلب متابعة منتظمة."],["Plusieurs réserves ont été formulées pendant la consultation.","أُبديت عدة تحفظات أثناء المشاورة."],["Il convient de préciser les responsabilités avant le lancement.","ينبغي توضيح المسؤوليات قبل الانطلاق."]
+], [
+["À la voix passive, le sujet…",["subit l’action exprimée par le verbe","réalise toujours l’action","disparaît nécessairement"],"subit l’action exprimée par le verbe","La voix passive met en avant l’élément qui reçoit l’action."],
+["«La décision a été prise» est…",["une construction passive","une construction pronominale","un impératif"],"une construction passive","Être suivi du participe passé forme ici le passif."],
+["«Il convient de» signifie…",["il est approprié ou nécessaire de","il est interdit de","il est certain que"],"il est approprié ou nécessaire de","Cette tournure impersonnelle introduit une recommandation."],
+["Quelle phrase est impersonnelle ?",["Il est nécessaire de revoir le calendrier.","Les équipes révisent le calendrier.","Le calendrier a été révisé."],"Il est nécessaire de revoir le calendrier.","La tournure impersonnelle utilise il sans référent personnel précis."]
+]),
+L(4, "La concession et l’opposition argumentée", [
+["avoir beau","يظل يفعل رغم ذلك"],["même si","حتى لو"],["tandis que","في حين أن"],["en revanche","في المقابل"],["pour autant","مع ذلك"],["un contraste","تباين"],["une réserve","تحفظ"],["nuancer","يدقق أو يخفف حدة الرأي"]
+], [
+["Bien que la solution soit coûteuse, elle pourrait réduire les dépenses à long terme.","رغم أن الحل مكلف، فقد يقلل النفقات على المدى الطويل."],["Il a beau multiplier les explications, certaines objections demeurent.","مهما أكثر من الشروحات، تظل بعض الاعتراضات قائمة."],["Le premier scénario privilégie la rapidité, tandis que le second mise sur la stabilité.","يعطي السيناريو الأول الأولوية للسرعة، في حين يركز الثاني على الاستقرار."],["Cette mesure présente des avantages ; pour autant, ses limites doivent être reconnues.","لهذا الإجراء مزايا؛ ومع ذلك ينبغي الاعتراف بحدوده."]
+], [
+["«Avoir beau» sert à exprimer…",["un effort sans effet sur le résultat attendu","une cause certaine","une condition suffisante"],"un effort sans effet sur le résultat attendu","La tournure souligne que l’action ne change pas la situation."],
+["Après «même si», on emploie normalement…",["l’indicatif","le subjonctif obligatoirement","l’infinitif seul"],"l’indicatif","Même si introduit une hypothèse ou une concession à l’indicatif."],
+["«Tandis que» peut marquer…",["une opposition ou une simultanéité","une conséquence obligatoire","une interdiction"],"une opposition ou une simultanéité","Le contexte détermine la valeur de contraste ou de temps."],
+["Nuancer une affirmation consiste à…",["en préciser la portée et les limites","la rendre absolue","supprimer tout argument"],"en préciser la portée et les limites","La nuance évite les généralisations et rend l’argumentation plus précise."]
+]),
+L(5, "Les pronoms relatifs composés", [
+["auquel","الذي / التي يُشار إليه"],["à laquelle","التي يُشار إليها"],["duquel","الذي منه"],["à propos duquel","الذي بشأنه"],["lesquelles","اللواتي / التي"],["au sein duquel","الذي في داخله"],["une référence","إحالة"],["un antécédent","اسم سابق يعود عليه الضمير"]
+], [
+["Le comité auquel nous avons écrit se réunira demain.","ستجتمع اللجنة التي راسلناها غداً."],["La question à laquelle elle répond est particulièrement complexe.","السؤال الذي تجيب عنه معقد بصورة خاصة."],["Voici le rapport au sujet duquel plusieurs débats ont eu lieu.","هذا هو التقرير الذي دارت بشأنه عدة نقاشات."],["Les institutions auprès desquelles il a travaillé sont reconnues.","المؤسسات التي عمل لديها معروفة."]
+], [
+["«Auquel» résulte de la contraction de…",["à + lequel","de + lequel","avec + lequel"],"à + lequel","Auquel combine la préposition à et le pronom lequel."],
+["On utilise «à laquelle» avec…",["un antécédent féminin singulier","un antécédent masculin pluriel","un antécédent neutre"],"un antécédent féminin singulier","La forme s’accorde en genre et en nombre avec l’antécédent."],
+["Dans «le sujet duquel», la forme contractée correspond à…",["de + lequel","à + lequel","pour + lequel"],"de + lequel","Duquel combine de et lequel."],
+["Complétez : «Les raisons pour… il insiste sont connues.»",["lesquelles","laquelle","lequel"],"lesquelles","Le pronom s’accorde avec raisons, féminin pluriel."]
+]),
+L(6, "Les connecteurs logiques et la cohésion du discours", [
+["dès lors","منذ ذلك الحين / بناءً على ذلك"],["en dépit de","على الرغم من"],["dans la mesure où","بقدر ما / بما أن"],["à cet égard","في هذا الصدد"],["qui plus est","وفوق ذلك"],["à défaut de","في غياب"],["en amont","في مرحلة سابقة"],["en aval","في مرحلة لاحقة"]
+], [
+["Dans la mesure où les données sont incomplètes, la conclusion reste provisoire.","بما أن البيانات غير مكتملة، تظل الخلاصة مؤقتة."],["En dépit des contraintes, le calendrier a été respecté.","على الرغم من القيود، تم الالتزام بالجدول الزمني."],["À cet égard, les résultats confirment la nécessité d’un suivi.","في هذا الصدد، تؤكد النتائج ضرورة المتابعة."],["La prévention doit être organisée en amont afin de limiter les difficultés en aval.","ينبغي تنظيم الوقاية مسبقاً للحد من الصعوبات اللاحقة."]
+], [
+["«Qui plus est» introduit…",["un argument ou élément supplémentaire","une opposition","une condition"],"un argument ou élément supplémentaire","Cette locution ajoute une information qui renforce le propos."],
+["«En dépit de» est suivi généralement…",["d’un nom ou groupe nominal","d’un verbe conjugué directement","d’un infinitif sans préposition"],"d’un nom ou groupe nominal","En dépit de + nom exprime la concession."],
+["«En amont» désigne…",["une étape antérieure dans un processus","une conséquence finale","une exception grammaticale"],"une étape antérieure dans un processus","L’expression situe une action avant une autre étape."],
+["La cohésion d’un texte dépend notamment…",["des liens logiques entre ses idées","du nombre de paragraphes uniquement","de la répétition du même connecteur"],"des liens logiques entre ses idées","Les connecteurs rendent explicites les relations entre les idées."]
+]),
+L(7, "La nominalisation et le style formel", [
+["la mise en œuvre","التنفيذ"],["l’accroissement","الزيادة"],["la remise en question","إعادة النظر"],["l’élargissement","التوسيع"],["la prise en charge","التكفل"],["un aboutissement","نتيجة نهائية"],["une formulation concise","صياغة موجزة"],["un style administratif","أسلوب إداري"]
+], [
+["La mise en œuvre de la réforme exige une coordination étroite.","يتطلب تنفيذ الإصلاح تنسيقاً وثيقاً."],["L’accroissement des coûts a conduit à une révision du budget.","أدت زيادة التكاليف إلى مراجعة الميزانية."],["La remise en question de cette hypothèse repose sur de nouvelles données.","تستند إعادة النظر في هذه الفرضية إلى بيانات جديدة."],["Une formulation concise facilite la lecture d’un rapport officiel.","تسهل الصياغة الموجزة قراءة التقرير الرسمي."]
+], [
+["La nominalisation consiste à…",["transformer une action ou une qualité en nom","supprimer tous les noms","remplacer un nom par un adverbe"],"transformer une action ou une qualité en nom","La nominalisation permet de condenser l’information dans un groupe nominal."],
+["«L’élargissement» est lié au verbe…",["élargir","élire","éloigner"],"élargir","Le nom élargissement désigne l’action d’élargir."],
+["Le style formel privilégie généralement…",["la précision et une formulation adaptée au contexte","les abréviations familières","les expressions vagues"],"la précision et une formulation adaptée au contexte","Un style formel vise une communication claire et appropriée."],
+["Quel groupe nominal correspond à «mettre en œuvre» ?",["la mise en œuvre","la mise en route de œuvre","le met en œuvre"],"la mise en œuvre","La nominalisation conventionnelle est la mise en œuvre."]
+]),
+L(8, "Le discours rapporté et la concordance des temps", [
+["un propos rapporté","قول منقول"],["la concordance des temps","توافق الأزمنة"],["un verbe introducteur","فعل تمهيدي"],["soutenir que","يؤكد أن"],["mettre en doute","يشكك في"],["reconnaître que","يقر بأن"],["un témoignage indirect","شهادة غير مباشرة"],["une déclaration antérieure","تصريح سابق"]
+], [
+["La directrice a indiqué que les résultats seraient communiqués le lendemain.","أوضحت المديرة أن النتائج ستُعلن في اليوم التالي."],["Il soutenait que la décision avait été prise sans consultation.","كان يؤكد أن القرار اتُخذ دون مشاورة."],["Elle a reconnu qu’elle avait sous-estimé les difficultés.","أقرت بأنها قللت من تقدير الصعوبات."],["Le porte-parole affirme que les négociations se poursuivent.","يؤكد المتحدث الرسمي أن المفاوضات مستمرة."]
+], [
+["Après un verbe introducteur au passé, le futur devient souvent…",["le conditionnel présent","le passé simple","le subjonctif présent"],"le conditionnel présent","La concordance des temps transforme souvent le futur en conditionnel."],
+["Dans le discours indirect, «hier» peut devenir…",["la veille","le lendemain","maintenant"],"la veille","Le repère temporel change selon le moment du verbe introducteur."],
+["«Elle a reconnu qu’elle avait oublié» présente…",["une action antérieure au verbe introducteur","une action future","une habitude actuelle"],"une action antérieure au verbe introducteur","Le plus-que-parfait marque l’antériorité par rapport au passé."],
+["«Mettre en doute» signifie…",["exprimer un doute sur la validité de quelque chose","confirmer sans réserve","résumer fidèlement"],"exprimer un doute sur la validité de quelque chose","L’expression indique que l’on questionne la certitude d’une affirmation."]
+]),
+L(9, "Les expressions idiomatiques et le sens figuré", [
+["mettre en lumière","يسلط الضوء على"],["tirer les conclusions","يستخلص النتائج"],["prendre du recul","ينظر إلى الأمر من منظور أوسع"],["faire fi de","يتجاهل"],["aller de pair avec","يترافق مع"],["mettre en perspective","يضع في سياقه"],["une portée symbolique","دلالة رمزية"],["un sens figuré","معنى مجازي"]
+], [
+["Cette étude met en lumière les inégalités persistantes.","تسلط هذه الدراسة الضوء على أوجه عدم المساواة المستمرة."],["Il faut prendre du recul avant de tirer des conclusions définitives.","ينبغي التريث والنظر من منظور أوسع قبل استخلاص نتائج نهائية."],["La croissance économique va souvent de pair avec des transformations sociales.","غالباً ما يترافق النمو الاقتصادي مع تحولات اجتماعية."],["Comparer plusieurs périodes permet de mettre les résultats en perspective.","تتيح مقارنة فترات متعددة وضع النتائج في سياقها."]
+], [
+["«Mettre en lumière» signifie…",["rendre un élément plus visible ou compréhensible","le cacher volontairement","le mesurer physiquement"],"rendre un élément plus visible ou compréhensible","L’expression signifie révéler ou souligner un aspect."],
+["«Faire fi de» signifie…",["ignorer ou ne pas tenir compte de","examiner attentivement","approuver officiellement"],"ignorer ou ne pas tenir compte de","Cette locution indique que l’on néglige volontairement un élément."],
+["«Prendre du recul» consiste à…",["examiner une situation avec davantage de distance","agir sans réfléchir","refuser toute analyse"],"examiner une situation avec davantage de distance","Le recul favorise une analyse moins immédiate et plus objective."],
+["Un sens figuré est…",["un sens non littéral","une définition technique obligatoire","une faute de syntaxe"],"un sens non littéral","Le sens figuré s’écarte du sens concret ou littéral."]
+]),
+L(10, "La synthèse de documents et la reformulation avancée", [
+["une problématique","إشكالية"],["un axe de réflexion","محور تفكير"],["confronter des sources","يقارن بين مصادر"],["une idée directrice","فكرة محورية"],["un élément convergent","عنصر متوافق"],["une divergence","اختلاف"],["une synthèse transversale","خلاصة موضوعية شاملة"],["une reformulation fidèle","إعادة صياغة أمينة"]
+], [
+["La synthèse confronte les documents autour d’une problématique commune.","تقارن الخلاصة بين الوثائق حول إشكالية مشتركة."],["Les sources convergent sur les enjeux, mais divergent sur les solutions.","تتفق المصادر بشأن التحديات لكنها تختلف بشأن الحلول."],["Une reformulation fidèle conserve les idées sans reprendre les phrases originales.","تحافظ إعادة الصياغة الأمينة على الأفكار دون نقل الجمل الأصلية."],["Il convient de distinguer les informations centrales des exemples secondaires.","ينبغي التمييز بين المعلومات الأساسية والأمثلة الثانوية."]
+], [
+["Une problématique est…",["la question centrale qui organise une réflexion","une liste de mots sans relation","une conclusion déjà démontrée"],"la question centrale qui organise une réflexion","La problématique formule l’enjeu auquel les documents apportent des éléments de réponse."],
+["Confronter des sources signifie…",["les comparer pour identifier accords et divergences","les recopier séparément","choisir la plus longue uniquement"],"les comparer pour identifier accords et divergences","La confrontation met en relation les informations issues de plusieurs documents."],
+["Une synthèse transversale doit…",["organiser les idées communes et les différences","résumer chaque document sans lien","ajouter des opinions personnelles non signalées"],"organiser les idées communes et les différences","La synthèse construit une vue d’ensemble à partir de plusieurs sources."],
+["Une reformulation fidèle doit…",["préserver le sens sans copier la formulation","modifier la thèse de l’auteur","supprimer les nuances"],"préserver le sens sans copier la formulation","La fidélité porte sur le sens et les nuances, non sur les mots exacts."]
+])
+);
+})();
