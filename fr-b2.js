@@ -263,5 +263,57 @@ L(25, "La correspondance formelle et les formulations diplomatiques", [
 ["«Sous réserve de» signifie…",["à condition que","malgré tout","sans tenir compte de"],"à condition que","L’expression indique une condition dont dépend la validité."],
 ["Un ton diplomatique cherche à…",["exprimer une position avec mesure et respect","supprimer toute précision","imposer un jugement personnel"],"exprimer une position avec mesure et respect","La diplomatie privilégie la précision sans agressivité."]
 ])
+,
+L(26, "Les articulateurs de cause et de conséquence", [
+["dans la mesure où","بما أن / بقدر ما"],["faute de quoi","وإلا / وإلا فإن"],["d’autant que","لا سيما أن"],["de ce fait","وبناءً على ذلك"],["en raison de","بسبب"],["découler de","ينتج عن"],["entraîner","يؤدي إلى"],["une incidence","أثر / تبعات"]
+], [
+["La décision a été reportée dans la mesure où plusieurs pièces manquaient.","أُجل القرار بما أن عدة مستندات كانت ناقصة."],["Les critères doivent être publiés, faute de quoi la procédure manquerait de transparence.","يجب نشر المعايير، وإلا افتقرت الإجراءات إلى الشفافية."],["Les coûts ont augmenté ; de ce fait, le calendrier doit être révisé.","ارتفعت التكاليف؛ وبناءً على ذلك يجب مراجعة الجدول الزمني."],["Cette modification découle d’une consultation menée auprès des équipes.","ينتج هذا التعديل عن مشاورة أُجريت مع الفرق."]
+], [
+["«Faute de quoi» annonce…",["une conséquence négative si une condition n’est pas remplie","une concession déjà acceptée","une comparaison de quantité"],"une conséquence négative si une condition n’est pas remplie","La locution prévient de ce qui risque d’arriver si l’action demandée n’est pas réalisée."],
+["«D’autant que» sert à…",["ajouter une raison qui renforce l’argument","introduire une opposition absolue","indiquer une chronologie passée"],"ajouter une raison qui renforce l’argument","Cette expression apporte un motif supplémentaire à l’appui d’une affirmation."],
+["«Découler de» signifie…",["avoir pour origine ou conséquence logique","être indépendant de toute cause","être remplacé par"],"avoir pour origine ou conséquence logique","On dit qu’un résultat découle d’un fait lorsqu’il en résulte."],
+["Quel connecteur marque une conséquence ?",["de ce fait","bien que","à condition que"],"de ce fait","De ce fait introduit un résultat ou une conséquence."]
+]),
+L(27, "Les temps du passé et la perspective narrative", [
+["un fait accompli","حدث مكتمل"],["un arrière-plan","خلفية الأحداث"],["un événement ponctuel","حدث لحظي"],["le plus-que-parfait","الماضي الأسبق"],["le passé antérieur","الماضي السابق الأدبي"],["une rupture temporelle","انقطاع زمني"],["un récit rétrospectif","سرد استرجاعي"],["situer un événement","يحدد زمن حدث"]
+], [
+["Lorsque la délégation est arrivée, les négociations avaient déjà commencé.","عندما وصل الوفد، كانت المفاوضات قد بدأت بالفعل."],["Pendant que les experts examinaient le dossier, la direction préparait une réponse.","بينما كان الخبراء يدرسون الملف، كانت الإدارة تعد رداً."],["Il avait relu le contrat avant de le signer.","كان قد راجع العقد قبل توقيعه."],["À peine eut-elle terminé son exposé que les questions commencèrent.","ما إن أنهت عرضها حتى بدأت الأسئلة."]
+], [
+["Le plus-que-parfait exprime généralement…",["un fait antérieur à un autre fait passé","une action future certaine","une habitude actuelle"],"un fait antérieur à un autre fait passé","Il situe un événement avant un autre repère situé dans le passé."],
+["L’imparfait sert souvent à présenter…",["un arrière-plan, une durée ou une habitude passée","un ordre futur","un résultat instantané uniquement"],"un arrière-plan, une durée ou une habitude passée","L’imparfait installe le cadre ou décrit une situation en cours."],
+["Dans «avait déjà commencé», l’action est…",["antérieure à l’arrivée","postérieure à l’arrivée","simultanée à un futur"],"antérieure à l’arrivée","Le plus-que-parfait marque ici l’antériorité par rapport à l’arrivée."],
+["Le passé antérieur apparaît surtout…",["dans un registre littéraire, souvent avec le passé simple","dans les conversations familières au présent","uniquement dans les consignes"],"dans un registre littéraire, souvent avec le passé simple","Ce temps sert notamment à exprimer une action achevée avant une autre action passée dans le récit littéraire."]
+]),
+L(28, "Les prépositions complexes et les constructions verbales", [
+["être confronté à","يواجه"],["pallier une difficulté","يتدارك صعوبة"],["remédier à","يعالج"],["se conformer à","يمتثل لـ"],["prévaloir sur","يفوق / تكون له الأولوية على"],["au regard de","بالنظر إلى"],["à l’égard de","تجاه"],["être tributaire de","يعتمد على"]
+], [
+["L’équipe doit remédier aux lacunes relevées pendant l’audit.","يجب على الفريق معالجة أوجه القصور التي رُصدت أثناء التدقيق."],["Toute demande sera étudiée au regard des critères publiés.","ستُدرس كل مطالبة بالنظر إلى المعايير المنشورة."],["Les prestataires sont tenus de se conformer aux exigences contractuelles.","يلتزم مقدمو الخدمات بالامتثال للمتطلبات التعاقدية."],["La réussite du programme demeure tributaire d’un financement stable.","يظل نجاح البرنامج معتمداً على تمويل مستقر."]
+], [
+["Quel verbe se construit avec «à» ?",["remédier à","pallier à","dépendre sur"],"remédier à","On dit remédier à un problème ; pallier s’emploie directement sans préposition."],
+["«Pallier une difficulté» est correct parce que…",["pallier est transitif direct","pallier exige toujours de","pallier se construit avec sur"],"pallier est transitif direct","Le complément suit directement le verbe : pallier un manque, une difficulté."],
+["«Au regard de» signifie…",["en tenant compte de / selon","à l’opposé de","sans relation avec"],"en tenant compte de / selon","La locution introduit le critère ou l’angle à partir duquel on évalue."],
+["«Être tributaire de» exprime…",["une dépendance à l’égard de quelque chose","une opposition systématique","une certitude indépendante"],"une dépendance à l’égard de quelque chose","L’expression indique qu’un résultat dépend d’un facteur."]
+]),
+L(29, "L’argumentation nuancée et la réfutation", [
+["certes… toutefois","صحيح… ومع ذلك"],["il n’en demeure pas moins que","ومع ذلك تظل الحقيقة أن"],["réfuter un argument","يدحض حجة"],["concéder un point","يسلّم بنقطة"],["une objection fondée","اعتراض وجيه"],["un contre-exemple","مثال مضاد"],["à première vue","للوهلة الأولى"],["en dernière analyse","في التحليل النهائي"]
+], [
+["Certes, cette mesure est ambitieuse ; toutefois, son financement reste incertain.","صحيح أن هذا الإجراء طموح؛ غير أن تمويله لا يزال غير مؤكد."],["Il n’en demeure pas moins que les résultats doivent être vérifiés indépendamment.","ومع ذلك تظل ضرورة التحقق المستقل من النتائج قائمة."],["On peut concéder ce point sans accepter la conclusion générale.","يمكن التسليم بهذه النقطة دون قبول الخلاصة العامة."],["Un contre-exemple pertinent suffit parfois à réfuter une règle trop absolue.","قد يكفي مثال مضاد مناسب لدحض قاعدة مفرطة في إطلاقها."]
+], [
+["Concéder un point consiste à…",["reconnaître provisoirement la validité d’un élément","accepter nécessairement toute la thèse","éviter de répondre"],"reconnaître provisoirement la validité d’un élément","La concession admet un aspect limité tout en maintenant la discussion sur le reste."],
+["«Il n’en demeure pas moins que» introduit…",["un élément qui reste vrai malgré ce qui précède","une conséquence mathématique","une question directe"],"un élément qui reste vrai malgré ce qui précède","La locution maintient une affirmation malgré une concession précédente."],
+["Un contre-exemple sert à…",["mettre à l’épreuve ou limiter une affirmation générale","confirmer automatiquement chaque hypothèse","remplacer les données par une opinion"],"mettre à l’épreuve ou limiter une affirmation générale","Il montre qu’une règle présentée comme générale connaît au moins une limite."],
+["Une réfutation solide doit…",["répondre aux raisons et aux preuves de l’argument","attaquer la personne qui parle","ignorer les objections"],"répondre aux raisons et aux preuves de l’argument","La réfutation porte sur le raisonnement et ses éléments vérifiables."]
+]),
+L(30, "La rédaction d’une note de synthèse structurée", [
+["un constat","ملاحظة / نتيجة رصد"],["une recommandation opérationnelle","توصية تنفيذية"],["un enjeu prioritaire","قضية ذات أولوية"],["un point de vigilance","نقطة تستدعي الانتباه"],["une mesure corrective","إجراء تصحيحي"],["un échéancier","جدول زمني"],["un indicateur de suivi","مؤشر متابعة"],["une conclusion décisionnelle","خلاصة تساعد على اتخاذ القرار"]
+], [
+["La présente note expose les principaux constats et propose trois mesures correctives.","تعرض هذه المذكرة أبرز النتائج وتقترح ثلاثة إجراءات تصحيحية."],["Un échéancier réaliste doit préciser les responsabilités et les indicateurs de suivi.","ينبغي أن يحدد جدول زمني واقعي المسؤوليات ومؤشرات المتابعة."],["Le principal point de vigilance concerne la disponibilité des ressources humaines.","تتعلق نقطة الانتباه الرئيسية بتوفر الموارد البشرية."],["Au vu des éléments présentés, il est recommandé de procéder par étapes.","في ضوء العناصر المعروضة، يُوصى بالتنفيذ على مراحل."]
+], [
+["Une note de synthèse vise principalement à…",["présenter l’essentiel de façon structurée pour éclairer une décision","reproduire intégralement chaque document source","défendre une opinion personnelle sans preuve"],"présenter l’essentiel de façon structurée pour éclairer une décision","Elle sélectionne et organise les informations utiles à un destinataire."],
+["Un indicateur de suivi permet de…",["observer l’évolution d’une action ou d’un objectif","remplacer toutes les responsabilités","garantir un résultat sans mesure"],"observer l’évolution d’une action ou d’un objectif","Un indicateur fournit un repère mesurable pour suivre la mise en œuvre."],
+["Une recommandation opérationnelle doit être…",["concrète, réalisable et liée au constat","vague et sans responsable","sans rapport avec les données"],"concrète, réalisable et liée au constat","Une recommandation utile précise une action applicable et justifiée."],
+["Quel ordre est le plus cohérent pour une note décisionnelle ?",["constats, analyse, recommandations","remerciements, anecdotes, slogans","conclusion, données absentes, titre"],"constats, analyse, recommandations","Le lecteur découvre d’abord les faits, puis leur interprétation et enfin les actions proposées."]
+])
+
 );
 })();
