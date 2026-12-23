@@ -212,5 +212,56 @@ L(20, "L’analyse critique des arguments et des sources", [
 ["La crédibilité d’une source se juge notamment par…",["sa méthode, ses références et sa transparence","la longueur de son titre uniquement","le nombre de couleurs utilisées"],"sa méthode, ses références et sa transparence","Une source fiable permet d’examiner l’origine et la méthode de ses informations."],
 ["Une limite méthodologique doit être…",["prise en compte dans l’interprétation","cachée pour renforcer l’argument","confondue avec une preuve"],"prise en compte dans l’interprétation","Les limites déterminent jusqu’où les résultats peuvent être généralisés."]
 ])
+,
+L(21, "Le discours indirect et les transformations avancées", [
+["rapporter une question","ينقل سؤالاً"],["une interrogation indirecte","استفهام غير مباشر"],["un ordre rapporté","أمر منقول"],["demander si","يسأل ما إذا"],["vouloir savoir","يريد أن يعرف"],["un changement de repère","تغيير مرجعي"],["une consigne","تعليمات"],["un propos reformulé","قول معاد الصياغة"]
+], [
+["La responsable a demandé si le rapport avait déjà été transmis.","سألت المسؤولة عما إذا كان التقرير قد أُرسل بالفعل."],["Il voulait savoir pourquoi la procédure avait été modifiée.","أراد أن يعرف لماذا تم تعديل الإجراء."],["Le formateur nous a demandé de remettre le travail avant midi.","طلب منا المدرب تسليم العمل قبل الظهر."],["Elle a conseillé aux participants de vérifier leurs coordonnées.","نصحت المشاركين بالتحقق من بيانات الاتصال."]
+], [
+["Une interrogation indirecte se termine généralement par…",["un point","un point d’interrogation obligatoire","un point-virgule"],"un point","La question est intégrée à une phrase déclarative."],
+["Pour rapporter une question fermée, on utilise souvent…",["si","que","dont"],"si","Si introduit une interrogation indirecte à réponse oui ou non."],
+["«Il a demandé : “Où habites-tu ?”» devient…",["Il a demandé où j’habitais.","Il a demandé que j’habite où.","Il a demandé si où j’habite."],"Il a demandé où j’habitais.","Le mot interrogatif est conservé et l’ordre devient celui d’une proposition subordonnée."],
+["«Elle leur a conseillé de vérifier» rapporte…",["un conseil","une certitude scientifique","une comparaison"],"un conseil","Conseiller à quelqu’un de + infinitif permet de rapporter une recommandation."]
+]),
+L(22, "Les pronoms doubles et l’ordre des compléments", [
+["le lui transmettre","le lui transmettre"],["la leur expliquer","la leur expliquer"],["s’en souvenir","s’en souvenir"],["y réfléchir","y réfléchir"],["un complément indirect","مفعول غير مباشر"],["un complément direct","مفعول مباشر"],["un antécédent","مرجع سابق"],["un ordre pronominal","ترتيب الضمائر"]
+], [
+["Je te le transmettrai dès que le document sera signé.","سأرسله إليك فور توقيع المستند."],["Elle nous l’a expliqué avec beaucoup de précision.","شرحته لنا بدقة كبيرة."],["Ils s’en souviennent malgré les années écoulées.","ما زالوا يتذكرونه رغم مرور السنوات."],["Nous devons y réfléchir avant de leur répondre.","ينبغي أن نفكر في الأمر قبل الرد عليهم."]
+], [
+["Dans «Je te le donne», «le» représente…",["le complément direct","le complément de lieu","le sujet"],"le complément direct","Le pronom le remplace l’objet donné."],
+["Dans «Nous y réfléchissons», «y» remplace généralement…",["un complément introduit par à","un complément introduit par de","un sujet personnel"],"un complément introduit par à","Y reprend notamment un complément de lieu ou construit avec à."],
+["Choisissez l’ordre correct.",["Je le lui présenterai.","Je lui le présenterai.","Je présenterai le lui."],"Je le lui présenterai.","Devant le verbe, les pronoms compléments suivent un ordre déterminé."],
+["«S’en souvenir» signifie…",["se rappeler quelque chose","se déplacer vers un lieu","parler à quelqu’un"],"se rappeler quelque chose","Se souvenir de quelque chose est repris par en."]
+]),
+L(23, "Les adjectifs, les nuances et la place dans la phrase", [
+["un ancien collègue","زميل سابق"],["un collègue ancien","زميل متقدم في السن"],["un grand homme","رجل عظيم"],["un homme grand","رجل طويل"],["une nuance de sens","دلالة دقيقة"],["un adjectif qualificatif","صفة نعتية"],["une valeur appréciative","قيمة تقييمية"],["une ambiguïté lexicale","التباس معجمي"]
+], [
+["Un ancien collègue a présenté le projet lors de la réunion.","قدم زميل سابق المشروع أثناء الاجتماع."],["La place de l’adjectif peut modifier le sens de l’expression.","قد يغير موضع الصفة معنى التعبير."],["Il s’agit d’un grand homme, reconnu pour son intégrité.","إنه رجل عظيم معروف بنزاهته."],["Le rapport décrit un bâtiment ancien situé au centre-ville.","يصف التقرير مبنى قديماً يقع في وسط المدينة."]
+], [
+["«Un ancien collègue» désigne généralement…",["un collègue d’autrefois","un collègue âgé","un collègue très grand"],"un collègue d’autrefois","Placée avant le nom, la forme ancien peut signifier précédent ou d’autrefois."],
+["«Un homme grand» signifie…",["un homme de grande taille","un homme admirable","un homme plus âgé"],"un homme de grande taille","Après le nom, grand décrit ici la taille physique."],
+["Pourquoi la place de l’adjectif est-elle importante ?",["elle peut modifier le sens ou la nuance","elle change toujours le genre du nom","elle supprime l’accord"],"elle peut modifier le sens ou la nuance","Certains adjectifs changent de valeur selon leur position."],
+["Dans «un grand homme», grand exprime…",["une valeur appréciative","une mesure de taille uniquement","une durée"],"une valeur appréciative","Avant le nom, grand peut souligner l’importance ou la qualité."]
+]),
+L(24, "La rhétorique, les figures de style et l’effet produit", [
+["une question rhétorique","سؤال بلاغي"],["une antithèse","طباق"],["une hyperbole","مبالغة"],["une litote","تقليل بلاغي"],["une répétition","تكرار"],["un effet d’insistance","أثر توكيدي"],["une image frappante","صورة مؤثرة"],["un procédé stylistique","أسلوب بلاغي"]
+], [
+["La question rhétorique invite le lecteur à réfléchir sans attendre de réponse.","يدعو السؤال البلاغي القارئ إلى التفكير دون انتظار إجابة."],["L’antithèse rapproche deux idées opposées pour souligner leur contraste.","تقرب المقابلة بين فكرتين متضادتين لإبراز التباين."],["L’hyperbole amplifie volontairement une réalité.","تضخم المبالغة حقيقة ما بصورة مقصودة."],["La répétition donne du rythme et renforce le message.","يمنح التكرار إيقاعاً ويعزز الرسالة."]
+], [
+["Une question rhétorique…",["vise surtout à produire un effet de réflexion","demande toujours une information inconnue","interdit toute interprétation"],"vise surtout à produire un effet de réflexion","Elle fonctionne comme un procédé argumentatif plutôt que comme une demande réelle."],
+["L’antithèse repose sur…",["la mise en regard d’idées opposées","la répétition d’un même son","une comparaison chiffrée"],"la mise en regard d’idées opposées","L’antithèse souligne un contraste entre deux termes ou idées."],
+["L’hyperbole consiste à…",["exagérer volontairement","atténuer systématiquement","définir un terme au sens propre"],"exagérer volontairement","L’hyperbole amplifie l’expression pour produire un effet."],
+["La litote exprime souvent…",["une idée forte par une formulation atténuée","une exagération manifeste","une opposition grammaticale"],"une idée forte par une formulation atténuée","La litote dit moins pour laisser entendre davantage."]
+]),
+L(25, "La correspondance formelle et les formulations diplomatiques", [
+["je vous saurais gré de","أكون شاكراً لكم إذا"],["veuillez trouver ci-joint","يرجى الاطلاع على المرفق"],["sous réserve de","رهناً بـ"],["nous vous prions de bien vouloir","نرجو منكم التكرم بـ"],["une demande circonstanciée","طلب مفصل"],["une formule de clôture","صيغة ختامية"],["un ton mesuré","نبرة متزنة"],["une réserve diplomatique","تحفظ دبلوماسي"]
+], [
+["Je vous saurais gré de bien vouloir confirmer la réception du dossier.","أكون شاكراً لكم إذا تكرمتم بتأكيد استلام الملف."],["Veuillez trouver ci-joint les pièces demandées.","يرجى الاطلاع على المستندات المطلوبة المرفقة."],["Cette proposition pourrait être retenue sous réserve d’une validation budgétaire.","يمكن اعتماد هذا المقترح رهناً بالموافقة المالية."],["Nous vous prions de bien vouloir nous faire part de vos observations.","نرجو منكم التكرم بإفادتنا بملاحظاتكم."]
+], [
+["«Je vous saurais gré de» introduit…",["une demande polie et formelle","un ordre familier","une menace"],"une demande polie et formelle","La formule atténue la demande et convient à la correspondance officielle."],
+["«Veuillez trouver ci-joint» annonce…",["un document annexé","une date passée","une objection"],"un document annexé","La formule indique qu’un élément est joint au message."],
+["«Sous réserve de» signifie…",["à condition que","malgré tout","sans tenir compte de"],"à condition que","L’expression indique une condition dont dépend la validité."],
+["Un ton diplomatique cherche à…",["exprimer une position avec mesure et respect","supprimer toute précision","imposer un jugement personnel"],"exprimer une position avec mesure et respect","La diplomatie privilégie la précision sans agressivité."]
+])
 );
 })();
