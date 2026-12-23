@@ -315,5 +315,57 @@ L(30, "La rédaction d’une note de synthèse structurée", [
 ["Quel ordre est le plus cohérent pour une note décisionnelle ?",["constats, analyse, recommandations","remerciements, anecdotes, slogans","conclusion, données absentes, titre"],"constats, analyse, recommandations","Le lecteur découvre d’abord les faits, puis leur interprétation et enfin les actions proposées."]
 ])
 
+,
+L(31, "Les verbes pronominaux et les changements de sens", [
+["s’apercevoir de","يلاحظ / ينتبه إلى"],["s’attendre à","يتوقع"],["s’en prendre à","يهاجم / يلوم"],["se rendre compte de","يدرك"],["s’abstenir de","يمتنع عن"],["se fier à","يثق بـ"],["s’engager à","يتعهد بـ"],["se heurter à","يصطدم بـ"]
+], [
+["Nous nous sommes aperçus d’une incohérence dans les chiffres.","لاحظنا وجود تناقض في الأرقام."],["Le comité s’est engagé à publier un compte rendu détaillé.","تعهدت اللجنة بنشر محضر مفصل."],["Il faut s’abstenir de tirer une conclusion hâtive.","ينبغي الامتناع عن استخلاص نتيجة متسرعة."],["Les négociateurs se sont heurtés à plusieurs difficultés juridiques.","واجه المفاوضون عدة صعوبات قانونية."]
+], [
+["«S’apercevoir de» signifie…",["remarquer ou constater","se préparer à","se débarrasser de"],"remarquer ou constater","Le verbe exprime le fait de prendre conscience d’un élément."],
+["«S’abstenir de» se construit avec…",["de + infinitif ou nom","à + infinitif uniquement","sur + nom"],"de + infinitif ou nom","On dit s’abstenir de parler ou s’abstenir de toute intervention."],
+["Dans «elle s’est rendu compte», le participe passé…",["reste invariable dans cette locution","s’accorde toujours avec elle","prend toujours un s"],"reste invariable dans cette locution","Dans se rendre compte de, compte est le complément direct et rendu reste invariable dans l’usage normatif courant."],
+["«Se fier à» exprime…",["la confiance accordée à quelqu’un ou quelque chose","une opposition","une obligation juridique"],"la confiance accordée à quelqu’un ou quelque chose","La construction signifie faire confiance à."]
+]),
+L(32, "Les subordonnées circonstancielles avancées", [
+["pour peu que","بمجرد أن / إذا كان ولو قليلاً"],["si tant est que","إن صح أن"],["du moment que","ما دام"],["quitte à ce que","حتى لو اقتضى الأمر أن"],["de peur que","خشية أن"],["de sorte que","بحيث / مما يؤدي إلى"],["sans que","دون أن"],["à supposer que","على افتراض أن"]
+], [
+["À supposer que les fonds soient disponibles, le projet pourrait commencer en juin.","على افتراض توفر الأموال، يمكن أن يبدأ المشروع في يونيو."],["Elle a reformulé sa demande de peur que son intention ne soit mal comprise.","أعادت صياغة طلبها خشية أن يُساء فهم مقصدها."],["Le protocole a été simplifié de sorte que chacun puisse l’appliquer.","بُسط البروتوكول بحيث يستطيع الجميع تطبيقه."],["Il a poursuivi les échanges sans que les tensions s’aggravent.","واصل المحادثات دون أن تتفاقم التوترات."]
+], [
+["«À supposer que» est normalement suivi du…",["subjonctif","futur simple","participe passé seul"],"subjonctif","La locution introduit une hypothèse et appelle le subjonctif."],
+["«De peur que» exprime…",["la crainte d’une conséquence","une certitude passée","une comparaison"],"la crainte d’une conséquence","La subordonnée présente ce que l’on cherche à éviter."],
+["«Sans que» est généralement suivi du…",["subjonctif","conditionnel passé","infinitif passé obligatoirement"],"subjonctif","Sans que introduit une action non réalisée ou non constatée, au subjonctif."],
+["«Du moment que» peut exprimer…",["une condition considérée comme suffisante","une opposition irréconciliable","un regret passé"],"une condition considérée comme suffisante","La locution signifie pourvu que ou dès lors que selon le contexte."]
+]),
+L(33, "Les déterminants, les reprises et la référence dans un texte", [
+["ce dernier","هذا الأخير"],["la première des deux","الأولى من الاثنتين"],["ledit document","المستند المذكور"],["un tel dispositif","مثل هذا النظام"],["chacun d’eux","كل واحد منهم"],["l’ensemble des parties","جميع الأطراف"],["une reprise anaphorique","إحالة نصية لاحقة"],["un référent ambigu","مرجع ملتبس"]
+], [
+["Le rapport et son annexe ont été transmis ; ce dernier document contient les tableaux détaillés.","أُرسل التقرير وملحقه؛ ويحتوي هذا المستند الأخير على الجداول التفصيلية."],["Chaque service doit désigner un représentant ; chacun d’eux participera à la réunion.","على كل إدارة تعيين ممثل؛ وسيشارك كل واحد منهم في الاجتماع."],["Ledit dispositif fera l’objet d’une évaluation annuelle.","سيخضع النظام المذكور لتقييم سنوي."],["Il convient d’éviter les pronoms dont le référent pourrait être ambigu.","ينبغي تجنب الضمائر التي قد يكون مرجعها ملتبساً."]
+], [
+["Une reprise anaphorique sert à…",["renvoyer à un élément déjà mentionné","introduire toujours un élément futur","supprimer les liens entre phrases"],"renvoyer à un élément déjà mentionné","Elle reprend un référent antérieur pour assurer la cohésion du texte."],
+["Pourquoi éviter un référent ambigu ?",["pour que le lecteur identifie clairement l’élément désigné","pour allonger les phrases","pour multiplier les pronoms"],"pour que le lecteur identifie clairement l’élément désigné","Une référence imprécise peut rendre l’interprétation incertaine."],
+["«Ledit document» appartient surtout à…",["un registre administratif ou juridique","un registre familier","un registre enfantin"],"un registre administratif ou juridique","Ledit signifie mentionné précédemment et s’emploie dans des écrits formels."],
+["«Chacun d’eux» reprend…",["chaque membre d’un ensemble déjà identifié","un événement futur indéfini","une quantité exacte"],"chaque membre d’un ensemble déjà identifié","Le pronom distributif renvoie séparément aux éléments d’un groupe."]
+]),
+L(34, "Les collocations et la précision du vocabulaire professionnel", [
+["prendre acte de","يحيط علماً بـ"],["formuler une réserve","يبدي تحفظاً"],["engager des démarches","يشرع في إجراءات"],["mener une enquête","يجري تحقيقاً"],["apporter des précisions","يقدم توضيحات"],["susciter des interrogations","يثير تساؤلات"],["assurer le suivi","يتولى المتابعة"],["respecter une échéance","يلتزم بموعد نهائي"]
+], [
+["La direction a pris acte des observations formulées par les partenaires.","أحاطت الإدارة علماً بالملاحظات التي أبداها الشركاء."],["Le service compétent engagera les démarches nécessaires dès réception du dossier.","ستباشر الجهة المختصة الإجراءات اللازمة فور استلام الملف."],["Cette annonce a suscité plusieurs interrogations parmi les usagers.","أثار هذا الإعلان عدة تساؤلات بين المستخدمين."],["Un responsable sera désigné pour assurer le suivi des engagements.","سيُعين مسؤول لمتابعة التعهدات."]
+], [
+["On dit naturellement…",["prendre acte d’une décision","prendre acte sur une décision","prendre acte à une décision"],"prendre acte d’une décision","La collocation correcte est prendre acte de quelque chose."],
+["«Formuler une réserve» signifie…",["exprimer une objection ou une limite","confirmer sans nuance","annuler automatiquement un contrat"],"exprimer une objection ou une limite","Une réserve signale un point sur lequel on ne donne pas un accord sans condition."],
+["«Respecter une échéance» signifie…",["terminer ou agir avant la date fixée","modifier librement la date","éviter toute planification"],"terminer ou agir avant la date fixée","Une échéance est une date limite à laquelle il faut se conformer."],
+["Pourquoi apprendre les collocations ?",["pour employer les mots dans des associations idiomatiques","pour traduire chaque mot isolément","pour éviter les contextes"],"pour employer les mots dans des associations idiomatiques","Les associations lexicales naturelles améliorent la précision et la fluidité."]
+]),
+L(35, "La reformulation, la paraphrase et l’intégrité des sources", [
+["en d’autres termes","بعبارة أخرى"],["autrement dit","بمعنى آخر"],["restituer fidèlement","ينقل بأمانة"],["une citation indirecte","اقتباس غير مباشر"],["une idée attribuée","فكرة منسوبة إلى صاحبها"],["une source primaire","مصدر أولي"],["une paraphrase","إعادة صياغة"],["un plagiat involontaire","انتحال غير مقصود"]
+], [
+["Autrement dit, la réforme vise moins à réduire les effectifs qu’à réorganiser les responsabilités.","بمعنى آخر، لا يستهدف الإصلاح تقليص عدد العاملين بقدر ما يستهدف إعادة تنظيم المسؤوليات."],["Toute idée empruntée doit être attribuée à sa source, même lorsqu’elle est reformulée.","يجب نسبة كل فكرة مقتبسة إلى مصدرها، حتى عند إعادة صياغتها."],["Une paraphrase fidèle conserve le sens sans reprendre mécaniquement la formulation originale.","تحافظ إعادة الصياغة الأمينة على المعنى دون نسخ الصياغة الأصلية آلياً."],["La source primaire permet de consulter directement le document ou le témoignage d’origine.","يتيح المصدر الأولي الرجوع مباشرة إلى الوثيقة أو الشهادة الأصلية."]
+], [
+["Une paraphrase correcte doit…",["préserver le sens et attribuer l’idée à sa source","changer quelques mots sans citer la source","supprimer les nuances du texte initial"],"préserver le sens et attribuer l’idée à sa source","Reformuler ne dispense pas de reconnaître l’origine de l’idée."],
+["Une source primaire est…",["un document ou témoignage de première main","un résumé anonyme d’un résumé","une opinion sans origine identifiable"],"un document ou témoignage de première main","Elle donne accès à une information issue directement de l’événement ou de l’auteur concerné."],
+["«Autrement dit» introduit…",["une reformulation explicative","une contradiction obligatoire","une chronologie future"],"une reformulation explicative","L’expression présente le même contenu sous une autre formulation."],
+["Le plagiat involontaire peut être évité en…",["notant précisément les sources pendant la recherche","supprimant toutes les références","présentant toute idée consultée comme personnelle"],"notant précisément les sources pendant la recherche","Une traçabilité rigoureuse des sources réduit le risque d’attribution incorrecte."]
+])
+
 );
 })();
