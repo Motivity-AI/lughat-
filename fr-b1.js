@@ -516,6 +516,108 @@ L(50,"Rédiger une synthèse comparative",[
 ['Une synthèse comparative doit…',['عرض التشابه والاختلاف بمعايير واضحة','présenter une opinion seule','juxtaposer des chiffres'],'عرض التشابه والاختلاف بمعايير واضحة','La comparaison repose sur des critères explicites.'],
 ['Une conclusion nuancée évite…',['التعميم المفرط','toute prise de position','la mention des limites'],'التعميم المفرط','Une conclusion nuancée reconnaît les limites des éléments disponibles.']
 ])
+,
+L(51, "La concession et l’opposition dans un débat", [
+['bien que','رغم أن'],['quoique','مع أن'],['même si','حتى لو'],['malgré','على الرغم من'],['en dépit de','بالرغم من'],['toutefois','ومع ذلك'],['néanmoins','رغم ذلك'],['une réserve','تحفّظ']
+], [
+['Bien que le délai soit court, nous pouvons terminer cette analyse.','رغم أن المهلة قصيرة، يمكننا إنهاء هذا التحليل.'],['Même si les avis divergent, un accord reste possible.','حتى لو اختلفت الآراء، يظل الاتفاق ممكناً.'],['Malgré les difficultés, l’équipe a respecté ses engagements.','على الرغم من الصعوبات، أوفى الفريق بالتزاماته.'],['Le projet est coûteux ; néanmoins, ses bénéfices sont durables.','المشروع مكلف؛ ومع ذلك فإن فوائده مستدامة.']
+], [
+['Après «bien que», on emploie généralement…',['le subjonctif','le futur antérieur uniquement','l’infinitif sans préposition'],'le subjonctif','Bien que introduit une concession et se construit normalement avec le subjonctif.'],
+['«Malgré» est suivi de…',['un nom ou un groupe nominal','une phrase conjuguée directement','un verbe au subjonctif sans que'],'un nom ou un groupe nominal','Malgré est une préposition : malgré la pluie, malgré les difficultés.'],
+['«Néanmoins» exprime…',['une opposition ou une restriction','une cause directe','une chronologie'],'une opposition ou une restriction','Néanmoins introduit une information qui limite ou contraste avec la précédente.'],
+['Quelle phrase est correcte ?',['Bien qu’il soit tard, elle continue.','Bien qu’il est tard, elle continue.','Bien que tard, elle continue est.'],'Bien qu’il soit tard, elle continue.','Le subjonctif soit suit bien que dans cette phrase.']
+]),
+L(52, "La condition et les hypothèses complexes", [
+['à condition que','بشرط أن'],['pourvu que','شريطة أن'],['à moins que','ما لم'],['dans l’hypothèse où','في حال افتراض أن'],['faute de','لعدم وجود'],['une éventualité','احتمال'],['une condition préalable','شرط مسبق'],['sous réserve de','رهناً بـ']
+], [
+['Nous accepterons la proposition à condition que les garanties soient précisées.','سنقبل المقترح بشرط توضيح الضمانات.'],['À moins qu’un imprévu ne survienne, la livraison aura lieu lundi.','ما لم يطرأ أمر غير متوقع، سيتم التسليم يوم الاثنين.'],['Dans l’hypothèse où le budget serait réduit, il faudrait revoir le calendrier.','في حال خُفّضت الميزانية، سيتعين مراجعة الجدول الزمني.'],['Faute de preuves suffisantes, la décision sera reportée.','لعدم كفاية الأدلة، سيُؤجّل القرار.']
+], [
+['«À condition que» est généralement suivi du…',['subjonctif','passé composé','conditionnel passé'],'subjonctif','Cette locution exprime une condition et appelle le subjonctif.'],
+['«À moins que» signifie…',['sauf si ou excepté si','parce que','à mesure que'],'sauf si ou excepté si','À moins que introduit une condition négative ou une exception.'],
+['«Faute de temps» signifie…',['par manque de temps','grâce au temps disponible','après un long délai'],'par manque de temps','Faute de indique une absence ou un manque.'],
+['Quelle formulation exprime une condition préalable ?',['Sous réserve de validation, le contrat sera signé.','Le contrat a été signé hier sans condition.','Le contrat est signé parce qu’il pleut.'],'Sous réserve de validation, le contrat sera signé.','Sous réserve de précise qu’une validation doit intervenir avant la réalisation.']
+]),
+L(53, "La mise en relief et les structures emphatiques", [
+['c’est… qui','إنه… الذي (للفاعل)'],['c’est… que','إنه… الذي (للمفعول)'],['ce qui','ما الذي / الشيء الذي'],['ce que','ما الذي / الشيء الذي'],['ce dont','ما الذي… منه'],['mettre en évidence','يبرز'],['précisément','على وجه التحديد'],['un élément déterminant','عنصر حاسم']
+], [
+['C’est la qualité du service qui explique cette fidélité.','جودة الخدمة هي التي تفسر هذا الولاء.'],['Ce que nous devons améliorer, c’est la communication interne.','ما يجب علينا تحسينه هو التواصل الداخلي.'],['Ce dont les participants ont besoin, c’est d’informations fiables.','ما يحتاج إليه المشاركون هو معلومات موثوقة.'],['C’est précisément cette différence qui rend la comparaison utile.','هذا الاختلاف تحديداً هو ما يجعل المقارنة مفيدة.']
+], [
+['Dans «C’est Léa qui a proposé cette solution», «qui» introduit…',['le sujet mis en relief','un complément de lieu','une conséquence'],'le sujet mis en relief','La structure c’est… qui met en relief le sujet Léa.'],
+['«Ce dont» remplace un complément construit avec…',['de','à','pour'],'de','Dont reprend un complément introduit par de, notamment après avoir besoin de.'],
+['Dans «Ce que je souhaite», «que» est…',['le complément direct de souhaite','le sujet de souhaite','une préposition'],'le complément direct de souhaite','Souhaiter quelque chose : ce que reprend le complément direct.'],
+['Quelle phrase met correctement le sujet en relief ?',['C’est le directeur qui prendra la décision.','C’est le directeur que prendra la décision.','C’est qui le directeur prendra la décision.'],'C’est le directeur qui prendra la décision.','Le directeur est le sujet du verbe prendra ; on utilise qui.']
+]),
+L(54, "Les temps du passé : plus-que-parfait et antériorité", [
+['auparavant','سابقاً'],['jusque-là','حتى ذلك الحين'],['déjà','بالفعل'],['un contretemps','طارئ'],['se produire','يحدث'],['achever','ينجز'],['une fois que','بمجرد أن'],['l’antériorité','السبق الزمني']
+], [
+['Lorsque le train est arrivé, nous avions déjà acheté les billets.','عندما وصل القطار، كنا قد اشترينا التذاكر بالفعل.'],['Elle a retrouvé le fichier qu’elle avait supprimé par erreur.','عثرت على الملف الذي كانت قد حذفَته بالخطأ.'],['Nous avions terminé la réunion avant que le client ne téléphone.','كنا قد أنهينا الاجتماع قبل أن يتصل العميل.'],['Il ne comprenait pas pourquoi le calendrier avait changé.','لم يكن يفهم لماذا تغيّر الجدول الزمني.']
+], [
+['Le plus-que-parfait indique généralement…',['une action antérieure à un autre moment passé','une action future certaine','une habitude actuelle'],'une action antérieure à un autre moment passé','Il situe un fait avant un autre repère dans le passé.'],
+['Dans «J’avais fermé la porte quand il est arrivé», fermer est…',['antérieur à son arrivée','postérieur à son arrivée','simultané dans tous les cas'],'antérieur à son arrivée','Le plus-que-parfait marque ici l’action déjà accomplie.'],
+['Le plus-que-parfait se forme avec…',['l’imparfait de l’auxiliaire et le participe passé','le futur de l’auxiliaire et l’infinitif','le présent et le gérondif'],'l’imparfait de l’auxiliaire et le participe passé','Exemple : j’avais compris, elle était partie.'],
+['Quelle phrase exprime correctement l’antériorité ?',['Il avait réservé avant notre arrivée.','Il réservera avant notre arrivée hier.','Il réservait demain avant notre arrivée.'],'Il avait réservé avant notre arrivée.','Le plus-que-parfait présente la réservation comme déjà faite.']
+]),
+L(55, "Les tournures impersonnelles et l’évaluation", [
+['il convient de','من المناسب أن'],['il est indispensable que','من الضروري أن'],['il ressort que','يتضح أن'],['il s’avère que','يتبين أن'],['il est peu probable que','من غير المرجح أن'],['une exigence','متطلب'],['un constat','ملاحظة واقعية'],['une démarche','إجراء أو مسار']
+], [
+['Il convient de vérifier les chiffres avant de publier le rapport.','من المناسب التحقق من الأرقام قبل نشر التقرير.'],['Il est indispensable que chaque service transmette ses données.','من الضروري أن يرسل كل قسم بياناته.'],['Il ressort de l’enquête que les usagers souhaitent plus de clarté.','يتضح من الاستطلاع أن المستخدمين يريدون مزيداً من الوضوح.'],['Il est peu probable que cette mesure suffise à elle seule.','من غير المرجح أن يكون هذا الإجراء كافياً بمفرده.']
+], [
+['«Il convient de» est suivi de…',['l’infinitif','un nom propre obligatoirement','le subjonctif sans que'],'l’infinitif','La tournure il convient de se construit avec un infinitif.'],
+['«Il est indispensable que» appelle normalement…',['le subjonctif','le conditionnel passé','le participe présent'],'le subjonctif','L’expression de nécessité suivie de que demande le subjonctif.'],
+['«Il ressort de l’enquête que» introduit…',['un résultat ou un constat','une hypothèse irréelle','un ordre personnel'],'un résultat ou un constat','Cette tournure présente une conclusion tirée d’éléments observés.'],
+['Quelle phrase est correcte ?',['Il est possible que les résultats évoluent.','Il est possible que les résultats évoluentent.','Il est possible les résultats évoluent que.'],'Il est possible que les résultats évoluent.','La tournure impersonnelle est suivie de que et du subjonctif.']
+]),
+L(56, "Les connecteurs de progression et de structuration", [
+['dans un premier temps','في مرحلة أولى'],['par la suite','لاحقاً'],['en amont','في مرحلة سابقة'],['en aval','في مرحلة لاحقة'],['à cet égard','في هذا الصدد'],['en outre','علاوة على ذلك'],['dès lors','ومن ثم'],['en définitive','في نهاية المطاف']
+], [
+['Dans un premier temps, nous analyserons les besoins des apprenants.','في مرحلة أولى، سنحلل احتياجات المتعلمين.'],['En amont, une consultation des équipes permettra d’anticiper les difficultés.','في مرحلة سابقة، ستتيح استشارة الفرق توقع الصعوبات.'],['À cet égard, les retours des utilisateurs sont particulièrement utiles.','في هذا الصدد، تعد ملاحظات المستخدمين مفيدة بشكل خاص.'],['En définitive, la qualité dépend aussi du suivi régulier.','في نهاية المطاف، تعتمد الجودة أيضاً على المتابعة المنتظمة.']
+], [
+['«En amont» renvoie à…',['une étape préalable','une conséquence finale','un lieu situé en hauteur uniquement'],'une étape préalable','En amont désigne ce qui se situe avant une étape ou un processus.'],
+['«En outre» sert à…',['ajouter un argument','opposer deux idées','exprimer une condition'],'ajouter un argument','En outre est un connecteur d’addition.'],
+['«Dès lors» peut introduire…',['une conséquence ou une conclusion','un souvenir d’enfance','une comparaison de taille'],'une conséquence ou une conclusion','Dès lors marque souvent une suite logique.'],
+['«En définitive» signifie…',['au terme du raisonnement','au début du processus','sans aucun lien logique'],'au terme du raisonnement','Cette expression annonce un bilan ou une conclusion.']
+]),
+L(57, "La reformulation, la précision et la définition", [
+['autrement dit','بعبارة أخرى'],['en d’autres termes','بمعنى آخر'],['à savoir','أي / وتحديداً'],['plus précisément','بدقة أكبر'],['entendre par','يقصد بـ'],['désigner','يسمي أو يدل على'],['une nuance','دلالة دقيقة'],['un périmètre','نطاق']
+], [
+['Le dispositif est évolutif ; autrement dit, il peut être adapté aux besoins.','النظام قابل للتطور؛ وبعبارة أخرى، يمكن تكييفه مع الاحتياجات.'],['Trois critères seront retenus, à savoir le coût, le délai et la fiabilité.','سيُعتمد ثلاثة معايير، وهي التكلفة والمهلة والموثوقية.'],['Par «accès équitable», nous entendons une possibilité réelle pour chacun.','نقصد بـ«الوصول المنصف» إتاحة فرصة حقيقية للجميع.'],['Plus précisément, le périmètre couvre les services destinés aux nouveaux inscrits.','وبدقة أكبر، يشمل النطاق الخدمات الموجهة للمسجلين الجدد.']
+], [
+['«Autrement dit» introduit…',['une reformulation','une opposition','une cause'],'une reformulation','L’expression reprend une idée en la formulant différemment.'],
+['«À savoir» sert souvent à…',['préciser ou énumérer','exprimer un doute','marquer une concession'],'préciser ou énumérer','À savoir annonce des éléments qui explicitent ce qui précède.'],
+['«Entendre par» signifie ici…',['donner le sens attribué à une expression','écouter attentivement un bruit','refuser une proposition'],'donner le sens attribué à une expression','On précise ainsi la définition retenue dans un contexte.'],
+['Quelle expression ajoute une précision ?',['Plus précisément, le délai est de trois semaines.','Malgré cela, le délai est de trois semaines.','Auparavant, le délai est de trois semaines.'],'Plus précisément, le délai est de trois semaines.','Plus précisément annonce une information plus détaillée.']
+]),
+L(58, "La comparaison avancée et les proportions", [
+['à la différence de','على خلاف'],['à proportion de','بقدر'],['dans une moindre mesure','بدرجة أقل'],['nettement supérieur','أعلى بوضوح'],['sensiblement inférieur','أقل بصورة ملحوظة'],['un écart','فارق'],['une proportion','نسبة'],['un ordre de grandeur','رتبة مقدار']
+], [
+['À la différence du trimestre précédent, les dépenses ont diminué.','على خلاف الربع السابق، انخفضت النفقات.'],['La demande progresse, mais dans une moindre mesure que prévu.','يزداد الطلب، لكن بدرجة أقل مما كان متوقعاً.'],['Le second échantillon est nettement supérieur au premier.','العينة الثانية أكبر من الأولى بوضوح.'],['L’écart entre les deux estimations reste relativement faible.','يظل الفارق بين التقديرين محدوداً نسبياً.']
+], [
+['«Dans une moindre mesure» signifie…',['avec une intensité plus faible','dans une proportion identique','de façon absolument certaine'],'avec une intensité plus faible','L’expression indique que le phénomène existe, mais à un degré réduit.'],
+['«À la différence de» introduit…',['un contraste entre deux éléments','une conséquence obligatoire','une condition temporelle'],'un contraste entre deux éléments','Cette locution met en opposition deux situations ou objets.'],
+['Un «ordre de grandeur» donne…',['une estimation de l’échelle ou du niveau','une valeur toujours exacte au centime','une opinion sans référence'],'une estimation de l’échelle ou du niveau','Il s’agit d’une approximation permettant de situer une quantité.'],
+['Quelle phrase compare correctement deux résultats ?',['Le taux A est sensiblement inférieur au taux B.','Le taux A est sensiblement inférieur que le taux B.','Le taux A est inférieur sensiblement de le taux B.'],'Le taux A est sensiblement inférieur au taux B.','Inférieur se construit avec à : inférieur au taux B.']
+]),
+L(59, "La prise de position et la réfutation argumentée", [
+['il n’en demeure pas moins que','ومع ذلك لا يزال صحيحاً أن'],['rien ne permet d’affirmer que','لا شيء يتيح الجزم بأن'],['remettre en question','يشكك في'],['réfuter','يدحض'],['étayer','يدعم بالأدلة'],['un contre-argument','حجة مضادة'],['une objection','اعتراض'],['une prémisse','مقدمة منطقية']
+], [
+['Rien ne permet d’affirmer que cette corrélation implique une causalité.','لا شيء يتيح الجزم بأن هذا الارتباط يعني وجود علاقة سببية.'],['Cette objection mérite d’être examinée avant de conclure.','يستحق هذا الاعتراض الدراسة قبل الوصول إلى نتيجة.'],['Les données disponibles étayent l’hypothèse sans la démontrer définitivement.','تدعم البيانات المتاحة الفرضية دون إثباتها بصورة نهائية.'],['Il n’en demeure pas moins que les risques doivent être évalués.','ومع ذلك، تظل المخاطر بحاجة إلى التقييم.']
+], [
+['«Étayer une hypothèse» signifie…',['la soutenir par des éléments','la supprimer sans examen','la répéter sans preuve'],'la soutenir par des éléments','Étayer consiste à apporter des arguments ou des données à l’appui.'],
+['«Réfuter» signifie…',['montrer qu’un argument est erroné','confirmer sans réserve','résumer sans analyser'],'montrer qu’un argument est erroné','Réfuter une thèse revient à en contester la validité par un raisonnement.'],
+['Une prémisse est…',['une proposition de départ dans un raisonnement','la conclusion finale uniquement','un exemple décoratif'],'une proposition de départ dans un raisonnement','Les prémisses servent de base à une déduction ou à un argument.'],
+['Quelle phrase distingue corrélation et causalité ?',['Une corrélation ne prouve pas à elle seule un lien causal.','Toute corrélation démontre nécessairement une cause.','Une cause et une corrélation sont toujours identiques.'],'Une corrélation ne prouve pas à elle seule un lien causal.','La phrase évite de confondre association statistique et relation de cause à effet.']
+]),
+L(60, "La synthèse critique et la hiérarchisation des informations", [
+['hiérarchiser','يرتب حسب الأهمية'],['une donnée probante','بيّنة داعمة'],['un élément secondaire','عنصر ثانوي'],['un enjeu central','قضية محورية'],['mettre en perspective','يضع في سياقه'],['une limite méthodologique','قيد منهجي'],['un bilan critique','تقييم نقدي'],['une conclusion étayée','خلاصة مدعومة']
+], [
+['Il faut hiérarchiser les informations selon leur pertinence et leur fiabilité.','ينبغي ترتيب المعلومات بحسب صلتها بالموضوع وموثوقيتها.'],['Cette donnée est probante, mais elle doit être mise en perspective.','هذه البيانات داعمة، لكن ينبغي وضعها في سياقها.'],['La synthèse distingue les enjeux centraux des éléments secondaires.','تميز الخلاصة بين القضايا المحورية والعناصر الثانوية.'],['Une conclusion étayée tient compte des résultats et des limites méthodologiques.','تراعي الخلاصة المدعومة النتائج والقيود المنهجية.']
+], [
+['«Hiérarchiser les informations» consiste à…',['les classer selon leur importance','les présenter au hasard','supprimer toute source'],'les classer selon leur importance','Hiérarchiser revient à établir un ordre de priorité.'],
+['«Mettre en perspective» signifie…',['interpréter un élément dans son contexte','le répéter sans explication','le considérer isolément obligatoirement'],'interpréter un élément dans son contexte','La mise en perspective relie une information à son contexte et à d’autres éléments.'],
+['Une limite méthodologique concerne…',['les contraintes de la méthode utilisée','le prix de vente uniquement','la ponctuation du titre'],'les contraintes de la méthode utilisée','Elle signale ce que la méthode ne permet pas de mesurer ou de conclure.'],
+['Une conclusion étayée doit…',['s’appuyer sur des éléments analysés et reconnaître leurs limites','ignorer les résultats contradictoires','affirmer davantage que les données ne permettent'],'s’appuyer sur des éléments analysés et reconnaître leurs limites','Une conclusion solide relie les preuves à la portée réelle du raisonnement.']
+])
+
 
 
 );
