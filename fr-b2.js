@@ -161,5 +161,56 @@ L(15, "Les nuances lexicales et les synonymes en contexte", [
 ["La polysémie est…",["la capacité d’un mot à avoir plusieurs sens","la répétition d’une syllabe","l’absence de sens"],"la capacité d’un mot à avoir plusieurs sens","Un mot polysémique possède plusieurs acceptions selon le contexte."],
 ["Pour éviter une ambiguïté, il faut…",["choisir un terme adapté et préciser le contexte","multiplier les synonymes au hasard","supprimer les informations utiles"],"choisir un terme adapté et préciser le contexte","Le contexte et la précision lexicale guident l’interprétation."]
 ])
+,
+L(16, "Les expressions de la cause et de la justification", [
+["du fait que","نظراً لأن"],["sous prétexte que","بحجة أن"],["étant donné que","بما أن"],["découler de","ينتج عن"],["être imputable à","يُعزى إلى"],["une justification","تبرير"],["un facteur déterminant","عامل حاسم"],["une origine multiple","أصل متعدد"]
+], [
+["Étant donné que les ressources sont limitées, les priorités doivent être définies.","بما أن الموارد محدودة، ينبغي تحديد الأولويات."],["Le retard découle principalement d’un changement de procédure.","ينتج التأخير أساساً عن تغيير في الإجراء."],["La baisse est imputable à plusieurs facteurs simultanés.","يُعزى الانخفاض إلى عدة عوامل متزامنة."],["Il a refusé de participer sous prétexte qu’il manquait de temps.","رفض المشاركة بحجة ضيق الوقت."]
+], [
+["«Étant donné que» introduit…",["une cause présentée comme acquise","une conséquence future","une comparaison"],"une cause présentée comme acquise","La locution donne une raison considérée comme établie dans le contexte."],
+["«Découler de» signifie…",["être la conséquence de","être indépendant de","être contraire à"],"être la conséquence de","Découler de exprime un lien d’origine ou de conséquence."],
+["«Sous prétexte que» peut suggérer…",["une justification contestable","une preuve mathématique","une concession obligatoire"],"une justification contestable","La locution peut marquer une raison présentée comme un prétexte."],
+["Dans «une erreur imputable à la méthode», la méthode est…",["la cause attribuée à l’erreur","la conséquence de l’erreur","un exemple sans rapport"],"la cause attribuée à l’erreur","Imputable à désigne ce à quoi l’on attribue la responsabilité."]
+]),
+L(17, "La comparaison complexe et les degrés d’intensité", [
+["d’autant plus que","ولا سيما أن"],["bien davantage","بقدر أكبر بكثير"],["à la différence de","على خلاف"],["dans une moindre mesure","بدرجة أقل"],["un écart significatif","فارق ملحوظ"],["un degré d’intensité","درجة شدة"],["proportionnellement à","بما يتناسب مع"],["un terme de comparaison","طرف المقارنة"]
+], [
+["La réforme est d’autant plus urgente que les besoins augmentent rapidement.","يصبح الإصلاح أكثر إلحاحاً لا سيما أن الاحتياجات تتزايد بسرعة."],["À la différence du premier modèle, le second privilégie la flexibilité.","على خلاف النموذج الأول، يعطي الثاني الأولوية للمرونة."],["Les effets sont perceptibles, mais dans une moindre mesure en zone rurale.","الآثار ملحوظة، ولكن بدرجة أقل في المناطق الريفية."],["Les coûts évoluent proportionnellement au volume traité.","تتغير التكاليف بما يتناسب مع الحجم المعالج."]
+], [
+["«D’autant plus que» sert à…",["renforcer une affirmation par une raison supplémentaire","introduire une condition contraire","indiquer une date"],"renforcer une affirmation par une raison supplémentaire","La locution ajoute un motif qui accentue le constat."],
+["«À la différence de» introduit…",["un contraste","une conséquence","une concession temporelle"],"un contraste","Elle met en évidence une différence entre deux éléments."],
+["«Dans une moindre mesure» signifie…",["avec une intensité plus faible","de manière identique","sans aucune limite"],"avec une intensité plus faible","L’expression indique un degré inférieur."],
+["«Proportionnellement à» exprime…",["une relation de proportion","une opposition morale","une certitude passée"],"une relation de proportion","La locution établit un rapport entre deux quantités ou évolutions."]
+]),
+L(18, "Les participes présents et les gérondifs", [
+["tout en reconnaissant","مع الاعتراف في الوقت نفسه"],["étant donné","نظراً إلى"],["une action simultanée","فعل متزامن"],["un participe présent","اسم فاعل / تصريف حاضر"],["un gérondif","صيغة gerund"],["un sujet commun","فاعل مشترك"],["une circonstance","ملابسة"],["une concession implicite","تنازل ضمني"]
+], [
+["Tout en reconnaissant les difficultés, elle défend le principe de la réforme.","مع اعترافها بالصعوبات، تدافع عن مبدأ الإصلاح."],["En examinant les données, nous avons découvert une incohérence.","أثناء فحص البيانات، اكتشفنا تناقضاً."],["Les personnes souhaitant participer doivent s’inscrire avant lundi.","على الراغبين في المشاركة التسجيل قبل الاثنين."],["Étant donné les circonstances, le calendrier a été adapté.","نظراً إلى الظروف، تم تعديل الجدول الزمني."]
+], [
+["Le gérondif se forme avec…",["en + participe présent","avoir + participe passé","être + infinitif"],"en + participe présent","Le gérondif utilise la préposition en suivie du participe présent."],
+["Le gérondif exprime souvent…",["la simultanéité ou la manière","une action future certaine","une obligation juridique"],"la simultanéité ou la manière","La valeur exacte dépend du contexte de la phrase."],
+["Dans «les candidats souhaitant participer», le participe présent…",["qualifie les candidats","remplace un temps futur","exprime une interdiction"],"qualifie les candidats","Le participe présent peut avoir une fonction proche d’une relative."],
+["Quel point faut-il vérifier avec un gérondif ?",["le sujet doit normalement être le même que celui du verbe principal","il doit toujours être au pluriel","il ne peut jamais exprimer la manière"],"le sujet doit normalement être le même que celui du verbe principal","Le sujet implicite du gérondif est généralement celui du verbe principal."]
+]),
+L(19, "La précision des quantificateurs et des déterminants", [
+["la plupart de","معظم"],["une minorité de","أقلية من"],["bon nombre de","عدد كبير من"],["quelque peu","قليلاً"],["nullement","مطلقاً"],["à peine","بالكاد"],["une quantité négligeable","كمية ضئيلة"],["une proportion considérable","نسبة كبيرة"]
+], [
+["La plupart des participants ont approuvé la proposition.","وافق معظم المشاركين على المقترح."],["Une minorité de répondants a exprimé des réserves.","أبدت أقلية من المشاركين تحفظات."],["Les coûts ont quelque peu diminué depuis le dernier trimestre.","انخفضت التكاليف قليلاً منذ الربع السابق."],["Cette différence est loin d’être négligeable.","هذا الفارق بعيد عن أن يكون ضئيلاً."]
+], [
+["«La plupart de» exprime…",["une majorité","une absence totale","une quantité exacte de deux"],"une majorité","La locution désigne la plus grande partie d’un ensemble."],
+["«Nullement» signifie…",["pas du tout","presque","assez souvent"],"pas du tout","Nullement renforce la négation."],
+["«À peine» indique généralement…",["une quantité ou intensité très faible","une totalité","une certitude absolue"],"une quantité ou intensité très faible","L’expression marque un degré minimal."],
+["Dans «une minorité de répondants a exprimé», l’accord du verbe dépend ici…",["du noyau minorité","du mot répondants automatiquement","du complément de temps"],"du noyau minorité","Le sujet grammatical est minorité, féminin singulier."]
+]),
+L(20, "L’analyse critique des arguments et des sources", [
+["la solidité d’un argument","متانة الحجة"],["une généralisation hâtive","تعميم متسرع"],["un raisonnement circulaire","استدلال دائري"],["une preuve indirecte","دليل غير مباشر"],["un argument fallacieux","حجة مغلوطة"],["la crédibilité d’une source","مصداقية المصدر"],["une limite méthodologique","قيد منهجي"],["une conclusion étayée","خلاصة مدعومة"]
+], [
+["Une conclusion solide doit reposer sur des arguments vérifiables.","ينبغي أن تستند الخلاصة المتينة إلى حجج قابلة للتحقق."],["La généralisation hâtive tire une règle générale de quelques cas isolés.","يستخلص التعميم المتسرع قاعدة عامة من حالات قليلة ومعزولة."],["La crédibilité d’une source dépend notamment de sa méthode et de sa transparence.","تعتمد مصداقية المصدر، من جملة أمور، على منهجه وشفافيته."],["Il faut signaler les limites méthodologiques avant d’interpréter les résultats.","ينبغي توضيح القيود المنهجية قبل تفسير النتائج."]
+], [
+["Une généralisation hâtive consiste à…",["conclure trop largement à partir de cas insuffisants","vérifier plusieurs échantillons représentatifs","présenter une limite clairement"],"conclure trop largement à partir de cas insuffisants","Le nombre ou la qualité des cas ne justifie pas une conclusion générale."],
+["Un raisonnement circulaire…",["utilise la conclusion comme justification de départ","repose sur des données indépendantes","présente deux hypothèses testables"],"utilise la conclusion comme justification de départ","La justification répète l’idée à démontrer au lieu de l’établir."],
+["La crédibilité d’une source se juge notamment par…",["sa méthode, ses références et sa transparence","la longueur de son titre uniquement","le nombre de couleurs utilisées"],"sa méthode, ses références et sa transparence","Une source fiable permet d’examiner l’origine et la méthode de ses informations."],
+["Une limite méthodologique doit être…",["prise en compte dans l’interprétation","cachée pour renforcer l’argument","confondue avec une preuve"],"prise en compte dans l’interprétation","Les limites déterminent jusqu’où les résultats peuvent être généralisés."]
+])
 );
 })();
