@@ -110,5 +110,56 @@ L(10, "La synthèse de documents et la reformulation avancée", [
 ["Une synthèse transversale doit…",["organiser les idées communes et les différences","résumer chaque document sans lien","ajouter des opinions personnelles non signalées"],"organiser les idées communes et les différences","La synthèse construit une vue d’ensemble à partir de plusieurs sources."],
 ["Une reformulation fidèle doit…",["préserver le sens sans copier la formulation","modifier la thèse de l’auteur","supprimer les nuances"],"préserver le sens sans copier la formulation","La fidélité porte sur le sens et les nuances, non sur les mots exacts."]
 ])
+,
+L(11, "Les hypothèses et les structures conditionnelles avancées", [
+["dans l’hypothèse où","في حال افتراض أن"],["à supposer que","على افتراض أن"],["quand bien même","حتى لو"],["faute de quoi","وإلا"],["une condition préalable","شرط مسبق"],["un scénario alternatif","سيناريو بديل"],["une réserve","تحفظ"],["une conséquence éventuelle","نتيجة محتملة"]
+], [
+["Dans l’hypothèse où le financement serait refusé, un plan alternatif serait activé.","في حال رُفض التمويل، فسيُفعّل بديل."],["À supposer que les négociations aboutissent, la mise en œuvre prendra plusieurs mois.","على افتراض نجاح المفاوضات، سيستغرق التنفيذ عدة أشهر."],["Quand bien même les coûts augmenteraient, le service serait maintenu.","حتى لو ارتفعت التكاليف، فستستمر الخدمة."],["Veuillez transmettre les pièces avant vendredi, faute de quoi le dossier sera reporté.","يرجى إرسال المستندات قبل الجمعة، وإلا فسيؤجل الملف."]
+], [
+["«Dans l’hypothèse où» introduit…",["un scénario envisagé","un fait déjà prouvé","une interdiction"],"un scénario envisagé","La locution ouvre une situation supposée dont on examine les effets."],
+["«Faute de quoi» signifie…",["sinon, avec une conséquence possible","grâce à cela","en même temps"],"sinon, avec une conséquence possible","Cette expression annonce ce qui pourrait arriver si une condition n’est pas remplie."],
+["«Quand bien même» exprime…",["une concession hypothétique","une cause certaine","une comparaison de quantité"],"une concession hypothétique","La locution présente une hypothèse qui ne modifierait pas la position principale."],
+["Après «à supposer que», on emploie généralement…",["le subjonctif","le futur simple directement","le participe présent seul"],"le subjonctif","Cette locution hypothétique est suivie du subjonctif."]
+]),
+L(12, "Les temps du passé et la chronologie complexe", [
+["un fait antérieur","واقعة سابقة"],["une action concomitante","فعل متزامن"],["un événement déclencheur","حدث محفز"],["le plus-que-parfait","الماضي الأسبق"],["le passé antérieur","الماضي السابق"],["une rupture temporelle","انقطاع زمني"],["une rétrospection","استرجاع سردي"],["un enchaînement","تتابع"]
+], [
+["Lorsqu’il est arrivé, la réunion avait déjà commencé.","عندما وصل، كان الاجتماع قد بدأ بالفعل."],["Elle travaillait sur le dossier depuis des semaines quand la décision est tombée.","كانت تعمل على الملف منذ أسابيع عندما صدر القرار."],["Dès qu’il eut signé le document, il quitta la salle.","ما إن وقّع المستند حتى غادر القاعة."],["Le récit alterne entre les événements présents et des retours sur le passé.","يتناوب السرد بين الأحداث الحالية والاسترجاع إلى الماضي."]
+], [
+["Le plus-que-parfait marque généralement…",["une action antérieure à un autre moment passé","une action future","une habitude actuelle"],"une action antérieure à un autre moment passé","Il situe un fait avant un autre repère passé."],
+["Dans «la réunion avait commencé», l’auxiliaire est à…",["l’imparfait","au futur","au passé simple"],"l’imparfait","Le plus-que-parfait se forme avec l’auxiliaire à l’imparfait et le participe passé."],
+["«Dès qu’il eut signé» utilise…",["le passé antérieur","le conditionnel présent","le subjonctif imparfait"],"le passé antérieur","Le passé antérieur peut marquer une action achevée juste avant une autre au passé simple."],
+["Une rétrospection narrative sert à…",["revenir sur un événement antérieur","annoncer obligatoirement la fin","supprimer les repères temporels"],"revenir sur un événement antérieur","La rétrospection interrompt le fil chronologique pour éclairer le passé."]
+]),
+L(13, "Les verbes suivis de prépositions et les constructions", [
+["s’attendre à ce que","يتوقع أن"],["veiller à ce que","يحرص على أن"],["s’opposer à ce que","يعارض أن"],["contribuer à","يساهم في"],["aboutir à","يفضي إلى"],["se conformer à","يلتزم بـ"],["tenir compte de","يأخذ في الاعتبار"],["remédier à","يعالج"]
+], [
+["Nous veillerons à ce que chaque participant reçoive les documents.","سنحرص على أن يتلقى كل مشارك المستندات."],["Le comité s’attend à ce que les propositions soient argumentées.","تتوقع اللجنة أن تكون المقترحات مدعومة بالحجج."],["Cette mesure contribue à améliorer la transparence.","يساهم هذا الإجراء في تحسين الشفافية."],["Il faut tenir compte des contraintes avant de remédier au problème.","ينبغي مراعاة القيود قبل معالجة المشكلة."]
+], [
+["«Veiller à ce que» est suivi de…",["subjonctif","indicatif passé composé obligatoirement","infinitif sans sujet"],"subjonctif","La locution exprime une vigilance portant sur une action souhaitée."],
+["«Se conformer à» signifie…",["respecter une règle ou une exigence","contester systématiquement","oublier une consigne"],"respecter une règle ou une exigence","Se conformer à implique de suivre une norme."],
+["«Remédier à un problème» signifie…",["apporter une solution au problème","aggraver la difficulté","décrire sans agir"],"apporter une solution au problème","Remédier à signifie corriger ou traiter une difficulté."],
+["Complétez : «Il faut tenir compte… délais.»",["des","aux","les"],"des","La construction correcte est tenir compte de, ici de + les = des."]
+]),
+L(14, "La mise en relief et les structures emphatiques", [
+["ce qui importe","ما يهم"],["ce dont il est question","ما يدور الحديث عنه"],["c’est… qui","إنه… الذي"],["mettre l’accent sur","يركز على"],["un élément déterminant","عنصر حاسم"],["une focalisation","تركيز"],["un contraste syntaxique","تباين تركيبي"],["une reformulation emphatique","إعادة صياغة توكيدية"]
+], [
+["Ce qui importe, c’est la cohérence de l’ensemble.","ما يهم هو اتساق العمل ككل."],["C’est la qualité du dialogue qui permettra de dépasser le désaccord.","جودة الحوار هي التي ستتيح تجاوز الخلاف."],["Ce dont les usagers ont besoin, c’est d’une information accessible.","ما يحتاج إليه المستخدمون هو معلومات يسهل الوصول إليها."],["L’auteur met surtout l’accent sur les conséquences à long terme.","يركز الكاتب بصورة خاصة على النتائج بعيدة المدى."]
+], [
+["La structure «c’est… qui» sert à…",["mettre un élément en relief","exprimer une durée","introduire une condition"],"mettre un élément en relief","La tournure emphatique attire l’attention sur un constituant."],
+["Dans «Ce dont il parle», «dont» reprend…",["un complément introduit par de","un complément introduit par à","un sujet sans préposition"],"un complément introduit par de","Dont remplace un complément construit avec de."],
+["«Mettre l’accent sur» signifie…",["insister sur un aspect","supprimer un argument","changer de sujet"],"insister sur un aspect","L’expression indique l’élément que l’on veut souligner."],
+["Quelle phrase met le sujet en relief ?",["C’est le comité qui prendra la décision.","Le comité prendra la décision demain.","La décision sera prise demain."],"C’est le comité qui prendra la décision.","La structure c’est… qui focalise le sujet."]
+]),
+L(15, "Les nuances lexicales et les synonymes en contexte", [
+["une distinction subtile","تمييز دقيق"],["une connotation","إيحاء دلالي"],["un terme péjoratif","لفظ سلبي"],["un synonyme approximatif","مرادف تقريبي"],["une polysémie","تعدد المعاني"],["un registre spécialisé","مستوى تخصصي"],["un choix lexical","اختيار مفرداتي"],["une ambiguïté","التباس"]
+], [
+["Deux synonymes peuvent présenter des connotations différentes.","قد يحمل مرادفان إيحاءات مختلفة."],["Le choix lexical doit tenir compte du registre et du contexte.","ينبغي أن يراعي الاختيار المفرداتي المستوى اللغوي والسياق."],["La polysémie d’un terme peut créer une ambiguïté dans un texte technique.","قد يؤدي تعدد معاني مصطلح إلى التباس في نص تقني."],["Une distinction subtile permet d’exprimer une idée avec davantage de précision.","يتيح التمييز الدقيق التعبير عن الفكرة بمزيد من الدقة."]
+], [
+["Une connotation désigne…",["une valeur évocatrice associée à un mot","sa seule définition grammaticale","sa longueur écrite"],"une valeur évocatrice associée à un mot","La connotation correspond aux associations affectives ou culturelles d’un terme."],
+["Un terme péjoratif porte…",["un jugement négatif","une neutralité absolue","une valeur numérique"],"un jugement négatif","Péjoratif indique une nuance dévalorisante."],
+["La polysémie est…",["la capacité d’un mot à avoir plusieurs sens","la répétition d’une syllabe","l’absence de sens"],"la capacité d’un mot à avoir plusieurs sens","Un mot polysémique possède plusieurs acceptions selon le contexte."],
+["Pour éviter une ambiguïté, il faut…",["choisir un terme adapté et préciser le contexte","multiplier les synonymes au hasard","supprimer les informations utiles"],"choisir un terme adapté et préciser le contexte","Le contexte et la précision lexicale guident l’interprétation."]
+])
 );
 })();
