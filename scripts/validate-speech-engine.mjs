@@ -43,4 +43,11 @@ assert.equal(noVoice.lang, 'es-ES', 'the utterance locale remains Spanish when n
 assert.equal(noVoice.voice, null);
 
 assert.equal(engine.createUtterance('', 'es', null, 1), null);
-console.log('Speech engine passed Spanish locale, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
+
+const browserEngine = window.LUGHAT_SPEECH_ENGINE;
+assert.equal(typeof browserEngine.selectVoice, 'function', 'browser facade must expose selectVoice');
+assert.equal(typeof browserEngine.listVoices, 'function', 'browser facade must expose listVoices');
+assert.equal(typeof browserEngine.createUtterance, 'function', 'browser facade must expose createUtterance');
+assert.equal(typeof browserEngine.create, 'function', 'factory API must remain available');
+
+console.log('Speech engine passed browser facade, Spanish locale, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');

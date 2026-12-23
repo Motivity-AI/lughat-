@@ -27,5 +27,21 @@
     }
     return Object.freeze({ locale, listVoices, selectVoice, createUtterance });
   }
-  root.LUGHAT_SPEECH_ENGINE = Object.freeze({ create });
+  // The browser app consumes the engine directly; keep create() available for isolated tests.
+  const browserEngine = create({
+    localeFor: code => root.LUGHAT_LOCALE_CORE
+      ? root.LUGHAT_LOCALE_CORE.get(code).speech
+      : ({ en: 'en-US', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ar: 'ar-SA' }[String(code || 'en').toLowerCase()] || 'en-US'),
+    voicesFor: () => root.speechSynthesis && typeof root.speechSynthesis.getVoices === 'function'
+      ? root.speechSynthesis.getVoices()
+      : [],
+    Utterance: root.SpeechSynthesisUtterance
+  });
+  root.LUGHAT_SPEECH_ENGINE = Object.freeze({
+    create,
+    locale: browserEngine.locale,
+    listVoices: browserEngine.listVoices,
+    selectVoice: browserEngine.selectVoice,
+    createUtterance: browserEngine.createUtterance
+  });
 })(window);
