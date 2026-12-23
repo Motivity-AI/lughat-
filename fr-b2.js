@@ -419,5 +419,57 @@ L(40, "La lecture critique des données et des graphiques", [
 ["Face à un graphique, il faut d’abord vérifier…",["les unités, l’échelle, la période et la source","uniquement le titre","la couleur préférée du lecteur"],"les unités, l’échelle, la période et la source","Ces éléments conditionnent l’interprétation correcte des données."]
 ])
 
+,
+L(41, "Les verbes de perception et les constructions infinitives", [
+["laisser entendre","يوحي / يترك انطباعاً"],["faire observer","يلفت النظر"],["voir se dessiner","يرى ملامح تتشكل"],["entendre dire","يسمع أن"],["s’avérer être","يتبين أنه"],["paraître avoir","يبدو أنه يمتلك"],["se voir confier","يُسند إليه"],["être censé faire","من المفترض أن يفعل"]
+], [
+["Les premiers résultats laissent entrevoir une amélioration progressive.","تتيح النتائج الأولية استشراف تحسن تدريجي."],["La responsable s’est vu confier la coordination du projet.","أُسند إلى المسؤولة تنسيق المشروع."],["Cette mesure est censée renforcer la transparence des échanges.","من المفترض أن يعزز هذا الإجراء شفافية التبادلات."],["Les difficultés paraissent avoir été sous-estimées au départ.","يبدو أن الصعوبات قد قُدّر حجمها بأقل من الواقع في البداية."]
+], [
+["«Se voir confier une mission» signifie…",["recevoir officiellement la responsabilité d’une mission","refuser une mission","observer quelqu’un sans intervenir"],"recevoir officiellement la responsabilité d’une mission","La construction exprime l’attribution d’une responsabilité à une personne."],
+["«Être censé» exprime…",["ce qui est attendu ou prévu","une certitude scientifique absolue","une action déjà interdite"],"ce qui est attendu ou prévu","La locution indique une attente, une règle ou une intention supposée."],
+["«Laisser entrevoir» signifie…",["permettre d’apercevoir de manière partielle","cacher complètement","prouver définitivement"],"permettre d’apercevoir de manière partielle","L’expression suggère une perspective sans la présenter comme entièrement acquise."],
+["Dans «paraissent avoir été sous-estimées», l’infinitif passé marque…",["l’antériorité par rapport à l’impression actuelle","une action future","une répétition habituelle"],"l’antériorité par rapport à l’impression actuelle","L’infinitif passé situe l’évaluation avant le moment où l’on constate."]
+]),
+L(42, "Les concessions complexes et les limites d’une affirmation", [
+["quand bien même","حتى لو"],["encore que","مع أن / رغم أن"],["tout en admettant que","مع التسليم بأن"],["si… que","مهما يكن… فإن"],["cela étant","ومع ذلك"],["sous réserve de","رهناً بـ / مع مراعاة"],["dans certaines limites","ضمن حدود معينة"],["ne serait-ce que","ولو لمجرد"]
+], [
+["Quand bien même les ressources seraient disponibles, le calendrier resterait contraint.","حتى لو توفرت الموارد، فسيظل الجدول الزمني محدوداً."],["Encore que cette interprétation soit plausible, elle demande à être étayée.","مع أن هذا التفسير معقول، فإنه يحتاج إلى أدلة تدعمه."],["Sous réserve de validation juridique, le projet peut être transmis aux partenaires.","رهناً بالموافقة القانونية، يمكن إحالة المشروع إلى الشركاء."],["Cette mesure est utile, ne serait-ce que pour clarifier les responsabilités.","هذا الإجراء مفيد، ولو لمجرد توضيح المسؤوليات."]
+], [
+["«Quand bien même» introduit…",["une concession hypothétique","une cause certaine","une conséquence automatique"],"une concession hypothétique","La locution signifie même si et appelle généralement le conditionnel dans cette construction."],
+["«Sous réserve de validation» signifie…",["à condition que la validation soit obtenue","sans aucune vérification","après une annulation"],"à condition que la validation soit obtenue","La réserve pose une condition dont dépend la portée de l’énoncé."],
+["«Ne serait-ce que» sert à…",["mettre en valeur une raison minimale mais suffisante","nier toute utilité","introduire une chronologie"],"mettre en valeur une raison minimale mais suffisante","La locution souligne qu’un seul motif limité suffit déjà à justifier l’affirmation."],
+["«Cela étant» marque souvent…",["une transition nuancée après ce qui précède","une répétition exacte","un ordre direct"],"une transition nuancée après ce qui précède","L’expression permet de reconnaître un point tout en introduisant une nuance."]
+]),
+L(43, "Les préfixes, suffixes et familles lexicales", [
+["prévisible / imprévisible","متوقع / غير متوقع"],["réévaluer","يعيد التقييم"],["sous-estimer","يقلل من التقدير"],["surévaluer","يبالغ في التقييم"],["une incompatibilité","عدم توافق"],["un élargissement","توسيع"],["une décentralisation","لامركزية"],["un dysfonctionnement","خلل في الأداء"]
+], [
+["Il serait imprudent de sous-estimer les effets indirects de cette décision.","سيكون من غير الحكمة التقليل من الآثار غير المباشرة لهذا القرار."],["Une réévaluation des priorités s’impose à la lumière des nouvelles données.","تفرض البيانات الجديدة إعادة تقييم الأولويات."],["Le dysfonctionnement constaté ne remet pas en cause l’ensemble du dispositif.","لا يطعن الخلل المرصود في النظام بأكمله."],["La décentralisation peut favoriser une meilleure adaptation aux besoins locaux.","قد تسهم اللامركزية في تحسين التكيف مع الاحتياجات المحلية."]
+], [
+["Le préfixe «im-» dans «imprévisible» exprime…",["la négation ou l’absence","une répétition","une supériorité numérique"],"la négation ou l’absence","Le préfixe forme ici l’antonyme de prévisible."],
+["«Réévaluer» signifie…",["évaluer de nouveau","évaluer à distance uniquement","refuser toute évaluation"],"évaluer de nouveau","Le préfixe ré- marque la répétition de l’action."],
+["Quel mot désigne un mauvais fonctionnement ?",["dysfonctionnement","élargissement","décentralisation"],"dysfonctionnement","Le préfixe dys- renvoie à une difficulté ou une anomalie."],
+["Pourquoi étudier les familles lexicales ?",["pour déduire le sens et enrichir le vocabulaire","pour éviter les contextes","pour traduire chaque suffixe isolément"],"pour déduire le sens et enrichir le vocabulaire","La morphologie aide à reconnaître les relations entre les mots et à formuler avec précision."]
+]),
+L(44, "La médiation et la résolution de désaccords", [
+["dégager un terrain d’entente","يحدد أرضية مشتركة"],["désamorcer une tension","يحتوي توتراً"],["un différend","خلاف"],["une position de principe","موقف مبدئي"],["une concession réciproque","تنازل متبادل"],["un compromis acceptable","حل وسط مقبول"],["un point de blocage","نقطة تعثر"],["faciliter les échanges","يسهل الحوار"]
+], [
+["La médiatrice a proposé de reformuler les demandes afin de dégager un terrain d’entente.","اقترحت الوسيطة إعادة صياغة المطالب لتحديد أرضية مشتركة."],["Une concession réciproque peut permettre de dépasser le principal point de blocage.","قد يتيح التنازل المتبادل تجاوز نقطة التعثر الرئيسية."],["Il importe de distinguer les intérêts essentiels des positions de principe.","من المهم التمييز بين المصالح الأساسية والمواقف المبدئية."],["Le compte rendu doit restituer les accords sans masquer les différends persistants.","ينبغي أن ينقل المحضر الاتفاقات دون إخفاء الخلافات المستمرة."]
+], [
+["Un terrain d’entente désigne…",["une base commune permettant un accord","un lieu géographique de réunion uniquement","une décision imposée unilatéralement"],"une base commune permettant un accord","L’expression désigne les éléments sur lesquels les parties peuvent se rejoindre."],
+["Désamorcer une tension consiste à…",["réduire le risque d’escalade","aggraver volontairement le conflit","ignorer les interlocuteurs"],"réduire le risque d’escalade","Le verbe évoque le fait de neutraliser une situation potentiellement explosive."],
+["Un compromis acceptable suppose généralement…",["des ajustements mutuels","la victoire totale d’une seule partie","l’absence de toute discussion"],"des ajustements mutuels","Un compromis repose sur des concessions jugées supportables par les parties."],
+["Un bon compte rendu de médiation doit…",["distinguer les accords obtenus et les désaccords restants","présenter les souhaits comme des décisions","effacer les réserves"],"distinguer les accords obtenus et les désaccords restants","La fidélité du compte rendu exige de séparer les résultats acquis des points encore ouverts."]
+]),
+L(45, "La rédaction d’un courriel professionnel délicat", [
+["faire suite à","إشارة إلى / متابعة لـ"],["porter à votre attention","يلفت انتباهكم إلى"],["solliciter un arbitrage","يطلب حسم الخلاف"],["accuser réception","يؤكد الاستلام"],["un délai supplémentaire","مهلة إضافية"],["une relance courtoise","متابعة مهذبة"],["un malentendu","سوء فهم"],["rester à votre disposition","يبقى رهن إشارتكم"]
+], [
+["Je fais suite à notre échange du 12 mai concernant les pièces manquantes.","أتابع مراسلتنا بتاريخ 12 مايو بشأن المستندات الناقصة."],["Je me permets de porter à votre attention un écart dans la version transmise.","أسمح لنفسي بلفت انتباهكم إلى اختلاف في النسخة المرسلة."],["Nous vous remercions de nous accuser réception de ce message.","نشكركم على تأكيد استلام هذه الرسالة."],["Afin d’éviter tout malentendu, je vous propose de récapituler les points convenus.","تفادياً لأي سوء فهم، أقترح تلخيص النقاط المتفق عليها."]
+], [
+["Une relance courtoise doit…",["rappeler l’objet avec tact et précision","accuser le destinataire","menacer immédiatement"],"rappeler l’objet avec tact et précision","Une relance efficace reste claire, factuelle et respectueuse."],
+["«Accuser réception» signifie…",["confirmer que le message ou document a été reçu","formuler une accusation","refuser un dossier"],"confirmer que le message ou document a été reçu","Il s’agit d’une formule administrative signifiant confirmer la réception."],
+["Pour éviter un malentendu, il est utile de…",["reformuler les points convenus","multiplier les sous-entendus","omettre les décisions"],"reformuler les points convenus","La reformulation permet de vérifier que les interlocuteurs partagent la même compréhension."],
+["«Je me permets de porter à votre attention» relève…",["d’un registre professionnel formel","d’un registre argotique","d’une conversation enfantine"],"d’un registre professionnel formel","La tournure atténuée convient à une communication professionnelle."]
+])
+
 );
 })();
