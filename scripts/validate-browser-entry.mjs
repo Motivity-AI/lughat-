@@ -12,6 +12,7 @@ const sw = read('sw.js');
 assert.match(html, /<!doctype html>/i, 'index.html must declare HTML5');
 assert.match(html, /<html\b[^>]*lang="ar"[^>]*dir="rtl"/i, 'Arabic RTL document root is required');
 assert.match(html, /<main\b[^>]*id="app"/i, 'application main landmark is required');
+assert.match(html, /addEventListener\(['"]error['"],function\(e\)\{[\s\S]*?target\.tagName===['"]SCRIPT['"][\s\S]*?\},true\)/, 'startup diagnostics must capture non-bubbling script resource errors');
 assert.match(html, /<\/body>\s*<\/html>\s*$/i, 'index.html must close body and html explicitly');
 assert.match(html, /<link\s+rel="manifest"\s+href="\.\/manifest\.webmanifest"/i, 'PWA manifest link is required');
 assert.match(html, /navigator\.serviceWorker\.register\(['"]\.\/sw\.js['"]/i, 'service worker registration must point to sw.js');
