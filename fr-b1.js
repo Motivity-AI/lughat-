@@ -782,6 +782,57 @@ L(90, "L’environnement et les choix collectifs", [
 ["Réduire les déchets à la source signifie…",["limiter leur production dès le départ","les déplacer ailleurs","les mélanger davantage"],"limiter leur production dès le départ","La prévention intervient avant la production du déchet."],
 ["Une ressource naturelle est…",["un élément fourni par la nature et utilisé par les sociétés","un produit exclusivement artificiel","un document administratif"],"un élément fourni par la nature et utilisé par les sociétés","L’eau, les sols et les forêts sont des exemples de ressources naturelles."],
 ["Pourquoi évaluer une politique publique ?",["pour mesurer ses effets et l’améliorer","pour éviter toute donnée","pour empêcher les ajustements"],"pour mesurer ses effets et l’améliorer","L’évaluation permet de vérifier les résultats et de corriger les mesures."]
+]),
+
+L(91, "Les médias et la vérification de l’information", [
+["une source fiable","مصدر موثوق"],["recouper une information","يتحقق من المعلومة بمقارنتها بمصادر أخرى"],["une rumeur","شائعة"],["un titre accrocheur","عنوان جذاب"],["un contenu trompeur","محتوى مضلل"],["la désinformation","التضليل الإعلامي"],["un fait vérifiable","واقعة قابلة للتحقق"],["un point de vue","وجهة نظر"]
+], [
+["Il est préférable de recouper une information avant de la partager.","من الأفضل التحقق من المعلومة بمقارنتها قبل مشاركتها."],["Un titre accrocheur ne reflète pas toujours le contenu de l’article.","لا يعكس العنوان الجذاب دائماً مضمون المقال."],["La désinformation peut se propager rapidement sur les réseaux sociaux.","قد ينتشر التضليل بسرعة عبر شبكات التواصل."],["Il faut distinguer les faits vérifiables des opinions personnelles.","ينبغي التمييز بين الوقائع القابلة للتحقق والآراء الشخصية."]
+], [
+["Recouper une information consiste à…",["la comparer avec plusieurs sources","la publier sans la lire","la transformer en opinion"],"la comparer avec plusieurs sources","La comparaison de sources indépendantes aide à vérifier une information."],
+["Une rumeur est…",["une information non confirmée qui circule","un résultat scientifique établi","une règle officielle"],"une information non confirmée qui circule","Une rumeur n’a pas nécessairement été vérifiée."],
+["Un fait vérifiable peut…",["être contrôlé à partir d’éléments précis","dépendre uniquement d’une impression","changer selon les préférences"],"être contrôlé à partir d’éléments précis","La vérification repose sur des preuves ou des sources consultables."],
+["Pourquoi distinguer fait et opinion ?",["pour éviter de présenter une interprétation comme une preuve","pour supprimer tout débat","pour rendre les titres plus longs"],"pour éviter de présenter une interprétation comme une preuve","Un point de vue exprime une interprétation, contrairement à un fait établi."]
+]),
+L(92, "La santé publique et la prévention", [
+["la prévention","الوقاية"],["un dépistage","فحص مبكر"],["une campagne de sensibilisation","حملة توعية"],["un facteur de risque","عامل خطر"],["une mesure sanitaire","إجراء صحي"],["un suivi médical","متابعة طبية"],["un accès aux soins","إمكانية الحصول على الرعاية"],["une habitude bénéfique","عادة مفيدة"]
+], [
+["La prévention permet parfois de réduire les risques avant l’apparition d’un problème.","قد تساعد الوقاية على تقليل المخاطر قبل ظهور المشكلة."],["Une campagne de sensibilisation doit s’appuyer sur des informations compréhensibles.","ينبغي أن تستند حملة التوعية إلى معلومات واضحة."],["L’accès aux soins varie selon les territoires et les ressources disponibles.","تختلف إمكانية الحصول على الرعاية بحسب المناطق والموارد المتاحة."],["Le dépistage doit être accompagné d’une information adaptée.","ينبغي أن يصاحب الفحص المبكر تقديم معلومات مناسبة."]
+], [
+["La prévention vise principalement à…",["réduire les risques avant qu’un problème survienne","remplacer tous les traitements","éviter toute information"],"réduire les risques avant qu’un problème survienne","La prévention agit en amont pour limiter la probabilité d’un problème."],
+["Une campagne de sensibilisation sert à…",["informer et encourager des comportements adaptés","garantir un résultat individuel","remplacer les services de santé"],"informer et encourager des comportements adaptés","La sensibilisation transmet des informations utiles au public."],
+["Un facteur de risque est…",["un élément associé à une probabilité accrue de problème","une garantie de guérison","un document administratif"],"un élément associé à une probabilité accrue de problème","Un facteur augmente une probabilité sans déterminer à lui seul un résultat."],
+["L’accès aux soins désigne…",["la possibilité d’obtenir des services de santé","la durée d’une campagne publicitaire","le prix d’un équipement sportif"],"la possibilité d’obtenir des services de santé","L’accès concerne la disponibilité et la possibilité d’utiliser les services."]
+]),
+L(93, "Les démarches administratives et les recours", [
+["un justificatif","مستند إثبات"],["un formulaire","استمارة"],["une échéance","موعد نهائي"],["un dossier incomplet","ملف غير مكتمل"],["une demande de recours","طلب تظلم"],["une pièce jointe","مرفق"],["un accusé de réception","إشعار استلام"],["un délai de traitement","مدة المعالجة"]
+], [
+["Veuillez joindre un justificatif de domicile à votre demande.","يرجى إرفاق إثبات السكن بطلبك."],["Tout dossier incomplet risque de retarder le traitement.","قد يؤدي أي ملف غير مكتمل إلى تأخير المعالجة."],["Un accusé de réception confirme que la demande a été reçue.","يؤكد إشعار الاستلام أن الطلب قد وصل."],["Le recours doit être présenté avant l’échéance indiquée.","ينبغي تقديم التظلم قبل الموعد النهائي المحدد."]
+], [
+["Un justificatif sert à…",["apporter une preuve","remplacer une signature dans tous les cas","annuler une échéance"],"apporter une preuve","Un justificatif documente une information déclarée."],
+["Un accusé de réception confirme…",["la réception d’un document ou d’une demande","l’acceptation automatique du dossier","la fin de toute procédure"],"la réception d’un document ou d’une demande","La réception ne signifie pas nécessairement que la demande est acceptée."],
+["Un dossier incomplet peut…",["retarder son traitement","garantir une réponse immédiate","supprimer les délais"],"retarder son traitement","Les pièces manquantes peuvent empêcher l’examen du dossier."],
+["Un recours est…",["une démarche visant à contester une décision","une simple pièce jointe","un reçu de paiement"],"une démarche visant à contester une décision","Le recours permet de demander le réexamen d’une décision."]
+]),
+L(94, "Les innovations et les transformations du travail", [
+["le télétravail","العمل عن بعد"],["une compétence transférable","مهارة قابلة للنقل"],["l’automatisation","الأتمتة"],["une reconversion","تغيير المسار المهني"],["la formation continue","التدريب المستمر"],["un outil collaboratif","أداة تعاونية"],["la charge de travail","عبء العمل"],["un équilibre professionnel","توازن مهني"]
+], [
+["Le télétravail modifie l’organisation des échanges au sein des équipes.","يغير العمل عن بعد تنظيم التواصل داخل الفرق."],["La formation continue aide à adapter les compétences aux évolutions du métier.","يساعد التدريب المستمر على تكييف المهارات مع تطورات المهنة."],["L’automatisation transforme certaines tâches sans supprimer toutes les fonctions.","تغير الأتمتة بعض المهام دون أن تلغي جميع الوظائف."],["Un outil collaboratif facilite le partage des documents et des idées.","تسهل الأداة التعاونية مشاركة المستندات والأفكار."]
+], [
+["Une compétence transférable peut…",["être utilisée dans plusieurs contextes professionnels","servir uniquement dans une entreprise","remplacer toute expérience"],"être utilisée dans plusieurs contextes professionnels","Une compétence transférable reste utile dans différents métiers ou secteurs."],
+["La formation continue permet de…",["mettre à jour ses connaissances et ses compétences","éviter tout changement professionnel","garantir une promotion"],"mettre à jour ses connaissances et ses compétences","Elle accompagne l’évolution des pratiques et des métiers."],
+["L’automatisation concerne…",["la réalisation de certaines tâches par des systèmes techniques","la suppression de toute décision humaine","la réduction obligatoire de tous les horaires"],"la réalisation de certaines tâches par des systèmes techniques","L’automatisation porte sur des tâches, avec des effets variables selon les activités."],
+["Un équilibre professionnel suppose…",["une organisation soutenable des responsabilités et du temps","une disponibilité permanente","l’absence de pauses"],"une organisation soutenable des responsabilités et du temps","L’équilibre tient compte des exigences du travail et des autres dimensions de la vie."]
+]),
+L(95, "La littérature, les récits et les procédés narratifs", [
+["un narrateur","راوٍ"],["un point de vue narratif","وجهة نظر سردية"],["une ellipse","حذف زمني"],["un retour en arrière","استرجاع زمني"],["un personnage secondaire","شخصية ثانوية"],["un champ lexical","حقل دلالي"],["une métaphore","استعارة"],["une progression narrative","تطور سردي"]
+], [
+["Le narrateur adopte un point de vue interne dans ce passage.","يتبنى الراوي وجهة نظر داخلية في هذا المقطع."],["Le retour en arrière apporte des éléments sur le passé du personnage.","يقدم الاسترجاع الزمني معلومات عن ماضي الشخصية."],["Une métaphore rapproche deux réalités sans outil de comparaison explicite.","تقرب الاستعارة بين حقيقتين دون أداة تشبيه صريحة."],["Le champ lexical de la lumière crée une atmosphère optimiste.","يخلق الحقل الدلالي للضوء أجواء متفائلة."]
+], [
+["Le narrateur est…",["la voix qui raconte l’histoire","toujours l’auteur réel","nécessairement le personnage principal"],"la voix qui raconte l’histoire","Le narrateur est l’instance qui prend en charge le récit."],
+["Une ellipse narrative consiste à…",["omettre une période de l’histoire","décrire chaque geste en détail","changer le lieu sans transition"],"omettre une période de l’histoire","L’ellipse accélère le récit en laissant un intervalle non raconté."],
+["Une métaphore repose sur…",["un rapprochement implicite entre deux réalités","une répétition de dates","une citation obligatoire"],"un rapprochement implicite entre deux réalités","La métaphore crée une image sans employer nécessairement comme."],
+["Le point de vue narratif détermine…",["la manière dont les informations sont présentées","le nombre de chapitres","la longueur du titre"],"la manière dont les informations sont présentées","Le point de vue règle l’accès du lecteur aux pensées et aux événements."]
 ])
 
 );
