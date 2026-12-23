@@ -833,6 +833,57 @@ L(95, "La littérature, les récits et les procédés narratifs", [
 ["Une ellipse narrative consiste à…",["omettre une période de l’histoire","décrire chaque geste en détail","changer le lieu sans transition"],"omettre une période de l’histoire","L’ellipse accélère le récit en laissant un intervalle non raconté."],
 ["Une métaphore repose sur…",["un rapprochement implicite entre deux réalités","une répétition de dates","une citation obligatoire"],"un rapprochement implicite entre deux réalités","La métaphore crée une image sans employer nécessairement comme."],
 ["Le point de vue narratif détermine…",["la manière dont les informations sont présentées","le nombre de chapitres","la longueur du titre"],"la manière dont les informations sont présentées","Le point de vue règle l’accès du lecteur aux pensées et aux événements."]
+]),
+
+L(96, "L’argumentation et les stratégies de persuasion", [
+["une thèse","أطروحة"],["un contre-argument","حجة مضادة"],["étayer une affirmation","يدعم ادعاءً"],["une objection","اعتراض"],["un raisonnement","استدلال"],["une nuance","دقة أو تمييز دلالي"],["une prémisse","مقدمة منطقية"],["une conclusion nuancée","خلاصة متوازنة"]
+], [
+["Une thèse solide doit être étayée par des exemples pertinents.","ينبغي دعم الأطروحة المتينة بأمثلة ملائمة."],["Le contre-argument permet d’examiner les limites d’une position.","تتيح الحجة المضادة دراسة حدود موقف معين."],["Il convient de répondre aux objections sans caricaturer l’avis adverse.","ينبغي الرد على الاعتراضات دون تشويه الرأي المقابل."],["Une conclusion nuancée tient compte de la complexité du sujet.","تراعي الخلاصة المتوازنة تعقيد الموضوع."]
+], [
+["Une thèse est…",["une position défendue dans un raisonnement","un exemple sans lien avec le sujet","une simple répétition du titre"],"une position défendue dans un raisonnement","La thèse constitue l’idée principale que l’on cherche à défendre."],
+["Étayer une affirmation signifie…",["la soutenir par des raisons ou des preuves","la répéter plus fort","la remplacer par une question"],"la soutenir par des raisons ou des preuves","Étayer consiste à apporter des éléments qui renforcent une affirmation."],
+["Un contre-argument sert à…",["présenter une objection ou une position différente","confirmer automatiquement la thèse","éviter toute discussion"],"présenter une objection ou une position différente","Il permet de confronter la thèse à d’autres raisonnements."],
+["Une conclusion nuancée doit…",["reconnaître les limites et les conditions du raisonnement","ignorer les arguments opposés","affirmer que tout est certain"],"reconnaître les limites et les conditions du raisonnement","La nuance évite les généralisations excessives."]
+]),
+L(97, "Les registres de langue et la communication interculturelle", [
+["un registre soutenu","مستوى لغوي رسمي رفيع"],["un registre familier","مستوى لغوي دارج"],["une formule de politesse","صيغة مجاملة"],["un implicite culturel","معنى ثقافي ضمني"],["un malentendu interculturel","سوء فهم بين ثقافات"],["adapter son discours","يكيّف خطابه"],["une convention sociale","عرف اجتماعي"],["une prise de parole","مداخلة شفوية"]
+], [
+["Le registre de langue dépend du contexte et de la relation entre interlocuteurs.","يعتمد المستوى اللغوي على السياق والعلاقة بين المتحدثين."],["Une formule de politesse peut varier d’une culture à l’autre.","قد تختلف صيغة المجاملة من ثقافة إلى أخرى."],["Adapter son discours ne signifie pas renoncer à son identité.","لا يعني تكييف الخطاب التخلي عن الهوية."],["Il est utile de vérifier les implicites pour prévenir les malentendus.","من المفيد التحقق من المعاني الضمنية لتجنب سوء الفهم."]
+], [
+["Le registre soutenu est généralement adapté…",["à une situation formelle","à toutes les conversations entre amis","uniquement aux messages publicitaires"],"à une situation formelle","Le registre soutenu est fréquent dans les contextes officiels ou académiques."],
+["Un implicite culturel est…",["une référence comprise grâce à un contexte partagé","une règle toujours écrite","une traduction littérale obligatoire"],"une référence comprise grâce à un contexte partagé","Les implicites reposent sur des connaissances ou conventions communes."],
+["Adapter son discours consiste à…",["tenir compte du contexte et des interlocuteurs","employer toujours les mêmes mots","éviter toute interaction"],"tenir compte du contexte et des interlocuteurs","L’adaptation améliore la compréhension sans imposer une identité unique."],
+["Pour prévenir un malentendu interculturel, il vaut mieux…",["demander une clarification avec respect","supposer que tous partagent les mêmes codes","interrompre la conversation"],"demander une clarification avec respect","Une clarification ouverte permet de vérifier l’interprétation."]
+]),
+L(98, "Les données, les statistiques et leur interprétation", [
+["un échantillon représentatif","عينة ممثلة"],["une moyenne","متوسط حسابي"],["une médiane","وسيط حسابي"],["une tendance","اتجاه"],["une corrélation","ارتباط"],["un biais d’échantillonnage","تحيز في أخذ العينة"],["une marge d’erreur","هامش خطأ"],["une interprétation prudente","تفسير حذر"]
+], [
+["La moyenne peut être influencée par des valeurs extrêmes.","قد تتأثر القيمة المتوسطة بالقيم المتطرفة."],["Une corrélation ne démontre pas à elle seule un lien de causalité.","لا يثبت الارتباط وحده وجود علاقة سببية."],["Un échantillon représentatif reflète certaines caractéristiques de la population étudiée.","تعكس العينة الممثلة بعض خصائص المجتمع المدروس."],["La marge d’erreur doit être prise en compte dans l’interprétation des résultats.","ينبغي مراعاة هامش الخطأ عند تفسير النتائج."]
+], [
+["La médiane correspond…",["à la valeur centrale d’une série ordonnée","à la somme de toutes les valeurs","toujours à la valeur la plus fréquente"],"à la valeur centrale d’une série ordonnée","La médiane partage une série ordonnée en deux parties de même effectif."],
+["Une corrélation indique…",["une association entre des variables","une preuve automatique de causalité","une absence de variation"],"une association entre des variables","Une association statistique ne suffit pas à établir une cause."],
+["Un biais d’échantillonnage peut…",["fausser la représentation de la population","garantir une précision parfaite","supprimer toute incertitude"],"fausser la représentation de la population","Un échantillon mal constitué peut conduire à des conclusions peu fiables."],
+["Une interprétation prudente consiste à…",["tenir compte des limites des données","généraliser sans examiner la méthode","ignorer la marge d’erreur"],"tenir compte des limites des données","Les limites méthodologiques conditionnent la portée des conclusions."]
+]),
+L(99, "Les conflits, la médiation et la résolution", [
+["un conflit latent","نزاع كامن"],["une médiation","وساطة"],["un tiers impartial","طرف ثالث محايد"],["désamorcer une tension","يخفف التوتر"],["un besoin sous-jacent","حاجة كامنة"],["une écoute active","إنصات فعال"],["une solution durable","حل مستدام"],["un accord explicite","اتفاق واضح"]
+], [
+["La médiation offre un cadre de dialogue aux parties en désaccord.","توفر الوساطة إطاراً للحوار بين الأطراف المختلفين."],["Un tiers impartial facilite les échanges sans imposer sa décision.","يسهل الطرف المحايد الحوار دون فرض قراره."],["L’écoute active aide à identifier les besoins sous-jacents.","يساعد الإنصات الفعال على تحديد الاحتياجات الكامنة."],["Un accord explicite précise les engagements de chaque partie.","يوضح الاتفاق الصريح التزامات كل طرف."]
+], [
+["La médiation vise à…",["faciliter le dialogue entre les parties","désigner automatiquement un coupable","empêcher toute expression"],"faciliter le dialogue entre les parties","La médiation accompagne la recherche d’une solution par les personnes concernées."],
+["Un tiers impartial doit…",["éviter de favoriser une partie","prendre parti dès le début","remplacer les participants"],"éviter de favoriser une partie","L’impartialité renforce la confiance dans le processus."],
+["L’écoute active implique…",["écouter, reformuler et vérifier la compréhension","préparer sa réponse sans écouter","interrompre régulièrement"],"écouter, reformuler et vérifier la compréhension","La reformulation permet de vérifier que le message a été compris."],
+["Un accord explicite permet de…",["clarifier les engagements et les responsabilités","laisser les attentes indéfinies","éviter tout suivi"],"clarifier les engagements et les responsabilités","La précision réduit les risques de nouveaux malentendus."]
+]),
+L(100, "Bilan intégré et autonomie au niveau B1", [
+["une compétence langagière","كفاءة لغوية"],["une stratégie d’apprentissage","استراتيجية تعلم"],["un objectif mesurable","هدف قابل للقياس"],["une autoévaluation","تقييم ذاتي"],["une progression régulière","تقدم منتظم"],["un échange argumenté","نقاش قائم على الحجج"],["une compréhension globale","فهم عام"],["un plan de perfectionnement","خطة تطوير"]
+], [
+["Je peux présenter une opinion et la justifier par des exemples.","أستطيع عرض رأي وتبريره بأمثلة."],["Une autoévaluation régulière aide à repérer les compétences à renforcer.","يساعد التقييم الذاتي المنتظم على تحديد المهارات التي تحتاج إلى تعزيز."],["Un objectif mesurable facilite le suivi des progrès.","يسهل الهدف القابل للقياس متابعة التقدم."],["L’autonomie consiste aussi à choisir des stratégies adaptées à ses besoins.","تشمل الاستقلالية اختيار استراتيجيات تناسب الاحتياجات."]
+], [
+["Une autoévaluation utile doit…",["s’appuyer sur des critères concrets","reposer uniquement sur l’humeur","éviter d’identifier les difficultés"],"s’appuyer sur des critères concrets","Des critères précis rendent le bilan plus fiable et plus exploitable."],
+["Un objectif mesurable permet de…",["observer les progrès à partir d’indices précis","garantir une réussite immédiate","supprimer la nécessité de pratiquer"],"observer les progrès à partir d’indices précis","Un objectif mesurable rend les avancées observables."],
+["Au niveau B1, l’apprenant peut notamment…",["raconter une expérience et expliquer brièvement ses opinions","comprendre sans difficulté tout texte spécialisé","maîtriser toutes les nuances littéraires"],"raconter une expérience et expliquer brièvement ses opinions","B1 correspond à une autonomie fonctionnelle sur des sujets familiers et certains sujets généraux."],
+["Un plan de perfectionnement doit…",["relier les besoins repérés à des activités régulières","être identique pour tous","ne jamais être révisé"],"relier les besoins repérés à des activités régulières","Un plan efficace évolue selon les résultats et les besoins de l’apprenant."]
 ])
 
 );
