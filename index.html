@@ -213,7 +213,7 @@ h1{font-size:21px;margin:0 0 16px}
 </head>
 <body>
 <a class="skip-link" href="#app">تجاوز إلى المحتوى الرئيسي</a>
-<main id="app" tabindex="-1" aria-label="منصة لغات لتعلّم اللغات"><section role="status" style="max-width:520px;margin:12vh auto;padding:24px;text-align:center;font-family:Tahoma,sans-serif;color:var(--ink,#16233B)"><div style="font-size:38px">🌍</div><h1>جارٍ تشغيل LUGHAT GLOBAL</h1><p>نحمّل واجهة التعلّم والمناهج. انتظر لحظات…</p></section></main>
+<main id="app" tabindex="-1" aria-label="منصة لغات لتعلّم اللغات"><section id="lughat-loading" role="status" style="max-width:520px;margin:12vh auto;padding:24px;text-align:center;font-family:Tahoma,sans-serif;color:var(--ink,#16233B)"><div style="font-size:38px">🌍</div><h1>جارٍ تشغيل LUGHAT GLOBAL</h1><p>نحمّل واجهة التعلّم والمناهج. انتظر لحظات…</p></section></main>
 <script>
 (function(){
   var app=document.getElementById('app'), failed=false;
@@ -225,7 +225,7 @@ h1{font-size:21px;margin:0 0 16px}
   }
   window.addEventListener('error',function(e){showError(e.message||'تعذر تحميل أحد ملفات JavaScript')});
   window.addEventListener('unhandledrejection',function(e){showError(e.reason||'تعذر إكمال تهيئة التطبيق')});
-  window.setTimeout(function(){if(!failed&&app&&app.childElementCount===0)showError('انتهت مهلة تشغيل الواجهة دون عرض المحتوى')},12000);
+  window.setTimeout(function(){if(!failed&&document.getElementById('lughat-loading'))showError('لم تبدأ واجهة التطبيق خلال 12 ثانية. تحقق من اتصال الشبكة أو تحديث ملفات الموقع، ثم أعد المحاولة.')},12000);
   window.LUGHAT_BOOT_DIAGNOSTICS={showError:showError};
 })();
 </script>
