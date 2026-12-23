@@ -617,6 +617,108 @@ L(60, "La synthèse critique et la hiérarchisation des informations", [
 ['Une limite méthodologique concerne…',['les contraintes de la méthode utilisée','le prix de vente uniquement','la ponctuation du titre'],'les contraintes de la méthode utilisée','Elle signale ce que la méthode ne permet pas de mesurer ou de conclure.'],
 ['Une conclusion étayée doit…',['s’appuyer sur des éléments analysés et reconnaître leurs limites','ignorer les résultats contradictoires','affirmer davantage que les données ne permettent'],'s’appuyer sur des éléments analysés et reconnaître leurs limites','Une conclusion solide relie les preuves à la portée réelle du raisonnement.']
 ])
+,
+L(61, "Le discours indirect et la concordance des temps", [
+['rapporter les propos','ينقل الكلام'],['un témoignage','شهادة'],['selon lui','بحسب قوله'],['prétendre que','يدّعي أن'],['déclarer que','يصرّح بأن'],['la concordance des temps','توافق الأزمنة'],['un propos rapporté','قول منقول'],['une déclaration','تصريح']
+], [
+['Elle a expliqué qu’elle terminerait le rapport le lendemain.','أوضحت أنها ستنهي التقرير في اليوم التالي.'],['Le témoin a déclaré qu’il avait entendu un bruit inhabituel.','صرّح الشاهد بأنه سمع صوتاً غير معتاد.'],['Il affirme qu’il connaît déjà les nouvelles règles.','يؤكد أنه يعرف القواعد الجديدة بالفعل.'],['La responsable a précisé que la réunion commencerait à neuf heures.','أوضحت المسؤولة أن الاجتماع سيبدأ في التاسعة.']
+], [
+['Après «il a expliqué que», un futur peut devenir…',['un conditionnel présent','un impératif','un passé simple obligatoire'],'un conditionnel présent','Dans un récit au passé, le futur est souvent transposé au conditionnel présent.'],
+['«Elle a dit : je suis prête» devient…',['Elle a dit qu’elle était prête.','Elle a dit qu’elle est prête hier.','Elle a dit être prête demain hier.'],'Elle a dit qu’elle était prête.','Le présent se transpose généralement à l’imparfait après un verbe introducteur au passé.'],
+['«Il avait terminé» reste généralement…',['au plus-que-parfait','au futur simple','à l’impératif'],'au plus-que-parfait','Le plus-que-parfait marque une antériorité déjà située dans le passé.'],
+['Quelle phrase rapporte correctement une question ?',['Elle a demandé si nous étions disponibles.','Elle a demandé que si nous sommes disponibles ?','Elle a demandé étions-nous disponibles.'],'Elle a demandé si nous étions disponibles.','Une question fermée indirecte est introduite par si et adopte l’ordre déclaratif.']
+]),
+L(62, "Les pronoms relatifs composés", [
+['auquel','الذي / التي إليه'],['à laquelle','التي إليها'],['auxquels','الذين / التي إليهم'],['duquel','الذي منه'],['de laquelle','التي منها'],['desquels','الذين منهم'],['au sujet duquel','الذي بشأنه'],['un antécédent','اسم سابق يعود عليه الضمير']
+], [
+['Le projet auquel elle participe sera présenté demain.','المشروع الذي تشارك فيه سيُعرض غداً.'],['Voici la question à laquelle nous devons répondre.','هذا هو السؤال الذي علينا الإجابة عنه.'],['Les partenaires avec lesquels nous travaillons sont expérimentés.','الشركاء الذين نعمل معهم ذوو خبرة.'],['Le contexte dans lequel cette décision a été prise est complexe.','السياق الذي اتُّخذ فيه هذا القرار معقد.']
+], [
+['«Participer à un projet» devient «le projet…»',['auquel je participe','duquel je participe','que je participe'],'auquel je participe','Le verbe participer se construit avec à ; on emploie auquel pour reprendre projet.'],
+['Le féminin singulier de «auquel» est…',['à laquelle','duquel','auxquels'],'à laquelle','Le pronom s’accorde en genre et en nombre avec son antécédent.'],
+['«Les collègues avec… je travaille» demande…',['lesquels','auquel','duquel'],'lesquels','Avec est suivi du pronom relatif composé lesquels au masculin pluriel.'],
+['Quelle phrase est correcte ?',['La raison pour laquelle il est parti reste inconnue.','La raison auquel il est parti reste inconnue.','La raison duquel il est parti reste inconnue.'],'La raison pour laquelle il est parti reste inconnue.','Pour laquelle s’accorde avec raison, féminin singulier.']
+]),
+L(63, "Le gérondif et l’expression de la simultanéité", [
+['en faisant','أثناء القيام بـ'],['tout en sachant','مع العلم بـ'],['un gérondif','صيغة المصدر مع en'],['simultanément','في الوقت نفسه'],['un moyen','وسيلة'],['une manière','طريقة'],['éviter de','يتجنب أن'],['progresser','يتقدم']
+], [
+['Elle a appris le vocabulaire en lisant chaque jour.','تعلمت المفردات من خلال القراءة يومياً.'],['Tout en reconnaissant les difficultés, il propose une solution.','مع اعترافه بالصعوبات، يقترح حلاً.'],['On peut réduire les erreurs en vérifiant les accords.','يمكن تقليل الأخطاء عبر التحقق من المطابقة.'],['Il a répondu calmement tout en prenant des notes.','أجاب بهدوء بينما كان يدون الملاحظات.']
+], [
+['Le gérondif se forme avec…',['en + participe présent','avoir + participe passé','de + infinitif'],'en + participe présent','Le gérondif est formé de en suivi du participe présent.'],
+['Dans «Elle apprend en pratiquant», le gérondif exprime…',['le moyen ou la manière','une possession','une obligation passée'],'le moyen ou la manière','La pratique est le moyen par lequel elle apprend.'],
+['Le sujet du gérondif est normalement…',['le même que celui du verbe principal','toujours différent','un objet inanimé uniquement'],'le même que celui du verbe principal','Le sujet implicite du gérondif doit normalement correspondre au sujet de la proposition principale.'],
+['Quelle phrase est correcte ?',['Tout en travaillant, il écoute un cours.','Tout travaillant en, il écoute un cours.','En tout travaille, il écoute un cours.'],'Tout en travaillant, il écoute un cours.','Tout en peut renforcer le gérondif pour souligner la simultanéité ou le contraste.']
+]),
+L(64, "La voix passive et la mise en avant du résultat", [
+['être publié','يُنشر'],['être adopté','يُعتمد'],['un agent','القائم بالفعل'],['un complément d’agent','متمم يذكر الفاعل'],['une procédure','إجراء'],['une mesure','تدبير'],['mettre l’accent sur','يركز على'],['un résultat','نتيجة']
+], [
+['Le rapport sera publié par le comité la semaine prochaine.','سيُنشر التقرير من قبل اللجنة الأسبوع المقبل.'],['Les nouvelles règles ont été adoptées à l’unanimité.','اعتُمدت القواعد الجديدة بالإجماع.'],['La décision est annoncée aux participants.','يُعلن القرار للمشاركين.'],['Les dossiers doivent être vérifiés avant leur archivage.','يجب التحقق من الملفات قبل أرشفتها.']
+], [
+['La voix passive se construit avec…',['être + participe passé','avoir + infinitif','aller + gérondif'],'être + participe passé','Le passif utilise être conjugué au temps voulu, suivi du participe passé accordé avec le sujet.'],
+['«Le comité adopte la règle» au passif devient…',['La règle est adoptée par le comité.','La règle adopte le comité.','Le comité est adopté par la règle.'],'La règle est adoptée par le comité.','Le complément direct devient sujet de la phrase passive.'],
+['Dans une phrase passive, le complément d’agent est souvent introduit par…',['par','depuis','chez'],'par','Par introduit généralement l’auteur de l’action dans une construction passive.'],
+['Quelle phrase passive est correctement accordée ?',['Les décisions ont été prises.','Les décisions a été pris.','Les décisions sont pris.'],'Les décisions ont été prises.','Le participe passé prises s’accorde avec le sujet féminin pluriel décisions.']
+]),
+L(65, "Le subjonctif après les expressions de doute et de sentiment", [
+['bien que','bien que / رغم أن'],['quoique','مع أن'],['craindre que','يخشى أن'],['regretter que','يأسف لأن'],['être surpris que','يتفاجأ بأن'],['il est douteux que','من المشكوك فيه أن'],['une incertitude','عدم يقين'],['une émotion','انفعال']
+], [
+['Je regrette que nous ne puissions pas rester plus longtemps.','يؤسفني أننا لا نستطيع البقاء مدة أطول.'],['Elle craint que le délai ne soit trop court.','تخشى أن تكون المهلة قصيرة جداً.'],['Bien que la tâche soit difficile, ils poursuivent leurs efforts.','رغم أن المهمة صعبة، يواصلون جهودهم.'],['Il est douteux que cette estimation soit exacte.','من المشكوك فيه أن يكون هذا التقدير دقيقاً.']
+], [
+['Après «je regrette que», on emploie généralement…',['le subjonctif','le futur simple','l’infinitif sans préposition'],'le subjonctif','Le regret exprimé par une proposition en que appelle normalement le subjonctif.'],
+['«Il est douteux que» exprime…',['une incertitude','une certitude absolue','une conséquence temporelle'],'une incertitude','Le doute porte sur la réalisation du fait et entraîne le subjonctif.'],
+['Dans «Elle craint que cela ne change», le ne est…',['explétif et ne marque pas une négation','une négation obligatoire du verbe','un article'],'explétif et ne marque pas une négation','Après certaines expressions de crainte, ne peut être explétif sans valeur négative.'],
+['Quelle phrase est correcte ?',['Quoique le trajet soit long, nous partirons.','Quoique le trajet est long, nous partirons.','Quoique le trajet sera long, nous partirons.'],'Quoique le trajet soit long, nous partirons.','Quoique exprime la concession et est normalement suivi du subjonctif.']
+]),
+L(66, "Les hypothèses avec si et les conséquences", [
+['si + imparfait','إذا + الماضي الناقص'],['si + plus-que-parfait','إذا + الماضي الأسبق'],['une conséquence probable','نتيجة محتملة'],['une hypothèse irréelle','فرضية غير واقعية'],['à supposer que','على افتراض أن'],['dans le cas où','في الحالة التي'],['sinon','وإلا'],['un scénario','سيناريو']
+], [
+['Si nous avions davantage de temps, nous approfondirions cette question.','لو كان لدينا وقت أكثر، لتعمقنا في هذه المسألة.'],['Si elle avait vérifié le document, elle aurait repéré l’erreur.','لو تحققت من الوثيقة لكانت اكتشفت الخطأ.'],['Dans le cas où le train serait annulé, prévoyez un autre trajet.','في حال إلغاء القطار، خططوا لمسار آخر.'],['À supposer que les chiffres soient exacts, le résultat reste préoccupant.','على افتراض أن الأرقام صحيحة، تظل النتيجة مثيرة للقلق.']
+], [
+['«Si + imparfait» peut être suivi de…',['conditionnel présent','subjonctif passé obligatoirement','impératif passé'],'conditionnel présent','Cette structure exprime une hypothèse et sa conséquence éventuelle au conditionnel présent.'],
+['La structure «si + plus-que-parfait» se combine souvent avec…',['conditionnel passé','présent de l’indicatif','futur simple'],'conditionnel passé','Elle exprime une hypothèse passée non réalisée et sa conséquence imaginaire.'],
+['Quelle phrase est correcte ?',['Si j’avais su, je serais venu.','Si j’aurais su, je serais venu.','Si je saurais, je serais venu.'],'Si j’avais su, je serais venu.','Après si dans une hypothèse passée, on emploie le plus-que-parfait, jamais le conditionnel.'],
+['«À supposer que» est suivi normalement du…',['subjonctif','passé simple','participe passé seul'],'subjonctif','Cette locution introduit une hypothèse et appelle le subjonctif.']
+]),
+L(67, "Les articulateurs de cause, de conséquence et de but", [
+['étant donné que','نظراً إلى أن'],['dans la mesure où','بما أن / بقدر ما'],['si bien que','بحيث إن'],['de sorte que','على نحو يجعل'],['afin que','لكي'],['de peur que','خشية أن'],['une finalité','غاية'],['un enchaînement logique','تسلسل منطقي']
+], [
+['Étant donné que les places sont limitées, inscrivez-vous rapidement.','نظراً إلى أن الأماكن محدودة، سجلوا بسرعة.'],['La demande a augmenté, si bien que les délais se sont allongés.','ازداد الطلب، بحيث طالت المهل.'],['Nous clarifions les consignes afin que chacun puisse participer.','نوضح التعليمات لكي يتمكن الجميع من المشاركة.'],['Il a sauvegardé le fichier de peur que les données ne soient perdues.','حفظ الملف خشية ضياع البيانات.']
+], [
+['«Étant donné que» introduit…',['une cause','une opposition','une comparaison'],'une cause','Cette locution présente la raison qui explique la situation.'],
+['«Si bien que» introduit généralement…',['une conséquence','une condition négative','un discours rapporté'],'une conséquence','Si bien que relie un fait à son résultat.'],
+['Après «afin que», on emploie normalement…',['le subjonctif','l’indicatif futur','l’infinitif sans sujet dans tous les cas'],'le subjonctif','Afin que introduit un but avec un sujet exprimé et le subjonctif.'],
+['Quelle phrase exprime correctement la finalité ?',['Elle répète la consigne afin que tous comprennent.','Elle répète la consigne étant donné que tous comprennent.','Elle répète la consigne si bien que tous comprennent.'],'Elle répète la consigne afin que tous comprennent.','Afin que exprime le but recherché, et non la cause ou le résultat.']
+]),
+L(68, "Les prépositions et les constructions verbales", [
+['dépendre de','يعتمد على'],['assister à','يحضر'],['se souvenir de','يتذكر'],['renoncer à','يتخلى عن'],['s’occuper de','يهتم بـ'],['contribuer à','يساهم في'],['un complément','متمم'],['une construction verbale','تركيب الفعل']
+], [
+['La réussite dépend de la régularité du travail.','يعتمد النجاح على انتظام العمل.'],['Plusieurs experts assisteront à la conférence.','سيحضر عدة خبراء المؤتمر.'],['Elle se souvient de la première leçon.','تتذكر الدرس الأول.'],['Cette initiative contribue à améliorer les échanges.','تسهم هذه المبادرة في تحسين التبادلات.']
+], [
+['«Dépendre» se construit avec…',['de','à','sur obligatoirement'],'de','On dit dépendre de quelque chose ou de quelqu’un.'],
+['La construction correcte est…',['assister à une réunion','assister de une réunion','assister une réunion dans ce sens'],'assister à une réunion','Assister à signifie être présent à un événement.'],
+['«Renoncer» se construit avec…',['à','de','par'],'à','On renonce à un projet, à une habitude ou à une possibilité.'],
+['Quelle phrase est correcte ?',['Elle s’occupe des inscriptions.','Elle s’occupe à les inscriptions.','Elle s’occupe par les inscriptions.'],'Elle s’occupe des inscriptions.','S’occuper de exige la préposition de, qui se contracte avec les.']
+]),
+L(69, "Les expressions de quantité, de restriction et de nuance", [
+['la plupart de','معظم'],['une minorité de','أقلية من'],['à peine','بالكاد'],['tout au plus','على الأكثر'],['d’autant plus que','ولا سيما أن'],['ne… guère','نادراً / ليس كثيراً'],['une quantité','كمية'],['une réserve','تحفظ']
+], [
+['La plupart des participants ont répondu avant la date limite.','أجاب معظم المشاركين قبل الموعد النهائي.'],['Il reste à peine quelques minutes pour terminer.','لم يتبق سوى بضع دقائق بالكاد للانتهاء.'],['Cette solution est d’autant plus utile qu’elle est facile à appliquer.','هذا الحل مفيد أكثر لأنه سهل التطبيق.'],['Les résultats ne diffèrent guère de ceux de l’année précédente.','لا تختلف النتائج كثيراً عن نتائج العام السابق.']
+], [
+['«La plupart de» est suivi d’un nom qui indique…',['un ensemble majoritaire','une négation totale','une comparaison obligatoire'],'un ensemble majoritaire','La locution désigne la majorité d’un groupe.'],
+['«À peine» signifie ici…',['presque pas ou tout juste','en grande quantité','avec certitude absolue'],'presque pas ou tout juste','À peine marque une quantité ou une intensité très faible.'],
+['«Ne… guère» exprime…',['une négation atténuée','une obligation','une cause'],'une négation atténuée','Guère signifie peu ou pas beaucoup dans une construction négative.'],
+['Quelle phrase est correcte ?',['La plupart des dossiers sont complets.','La plupart de dossiers est complet.','La plupart les dossiers sont complet.'],'La plupart des dossiers sont complets.','La plupart de se contracte en des devant les, et le verbe s’accorde généralement avec le sens pluriel.']
+]),
+L(70, "La rédaction structurée et la cohésion d’un texte", [
+['une introduction','مقدمة'],['une transition','انتقال بين الأفكار'],['un paragraphe argumentatif','فقرة حجاجية'],['une thèse','أطروحة'],['un exemple pertinent','مثال مناسب'],['une conclusion','خاتمة'],['la cohésion','تماسك النص'],['un fil conducteur','خيط ناظم']
+], [
+['Une introduction efficace présente le sujet et annonce le plan.','تقدم المقدمة الفعالة الموضوع وتعلن الخطة.'],['Chaque paragraphe développe une idée principale à l’aide d’arguments.','تطور كل فقرة فكرة رئيسية باستخدام الحجج.'],['Une transition claire relie les différentes étapes du raisonnement.','يربط الانتقال الواضح بين مراحل الاستدلال المختلفة.'],['La conclusion répond à la problématique sans introduire un argument entièrement nouveau.','تجيب الخاتمة عن الإشكالية دون تقديم حجة جديدة تماماً.']
+], [
+['Une introduction structurée doit notamment…',['présenter le sujet et orienter le lecteur','répéter toute la conclusion','multiplier les exemples sans thème'],'présenter le sujet et orienter le lecteur','L’introduction situe le sujet et annonce le parcours du texte.'],
+['Un paragraphe argumentatif efficace contient…',['une idée directrice et des éléments qui la soutiennent','plusieurs sujets sans lien','une liste de mots sans phrase'],'une idée directrice et des éléments qui la soutiennent','La cohérence d’un paragraphe dépend d’une idée principale développée et justifiée.'],
+['Une transition sert à…',['assurer le lien logique entre deux parties','remplacer tous les verbes','supprimer la progression du texte'],'assurer le lien logique entre deux parties','Les transitions rendent explicite la relation entre les étapes du raisonnement.'],
+['Quelle conclusion est la plus pertinente ?',['Elle répond à la question en synthétisant les arguments essentiels.','Elle ajoute un sujet sans rapport avec le texte.','Elle répète le titre sans apporter de bilan.'],'Elle répond à la question en synthétisant les arguments essentiels.','Une conclusion efficace formule un bilan cohérent avec le développement.']
+])
+
 
 
 
