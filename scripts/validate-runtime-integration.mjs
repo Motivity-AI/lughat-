@@ -30,6 +30,8 @@ for (const token of [
 
 assert.ok(inline.includes("createRecognition(SR,ACTIVE_LANGUAGE)"), 'microphone recognition must follow the active learning language');
 assert.ok(!inline.includes("createRecognition(SR,'en')"), 'microphone recognition must not be hard-coded to English');
+assert.ok(!inline.includes("r.lang='en-US'"), 'microphone fallback must not be hard-coded to English');
+assert.ok(inline.includes("[ACTIVE_LANGUAGE]||'en-US'"), 'microphone fallback must resolve the active language locale');
 
 const saveStart = inline.indexOf('const save=()=>');
 const saveEnd = inline.indexOf('\n};', saveStart);
