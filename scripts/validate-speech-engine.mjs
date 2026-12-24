@@ -38,6 +38,13 @@ const italian = engine.createUtterance('Buongiorno, come stai?', 'it', engine.se
 assert.equal(italian.lang, 'it-IT');
 assert.equal(italian.voice.lang, 'it-IT');
 
+assert.deepEqual(Array.from(engine.listVoices('fr'), v => v.lang), ['fr-FR']);
+assert.equal(engine.selectVoice('fr').lang, 'fr-FR');
+const french = engine.createUtterance('Bonjour, comment allez-vous ?', 'fr', engine.selectVoice('fr'), 0.82);
+assert.equal(french.lang, 'fr-FR');
+assert.equal(french.voice.lang, 'fr-FR');
+assert.equal(french.rate, 0.82);
+
 const safeFallback = engine.createUtterance('Hola', 'es', { name: 'Wrong', lang: 'en-US' }, 2);
 assert.equal(safeFallback.lang, 'es-ES', 'a mismatched voice must never override the requested language');
 assert.equal(safeFallback.voice, null);
@@ -70,4 +77,4 @@ for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], 
 }
 assert.equal(localeCore.createRecognition(null, 'it'), null);
 
-console.log('Speech engine passed browser facade, Spanish locale, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
+console.log('Speech engine passed browser facade, Spanish, Italian and French locales, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
