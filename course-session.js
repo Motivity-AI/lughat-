@@ -31,7 +31,8 @@
             throw new Error('Course ' + level + ' lesson ' + lesson.id + ' has invalid ' + pair[0] + ' data');
           }
         }
-        const vocabulary = lesson.w.map(item => item[0].trim().toLocaleLowerCase());
+        const normalizeChoice = value => value.normalize('NFKC').trim().toLocaleLowerCase();
+        const vocabulary = lesson.w.map(item => normalizeChoice(item[0]));
         if (new Set(vocabulary).size !== vocabulary.length) {
           throw new Error('Course ' + level + ' lesson ' + lesson.id + ' contains duplicate vocabulary');
         }
@@ -40,7 +41,7 @@
               typeof question[0] !== 'string' || !question[0].trim() ||
               !Array.isArray(question[1]) || question[1].length < 2 ||
               question[1].some(option => typeof option !== 'string' || !option.trim()) ||
-              new Set(question[1]).size !== question[1].length ||
+              new Set(question[1].map(normalizeChoice)).size !== question[1].length ||
               typeof question[2] !== 'string' || !question[2].trim() ||
               !question[1].includes(question[2]) ||
               typeof question[3] !== 'string' || !question[3].trim())) {
