@@ -129,7 +129,7 @@ L(20, "Au travail : organiser sa journée", [["une réunion","اجتماع"],["u
 L(21, "Comparer des produits et des services", [["meilleur","أفضل"],["moins cher","أقل سعراً"],["plus pratique","أكثر عملية"],["aussi confortable","مريح بالقدر نفسه"],["un avantage","ميزة"],["un inconvénient","عيب"],["la qualité","الجودة"],["un rapport qualité-prix","القيمة مقابل السعر"]], [["Ce modèle est moins cher que l’autre.","هذا الطراز أقل سعراً من الآخر."],["Cette application est plus pratique.","هذا التطبيق أكثر عملية."],["Le train est aussi confortable que le bus.","القطار مريح بقدر الحافلة."],["À mon avis, la qualité est meilleure.","في رأيي، الجودة أفضل."]], [["Moins cher signifie…",["أقل سعراً","أكثر سرعة","أعلى جودة"],"أقل سعراً","Moins يخفّض درجة الصفة، وcher يعني غالياً."],["Aussi… que exprime…",["المساواة","التفضيل الأعلى","السبب"],"المساواة","تُستخدم aussi مع الصفة للمقارنة المتساوية."],["Un inconvénient est…",["عيب","ميزة","نتيجة"],"عيب","هو جانب سلبي في خيار ما."],["Rapport qualité-prix؟",["القيمة مقابل السعر","موعد التسليم","خدمة العملاء"],"القيمة مقابل السعر","يقارن الجودة بالتكلفة."]]),
 L(22, "Exprimer son opinion et son accord", [["à mon avis","في رأيي"],["je pense que","أعتقد أن"],["je trouve que","أرى أن"],["je suis d’accord","أتفق"],["pas tout à fait","ليس تماماً"],["exactement","بالضبط"],["pourtant","مع ذلك"],["un point de vue","وجهة نظر"]], [["À mon avis, ce quartier est agréable.","في رأيي، هذا الحي لطيف."],["Je pense que nous devrions partir tôt.","أعتقد أننا ينبغي أن نغادر مبكراً."],["Je suis d’accord avec votre proposition.","أتفق مع اقتراحكم."],["Je ne suis pas tout à fait convaincu.","لست مقتنعاً تماماً."]], [["À mon avis introduit…",["رأياً شخصياً","أمراً","موعداً"],"رأياً شخصياً","تعبير يستخدم لتقديم وجهة النظر."],["Je suis d’accord؟",["أتفق","أرفض","أتردد"],"أتفق","صيغة مباشرة للتعبير عن الموافقة."],["Pas tout à fait تعني…",["ليس تماماً","بالتأكيد","مطلقاً"],"ليس تماماً","تعبير عن موافقة أو اقتناع جزئي."],["Pourtant relie…",["فكرتين متعارضتين","سبباً ونتيجة فقط","مكانين"],"فكرتين متعارضتين","تعني مع ذلك وتقدم مفارقة."]]),
 L(23, "Raconter une expérience récente", [["une expérience","تجربة"],["un séjour","إقامة"],["se souvenir de","يتذكر"],["rencontrer","يقابل"],["découvrir","يكتشف"],["inoubliable","لا يُنسى"],["finalement","في النهاية"],["ensuite","بعد ذلك"]], [["Pendant mon séjour, j’ai découvert un village magnifique.","خلال إقامتي اكتشفت قرية رائعة."],["J’ai rencontré des personnes très accueillantes.","قابلت أشخاصاً مضيافين جداً."],["Ensuite, nous avons visité le vieux port.","بعد ذلك زرنا الميناء القديم."],["Finalement, cette expérience était inoubliable.","في النهاية كانت هذه التجربة لا تُنسى."]], [["Un séjour désigne…",["إقامة","مقابلة","اكتشافاً"],"إقامة","Séjour هو الوقت الذي تقضيه في مكان."],["Ensuite indique…",["ترتيباً لاحقاً","سبباً","مقارنة"],"ترتيباً لاحقاً","تستخدم لتنظيم أحداث القصة."],["Se souvenir de signifie…",["يتذكر","ينسى","يصل"],"يتذكر","فعل انعكاسي يتبعه de."],["Inoubliable veut dire…",["لا يُنسى","قصير","مكلف"],"لا يُنسى","صفة لشيء يبقى في الذاكرة."]]),
-L(24, "Les pronoms y et en", [["y","هناك / إليه"],["en","منه / منها"],["penser à","يفكر في"],["aller à","يذهب إلى"],["avoir besoin de","يحتاج إلى"],["parler de","يتحدث عن"],["s’intéresser à","يهتم بـ"],["une destination","وجهة"]], [["Tu vas à Lyon ? Oui, j’y vais demain.","هل تذهب إلى ليون؟ نعم، أذهب إليها غداً."],["Tu as du pain ? Oui, j’en ai.","هل لديك خبز؟ نعم، لدي بعضه."],["Elle pense à son examen et elle y pense souvent.","تفكر في امتحانها وتفكر فيه كثيراً."],["Nous avons besoin de billets et nous en achetons deux.","نحتاج إلى تذاكر ونشتري اثنتين منها."]], [["Y remplace souvent un complément introduit par…",["à أو مكان","de فقط","par"],"à أو مكان","Y يحل غالباً محل à + شيء أو مكان."],["En remplace souvent…",["de + nom أو كمية","à + personne","فاعل الجملة"],"de + nom أو كمية","En يعود على اسم مسبوق بـ de أو على كمية."],["J’y vais تعني…",["أذهب إلى هناك","آخذ منه","أتحدث عنه"],"أذهب إلى هناك","Y يشير إلى مكان أو وجهة."],["J’en ai تعني…",["لدي بعضه","أذهب إليه","أفكر فيه"],"لدي بعضه","En يعوض الاسم أو الكمية المذكورة سابقاً."]]),
+L(24, "Les pronoms y et en", [["y","هناك / إليه"],["en","منه / منها"],["penser à","يفكر في"],["aller à","يذهب إلى"],["avoir besoin de","يحتاج إلى"],["parler de","يتحدث عن"],["s’intéresser à","يهتم بـ"],["une destination","وجهة"]], [["Tu vas à Lyon ? Oui, j’y vais demain.","هل تذهب إلى ليون؟ نعم، أذهب إليها غداً."],["Tu as du pain ? Oui, j’en ai.","هل لديك خبز؟ نعم، لدي بعضه."],["Cette question est difficile, mais j’y réfléchis encore.","تفكر في امتحانها وتفكر فيه كثيراً."],["Nous avons besoin de billets et nous en achetons deux.","نحتاج إلى تذاكر ونشتري اثنتين منها."]], [["Y remplace souvent un complément introduit par…",["à أو مكان","de فقط","par"],"à أو مكان","Y يحل غالباً محل à + شيء أو مكان."],["En remplace souvent…",["de + nom أو كمية","à + personne","فاعل الجملة"],"de + nom أو كمية","En يعود على اسم مسبوق بـ de أو على كمية."],["Dans «Nous y restons deux heures», que remplace «y» ?",["أذهب إلى هناك","آخذ منه","أتحدث عنه"],"أذهب إلى هناك","Y يشير إلى مكان أو وجهة."],["J’en ai تعني…",["لدي بعضه","أذهب إليه","أفكر فيه"],"لدي بعضه","En يعوض الاسم أو الكمية المذكورة سابقاً."]]),
 L(25, "Les obligations et les interdictions", [["être obligé de","مضطر إلى"],["il est interdit de","يُمنع"],["il est nécessaire de","من الضروري"],["avoir le droit de","يحق له"],["respecter","يحترم / يلتزم"],["une consigne","تعليمات"],["une autorisation","إذن"],["un règlement","لائحة / نظام"]], [["Je suis obligé de terminer ce rapport.","أنا مضطر إلى إنهاء هذا التقرير."],["Il est interdit de fumer ici.","يُمنع التدخين هنا."],["Vous avez le droit de demander une explication.","يحق لكم طلب توضيح."],["Il est nécessaire de respecter le règlement.","من الضروري الالتزام بالنظام."]], [["Il est interdit de exprime…",["منعاً","احتمالاً","تفضيلاً"],"منعاً","تستخدم لإعلان أن فعلاً غير مسموح."],["Avoir le droit de signifie…",["يحق له","يجب عليه","يُمنع عليه"],"يحق له","تدل على وجود إذن أو حق."],["Une consigne est…",["تعليمة","رحلة","فاتورة"],"تعليمة","توجيه ينبغي اتباعه."],["Obligé de est suivi de…",["مصدر الفعل","اسم مفعول دائماً","صفة مؤنثة"],"مصدر الفعل","بعد de يأتي مصدر الفعل."]]),
 L(26, "Au restaurant : expliquer un problème", [["une commande","طلب الطعام"],["un plat","طبق"],["une allergie","حساسية"],["sans gluten","خالٍ من الغلوتين"],["trop salé","مالح أكثر من اللازم"],["froid","بارد"],["se tromper","يخطئ"],["remplacer","يستبدل"]], [["Je crois qu’il y a une erreur dans la commande.","أعتقد أن هناك خطأ في الطلب."],["Ce plat est trop salé pour moi.","هذا الطبق مالح أكثر من اللازم بالنسبة لي."],["Je suis allergique aux noix.","لدي حساسية من المكسرات."],["Pourriez-vous le remplacer, s’il vous plaît ?","هل يمكنكم استبداله من فضلكم؟"]], [["Une allergie est…",["حساسية","فاتورة","وصفة"],"حساسية","رد فعل تحسسي تجاه مادة معينة."],["Trop salé signifie…",["مالح أكثر من اللازم","بارد جداً","غير مطهو"],"مالح أكثر من اللازم","Trop indique un degré excessif."],["Remplacer veut dire…",["يستبدل","يطلب","يدفع"],"يستبدل","يضع شيئاً آخر مكان الشيء الأول."],["Pourriez-vous le remplacer est…",["طلب مهذب","أمر حاد","وصف للماضي"],"طلب مهذب","الشرطية تجعل الطلب أكثر لطفاً."]]),
 L(27, "Les transports et les imprévus", [["une correspondance","رحلة ربط / تبديل"],["un quai","رصيف القطار"],["un retard","تأخير"],["une annulation","إلغاء"],["rater le train","يفوّت القطار"],["un billet aller-retour","تذكرة ذهاب وعودة"],["un remboursement","استرداد المبلغ"],["être en panne","متعطل"]], [["Notre train a trente minutes de retard.","قطارنا متأخر ثلاثين دقيقة."],["J’ai raté ma correspondance à Paris.","فاتتني رحلة الربط في باريس."],["Le bus est en panne depuis ce matin.","الحافلة متعطلة منذ هذا الصباح."],["Comment demander un remboursement ?","كيف أطلب استرداد المبلغ؟"]], [["Un quai est…",["رصيف القطار","مكتب التذاكر","مقعد الحافلة"],"رصيف القطار","المكان الذي يصعد منه المسافرون إلى القطار."],["Rater le train signifie…",["يفوّت القطار","يحجز القطار","يصل مبكراً"],"يفوّت القطار","Rater يعني عدم اللحاق بالموعد أو الوسيلة."],["Un remboursement est…",["استرداد المبلغ","غرامة","تذكرة جديدة"],"استرداد المبلغ","إعادة المال المدفوع."],["En panne décrit…",["عطلاً","ازدحاماً","طقساً سيئاً"],"عطلاً","يقال عن مركبة أو جهاز لا يعمل."]]),
@@ -197,8 +197,8 @@ L(54, "Inviter quelqu’un et répondre poliment", [
 ['Ça te dit de dîner avec nous samedi ?','ما رأيك أن تتناول العشاء معنا يوم السبت؟'],['Merci pour l’invitation, j’accepte avec plaisir.','شكراً على الدعوة، أقبل بسرور.'],['Je suis désolé, je ne suis pas disponible ce soir.','آسف، لست متاحاً هذا المساء.'],['Pourrions-nous proposer une autre date ?','هل يمكننا اقتراح موعد آخر؟']
 ], [
 ['«Ça te dit de…» sert à…',['اقتراح نشاط بطريقة ودية','رفض طلب رسمي','demander un prix'],'اقتراح نشاط بطريقة ودية','هذا التعبير شائع لاقتراح نشاط على شخص.'],
-['Décliner une invitation signifie…',['الاعتذار عن قبول دعوة','إرسال دعوة','تأكيد الحضور'],'الاعتذار عن قبول دعوة','Décliner تعني رفضاً مهذباً في هذا السياق.'],
-['«Avec plaisir» exprime…',['قبولاً سعيداً','غضباً','تردداً'],'قبولاً سعيداً','تستخدم العبارة للتعبير عن الموافقة بسرور.'],
+['Que fait-on lorsqu’on décline une invitation ?',['الاعتذار عن قبول دعوة','إرسال دعوة','تأكيد الحضور'],'الاعتذار عن قبول دعوة','Décliner تعني رفضاً مهذباً في هذا السياق.'],
+['Quelle formule marque une acceptation enthousiaste ?',['قبولاً سعيداً','غضباً','تردداً'],'قبولاً سعيداً','تستخدم العبارة للتعبير عن الموافقة بسرور.'],
 ['«Je ne suis pas disponible» signifie…',['لست متاحاً','أنا في الطريق','أنا متأكد'],'لست متاحاً','Disponible تعني متاحاً أو قادراً على الحضور.']
 ]),
 L(55, "Parler de ses tâches au travail", [
@@ -217,7 +217,7 @@ L(56, "Utiliser les services numériques", [
 ['Je n’arrive pas à me connecter à mon compte.','لا أستطيع تسجيل الدخول إلى حسابي.'],['Vous devez créer un mot de passe sécurisé.','يجب إنشاء كلمة مرور آمنة.'],['J’ai téléchargé le fichier en pièce jointe.','نزّلت الملف المرفق.'],['Pensez à mettre à jour votre application.','تذكروا تحديث تطبيقكم.']
 ], [
 ['Se connecter signifie…',['تسجيل الدخول','حذف الحساب','إيقاف الجهاز'],'تسجيل الدخول','Se connecter تعني الوصول إلى حساب أو خدمة.'],
-['Une pièce jointe est…',['ملف مرفق','كلمة مرور','صفحة رئيسية'],'ملف مرفق','Pièce jointe ملف يرسل مع رسالة إلكترونية.'],
+['Dans un courriel, comment appelle-t-on un document ajouté ?',['ملف مرفق','كلمة مرور','صفحة رئيسية'],'ملف مرفق','Pièce jointe ملف يرسل مع رسالة إلكترونية.'],
 ['Mettre à jour signifie…',['التحديث','إعادة البيع','إغلاق الحساب'],'التحديث','L’expression indique l’installation d’une version récente.'],
 ['Un code de vérification sert à…',['التحقق من الهوية أو العملية','تغيير اللغة','زيادة سرعة الإنترنت'],'التحقق من الهوية أو العملية','يستخدم الرمز للتأكد من صحة تسجيل الدخول أو الإجراء.']
 ]),
@@ -241,7 +241,7 @@ L(58, "Participer à une activité bénévole", [
 ['Une collecte consiste à…',['جمع تبرعات أو أشياء','بيع تذاكر','توزيع امتحانات'],'جمع تبرعات أو أشياء','Collecter signifie réunir des objets ou des contributions.'],
 ['Une association est…',['جمعية أو منظمة','محطة نقل','متجر إلكتروني'],'جمعية أو منظمة','Une association réunit des personnes autour d’un objectif commun.']
 ]),
-L(59, "Raconter une expérience récente", [
+L(59, "Présenter un souvenir marquant — عرض ذكرى مؤثرة", [
 ['une expérience','تجربة'],['la première fois','المرة الأولى'],['être impressionné par','ينبهر بـ'],['se sentir à l’aise','يشعر بالارتياح'],['faire connaissance avec','يتعرف على'],['un souvenir','ذكرى'],['avoir l’occasion de','تتاح له فرصة'],['apprendre quelque chose','يتعلم شيئاً']
 ], [
 ['C’était la première fois que je prenais le train seul.','كانت تلك المرة الأولى التي أستقل فيها القطار وحدي.'],['J’ai fait connaissance avec des personnes très gentilles.','تعرفت على أشخاص لطفاء جداً.'],['Je me suis senti à l’aise dès le début.','شعرت بالارتياح منذ البداية.'],['Cette expérience m’a beaucoup impressionné.','تركت هذه التجربة أثراً كبيراً في نفسي.']
@@ -256,7 +256,7 @@ L(60, "Comparer des solutions et faire un choix", [
 ], [
 ['Cette solution est moins chère que l’autre.','هذا الحل أقل تكلفة من الآخر.'],['Le train est plus pratique que la voiture en ville.','القطار أكثر عملية من السيارة داخل المدينة.'],['Cela dépend de votre budget et de vos besoins.','يعتمد ذلك على ميزانيتكم واحتياجاتكم.'],['Nous avons comparé les avantages et les inconvénients.','قارنّا المزايا والعيوب.']
 ], [
-['Un inconvénient est…',['عيب أو جانب سلبي','ميزة إضافية','نتيجة مؤكدة'],'عيب أو جانب سلبي','Inconvénient désigne un aspect défavorable.'],
+['Quel terme désigne le côté défavorable d’une option ?',['عيب أو جانب سلبي','ميزة إضافية','نتيجة مؤكدة'],'عيب أو جانب سلبي','Inconvénient désigne un aspect défavorable.'],
 ['«Moins cher que» exprime…',['سعراً أقل مقارنة بشيء آخر','سعراً أعلى','السعر نفسه'],'سعراً أقل مقارنة بشيء آخر','Moins… que sert à établir une comparaison d’infériorité.'],
 ['«Cela dépend de» signifie…',['يعتمد ذلك على','أنا متأكد من','لا علاقة له بـ'],'يعتمد ذلك على','Cette expression introduit le facteur qui influence une situation.'],
 ['Comparer des solutions aide à…',['اختيار الأنسب','تجاهل الاحتياجات','تجنب المعلومات'],'اختيار الأنسب','La comparaison permet d’évaluer les points positifs et négatifs.']
@@ -301,7 +301,7 @@ L(64, "Réserver une chambre d’hôtel", [
 ['Une chambre double est prévue pour…',['deux personnes','une seule personne','six personnes'],'deux personnes','Une chambre double comporte généralement un lit pour deux personnes.'],
 ['«Compris dans le prix» signifie…',['مشمول في السعر','يُدفع مرتين','غير متوفر'],'مشمول في السعر','Compris indique que le service est inclus.'],
 ['Libérer la chambre signifie…',['إخلاء الغرفة','حجز الغرفة','تنظيف الغرفة'],'إخلاء الغرفة','Le client doit quitter la chambre avant l’heure indiquée.'],
-['Un séjour désigne…',['مدة الإقامة','وسيلة النقل','نوع الطعام'],'مدة الإقامة','Séjour désigne le temps passé dans un lieu.']
+['Dans un contexte hôtelier, que couvre le mot «séjour» ?',['مدة الإقامة','وسيلة النقل','نوع الطعام'],'مدة الإقامة','Séjour désigne le temps passé dans un lieu.']
 ]),
 L(65, "Acheter un billet et comprendre les horaires", [
 ['un aller simple','ذهاب فقط'],['un aller-retour','ذهاب وإياب'],['un tarif réduit','سعر مخفض'],['un quai','رصيف محطة'],['l’heure de départ','وقت المغادرة'],['l’heure d’arrivée','وقت الوصول'],['un billet électronique','تذكرة إلكترونية'],['un justificatif','إثبات']
@@ -309,9 +309,9 @@ L(65, "Acheter un billet et comprendre les horaires", [
 ['Je voudrais un aller-retour pour Lyon.','أريد تذكرة ذهاب وإياب إلى ليون.'],['Le train part du quai numéro quatre.','ينطلق القطار من الرصيف رقم أربعة.'],['Le tarif réduit est réservé aux étudiants.','السعر المخفض مخصص للطلاب.'],['Vous recevrez votre billet électronique par courriel.','ستتلقون تذكرتكم الإلكترونية عبر البريد الإلكتروني.']
 ], [
 ['Un aller simple comprend…',['رحلة باتجاه واحد','رحلة ذهاب وإياب','رحلتين دوليتين'],'رحلة باتجاه واحد','Simple indique un trajet sans retour inclus.'],
-['Un quai est…',['رصيف محطة','مكتب تذاكر','مقعد في القطار'],'رصيف محطة','Le quai est l’endroit où les voyageurs attendent le train.'],
+['À la gare, où attend-on avant de monter dans le train ?',['رصيف محطة','مكتب تذاكر','مقعد في القطار'],'رصيف محطة','Le quai est l’endroit où les voyageurs attendent le train.'],
 ['Un tarif réduit est…',['سعراً مخفضاً','سعراً مضاعفاً','رسماً إضافياً'],'سعراً مخفضاً','Réduit signifie diminué ou moins élevé.'],
-['Un justificatif sert à…',['إثبات معلومة أو حق','حجز مطعم','تغيير موعد القطار'],'إثبات معلومة أو حق','Un justificatif est un document qui prouve une situation.']
+['Pourquoi l’administration demande-t-elle un justificatif ?',['إثبات معلومة أو حق','حجز مطعم','تغيير موعد القطار'],'إثبات معلومة أو حق','Un justificatif est un document qui prouve une situation.']
 ]),
 L(66, "Exprimer ses goûts et ses préférences", [
 ['préférer','يفضل'],['avoir un faible pour','يميل إلى / يحب كثيراً'],['ne pas supporter','لا يطيق'],['être passionné par','شغوف بـ'],['ça me plaît','يعجبني ذلك'],['à mon goût','حسب ذوقي'],['plutôt','بالأحرى'],['avoir envie de','يرغب في']
@@ -328,7 +328,7 @@ L(67, "Parler de ses projets et de ses intentions", [
 ], [
 ['J’ai l’intention de suivre un cours de français.','أنوي متابعة دورة في اللغة الفرنسية.'],['Nous prévoyons de déménager l’année prochaine.','نخطط للانتقال إلى منزل آخر العام القادم.'],['Elle se prépare à passer son examen.','تستعد لأداء امتحانها.'],['J’espère réussir à terminer le projet à temps.','آمل أن أنجح في إنهاء المشروع في الوقت المحدد.']
 ], [
-['Avoir l’intention de exprime…',['نية','ذكرى','شرطاً مستحيلاً'],'نية','L’expression indique ce qu’une personne compte faire.'],
+['Quelle locution introduit un projet personnel ?',['نية','ذكرى','شرطاً مستحيلاً'],'نية','L’expression indique ce qu’une personne compte faire.'],
 ['À long terme signifie…',['على المدى الطويل','في اللحظة نفسها','في الماضي'],'على المدى الطويل','Elle situe un objectif dans une période éloignée.'],
 ['Se préparer à signifie…',['الاستعداد لـ','التخلي عن','التأخر عن'],'الاستعداد لـ','Le verbe préparer indique une mise en condition avant une action.'],
 ['Réussir à signifie…',['النجاح في','المحاولة دون نتيجة','رفض القيام بـ'],'النجاح في','Réussir à est suivi d’un infinitif ou d’un nom selon le contexte.']
@@ -359,7 +359,7 @@ L(70, "Réduire les déchets au quotidien", [
 ['J’utilise un sac réutilisable pour faire les courses.','أستخدم كيساً قابلاً لإعادة الاستخدام للتسوق.'],['Acheter en vrac permet de réduire les emballages.','يساعد الشراء السائب على تقليل العبوات.'],['Nous réparons les objets au lieu de les jeter.','نصلح الأشياء بدلاً من رميها.'],['Économiser l’eau est une habitude écologique importante.','توفير المياه عادة بيئية مهمة.']
 ], [
 ['Acheter en vrac signifie…',['الشراء دون عبوات فردية كثيرة','الشراء عبر الإنترنت','الشراء بكميات صغيرة معبأة'],'الشراء دون عبوات فردية كثيرة','En vrac désigne des produits vendus sans emballage individuel.'],
-['Réutilisable signifie…',['قابل لإعادة الاستخدام','مخصص للاستعمال مرة واحدة','غير قابل للإصلاح'],'قابل لإعادة الاستخدام','On peut utiliser l’objet plusieurs fois.'],
+['Quel adjectif qualifie un objet que l’on peut employer plusieurs fois ?',['قابل لإعادة الاستخدام','مخصص للاستعمال مرة واحدة','غير قابل للإصلاح'],'قابل لإعادة الاستخدام','On peut utiliser l’objet plusieurs fois.'],
 ['«Au lieu de» introduit…',['بديلاً عن شيء','سبباً مؤكداً','مكاناً بعيداً'],'بديلاً عن شيء','L’expression compare deux actions et indique celle qu’on choisit.'],
 ['Une habitude écologique vise à…',['تقليل الأثر على البيئة','زيادة النفايات','إهدار الموارد'],'تقليل الأثر على البيئة','Elle favorise des gestes qui protègent les ressources et l’environnement.']
 ])
@@ -410,7 +410,7 @@ L(75, "Comparer des personnes et des façons de faire", [
 ], [
 ['Cette méthode est aussi efficace que l’autre.','هذه الطريقة فعّالة بقدر الأخرى.'],['Le bus est moins rapide que le métro.','الحافلة أبطأ من المترو.'],['C’est le meilleur choix pour notre budget.','هذا أفضل اختيار لميزانيتنا.'],['Leur manière de travailler est différente de la nôtre.','طريقتهم في العمل مختلفة عن طريقتنا.']
 ], [
-['«Aussi… que» exprime…',['مساواة في المقارنة','اختلافاً total','une obligation'],'مساواة في المقارنة','La structure compare deux éléments au même degré.'],
+['Comment interpréter la comparaison «aussi efficace que» ?',['مساواة في المقارنة','اختلافاً total','une obligation'],'مساواة في المقارنة','La structure compare deux éléments au même degré.'],
 ['«Le meilleur» est…',['صيغة تفضيل','صيغة نفي','ضمير مفعول'],'صيغة تفضيل','Meilleur est le comparatif irrégulier de bon.'],
 ['«Moins rapide que» signifie…',['أقل سرعة من','أكثر سرعة من','بنفس سرعة'],'أقل سرعة من','Moins… que exprime une infériorité.'],
 ['Efficace décrit quelque chose qui…',['يحقق نتيجة جيدة','يستغرق وقتاً بلا فائدة','لا يعمل'],'يحقق نتيجة جيدة','Efficace signifie qui produit l’effet attendu.']
@@ -421,7 +421,7 @@ L(76, "Parler de son enfance et de ses souvenirs", [
 ['Quand j’étais enfant, je jouais souvent dehors.','عندما كنت طفلاً، كنت ألعب في الخارج كثيراً.'],['Je me souviens de notre ancienne maison.','أتذكر منزلنا القديم.'],['À l’époque, nous passions les vacances chez nos grands-parents.','في ذلك الوقت كنا نقضي العطلات عند أجدادنا.'],['Mon frère avait l’habitude de construire des jouets.','كان أخي معتاداً على صنع الألعاب.']
 ], [
 ['L’enfance est…',['مرحلة الطفولة','مرحلة التقاعد','مرحلة الدراسة الجامعية'],'مرحلة الطفولة','L’enfance est la période où l’on est enfant.'],
-['«Se souvenir de» signifie…',['يتذكر','ينسى','يتخيل'],'يتذكر','Le verbe pronominal exprime le souvenir.'],
+['Quelle expression signifie garder un événement en mémoire ?',['يتذكر','ينسى','يتخيل'],'يتذكر','Le verbe pronominal exprime le souvenir.'],
 ['«À l’époque» situe…',['فترة في الماضي','موعداً في المستقبل','مكاناً محدداً'],'فترة في الماضي','L’expression renvoie à une période déjà évoquée.'],
 ['«Avoir l’habitude de» exprime…',['عادة متكررة','أمراً لمرة واحدة','منعاً'],'عادة متكررة','La structure décrit une action habituelle.']
 ]),
@@ -552,7 +552,7 @@ L(89, "Comprendre les règles dans les lieux publics", [
 ], [
 ['Il est interdit de stationner devant cette entrée.','يُمنع الوقوف أمام هذا المدخل.'],['Il est obligatoire de présenter un billet.','من الإلزامي إبراز تذكرة.'],['Merci de respecter la file d’attente.','يرجى احترام طابور الانتظار.'],['Cet espace est réservé aux familles.','هذه المساحة مخصصة للعائلات.']
 ], [
-['«Il est interdit de» exprime…',['منعاً','اقتراحاً','تفضيلاً'],'منعاً','La structure indique qu’une action n’est pas autorisée.'],
+['Quelle tournure formule une interdiction générale ?',['منعاً','اقتراحاً','تفضيلاً'],'منعاً','La structure indique qu’une action n’est pas autorisée.'],
 ['«Il est obligatoire de» exprime…',['إلزاماً','اختياراً','احتمالاً ضعيفاً'],'إلزاماً','Obligatoire indique une règle à respecter.'],
 ['Une file d’attente est…',['طابور انتظار','مخرج طوارئ','مكتب استقبال'],'طابور انتظار','Les personnes attendent les unes derrière les autres.'],
 ['Un espace réservé est…',['مكان مخصص لفئة معينة','مكان مغلق نهائياً','مكان بلا قواعد'],'مكان مخصص لفئة معينة','Réservé indique que l’espace est destiné à certains usagers.']
@@ -571,11 +571,11 @@ L(90, "Préparer un programme pour le week-end", [
 L(91, "Parler de la santé et prendre un rendez-vous", [
 ['un cabinet médical','عيادة طبية'],['un médecin généraliste','طبيب عام'],['prendre rendez-vous','يحجز موعداً'],['un symptôme','عَرَض'],['avoir mal à','يشعر بألم في'],['une ordonnance','وصفة طبية'],['se reposer','يستريح'],['un traitement','علاج']
 ], [
-['Je voudrais prendre rendez-vous avec un médecin généraliste.','أود حجز موعد مع طبيب عام.'],['J’ai mal à la gorge depuis hier.','أشعر بألم في الحلق منذ الأمس.'],['Le médecin m’a donné une ordonnance.','أعطاني الطبيب وصفة طبية.'],['Il faut se reposer pendant quelques jours.','يجب الراحة لبضعة أيام.']
+['Je voudrais prendre rendez-vous avec un médecin généraliste.','أود حجز موعد مع طبيب عام.'],['J’ai mal à la gorge depuis hier.','أشعر بألم في الحلق منذ الأمس.'],['Après l’examen, le médecin a expliqué le traitement à suivre.','أعطاني الطبيب وصفة طبية.'],['Il faut se reposer pendant quelques jours.','يجب الراحة لبضعة أيام.']
 ], [
 ['Un symptôme est…',['عَرَض','موعد','دواء'],'عَرَض','Un symptôme est un signe qui peut indiquer un problème de santé.'],
 ['Une ordonnance est…',['وصفة طبية','بطاقة هوية','facture'],'وصفة طبية','Le médecin peut rédiger une ordonnance pour un traitement.'],
-['«Avoir mal à la gorge» signifie…',['الشعور بألم في الحلق','الشعور بالجوع','الشعور بالبرد'],'الشعور بألم في الحلق','Avoir mal à indique une douleur dans une partie du corps.'],
+['Quelle expression décrit une douleur ressentie dans la gorge ?',['الشعور بألم في الحلق','الشعور بالجوع','الشعور بالبرد'],'الشعور بألم في الحلق','Avoir mal à indique une douleur dans une partie du corps.'],
 ['Un médecin généraliste est…',['طبيباً عاماً','صيدلياً','ممرضاً مدرسياً'],'طبيباً عاماً','Il prend en charge les problèmes de santé courants.']
 ]),
 L(92, "Comprendre les consignes et les notices", [
@@ -611,7 +611,7 @@ L(94, "Décrire un objet et expliquer son fonctionnement", [
 L(95, "Parler de l’environnement et des gestes quotidiens", [
 ['trier les déchets','يفرز النفايات'],['recycler le papier','يعيد تدوير الورق'],['économiser l’eau','يوفر الماء'],['réduire sa consommation','يقلل استهلاكه'],['les transports en commun','وسائل النقل العام'],['un sac réutilisable','كيس قابل لإعادة الاستخدام'],['la pollution','التلوث'],['protéger la nature','يحمي الطبيعة']
 ], [
-['Nous trions les déchets à la maison.','نفرز النفايات في المنزل.'],['Prendre le bus permet de réduire l’usage de la voiture.','يساعد ركوب الحافلة على تقليل استخدام السيارة.'],['J’utilise un sac réutilisable pour faire les courses.','أستخدم كيساً قابلاً لإعادة الاستخدام للتسوق.'],['Économiser l’eau est un geste simple pour protéger la nature.','توفير الماء سلوك بسيط لحماية الطبيعة.']
+['Nous compostons les épluchures et séparons le verre.','نفرز النفايات في المنزل.'],['Prendre le bus permet de réduire l’usage de la voiture.','يساعد ركوب الحافلة على تقليل استخدام السيارة.'],['Je prends des bocaux pour acheter certains produits en vrac.','أستخدم كيساً قابلاً لإعادة الاستخدام للتسوق.'],['Économiser l’eau est un geste simple pour protéger la nature.','توفير الماء سلوك بسيط لحماية الطبيعة.']
 ], [
 ['Trier les déchets signifie…',['فرز النفايات','خلط كل النفايات','brûler les déchets'],'فرز النفايات','Trier consiste à séparer les déchets selon leur catégorie.'],
 ['Un sac réutilisable peut être…',['استخدامه مرات عديدة','utilisé une seule fois','jeté avant les courses'],'استخدامه مرات عديدة','Réutilisable signifie qu’on peut l’utiliser de nouveau.'],
@@ -625,7 +625,7 @@ L(96, "Exprimer une possibilité, une obligation et un conseil", [
 ], [
 ['«Il faut» exprime…',['ضرورة أو إلزاماً','une préférence','un souvenir'],'ضرورة أو إلزاماً','Il faut introduit une nécessité.'],
 ['«On devrait» sert souvent à donner…',['نصيحة','un ordre passé','une date'],'نصيحة','Le conditionnel devrait permet de formuler un conseil.'],
-['«Avoir le droit de» signifie…',['يحق له أن','يُمنع من','يُجبر على'],'يحق له أن','Cette expression indique une permission ou un droit.'],
+['Quelle expression indique qu’une action est autorisée ?',['يحق له أن','يُمنع من','يُجبر على'],'يحق له أن','Cette expression indique une permission ou un droit.'],
 ['«Éviter de» signifie…',['تجنب القيام بـ','commencer immédiatement','être obligé de'],'تجنب القيام بـ','Éviter consiste à ne pas faire quelque chose.']
 ]),
 L(97, "Raconter un incident et expliquer ce qui s’est passé", [
@@ -666,7 +666,7 @@ L(100, "Réviser les acquis et communiquer dans des situations courantes", [
 ['Mettre en pratique signifie…',['التطبيق العملي','mémoriser sans utiliser','supprimer'],'التطبيق العملي','On utilise concrètement ce qu’on a appris.'],
 ['Demander une précision signifie…',['طلب توضيح','donner un ordre','changer de sujet'],'طلب توضيح','Une précision apporte un détail qui rend une information plus claire.'],
 ['Reformuler une phrase consiste à…',['إعادة صياغتها','la répéter sans changement uniquement','la supprimer'],'إعادة صياغتها','Reformuler signifie exprimer la même idée autrement.'],
-['Faire le bilan signifie…',['تقييم الحصيلة','commencer sans regarder','oublier les résultats'],'تقييم الحصيلة','Faire le bilan consiste à examiner les résultats et les progrès.']
+['À la fin d’un parcours, que signifie faire le bilan ?',['تقييم الحصيلة','commencer sans regarder','oublier les résultats'],'تقييم الحصيلة','Faire le bilan consiste à examiner les résultats et les progrès.']
 ])
 
 
