@@ -414,7 +414,7 @@ L(40, 'Proyecto A1: comunicarme en situaciones cotidianas — مشروع A1: ا�
 ], [
   ['ما العبارة المناسبة لطلب معلومات؟',['¿Puede ayudarme, por favor?','Tengo una camisa azul','Son las tres'],'¿Puede ayudarme, por favor?','هذه صيغة مهذبة لطلب المساعدة أو المعلومات.'],
   ['«Un kilo de arroz» تستخدم عند…',['شراء كمية من الطعام','السؤال عن الوقت','وصف المشاعر'],'شراء كمية من الطعام','Kilo وحدة وزن تستخدم عند التسوق.'],
-  ['«A la derecha» تعني…',['إلى اليمين','إلى اليسار','إلى الأمام'],'إلى اليمين','Derecha تعني اليمين.'],
+  ['Si la farmacia está a la derecha, ¿hacia dónde debes girar?',['إلى اليمين','إلى اليسار','إلى الأمام'],'إلى اليمين','Derecha تعني اليمين.'],
   ['أي عبارة تنهي المحادثة بأدب؟',['Gracias por la información. ¡Hasta luego!','¿Cuánto cuesta?','Estoy en casa.'],'Gracias por la información. ¡Hasta luego!','الشكر ثم الوداع طريقة مناسبة لإنهاء محادثة يومية.']
 ])
 ,
@@ -768,7 +768,7 @@ L(74, 'La música y la cultura — الموسيقى والثقافة', [
 L(75, 'Alojarse y reservar — الإقامة والحجز', [
   ['alojarse','يقيم'], ['reservar una habitación','يحجز غرفة'], ['la habitación doble','غرفة مزدوجة'], ['la habitación individual','غرفة فردية'], ['la fecha de entrada','تاريخ الوصول'], ['la fecha de salida','تاريخ المغادرة'], ['el ascensor','المصعد'], ['el desayuno incluido','الإفطار مشمول']
 ], [
-  ['Quiero reservar una habitación doble.','أريد حجز غرفة مزدوجة.'], ['La fecha de entrada es el lunes.','تاريخ الوصول يوم الاثنين.'], ['¿Dónde está el ascensor?','أين المصعد؟'], ['¿Tiene el desayuno incluido?','هل الإفطار مشمول؟']
+  ['Quiero reservar una habitación doble.','أريد حجز غرفة مزدوجة.'], ['La fecha de entrada es el lunes.','تاريخ الوصول يوم الاثنين.'], ['¿Dónde está el ascensor?','أين المصعد؟'], ['¿El desayuno está incluido en el precio de la habitación?','هل يشمل سعر الغرفة وجبة الإفطار؟']
 ], [
   ['«Habitación doble» تعني…',['غرفة مزدوجة','غرفة فردية','غرفة صغيرة'],'غرفة مزدوجة','Doble تعني مزدوج أو لشخصين.'],
   ['«La fecha de salida» تعني…',['تاريخ المغادرة','تاريخ الوصول','تاريخ الحجز'],'تاريخ المغادرة','Salida هي المغادرة، وentrada هي الوصول.'],
@@ -935,7 +935,7 @@ L(91, 'Pedir y confirmar información — طلب المعلومات وتأكيد
   ['¿Podría decirme la dirección exacta?','هل يمكن أن تخبرني بالعنوان الدقيق؟'], ['Quiero confirmar la fecha de la reunión.','أريد تأكيد تاريخ الاجتماع.'], ['¿Está seguro de que la tienda está abierta?','هل أنت متأكد أن المتجر مفتوح؟'], ['Muchas gracias de antemano por su ayuda.','شكراً جزيلاً مقدماً على مساعدتك.']
 ], [
   ['«La dirección exacta» تعني…',['العنوان الدقيق','رقم الهاتف','التاريخ القديم'],'العنوان الدقيق','Dirección هي العنوان، وexacta تعني دقيق.'],
-  ['«Confirmar» تعني…',['يؤكد','يلغي','ينسى'],'يؤكد','Confirmar تعني التأكد من صحة الموعد أو المعلومة.'],
+  ['¿Qué haces para verificar que la fecha de una reunión es correcta?',['يؤكد','يلغي','ينسى'],'يؤكد','Confirmar تعني التأكد من صحة الموعد أو المعلومة.'],
   ['«¿Podría decirme…?» هي صيغة…',['مهذبة لطلب معلومة','لرفض دعوة','لإنهاء الطعام'],'مهذبة لطلب معلومة','Podría صيغة شرطية مهذبة من poder.'],
   ['«De antemano» تعني…',['مقدماً','لاحقاً','أبداً'],'مقدماً','De antemano تعني مسبقاً أو مقدماً.']
 ]),
