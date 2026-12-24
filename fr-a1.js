@@ -163,7 +163,7 @@ L(15, 'Le genre et le pluriel — التذكير والتأنيث والجمع',
 L(16, 'La maison et les pièces — المنزل والغرف', [
 ['la maison','المنزل'],['la cuisine','المطبخ'],['la chambre','غرفة النوم'],['le salon','غرفة المعيشة'],['la salle de bains','الحمّام'],['la porte','الباب'],['la fenêtre','النافذة'],['le jardin','الحديقة']
 ], [
-['La cuisine est près du salon.','المطبخ قريب من غرفة المعيشة.'],['Ma chambre a une grande fenêtre.','غرفة نومي بها نافذة كبيرة.'],['La salle de bains est propre.','الحمّام نظيف.'],['Les enfants jouent dans le jardin.','الأطفال يلعبون في الحديقة.']
+['La cuisine est près du salon.','المطبخ قريب من غرفة المعيشة.'],['Ma chambre a une grande fenêtre.','غرفة نومي بها نافذة كبيرة.'],['La salle de bains est propre.','الحمّام نظيف.'],['Le jardin donne sur une petite terrasse.','الأطفال يلعبون في الحديقة.']
 ], [
 ['أين نطبخ؟',['Dans la cuisine','Dans la chambre','Dans le jardin'],'Dans la cuisine','Cuisine تعني المطبخ.'],
 ['« Le salon » يعني…',['غرفة المعيشة','غرفة النوم','الحمّام'],'غرفة المعيشة','Salon هو غرفة المعيشة.'],
@@ -221,7 +221,7 @@ L(21, 'La famille et les proches — الأسرة والأقارب', [
 ], [
 ['« La mère » تعني…',['الأم','الأخت','الابنة'],'الأم','Mère هي الأم.'],
 ['كيف تقول «أخي»؟',['mon frère','ma sœur','mon père'],'mon frère','Frère اسم مذكر، ومع mon نقول mon frère.'],
-['« Les parents » تعني…',['الوالدان','الأطفال','الأصدقاء'],'الوالدان','Parents تعني الأب والأم معاً.'],
+['أي أفراد الأسرة تشير إليهم عبارة «les parents»؟',['الوالدان','الأطفال','الأصدقاء'],'الوالدان','Parents تعني الأب والأم معاً.'],
 ['« J’ai deux sœurs » تعني…',['لدي أختان','لدي أخوان','لدي ابنتان'],'لدي أختان','Deux تعني اثنين وsœurs تعني أخوات.']
 ]),
 L(22, 'La routine quotidienne — الروتين اليومي', [
@@ -244,12 +244,12 @@ L(23, 'Les repas et les aliments — الوجبات والأطعمة', [
 ['« Je voudrais de l’eau » تعني…',['أود بعض الماء','أنا أبيع الماء','الماء بارد'],'أود بعض الماء','Je voudrais صيغة مهذبة للتعبير عن الرغبة.'],
 ['متى يتناولون الغداء في المثال؟',['عند الظهر','في المساء','عند الفجر'],'عند الظهر','À midi تعني عند الظهر.']
 ]),
-L(24, 'Au café et au restaurant — في المقهى والمطعم', [
+L(24, 'Commander au restaurant — الطلب في المطعم', [
 ['la carte','قائمة الطعام'],['une table','طاولة'],['une réservation','حجز'],['commander','يطلب'],['l’addition','الفاتورة'],['un serveur','نادل'],['une boisson','مشروب'],['le pourboire','إكرامية']
 ], [
 ['Une table pour deux, s’il vous plaît.','طاولة لشخصين من فضلك.'],['Nous avons une réservation à huit heures.','لدينا حجز في الساعة الثامنة.'],['Je voudrais commander un café.','أود طلب قهوة.'],['L’addition, s’il vous plaît.','الفاتورة من فضلك.']
 ], [
-['« L’addition » تعني…',['الفاتورة','قائمة الطعام','الحجز'],'الفاتورة','Addition هي الفاتورة في المطعم.'],
+['أي وثيقة مالية يطلبها الزبون بعد تناول الطعام؟',['الفاتورة','قائمة الطعام','الحجز'],'الفاتورة','Addition هي الفاتورة في المطعم.'],
 ['كيف تطلب طاولة لشخصين؟',['Une table pour deux','Deux cafés à emporter','La carte, merci'],'Une table pour deux','Pour deux تعني لشخصين.'],
 ['« Commander » تعني…',['يطلب','يدفع','يحجز'],'يطلب','Commander تُستخدم لطلب الطعام أو الشراب.'],
 ['« Une réservation » هي…',['حجز','وجبة','إكرامية'],'حجز','Réservation تعني حجز طاولة أو موعد.']
@@ -382,7 +382,7 @@ L(36, 'Le verbe être au présent — تصريف être في المضارع', [
 L(37, 'Le verbe avoir au présent — تصريف avoir في المضارع', [
 ['j’ai','لديّ'],['tu as','لديك'],['il a','لديه'],['elle a','لديها'],['nous avons','لدينا'],['vous avez','لديكم / لديك'],['ils ont','لديهم'],['elles ont','لديهنّ']
 ], [
-['J’ai vingt ans.','عمري عشرون عاماً.'],['Tu as un nouveau téléphone.','لديك هاتف جديد.'],['Nous avons deux billets.','لدينا تذكرتان.'],['Ils ont beaucoup de travail.','لديهم الكثير من العمل.']
+['J’ai vingt ans.','عمري عشرون عاماً.'],['Tu as un nouveau téléphone.','لديك هاتف جديد.'],['Vous avez trois billets pour le spectacle.','لدينا تذكرتان.'],['Ils ont beaucoup de travail.','لديهم الكثير من العمل.']
 ], [
 ['ما معنى «J’ai vingt ans»؟',['عمري عشرون عاماً','لدي عشرون كتاباً','أنا في العشرين من الشهر'],'عمري عشرون عاماً','في الفرنسية يستخدم avoir للتعبير عن العمر.'],
 ['اختر التصريف مع nous.',['nous avons','nous avez','nous ont'],'nous avons','Avons هو تصريف avoir مع nous.'],
@@ -392,10 +392,10 @@ L(37, 'Le verbe avoir au présent — تصريف avoir في المضارع', [
 L(38, 'Les prépositions de lieu — حروف الجر المكانية', [
 ['dans','داخل / في'],['sur','على'],['sous','تحت'],['devant','أمام'],['derrière','خلف'],['entre','بين'],['à côté de','بجانب'],['en face de','مقابل']
 ], [
-['Le livre est sur la table.','الكتاب على الطاولة.'],['Le chat dort sous la chaise.','تنام القطة تحت الكرسي.'],['La banque est en face de la poste.','البنك مقابل مكتب البريد.'],['Le vélo est entre les deux voitures.','الدراجة بين السيارتين.']
+['Le dictionnaire est posé sur le bureau.','الكتاب على الطاولة.'],['Le chat dort sous la chaise.','تنام القطة تحت الكرسي.'],['La banque est en face de la poste.','البنك مقابل مكتب البريد.'],['Le vélo est entre les deux voitures.','الدراجة بين السيارتين.']
 ], [
 ['« Sous » تعني…',['تحت','فوق','أمام'],'تحت','Sous تدل على موقع أسفل شيء.'],
-['أين الكتاب في المثال؟',['على الطاولة','تحت الكرسي','داخل الحقيبة'],'على الطاولة','Sur la table تعني على الطاولة.'],
+['ما موضع الكتاب بالنسبة إلى الطاولة؟',['على الطاولة','تحت الكرسي','داخل الحقيبة'],'على الطاولة','Sur la table تعني على الطاولة.'],
 ['« En face de » تعني…',['مقابل','خلف','بين'],'مقابل','En face de تصف موقعاً مقابلاً لشيء آخر.'],
 ['« Entre » تعني…',['بين','داخل','بجانب'],'بين','Entre تستخدم لبيان الموقع بين عنصرين أو أكثر.']
 ]),
@@ -427,11 +427,11 @@ window.LESSONS_A1.push(
 L(41, 'Les jours et les dates — الأيام والتواريخ', [
 ['lundi','الاثنين'],['mardi','الثلاثاء'],['mercredi','الأربعاء'],['jeudi','الخميس'],['vendredi','الجمعة'],['samedi','السبت'],['dimanche','الأحد'],['la date','التاريخ']
 ], [
-['Nous avons un cours le lundi.','لدينا درس يوم الاثنين.'],['Le magasin est fermé le dimanche.','المتجر مغلق يوم الأحد.'],['Quelle est la date aujourd’hui ?','ما تاريخ اليوم؟'],['Mon anniversaire est le quinze juin.','عيد ميلادي في الخامس عشر من يونيو.']
+['Nous avons un cours le lundi.','لدينا درس يوم الاثنين.'],['Le magasin est fermé le dimanche.','المتجر مغلق يوم الأحد.'],['Nous sommes le quinze juin.','ما تاريخ اليوم؟'],['Mon anniversaire est le quinze juin.','عيد ميلادي في الخامس عشر من يونيو.']
 ], [
 ['« Mercredi » هو…',['الأربعاء','الخميس','الجمعة'],'الأربعاء','Mercredi هو يوم الأربعاء.'],
 ['أي يوم يأتي بعد vendredi؟',['samedi','jeudi','mardi'],'samedi','Samedi يأتي بعد vendredi.'],
-['كيف تسأل عن تاريخ اليوم؟',['Quelle est la date aujourd’hui ?','Quel âge as-tu ?','Où est la date ?'],'Quelle est la date aujourd’hui ?','هذه صيغة السؤال عن تاريخ اليوم.'],
+['أي سؤال يطلب معرفة تاريخ اليوم؟',['Quelle est la date aujourd’hui ?','Quel âge as-tu ?','Où est la date ?'],'Quelle est la date aujourd’hui ?','هذه صيغة السؤال عن تاريخ اليوم.'],
 ['« Le dimanche » تعني…',['يوم الأحد','يوم الاثنين','يوم السبت'],'يوم الأحد','Dimanche هو الأحد.']
 ]),
 L(42, 'Les mois et les anniversaires — الشهور وأعياد الميلاد', [
@@ -464,22 +464,22 @@ L(44, 'Les professions — المهن', [
 ['« Un cuisinier » هو…',['طاهٍ','بائع','طالب'],'طاهٍ','Cuisinier هو الشخص الذي يطبخ مهنياً.'],
 ['« Un professeur » تعني…',['أستاذ','طبيب','سائق'],'أستاذ','Professeur هو المعلم أو الأستاذ.']
 ]),
-L(45, 'Les lieux en ville — الأماكن في المدينة', [
+L(45, 'Se repérer dans le quartier — تحديد المواقع في الحي', [
 ['la mairie','مبنى البلدية'],['la poste','مكتب البريد'],['la banque','البنك'],['la pharmacie','الصيدلية'],['la gare','محطة القطار'],['le marché','السوق'],['le musée','المتحف'],['le parc','الحديقة العامة']
 ], [
-['La pharmacie est près de la banque.','الصيدلية قريبة من البنك.'],['Je vais à la poste pour envoyer une lettre.','أذهب إلى مكتب البريد لإرسال رسالة.'],['La gare est au centre-ville.','محطة القطار في وسط المدينة.'],['Les enfants jouent dans le parc.','يلعب الأطفال في الحديقة العامة.']
+['La poste se trouve derrière la mairie.','الصيدلية قريبة من البنك.'],['Je vais à la poste pour envoyer une lettre.','أذهب إلى مكتب البريد لإرسال رسالة.'],['Le musée se situe près de la rivière.','محطة القطار في وسط المدينة.'],['Les enfants jouent dans le parc.','يلعب الأطفال في الحديقة العامة.']
 ], [
-['« La gare » تعني…',['محطة القطار','الصيدلية','المتحف'],'محطة القطار','Gare هي محطة القطار.'],
-['أين يلعب الأطفال؟',['في الحديقة','في البنك','في البريد'],'في الحديقة','Dans le parc تعني في الحديقة العامة.'],
+['ما المرفق الذي تشير إليه كلمة «gare»؟',['محطة القطار','الصيدلية','المتحف'],'محطة القطار','Gare هي محطة القطار.'],
+['في أي مكان يلعب الأطفال بحسب الجملة؟',['في الحديقة','في البنك','في البريد'],'في الحديقة','Dans le parc تعني في الحديقة العامة.'],
 ['« La mairie » هي…',['مبنى البلدية','السوق','المحطة'],'مبنى البلدية','Mairie هي مقر إدارة البلدية.'],
 ['لماذا يذهب المتحدث إلى البريد؟',['لإرسال رسالة','لشراء دواء','لرؤية لوحة فنية'],'لإرسال رسالة','Envoyer une lettre تعني إرسال رسالة.']
 ]),
-L(46, 'Demander son chemin — السؤال عن الطريق', [
+L(46, 'Comprendre un itinéraire — فهم مسار الطريق', [
 ['à gauche','إلى اليسار'],['à droite','إلى اليمين'],['tout droit','إلى الأمام مباشرة'],['près de','قريب من'],['loin de','بعيد عن'],['au coin de','عند ناصية'],['traverser','يعبر'],['tourner','ينعطف']
 ], [
 ['Tournez à droite au prochain carrefour.','انعطف يميناً عند التقاطع القادم.'],['Continuez tout droit pendant cinq minutes.','واصل السير مباشرة خمس دقائق.'],['La banque est près de la gare.','البنك قريب من محطة القطار.'],['Traversez la rue avec prudence.','اعبر الشارع بحذر.']
 ], [
-['« À gauche » تعني…',['إلى اليسار','إلى اليمين','إلى الخلف'],'إلى اليسار','Gauche تعني اليسار.'],
+['عندما تسمع «à gauche»، إلى أي جهة تتجه؟',['إلى اليسار','إلى اليمين','إلى الخلف'],'إلى اليسار','Gauche تعني اليسار.'],
 ['ما معنى «tout droit»؟',['مباشرة إلى الأمام','إلى اليسار','إلى الخلف'],'مباشرة إلى الأمام','Tout droit تعني السير دون انعطاف.'],
 ['« Traverser la rue » تعني…',['عبور الشارع','إغلاق الشارع','تسمية الشارع'],'عبور الشارع','Traverser تعني العبور من جانب إلى آخر.'],
 ['« Loin de » تعني…',['بعيد عن','قريب من','داخل'],'بعيد عن','Loin de تدل على المسافة والبعد.']
@@ -507,11 +507,11 @@ L(48, 'Les goûts et les préférences — الأذواق والتفضيلات',
 L(49, 'La négation avec ne…pas — النفي باستخدام ne…pas', [
 ['ne…pas','لا / ليس'],['ne… jamais','لا… أبداً'],['ne… plus','لم يعد'],['ne… rien','لا شيء'],['ne… personne','لا أحد'],['oui','نعم'],['non','لا'],['pas du tout','أبداً / إطلاقاً']
 ], [
-['Je ne parle pas allemand.','أنا لا أتحدث الألمانية.'],['Il ne travaille jamais le dimanche.','هو لا يعمل يوم الأحد أبداً.'],['Nous ne mangeons plus ici.','لم نعد نأكل هنا.'],['Elle ne connaît personne dans cette ville.','هي لا تعرف أحداً في هذه المدينة.']
+['Je ne bois plus de café le soir.','أنا لا أتحدث الألمانية.'],['Il ne travaille jamais le dimanche.','هو لا يعمل يوم الأحد أبداً.'],['Nous ne mangeons plus ici.','لم نعد نأكل هنا.'],['Elle ne connaît personne dans cette ville.','هي لا تعرف أحداً في هذه المدينة.']
 ], [
 ['أين تأتي «pas» في النفي المعتاد؟',['بعد الفعل داخل ne…pas','قبل الفاعل دائماً','في نهاية الفقرة فقط'],'بعد الفعل داخل ne…pas','في المضارع يحيط ne وpas بالفعل المصرف.'],
 ['« Je ne parle pas » تعني…',['أنا لا أتحدث','أنا أتحدث كثيراً','أنا لا أسمع'],'أنا لا أتحدث','Ne…pas تنفي الفعل parler.'],
-['« Jamais » تعني…',['أبداً','دائماً','أحياناً'],'أبداً','Ne…jamais تنفي حدوث الفعل في أي وقت.'],
+['أي معنى زمني تضيفه «jamais» إلى الجملة المنفية؟',['أبداً','دائماً','أحياناً'],'أبداً','Ne…jamais تنفي حدوث الفعل في أي وقت.'],
 ['« Ne…plus » تعني…',['لم يعد','ليس بعد','لا أحد'],'لم يعد','Ne…plus تدل على توقف حالة أو فعل كان يحدث سابقاً.']
 ]),
 L(50, 'Les adjectifs et l’accord — الصفات والتوافق', [
@@ -536,15 +536,15 @@ L(51, 'Les aliments et les boissons — الأطعمة والمشروبات', [
 ], [
 ['« Le fromage » تعني…',['الجبن','الخبز','الأرز'],'الجبن','Fromage هو الجبن.'],
 ['ماذا تشرب في المثال؟',['الماء','العصير','الحليب'],'الماء','Un verre d’eau تعني كوب ماء.'],
-['« Les légumes » تعني…',['الخضروات','الفواكه','الحلويات'],'الخضروات','Légumes هي الخضروات.'],
+['ما المقصود بكلمة «légumes» عند الحديث عن الطعام؟',['الخضروات','الفواكه','الحلويات'],'الخضروات','Légumes هي الخضروات.'],
 ['« Le poulet » هو…',['الدجاج','السمك','اللحم البقري'],'الدجاج','Poulet تعني الدجاج.']
 ]),
 L(52, 'Au restaurant — في المطعم', [
 ['une table','طاولة'],['le menu','قائمة الطعام'],['commander','يطلب'],['l’addition','الحساب'],['un plat','طبق'],['une boisson','مشروب'],['délicieux / délicieuse','لذيذ / لذيذة'],['réserver','يحجز']
 ], [
-['Nous voudrions une table pour deux.','نود طاولة لشخصين.'],['Puis-je voir le menu, s’il vous plaît ?','هل يمكنني رؤية قائمة الطعام من فضلك؟'],['Je voudrais commander un plat de poisson.','أود طلب طبق سمك.'],['L’addition, s’il vous plaît.','الحساب من فضلك.']
+['Nous voudrions une table pour deux.','نود طاولة لشخصين.'],['Puis-je voir le menu, s’il vous plaît ?','هل يمكنني رؤية قائمة الطعام من فضلك؟'],['Je voudrais commander un plat de poisson.','أود طلب طبق سمك.'],['Pourriez-vous nous apporter la facture ?','الحساب من فضلك.']
 ], [
-['« L’addition » تعني…',['الحساب','قائمة الطعام','الحجز'],'الحساب','L’addition هي فاتورة المطعم.'],
+['في نهاية الوجبة، ماذا يطلب الزبون بعبارة «l’addition»؟',['الحساب','قائمة الطعام','الحجز'],'الحساب','L’addition هي فاتورة المطعم.'],
 ['كيف تطلب قائمة الطعام بأدب؟',['Puis-je voir le menu ?','Où est la gare ?','Je ne sais pas.'],'Puis-je voir le menu ?','هذه صيغة مهذبة لطلب رؤية القائمة.'],
 ['« Réserver une table » تعني…',['حجز طاولة','تنظيف طاولة','شراء طاولة'],'حجز طاولة','Réserver تعني إجراء حجز مسبق.'],
 ['« Délicieux » تعني…',['لذيذ','بارد','باهظ'],'لذيذ','Délicieux تصف الطعام أو الشراب بأنه شهي.']
@@ -559,12 +559,12 @@ L(53, 'Faire les courses — التسوق وشراء الاحتياجات', [
 ['« Acheter » تعني…',['يشتري','يبيع','يستعير'],'يشتري','Acheter هو فعل الشراء.'],
 ['« Faire les courses » تعني…',['التسوق للاحتياجات','ممارسة الرياضة','الذهاب للعمل'],'التسوق للاحتياجات','التعبير يشير إلى شراء حاجات المنزل والطعام.']
 ]),
-L(54, 'La maison et les pièces — المنزل والغرف', [
+L(54, 'Décrire un logement — وصف السكن', [
 ['une maison','منزل'],['un appartement','شقة'],['la cuisine','المطبخ'],['le salon','غرفة الجلوس'],['la chambre','غرفة النوم'],['la salle de bains','الحمّام'],['un balcon','شرفة'],['un jardin','حديقة']
 ], [
-['Mon appartement a deux chambres.','شقتي فيها غرفتا نوم.'],['Nous mangeons dans la cuisine.','نأكل في المطبخ.'],['Le salon est lumineux.','غرفة الجلوس مضيئة.'],['Les enfants jouent dans le jardin.','يلعب الأطفال في الحديقة.']
+['Mon appartement a deux chambres.','شقتي فيها غرفتا نوم.'],['Nous mangeons dans la cuisine.','نأكل في المطبخ.'],['Le salon est lumineux.','غرفة الجلوس مضيئة.'],['La salle de séjour donne sur un balcon.','يلعب الأطفال في الحديقة.']
 ], [
-['« La chambre » تعني…',['غرفة النوم','المطبخ','الشرفة'],'غرفة النوم','Chambre تعني غرفة، وتستخدم هنا لغرفة النوم.'],
+['أي غرفة في المنزل مخصصة للنوم؟',['غرفة النوم','المطبخ','الشرفة'],'غرفة النوم','Chambre تعني غرفة، وتستخدم هنا لغرفة النوم.'],
 ['أين يأكلون؟',['في المطبخ','في الحديقة','في الحمام'],'في المطبخ','Dans la cuisine تعني في المطبخ.'],
 ['« Un appartement » هو…',['شقة','منزل ريفي','حديقة'],'شقة','Appartement تعني شقة سكنية.'],
 ['« Lumineux » تعني…',['مضيء','ضيق','قديم'],'مضيء','Lumineux تصف مكاناً تصله الإضاءة.']
@@ -582,9 +582,9 @@ L(55, 'Les meubles et les objets — الأثاث والأغراض', [
 L(56, 'Les transports — وسائل النقل', [
 ['le bus','الحافلة'],['le train','القطار'],['le métro','المترو'],['un taxi','سيارة أجرة'],['un billet','تذكرة'],['un aller simple','ذهاب فقط'],['un aller-retour','ذهاب وإياب'],['un arrêt','موقف']
 ], [
-['Je prends le bus pour aller au travail.','أستقل الحافلة للذهاب إلى العمل.'],['Le train arrive à huit heures.','يصل القطار في الساعة الثامنة.'],['Je voudrais un billet aller-retour.','أريد تذكرة ذهاب وإياب.'],['L’arrêt de bus est devant la banque.','موقف الحافلة أمام البنك.']
+['Le tramway me dépose devant le bureau.','أستقل الحافلة للذهاب إلى العمل.'],['Le train arrive à huit heures.','يصل القطار في الساعة الثامنة.'],['Je voudrais un billet aller-retour.','أريد تذكرة ذهاب وإياب.'],['L’arrêt de bus est devant la banque.','موقف الحافلة أمام البنك.']
 ], [
-['« Un billet » تعني…',['تذكرة','حقيبة','مقعد'],'تذكرة','Billet تعني تذكرة سفر أو دخول.'],
+['ما الوثيقة التي يحتاج إليها المسافر للصعود إلى القطار؟',['تذكرة','حقيبة','مقعد'],'تذكرة','Billet تعني تذكرة سفر أو دخول.'],
 ['ما معنى «aller-retour»؟',['ذهاب وإياب','ذهاب فقط','رحلة مجانية'],'ذهاب وإياب','Aller-retour تذكرة للذهاب والعودة.'],
 ['بماذا يذهب إلى العمل؟',['بالحافلة','بالقطار','بسيارة أجرة'],'بالحافلة','Je prends le bus تعني أستقل الحافلة.'],
 ['« Un arrêt » هو…',['موقف','محطة طعام','مطار'],'موقف','Arrêt هو مكان توقف وسيلة النقل.']
@@ -595,38 +595,38 @@ L(57, 'Acheter un billet — شراء تذكرة', [
 ['À quelle heure est le prochain train ?','في أي ساعة ينطلق القطار القادم؟'],['Le départ est prévu à neuf heures.','المغادرة مقررة في التاسعة.'],['Combien coûte un billet pour Lyon ?','كم سعر تذكرة إلى ليون؟'],['Il reste deux sièges disponibles.','ما زال هناك مقعدان متاحان.']
 ], [
 ['« Un départ » تعني…',['مغادرة','وصول','توقف'],'مغادرة','Départ هو وقت أو حدث الانطلاق.'],
-['كيف تسأل عن السعر؟',['Combien coûte… ?','Où habitez-vous ?','Quel jour sommes-nous ?'],'Combien coûte… ?','Combien coûte تسأل عن تكلفة شيء.'],
+['أي سؤال يُستخدم لمعرفة ثمن التذكرة؟',['Combien coûte… ?','Où habitez-vous ?','Quel jour sommes-nous ?'],'Combien coûte… ?','Combien coûte تسأل عن تكلفة شيء.'],
 ['« Disponible » تعني…',['متاح','ممتلئ','متأخر'],'متاح','Disponible تعني أن الشيء متوفر.'],
 ['« Une arrivée » تعني…',['وصول','مغادرة','حجز'],'وصول','Arrivée هي الوصول إلى الوجهة.']
 ]),
 L(58, 'Les vêtements — الملابس', [
 ['un pantalon','بنطال'],['une chemise','قميص'],['une robe','فستان'],['une jupe','تنورة'],['des chaussures','أحذية'],['un manteau','معطف'],['la taille','المقاس'],['essayer','يجرّب / يقيس']
 ], [
-['Je cherche une chemise blanche.','أبحث عن قميص أبيض.'],['Cette robe est très jolie.','هذا الفستان جميل جداً.'],['Puis-je essayer ce pantalon ?','هل يمكنني قياس هذا البنطال؟'],['Vous avez cette veste en quelle taille ?','بأي مقاس لديكم هذه السترة؟']
+['Je cherche une chemise blanche.','أبحث عن قميص أبيض.'],['Cette veste en lin convient à la saison.','هذا الفستان جميل جداً.'],['Puis-je essayer ce pantalon ?','هل يمكنني قياس هذا البنطال؟'],['Vous avez cette veste en quelle taille ?','بأي مقاس لديكم هذه السترة؟']
 ], [
-['« Une robe » تعني…',['فستان','قميص','معطف'],'فستان','Robe هي الفستان.'],
+['أي قطعة ملابس نسائية تشير إليها كلمة «robe»؟',['فستان','قميص','معطف'],'فستان','Robe هي الفستان.'],
 ['كيف تطلب تجربة البنطال؟',['Puis-je essayer ce pantalon ?','Puis-je payer demain ?','Où est le bus ?'],'Puis-je essayer ce pantalon ?','Essayer تعني تجربة أو قياس الملابس.'],
 ['« La taille » تعني في متجر الملابس…',['المقاس','اللون','السعر'],'المقاس','Taille تشير إلى مقاس الملابس.'],
 ['« Des chaussures » تعني…',['أحذية','قبعات','جوارب'],'أحذية','Chaussures هي الأحذية.']
 ]),
-L(59, 'La météo et les saisons — الطقس والفصول', [
+L(59, 'Décrire le climat quotidien — وصف الطقس اليومي', [
 ['le temps','الطقس'],['il fait chaud','الجو حار'],['il fait froid','الجو بارد'],['il pleut','إنها تمطر'],['il neige','تتساقط الثلوج'],['le printemps','الربيع'],['l’été','الصيف'],['l’hiver','الشتاء']
 ], [
-['Aujourd’hui, il fait très chaud.','الجو حار جداً اليوم.'],['En hiver, il neige parfois.','في الشتاء تتساقط الثلوج أحياناً.'],['Il pleut depuis ce matin.','إنها تمطر منذ هذا الصباح.'],['Le printemps est ma saison préférée.','الربيع فصلي المفضل.']
+['La température dépasse trente degrés cet après-midi.','الجو حار جداً اليوم.'],['Le vent souffle fort en montagne.','في الشتاء تتساقط الثلوج أحياناً.'],['Il pleut depuis ce matin.','إنها تمطر منذ هذا الصباح.'],['Le printemps est ma saison préférée.','الربيع فصلي المفضل.']
 ], [
 ['« Il fait froid » تعني…',['الجو بارد','الجو حار','الجو مشمس'],'الجو بارد','Froid تعني بارد.'],
 ['في أي فصل تتساقط الثلوج في المثال؟',['الشتاء','الصيف','الربيع'],'الشتاء','Hiver تعني الشتاء.'],
-['« Il pleut » تعني…',['إنها تمطر','إنها تثلج','إنها تشرق'],'إنها تمطر','Pleuvoir هو فعل هطول المطر.'],
+['ما حالة الطقس التي تصفها الجملة «il pleut»؟',['إنها تمطر','إنها تثلج','إنها تشرق'],'إنها تمطر','Pleuvoir هو فعل هطول المطر.'],
 ['« Le printemps » هو…',['الربيع','الخريف','الصيف'],'الربيع','Printemps هو فصل الربيع.']
 ]),
 L(60, 'Les verbes pronominaux et la routine — الأفعال الانعكاسية والروتين', [
 ['se réveiller','يستيقظ'],['se lever','ينهض'],['se laver','يغتسل'],['s’habiller','يرتدي ملابسه'],['se coucher','يذهب إلى الفراش'],['se dépêcher','يسرع'],['se promener','يتمشى'],['se préparer','يستعد']
 ], [
-['Je me réveille à sept heures.','أستيقظ في الساعة السابعة.'],['Elle se lave avant le petit-déjeuner.','تغتسل قبل الإفطار.'],['Nous nous promenons après le dîner.','نتمشى بعد العشاء.'],['Ils se couchent tôt pendant la semaine.','يذهبون إلى الفراش مبكراً خلال الأسبوع.']
+['Elle se réveille avant le lever du soleil.','أستيقظ في الساعة السابعة.'],['Elle se lave avant le petit-déjeuner.','تغتسل قبل الإفطار.'],['Nous nous promenons après le dîner.','نتمشى بعد العشاء.'],['Ils se couchent tôt pendant la semaine.','يذهبون إلى الفراش مبكراً خلال الأسبوع.']
 ], [
-['« Se réveiller » تعني…',['يستيقظ','ينام','يأكل'],'يستيقظ','Se réveiller هو الاستيقاظ من النوم.'],
+['أي فعل يصف الانتقال من النوم إلى اليقظة؟',['يستيقظ','ينام','يأكل'],'يستيقظ','Se réveiller هو الاستيقاظ من النوم.'],
 ['ما الضمير مع «nous» في «se promener»؟',['nous','vous','se'],'nous','مع nous يصبح الضمير الانعكاسي nous: nous nous promenons.'],
-['« Se coucher » تعني…',['يذهب إلى الفراش','ينهض','يتمشى'],'يذهب إلى الفراش','Se coucher تعني الذهاب للنوم أو الاستلقاء للنوم.'],
+['أي تعبير يصف الذهاب إلى الفراش ليلاً؟',['يذهب إلى الفراش','ينهض','يتمشى'],'يذهب إلى الفراش','Se coucher تعني الذهاب للنوم أو الاستلقاء للنوم.'],
 ['متى يتمشون؟',['بعد العشاء','قبل الفجر','أثناء العمل'],'بعد العشاء','Après le dîner تعني بعد العشاء.']
 ])
 );
@@ -677,11 +677,11 @@ L(64, 'Le passé composé avec avoir — الماضي المركب مع avoir', 
 L(65, 'Raconter une journée passée — الحديث عن يوم مضى', [
 ['d’abord','أولاً'],['ensuite','بعد ذلك'],['puis','ثم'],['enfin','أخيراً'],['se lever','ينهض'],['prendre le petit-déjeuner','يتناول الإفطار'],['rentrer','يعود إلى المنزل'],['se reposer','يستريح']
 ], [
-['D’abord, j’ai pris le petit-déjeuner.','أولاً، تناولت الإفطار.'],['Ensuite, nous avons visité le musée.','بعد ذلك، زرنا المتحف.'],['Puis, elle est rentrée à la maison.','ثم عادت إلى المنزل.'],['Enfin, ils se sont reposés.','أخيراً، استراحوا.']
+['D’abord, j’ai pris le petit-déjeuner.','أولاً، تناولت الإفطار.'],['Ensuite, nous avons visité le musée.','بعد ذلك، زرنا المتحف.'],['Puis, elle a retrouvé ses amis au centre-ville.','ثم عادت إلى المنزل.'],['Enfin, ils se sont reposés.','أخيراً، استراحوا.']
 ], [
 ['« Ensuite » تُستخدم من أجل…',['ترتيب الحدث التالي','التعبير عن السبب','السؤال عن السعر'],'ترتيب الحدث التالي','Ensuite أداة ربط لترتيب الأحداث.'],
 ['« Enfin » تعني…',['أخيراً','أولاً','غداً'],'أخيراً','Enfin تشير إلى الخطوة الأخيرة.'],
-['« Rentrer à la maison » تعني…',['العودة إلى المنزل','مغادرة المدينة','تنظيف المنزل'],'العودة إلى المنزل','Rentrer تعني الرجوع أو العودة.'],
+['ماذا تفعل الشخصية بعد مغادرة المكان والعودة إلى منزلها؟',['العودة إلى المنزل','مغادرة المدينة','تنظيف المنزل'],'العودة إلى المنزل','Rentrer تعني الرجوع أو العودة.'],
 ['أي تعبير يبدأ تسلسل الأحداث؟',['D’abord','Enfin','Jamais'],'D’abord','D’abord تعني أولاً وتبدأ السرد.']
 ]),
 L(66, 'À la pharmacie — في الصيدلية', [
@@ -690,7 +690,7 @@ L(66, 'À la pharmacie — في الصيدلية', [
 ['Où se trouve la pharmacie ?','أين تقع الصيدلية؟'],['J’ai mal à la tête.','أعاني من صداع.'],['Voici mon ordonnance.','هذه وصفتي الطبية.'],['Je voudrais un médicament, s’il vous plaît.','أريد دواءً من فضلك.']
 ], [
 ['« Une ordonnance » تعني…',['وصفة طبية','ضمادة','فاتورة'],'وصفة طبية','Ordonnance هي الوصفة التي يكتبها الطبيب.'],
-['« J’ai mal à la tête » تعني…',['أعاني من صداع','أعاني من ألم في القدم','أشعر بالجوع'],'أعاني من صداع','L’expression avoir mal à تعني الشعور بالألم في موضع ما.'],
+['أي عبارة تصف ألماً في منطقة الرأس؟',['أعاني من صداع','أعاني من ألم في القدم','أشعر بالجوع'],'أعاني من صداع','L’expression avoir mal à تعني الشعور بالألم في موضع ما.'],
 ['« Un comprimé » هو…',['قرص دواء','شراب','ضمادة'],'قرص دواء','Comprimé هو شكل من أشكال الدواء الصلب.'],
 ['أين تشتري الدواء؟',['في الصيدلية','في محطة القطار','في المكتبة'],'في الصيدلية','Pharmacie تعني صيدلية.']
 ]),
@@ -730,7 +730,7 @@ L(70, 'Les consignes et l’impératif — التعليمات وصيغة الأ�
 ['Écoutez le professeur, s’il vous plaît.','استمعوا إلى المعلم من فضلكم.'],['Ouvrez le livre à la page dix.','افتحوا الكتاب على الصفحة العاشرة.'],['Tournez à gauche au prochain carrefour.','انعطفوا يساراً عند التقاطع القادم.'],['Continuez tout droit.','واصلوا السير إلى الأمام.']
 ], [
 ['« Ouvrez ! » تعني…',['افتحوا!','أغلقوا!','انتظروا!'],'افتحوا!','Ouvrez هي صيغة الأمر من ouvrir مع vous.'],
-['« À gauche » تعني…',['إلى اليسار','إلى اليمين','إلى الأمام'],'إلى اليسار','Gauche تعني اليسار.'],
+['في تعليمات الطريق، ما الاتجاه الذي تدل عليه «à gauche»؟',['إلى اليسار','إلى اليمين','إلى الأمام'],'إلى اليسار','Gauche تعني اليسار.'],
 ['أي صيغة تستخدم لإعطاء تعليمات؟',['l’impératif','le passé composé','le futur proche'],'l’impératif','L’impératif يستخدم للأوامر والتعليمات والطلبات المباشرة.'],
 ['« Continuez tout droit » تعني…',['واصلوا إلى الأمام','توقفوا هنا','انعطفوا يميناً'],'واصلوا إلى الأمام','Tout droit تعني مباشرة إلى الأمام.']
 ])
@@ -860,9 +860,9 @@ L(82, 'Les mots interrogatifs — كلمات الاستفهام', [
 ['Qui est votre professeur ?','من معلمكم؟'],['Où est la station de métro ?','أين محطة المترو؟'],['Pourquoi tu apprends le français ?','لماذا تتعلم الفرنسية؟'],['Combien coûte ce billet ?','كم ثمن هذه التذكرة؟']
 ], [
 ['أي كلمة نسأل بها عن المكان؟',['où','qui','quand'],'où','Où تسأل عن المكان.'],
-['« Pourquoi ? » تعني…',['لماذا؟','متى؟','كم؟'],'لماذا؟','Pourquoi تسأل عن السبب.'],
+['أي أداة استفهام تبدأ بها سؤالاً عن السبب؟',['لماذا؟','متى؟','كم؟'],'لماذا؟','Pourquoi تسأل عن السبب.'],
 ['كيف نسأل عن السعر؟',['Combien coûte… ?','Qui est-ce ?','Où vas-tu ?'],'Combien coûte… ?','Combien تسأل عن الكمية أو السعر.'],
-['« Quand ? » تسأل عن…',['الوقت','الشخص','الطريقة'],'الوقت','Quand تعني متى وتسأل عن الزمن.']
+['أي أداة تُستخدم للسؤال عن موعد أو زمن؟',['الوقت','الشخص','الطريقة'],'الوقت','Quand تعني متى وتسأل عن الزمن.']
 ]),
 L(83, 'Les expressions du temps — تعبيرات الزمن', [
 ['avant','قبل'],['après','بعد'],['pendant','أثناء / لمدة'],['depuis','منذ'],['bientôt','قريباً'],['tôt','مبكراً'],['tard','متأخراً'],['à l’heure','في الموعد']
@@ -889,7 +889,7 @@ L(85, 'Le sport et les activités — الرياضة والأنشطة', [
 ], [
 ['Je fais du sport trois fois par semaine.','أمارس الرياضة ثلاث مرات في الأسبوع.'],['Elle joue au football avec son équipe.','تلعب كرة القدم مع فريقها.'],['Nous aimons nager en été.','نحب السباحة في الصيف.'],['Ils regardent un match samedi.','يشاهدون مباراة يوم السبت.']
 ], [
-['« Nager » تعني…',['يسبح','يجري','يرقص'],'يسبح','Nager هو فعل السباحة.'],
+['أي نشاط رياضي يُمارس داخل الماء؟',['يسبح','يجري','يرقص'],'يسبح','Nager هو فعل السباحة.'],
 ['كيف نقول «يلعب كرة القدم»؟',['jouer au football','faire du vélo','courir vite'],'jouer au football','مع كرة القدم نستخدم jouer au football.'],
 ['« Une équipe » تعني…',['فريق','مباراة','دراجة'],'فريق','Équipe تعني فريقاً رياضياً أو مجموعة عمل.'],
 ['« Faire du vélo » تعني…',['يركب الدراجة','يلعب كرة القدم','يسبح'],'يركب الدراجة','Vélo تعني دراجة، والتعبير يعني ركوبها.']
@@ -1032,10 +1032,10 @@ L(98, 'Les verbes irréguliers essentiels — أهم الأفعال غير ال�
 L(99, 'Un dialogue au quotidien — حوار يومي متكامل', [
 ['bonjour','مرحباً'],['comment allez-vous ?','كيف حالكم؟'],['je voudrais','أود'],['s’il vous plaît','من فضلكم'],['combien','كم'],['où','أين'],['merci beaucoup','شكراً جزيلاً'],['bonne journée','يوماً سعيداً']
 ], [
-['Bonjour, je voudrais un café, s’il vous plaît.','مرحباً، أود قهوة من فضلك.'],['Combien coûte ce café ?','كم سعر هذه القهوة؟'],['Où sont les toilettes, s’il vous plaît ?','أين دورة المياه من فضلك؟'],['Merci beaucoup et bonne journée !','شكراً جزيلاً ويوماً سعيداً!']
+['Bonjour, un chocolat chaud sans sucre, s’il vous plaît.','مرحباً، أود قهوة من فضلك.'],['Combien coûte ce café ?','كم سعر هذه القهوة؟'],['Où sont les toilettes, s’il vous plaît ?','أين دورة المياه من فضلك؟'],['Merci beaucoup et bonne journée !','شكراً جزيلاً ويوماً سعيداً!']
 ], [
 ['« Je voudrais » تعني…',['أود','لا أستطيع','أنا أذهب'],'أود','Je voudrais صيغة مهذبة لطلب شيء.'],
-['كيف تسأل عن السعر؟',['Combien coûte… ?','Où sont… ?','Comment allez-vous ?'],'Combien coûte… ?','Combien coûte تسأل عن ثمن شيء.'],
+['في المقهى، ما العبارة التي تستفسر بها عن تكلفة المشروب؟',['Combien coûte… ?','Où sont… ?','Comment allez-vous ?'],'Combien coûte… ?','Combien coûte تسأل عن ثمن شيء.'],
 ['« Où » تعني…',['أين','متى','لماذا'],'أين','Où تستخدم للسؤال عن المكان.'],
 ['ما العبارة المناسبة لإنهاء الحوار بأدب؟',['Bonne journée','Au secours','Je suis perdu'],'Bonne journée','Bonne journée تعني يوماً سعيداً وتستخدم عند الوداع.']
 ]),
