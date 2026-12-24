@@ -72,6 +72,10 @@ for (const language of catalogue.languages || []) {
       const repeatedTitleGroups = [...titles.entries()].filter(([, items]) => items.length > 1);
       const repeatedExamples = repeatedExampleGroups.length;
       const repeatedTitles = repeatedTitleGroups.length;
+      if (language.code === 'fr' && (repeatedPrompts || repeatedExamples || repeatedTitles)) {
+        failures.push('French ' + level + ' must have zero repeated non-review prompts, examples and titles; found ' +
+          repeatedPrompts + ', ' + repeatedExamples + ', ' + repeatedTitles);
+      }
       for (const [example, items] of repeatedExampleGroups) {
         reports.push({
           duplicateExample: language.code + ' ' + level + ': ' + example,
