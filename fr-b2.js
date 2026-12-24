@@ -2,7 +2,7 @@
 'use strict';
 
 /* LUGHAT GLOBAL — Français B2
-   Upper-intermediate foundation batch 001–010. French remains unpublished until A1–C1 and runtime integration are complete. */
+   Upper-intermediate foundation batch 001–055. French remains unpublished until A1–C1 and runtime integration are complete. */
 window.LESSONS_B2 = [];
 const L = (n, t, w, s, c) => ({
   id: 'fr-b2-' + String(n).padStart(3, '0'),
