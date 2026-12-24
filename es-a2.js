@@ -577,7 +577,7 @@ L(56, 'Comparar opciones y tomar decisiones — مقارنة الخيارات و
   ['«Tener en cuenta» تعني…',['يأخذ في الاعتبار','يتجاهل','يؤجل'],'يأخذ في الاعتبار','التعبير يعني مراعاة معلومة عند اتخاذ القرار.'],
   ['«El inconveniente» تعني…',['العيب / العقبة','الميزة','الحل'],'العيب / العقبة','Inconveniente هو الجانب السلبي أو الصعوبة.'],
   ['«La alternativa» تعني…',['البديل','النتيجة','الميزانية'],'البديل','Alternativa هي خيار آخر.'],
-  ['«Tomar una decisión» تعني…',['يتخذ قراراً','يطرح سؤالاً','يشرح سبباً'],'يتخذ قراراً','هذا تعبير ثابت يعني اتخاذ قرار.']
+  ['¿Qué hacemos cuando elegimos entre varias alternativas?',['يتخذ قراراً','يطرح سؤالاً','يشرح سبباً'],'يتخذ قراراً','هذا تعبير ثابت يعني اتخاذ قرار.']
 ]),
 L(57, 'Describir personalidad y comportamiento — وصف الشخصية والسلوك', [
   ['responsable','مسؤول'], ['paciente','صبور'], ['generoso','كريم'], ['organizado','منظم'], ['sociable','اجتماعي'], ['reservado','كتوم / متحفظ'], ['de buen humor','مرح'], ['comportarse','يتصرف']
@@ -967,7 +967,7 @@ L(94, 'Expresar probabilidad y hablar del futuro — التعبير عن الا�
   ['¿Qué frase expresa un plan personal?',['Tengo pensado estudiar esta tarde.','Ayer estudié dos horas.','Nunca he visto ese lugar.'],'Tengo pensado estudiar esta tarde.','Tener pensado + infinitivo expresa una intención.'],
   ['«Probablemente» significa…',['con bastante posibilidad','sin ninguna duda matemática','nunca'],'con bastante posibilidad','Probablemente presenta algo como posible o muy probable.']
 ]),
-L(95, 'Comparar opciones y tomar decisiones — مقارنة الخيارات واتخاذ القرارات', [
+L(95, 'Valorar ventajas y desventajas antes de elegir — تقييم المزايا والعيوب قبل الاختيار', [
   ['la ventaja','الميزة'], ['la desventaja','العيب'], ['más económico','أوفر'], ['más cómodo','أكثر راحة'], ['estar cerca de','يقع بالقرب من'], ['estar lejos de','يقع بعيداً عن'], ['elegir una opción','يختار خياراً'], ['preferir','يفضل']
 ], [
   ['La primera opción es más económica, pero está lejos del centro.','الخيار الأول أوفر، لكنه بعيد عن وسط المدينة.'], ['Prefiero el tren porque es más cómodo.','أفضل القطار لأنه أكثر راحة.'], ['Una ventaja del hotel es que está cerca de la estación.','إحدى مزايا الفندق أنه قريب من المحطة.'], ['Después de comparar las opciones, elegimos la más práctica.','بعد مقارنة الخيارات اخترنا الأكثر عملية.']
