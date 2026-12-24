@@ -55,10 +55,8 @@ for (const language of catalogue.languages || []) {
           const prompt = normalize(question && question[0]);
           if (!prompt) continue;
           questionCount++;
-          if (!prompts.has(prompt)) prompts.set(prompt, { count: 0, nonReview: 0 });
-          const item = prompts.get(prompt);
-          item.count++;
-          if (!review) item.nonReview++;
+          if (!prompts.has(prompt)) prompts.set(prompt, []);
+          prompts.get(prompt).push({ lesson: lesson.id, review });
         }
         for (const pair of lesson.s || []) {
           const example = normalize(Array.isArray(pair) ? pair[1] : '');
@@ -67,9 +65,16 @@ for (const language of catalogue.languages || []) {
           examples.set(example, (examples.get(example) || 0) + 1);
         }
       }
-      const repeatedPrompts = [...prompts.values()].filter(item => item.nonReview > 1).length;
+      const repeatedGroups = [...prompts.entries()].filter(([, items]) => items.filter(item => !item.review).length > 1);
+      const repeatedPrompts = repeatedGroups.length;
       const repeatedExamples = [...examples.values()].filter(count => count > 1).length;
       const repeatedTitles = [...titles.values()].filter(count => count > 1).length;
+      for (const [prompt, items] of repeatedGroups) {
+        reports.push({
+          duplicatePrompt: language.code + ' ' + level + ': ' + prompt,
+          lessons: items.filter(item => !item.review).map(item => item.lesson).join(', ')
+        });
+      }
       reports.push({
         course: language.code + ' ' + level,
         lessons: lessons.length,
