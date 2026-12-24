@@ -34,4 +34,5 @@ for (const language of catalogue.languages.filter(item => item.status === 'avail
   }
 }
 assert.ok(cached.has('es-a1.js') && cached.has('es-c1.js'), 'All Spanish course levels must be pre-cached');
+assert.ok(cached.has('fr-a1.js') && cached.has('fr-c1.js'), 'All French course levels must be pre-cached');
 console.log(`App shell validated: ${cached.size} assets, ${catalogue.languages.filter(item => item.status === 'available').length} published languages.`);

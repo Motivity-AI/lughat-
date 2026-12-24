@@ -233,7 +233,7 @@ if (!fs.existsSync(registryPath)) {
         registry.resolve(catalogue, "en", "C1") !== "c1.js") {
       fail("Course registry does not resolve published English courses");
     }
-    for (const code of ["de", "fr", "tr", "ar"]) {
+    for (const code of ["de", "tr", "ar"]) {
       if (registry.resolve(catalogue, code, "A1") !== null) {
         fail("Course registry exposed a planned language: " + code);
       }
@@ -244,21 +244,25 @@ if (!fs.existsSync(registryPath)) {
       }
     }
     const availableLanguages = registry.available(catalogue).map(item => item.code);
-    if (availableLanguages.length !== 3 ||
+    if (availableLanguages.length !== 4 ||
         !availableLanguages.includes("en") || !availableLanguages.includes("it") ||
-        !availableLanguages.includes("es")) {
-      fail("Course registry available-language list must contain English, Italian and Spanish");
+        !availableLanguages.includes("es") || !availableLanguages.includes("fr")) {
+      fail("Course registry available-language list must contain English, Italian, Spanish and French");
     }
     if (registry.resolve(catalogue, "it", "A1") !== "it-a1.js" ||
         registry.resolve(catalogue, "it", "C1") !== "it-c1.js") {
       fail("Course registry does not resolve the published Italian A1–C1 curriculum");
+    }
+    if (registry.resolve(catalogue, "fr", "A1") !== "fr-a1.js" ||
+        registry.resolve(catalogue, "fr", "C1") !== "fr-c1.js") {
+      fail("Course registry does not resolve the published French A1–C1 curriculum");
     }
     const loadedEnglish = await registry.loadCourse("en", "A1");
     if (loadedEnglish !== sandbox.window.LESSONS_A1 || loadedEnglish[0].id !== "en-a1-test") {
       fail("Course registry did not reuse the existing English lesson payload");
     }
     let plannedRejected = false;
-    try { await registry.loadCourse("fr", "A1"); } catch (error) { plannedRejected = true; }
+    try { await registry.loadCourse("de", "A1"); } catch (error) { plannedRejected = true; }
     if (!plannedRejected) fail("Course registry allowed loading a planned language");
     let malformedRejected = false;
     try {
