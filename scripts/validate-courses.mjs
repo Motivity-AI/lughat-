@@ -61,7 +61,7 @@ for (const level of levels) {
           typeof q[2] !== "string" || !q[2].trim() ||
           typeof q[3] !== "string" || !q[3].trim()) {
         malformed++; fail(`${lesson.id}: question needs a prompt, at least two options, a valid answer, and an explanation`);
-      } else if (new Set(q[1]).size !== q[1].length) {
+      } else if (new Set(q[1].map(option => String(option).normalize("NFKC").trim().toLocaleLowerCase())).size !== q[1].length) {
         malformed++; fail(`${lesson.id}: question contains duplicate answer options`);
       }
     }
@@ -530,10 +530,10 @@ if (!fs.existsSync(sessionPath)) {
     });
     for (const [label, mutate] of [
       ['malformed vocabulary', lesson => { lesson.w[0] = ['   ', 'meaning']; }],
-      ['duplicate vocabulary', lesson => { lesson.w[1] = ['word0', 'duplicate']; }],
+      ['duplicate vocabulary after normalization', lesson => { lesson.w[1] = [' WORD0 ', 'duplicate']; }],
       ['malformed example', lesson => { lesson.s[0] = ['support', '']; }],
       ['invalid question answer', lesson => { lesson.c[0][2] = 'maybe'; }],
-      ['duplicate question options', lesson => { lesson.c[0][1] = ['yes', 'yes']; }]
+      ['duplicate question options after normalization', lesson => { lesson.c[0][1] = ['yes', ' YES ']; }]
     ]) {
       let rejected = false;
       try { manager.validateCourse(makeCourse(mutate), 'es', 'A1'); } catch (_) { rejected = true; }
