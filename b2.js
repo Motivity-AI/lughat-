@@ -1219,7 +1219,7 @@ L(74, 'التوضيح وإعادة الصياغة', [
   ['What I mean is', 'ما أعنيه هو'], ['To clarify', 'للتوضيح'], ['Let me explain', 'دعني أشرح'],
   ['Basically', 'أساساً'], ['Essentially', 'جوهرياً'], ['In simple terms', 'ببساطة'], ['To be more specific', 'لأكون أكثر تحديداً']
 ], [
-  ['بعبارة أخرى، هو مخطئ.', 'In other words, he is wrong.'],
+  ['بعبارة أخرى، استنتاجه غير دقيق.', 'In other words, his conclusion is inaccurate.'],
   ['ما أعنيه هو أنني لا أوافق.', 'What I mean is that I disagree.'],
   ['للتوضيح، هذا مثال.', 'To clarify, here is an example.'],
   ['ببساطة، نحن بحاجة للمال.', 'In simple terms, we need money.']
@@ -1316,7 +1316,7 @@ L(80, 'الكتابة الإبداعية', [
   ['Theme', 'موضوع'], ['Tone', 'نبرة']
 ], [
   ['السرد مهم.', 'Narrative is important.'],
-  ['الاستعارة قوية.', 'The metaphor is strong.'],
+  ['تعزز الصور البلاغية عزلة الراوي.', 'The imagery reinforces the narrator’s isolation.'],
   ['الموضوع عميق.', 'The theme is deep.'],
   ['نبرة القصة حزينة.', 'The tone of the story is sad.']
 ], [
@@ -1614,7 +1614,7 @@ L(98, 'المراجعة: مفردات متقدمة', [
   ['Entrepreneurship', 'ريادة أعمال'], ['Accountability', 'مساءلة'], ['Transparency', 'شفافية'], ['Empowerment', 'تمكين'],
   ['Diversity', 'تنوع'], ['Inclusion', 'شمول']
 ], [
-  ['الاستدامة مهمة.', 'Sustainability is important.'],
+  ['تشكل كفاءة الموارد أساس النمو المستدام.', 'Resource efficiency underpins sustainable growth.'],
   ['الابتكار مفتاح النجاح.', 'Innovation is key to success.'],
   ['المرونة ضرورية.', 'Resilience is essential.'],
   ['الشمول مهم.', 'Inclusion is important.']
@@ -1630,10 +1630,10 @@ L(99, 'المراجعة: مهارات التواصل', [
   ['Clarity', 'وضوح'], ['Active listening', 'إنصات فعّال'], ['Feedback', 'تغذية راجعة'], ['Assertiveness', 'حزم'],
   ['Public speaking', 'خطابة'], ['Writing', 'كتابة']
 ], [
-  ['التواصل الفعّال مهم.', 'Effective communication is important.'],
+  ['تقلل الرسائل الواضحة الغموض التشغيلي.', 'Clear messaging reduces operational ambiguity.'],
   ['التفاوض مهارة.', 'Negotiation is a skill.'],
   ['الإقناع يتطلب وضوحاً.', 'Persuasion requires clarity.'],
-  ['الإنصات الفعّال مفتاح.', 'Active listening is key.']
+  ['يساعد الإنصات المتأني على حل الخلاف.', 'Attentive listening helps resolve disagreement.']
 ], [
   ['Effective ___ is important.', ['communication', 'negotiation', 'persuasion'], 'communication', 'تواصل.'],
   ['___ is a skill.', ['Negotiation', 'Clarity', 'Feedback'], 'Negotiation', 'تفاوض.'],
