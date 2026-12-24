@@ -372,7 +372,7 @@ L(36, "Les pronoms doubles et l’ordre des compléments", [
 ['Je vais le lui expliquer après la réunion.','سأشرح الأمر له بعد الاجتماع.'],['Elle nous les a envoyés hier.','أرسلتها إلينا أمس.'],['Peux-tu me la présenter ?','هل يمكنك تقديمها لي؟'],['Ils veulent s’en souvenir pour plus tard.','يريدون تذكر ذلك لاحقاً.']
 ], [
 ['Dans «Je le lui donne», «le» représente…',['المفعول المباشر','المتلقي','المكان'],'المفعول المباشر','Le remplace ici la chose donnée ; lui représente la personne qui la reçoit.'],
-['Quelle phrase est correcte ?',['Je vais la leur envoyer.','Je vais leur la envoyer.','Je vais envoyer leur la.'],'Je vais la leur envoyer.','À l’infinitif, les pronoms se placent devant le verbe et suivent l’ordre grammatical attendu.'],
+['Quelle formulation respecte l’ordre des pronoms compléments ?',['Je vais la leur envoyer.','Je vais leur la envoyer.','Je vais envoyer leur la.'],'Je vais la leur envoyer.','À l’infinitif, les pronoms se placent devant le verbe et suivent l’ordre grammatical attendu.'],
 ['Dans «Elle nous les a montrés», «nous» indique…',['لمن تم العرض','ما الذي عُرض','أين وقع العرض'],'لمن تم العرض','Nous est le complément indirect qui indique les destinataires.'],
 ['«S’en souvenir» signifie…',['يتذكر ذلك','يبيعه','يبتعد عنه'],'يتذكر ذلك','Se souvenir de quelque chose est repris par le pronom en.']
 ]),
@@ -432,7 +432,7 @@ L(42,"Maîtriser les verbes suivis de prépositions",[
 ['Elle s’intéresse aux politiques publiques.','تهتم بالسياسات العامة.'],['La réussite dépend de la préparation.','يعتمد النجاح على التحضير.'],['Nous voulons participer à la consultation.','نريد المشاركة في المشاورة.'],['Cette mesure contribue à améliorer la sécurité.','يساهم هذا الإجراء في تحسين السلامة.']
 ],[
 ['On dit «dépendre…»',['de','à','sur'],'de','Le verbe dépendre se construit avec de.'],
-['Quelle phrase est correcte ?',['Elle participe au projet.','Elle participe le projet.','Elle participe du projet à.'],'Elle participe au projet.','Participer se construit avec à.'],
+['Quelle proposition emploie la préposition requise par le verbe ?',['Elle participe au projet.','Elle participe le projet.','Elle participe du projet à.'],'Elle participe au projet.','Participer se construit avec à.'],
 ['«Se méfier de» signifie…',['يحذر من','يوافق تلقائياً','يستفيد من'],'يحذر من','Se méfier exprime la prudence ou le manque de confiance.'],
 ['«Contribuer à» exprime…',['المساهمة في','الانسحاب من','الاعتماد على'],'المساهمة في','Contribuer à indique une participation à un résultat.']
 ]),
@@ -451,7 +451,7 @@ L(44,"Employer les pronoms relatifs composés",[
 ],[
 ['Le sujet auquel nous réfléchissons est complexe.','الموضوع الذي نفكر فيه معقد.'],['Voici la règle à laquelle vous devez vous référer.','هذه القاعدة التي يجب أن ترجعوا إليها.'],['Les partenaires avec lesquels nous travaillons sont expérimentés.','الشركاء الذين نعمل معهم ذوو خبرة.'],['Le bâtiment près duquel se trouve la gare sera rénové.','سيُرمم المبنى الذي تقع المحطة بالقرب منه.']
 ],[
-['«Auquel» correspond à…',['à + lequel','de + lequel','pour + qui'],'à + lequel','Auquel est la contraction de à et lequel.'],
+['Quelle contraction obtient-on avec «à + lequel» ?',['à + lequel','de + lequel','pour + qui'],'à + lequel','Auquel est la contraction de à et lequel.'],
 ['«La décision… je fais référence»',['à laquelle','auquel','duquel'],'à laquelle','Décision est féminin et faire référence se construit avec à.'],
 ['«Avec lesquels» renvoie à…',['مرجع مذكر جمع','مرجع مؤنث مفرد','مرجع محايد'],'مرجع مذكر جمع','Lesquels s’accorde avec un antécédent masculin pluriel.'],
 ['On emploie «duquel» lorsque…',['التعبير يتطلب de','الاسم مؤنث دائماً','الجملة سؤال'],'التعبير يتطلب de','Duquel reprend un antécédent après la préposition de.']
@@ -524,8 +524,8 @@ L(51, "La concession et l’opposition dans un débat", [
 ], [
 ['Après «bien que», on emploie généralement…',['le subjonctif','le futur antérieur uniquement','l’infinitif sans préposition'],'le subjonctif','Bien que introduit une concession et se construit normalement avec le subjonctif.'],
 ['«Malgré» est suivi de…',['un nom ou un groupe nominal','une phrase conjuguée directement','un verbe au subjonctif sans que'],'un nom ou un groupe nominal','Malgré est une préposition : malgré la pluie, malgré les difficultés.'],
-['«Néanmoins» exprime…',['une opposition ou une restriction','une cause directe','une chronologie'],'une opposition ou une restriction','Néanmoins introduit une information qui limite ou contraste avec la précédente.'],
-['Quelle phrase est correcte ?',['Bien qu’il soit tard, elle continue.','Bien qu’il est tard, elle continue.','Bien que tard, elle continue est.'],'Bien qu’il soit tard, elle continue.','Le subjonctif soit suit bien que dans cette phrase.']
+['Quel lien logique marque «néanmoins» dans un argument ?',['une opposition ou une restriction','une cause directe','une chronologie'],'une opposition ou une restriction','Néanmoins introduit une information qui limite ou contraste avec la précédente.'],
+['Quelle formulation exprime correctement la concession ?',['Bien qu’il soit tard, elle continue.','Bien qu’il est tard, elle continue.','Bien que tard, elle continue est.'],'Bien qu’il soit tard, elle continue.','Le subjonctif soit suit bien que dans cette phrase.']
 ]),
 L(52, "La condition et les hypothèses complexes", [
 ['à condition que','بشرط أن'],['pourvu que','شريطة أن'],['à moins que','ما لم'],['dans l’hypothèse où','في حال افتراض أن'],['faute de','لعدم وجود'],['une éventualité','احتمال'],['une condition préalable','شرط مسبق'],['sous réserve de','رهناً بـ']
@@ -534,7 +534,7 @@ L(52, "La condition et les hypothèses complexes", [
 ], [
 ['«À condition que» est généralement suivi du…',['subjonctif','passé composé','conditionnel passé'],'subjonctif','Cette locution exprime une condition et appelle le subjonctif.'],
 ['«À moins que» signifie…',['sauf si ou excepté si','parce que','à mesure que'],'sauf si ou excepté si','À moins que introduit une condition négative ou une exception.'],
-['«Faute de temps» signifie…',['par manque de temps','grâce au temps disponible','après un long délai'],'par manque de temps','Faute de indique une absence ou un manque.'],
+['Comment interpréter l’expression «faute de temps» ?',['par manque de temps','grâce au temps disponible','après un long délai'],'par manque de temps','Faute de indique une absence ou un manque.'],
 ['Quelle formulation exprime une condition préalable ?',['Sous réserve de validation, le contrat sera signé.','Le contrat a été signé hier sans condition.','Le contrat est signé parce qu’il pleut.'],'Sous réserve de validation, le contrat sera signé.','Sous réserve de précise qu’une validation doit intervenir avant la réalisation.']
 ]),
 L(53, "La mise en relief et les structures emphatiques", [
@@ -554,7 +554,7 @@ L(54, "Les temps du passé : plus-que-parfait et antériorité", [
 ], [
 ['Le plus-que-parfait indique généralement…',['une action antérieure à un autre moment passé','une action future certaine','une habitude actuelle'],'une action antérieure à un autre moment passé','Il situe un fait avant un autre repère dans le passé.'],
 ['Dans «J’avais fermé la porte quand il est arrivé», fermer est…',['antérieur à son arrivée','postérieur à son arrivée','simultané dans tous les cas'],'antérieur à son arrivée','Le plus-que-parfait marque ici l’action déjà accomplie.'],
-['Le plus-que-parfait se forme avec…',['l’imparfait de l’auxiliaire et le participe passé','le futur de l’auxiliaire et l’infinitif','le présent et le gérondif'],'l’imparfait de l’auxiliaire et le participe passé','Exemple : j’avais compris, elle était partie.'],
+['Quels auxiliaire et participe passé composent le plus-que-parfait ?',['l’imparfait de l’auxiliaire et le participe passé','le futur de l’auxiliaire et l’infinitif','le présent et le gérondif'],'l’imparfait de l’auxiliaire et le participe passé','Exemple : j’avais compris, elle était partie.'],
 ['Quelle phrase exprime correctement l’antériorité ?',['Il avait réservé avant notre arrivée.','Il réservera avant notre arrivée hier.','Il réservait demain avant notre arrivée.'],'Il avait réservé avant notre arrivée.','Le plus-que-parfait présente la réservation comme déjà faite.']
 ]),
 L(55, "Les tournures impersonnelles et l’évaluation", [
@@ -565,7 +565,7 @@ L(55, "Les tournures impersonnelles et l’évaluation", [
 ['«Il convient de» est suivi de…',['l’infinitif','un nom propre obligatoirement','le subjonctif sans que'],'l’infinitif','La tournure il convient de se construit avec un infinitif.'],
 ['«Il est indispensable que» appelle normalement…',['le subjonctif','le conditionnel passé','le participe présent'],'le subjonctif','L’expression de nécessité suivie de que demande le subjonctif.'],
 ['«Il ressort de l’enquête que» introduit…',['un résultat ou un constat','une hypothèse irréelle','un ordre personnel'],'un résultat ou un constat','Cette tournure présente une conclusion tirée d’éléments observés.'],
-['Quelle phrase est correcte ?',['Il est possible que les résultats évoluent.','Il est possible que les résultats évoluentent.','Il est possible les résultats évoluent que.'],'Il est possible que les résultats évoluent.','La tournure impersonnelle est suivie de que et du subjonctif.']
+['Quelle tournure impersonnelle est construite correctement ?',['Il est possible que les résultats évoluent.','Il est possible que les résultats évoluentent.','Il est possible les résultats évoluent que.'],'Il est possible que les résultats évoluent.','La tournure impersonnelle est suivie de que et du subjonctif.']
 ]),
 L(56, "Les connecteurs de progression et de structuration", [
 ['dans un premier temps','في مرحلة أولى'],['par la suite','لاحقاً'],['en amont','في مرحلة سابقة'],['en aval','في مرحلة لاحقة'],['à cet égard','في هذا الصدد'],['en outre','علاوة على ذلك'],['dès lors','ومن ثم'],['en définitive','في نهاية المطاف']
@@ -631,12 +631,12 @@ L(61, "Le discours indirect et la concordance des temps", [
 L(62, "Les pronoms relatifs composés", [
 ['auquel','الذي / التي إليه'],['à laquelle','التي إليها'],['auxquels','الذين / التي إليهم'],['duquel','الذي منه'],['de laquelle','التي منها'],['desquels','الذين منهم'],['au sujet duquel','الذي بشأنه'],['un antécédent','اسم سابق يعود عليه الضمير']
 ], [
-['Le projet auquel elle participe sera présenté demain.','المشروع الذي تشارك فيه سيُعرض غداً.'],['Voici la question à laquelle nous devons répondre.','هذا هو السؤال الذي علينا الإجابة عنه.'],['Les partenaires avec lesquels nous travaillons sont expérimentés.','الشركاء الذين نعمل معهم ذوو خبرة.'],['Le contexte dans lequel cette décision a été prise est complexe.','السياق الذي اتُّخذ فيه هذا القرار معقد.']
+['Le projet auquel elle participe sera présenté demain.','المشروع الذي تشارك فيه سيُعرض غداً.'],['Voici la question à laquelle nous devons répondre.','هذا هو السؤال الذي علينا الإجابة عنه.'],['Les organismes auprès desquels nous intervenons ont adopté un nouveau calendrier.','الشركاء الذين نعمل معهم ذوو خبرة.'],['Le contexte dans lequel cette décision a été prise est complexe.','السياق الذي اتُّخذ فيه هذا القرار معقد.']
 ], [
 ['«Participer à un projet» devient «le projet…»',['auquel je participe','duquel je participe','que je participe'],'auquel je participe','Le verbe participer se construit avec à ; on emploie auquel pour reprendre projet.'],
 ['Le féminin singulier de «auquel» est…',['à laquelle','duquel','auxquels'],'à laquelle','Le pronom s’accorde en genre et en nombre avec son antécédent.'],
 ['«Les collègues avec… je travaille» demande…',['lesquels','auquel','duquel'],'lesquels','Avec est suivi du pronom relatif composé lesquels au masculin pluriel.'],
-['Quelle phrase est correcte ?',['La raison pour laquelle il est parti reste inconnue.','La raison auquel il est parti reste inconnue.','La raison duquel il est parti reste inconnue.'],'La raison pour laquelle il est parti reste inconnue.','Pour laquelle s’accorde avec raison, féminin singulier.']
+['Quelle proposition utilise correctement le pronom relatif composé ?',['La raison pour laquelle il est parti reste inconnue.','La raison auquel il est parti reste inconnue.','La raison duquel il est parti reste inconnue.'],'La raison pour laquelle il est parti reste inconnue.','Pour laquelle s’accorde avec raison, féminin singulier.']
 ]),
 L(63, "Le gérondif et l’expression de la simultanéité", [
 ['en faisant','أثناء القيام بـ'],['tout en sachant','مع العلم بـ'],['un gérondif','صيغة المصدر مع en'],['simultanément','في الوقت نفسه'],['un moyen','وسيلة'],['une manière','طريقة'],['éviter de','يتجنب أن'],['progresser','يتقدم']
@@ -644,9 +644,9 @@ L(63, "Le gérondif et l’expression de la simultanéité", [
 ['Elle a appris le vocabulaire en lisant chaque jour.','تعلمت المفردات من خلال القراءة يومياً.'],['Tout en reconnaissant les difficultés, il propose une solution.','مع اعترافه بالصعوبات، يقترح حلاً.'],['On peut réduire les erreurs en vérifiant les accords.','يمكن تقليل الأخطاء عبر التحقق من المطابقة.'],['Il a répondu calmement tout en prenant des notes.','أجاب بهدوء بينما كان يدون الملاحظات.']
 ], [
 ['Le gérondif se forme avec…',['en + participe présent','avoir + participe passé','de + infinitif'],'en + participe présent','Le gérondif est formé de en suivi du participe présent.'],
-['Dans «Elle apprend en pratiquant», le gérondif exprime…',['le moyen ou la manière','une possession','une obligation passée'],'le moyen ou la manière','La pratique est le moyen par lequel elle apprend.'],
+['Dans «Il progresse en écoutant», quelle relation le gérondif souligne-t-il ?',['le moyen ou la manière','une possession','une obligation passée'],'le moyen ou la manière','La pratique est le moyen par lequel elle apprend.'],
 ['Le sujet du gérondif est normalement…',['le même que celui du verbe principal','toujours différent','un objet inanimé uniquement'],'le même que celui du verbe principal','Le sujet implicite du gérondif doit normalement correspondre au sujet de la proposition principale.'],
-['Quelle phrase est correcte ?',['Tout en travaillant, il écoute un cours.','Tout travaillant en, il écoute un cours.','En tout travaille, il écoute un cours.'],'Tout en travaillant, il écoute un cours.','Tout en peut renforcer le gérondif pour souligner la simultanéité ou le contraste.']
+['Quelle formulation emploie correctement le gérondif ?',['Tout en travaillant, il écoute un cours.','Tout travaillant en, il écoute un cours.','En tout travaille, il écoute un cours.'],'Tout en travaillant, il écoute un cours.','Tout en peut renforcer le gérondif pour souligner la simultanéité ou le contraste.']
 ]),
 L(64, "La voix passive et la mise en avant du résultat", [
 ['être publié','يُنشر'],['être adopté','يُعتمد'],['un agent','القائم بالفعل'],['un complément d’agent','متمم يذكر الفاعل'],['une procédure','إجراء'],['une mesure','تدبير'],['mettre l’accent sur','يركز على'],['un résultat','نتيجة']
@@ -666,7 +666,7 @@ L(65, "Le subjonctif après les expressions de doute et de sentiment", [
 ['Après «je regrette que», on emploie généralement…',['le subjonctif','le futur simple','l’infinitif sans préposition'],'le subjonctif','Le regret exprimé par une proposition en que appelle normalement le subjonctif.'],
 ['«Il est douteux que» exprime…',['une incertitude','une certitude absolue','une conséquence temporelle'],'une incertitude','Le doute porte sur la réalisation du fait et entraîne le subjonctif.'],
 ['Dans «Elle craint que cela ne change», le ne est…',['explétif et ne marque pas une négation','une négation obligatoire du verbe','un article'],'explétif et ne marque pas une négation','Après certaines expressions de crainte, ne peut être explétif sans valeur négative.'],
-['Quelle phrase est correcte ?',['Quoique le trajet soit long, nous partirons.','Quoique le trajet est long, nous partirons.','Quoique le trajet sera long, nous partirons.'],'Quoique le trajet soit long, nous partirons.','Quoique exprime la concession et est normalement suivi du subjonctif.']
+['Quelle proposition appelle le subjonctif dans ce contexte ?',['Quoique le trajet soit long, nous partirons.','Quoique le trajet est long, nous partirons.','Quoique le trajet sera long, nous partirons.'],'Quoique le trajet soit long, nous partirons.','Quoique exprime la concession et est normalement suivi du subjonctif.']
 ]),
 L(66, "Les hypothèses avec si et les conséquences", [
 ['si + imparfait','إذا + الماضي الناقص'],['si + plus-que-parfait','إذا + الماضي الأسبق'],['une conséquence probable','نتيجة محتملة'],['une hypothèse irréelle','فرضية غير واقعية'],['à supposer que','على افتراض أن'],['dans le cas où','في الحالة التي'],['sinon','وإلا'],['un scénario','سيناريو']
@@ -675,7 +675,7 @@ L(66, "Les hypothèses avec si et les conséquences", [
 ], [
 ['«Si + imparfait» peut être suivi de…',['conditionnel présent','subjonctif passé obligatoirement','impératif passé'],'conditionnel présent','Cette structure exprime une hypothèse et sa conséquence éventuelle au conditionnel présent.'],
 ['La structure «si + plus-que-parfait» se combine souvent avec…',['conditionnel passé','présent de l’indicatif','futur simple'],'conditionnel passé','Elle exprime une hypothèse passée non réalisée et sa conséquence imaginaire.'],
-['Quelle phrase est correcte ?',['Si j’avais su, je serais venu.','Si j’aurais su, je serais venu.','Si je saurais, je serais venu.'],'Si j’avais su, je serais venu.','Après si dans une hypothèse passée, on emploie le plus-que-parfait, jamais le conditionnel.'],
+['Quelle phrase respecte la concordance des temps ?',['Si j’avais su, je serais venu.','Si j’aurais su, je serais venu.','Si je saurais, je serais venu.'],'Si j’avais su, je serais venu.','Après si dans une hypothèse passée, on emploie le plus-que-parfait, jamais le conditionnel.'],
 ['«À supposer que» est suivi normalement du…',['subjonctif','passé simple','participe passé seul'],'subjonctif','Cette locution introduit une hypothèse et appelle le subjonctif.']
 ]),
 L(67, "Les articulateurs de cause, de conséquence et de but", [
@@ -683,7 +683,7 @@ L(67, "Les articulateurs de cause, de conséquence et de but", [
 ], [
 ['Étant donné que les places sont limitées, inscrivez-vous rapidement.','نظراً إلى أن الأماكن محدودة، سجلوا بسرعة.'],['La demande a augmenté, si bien que les délais se sont allongés.','ازداد الطلب، بحيث طالت المهل.'],['Nous clarifions les consignes afin que chacun puisse participer.','نوضح التعليمات لكي يتمكن الجميع من المشاركة.'],['Il a sauvegardé le fichier de peur que les données ne soient perdues.','حفظ الملف خشية ضياع البيانات.']
 ], [
-['«Étant donné que» introduit…',['une cause','une opposition','une comparaison'],'une cause','Cette locution présente la raison qui explique la situation.'],
+['Quel rôle joue «étant donné que» dans cette phrase ?',['une cause','une opposition','une comparaison'],'une cause','Cette locution présente la raison qui explique la situation.'],
 ['«Si bien que» introduit généralement…',['une conséquence','une condition négative','un discours rapporté'],'une conséquence','Si bien que relie un fait à son résultat.'],
 ['Après «afin que», on emploie normalement…',['le subjonctif','l’indicatif futur','l’infinitif sans sujet dans tous les cas'],'le subjonctif','Afin que introduit un but avec un sujet exprimé et le subjonctif.'],
 ['Quelle phrase exprime correctement la finalité ?',['Elle répète la consigne afin que tous comprennent.','Elle répète la consigne étant donné que tous comprennent.','Elle répète la consigne si bien que tous comprennent.'],'Elle répète la consigne afin que tous comprennent.','Afin que exprime le but recherché, et non la cause ou le résultat.']
@@ -696,7 +696,7 @@ L(68, "Les prépositions et les constructions verbales", [
 ['«Dépendre» se construit avec…',['de','à','sur obligatoirement'],'de','On dit dépendre de quelque chose ou de quelqu’un.'],
 ['La construction correcte est…',['assister à une réunion','assister de une réunion','assister une réunion dans ce sens'],'assister à une réunion','Assister à signifie être présent à un événement.'],
 ['«Renoncer» se construit avec…',['à','de','par'],'à','On renonce à un projet, à une habitude ou à une possibilité.'],
-['Quelle phrase est correcte ?',['Elle s’occupe des inscriptions.','Elle s’occupe à les inscriptions.','Elle s’occupe par les inscriptions.'],'Elle s’occupe des inscriptions.','S’occuper de exige la préposition de, qui se contracte avec les.']
+['Quelle phrase respecte la préposition exigée par le verbe ?',['Elle s’occupe des inscriptions.','Elle s’occupe à les inscriptions.','Elle s’occupe par les inscriptions.'],'Elle s’occupe des inscriptions.','S’occuper de exige la préposition de, qui se contracte avec les.']
 ]),
 L(69, "Les expressions de quantité, de restriction et de nuance", [
 ['la plupart de','معظم'],['une minorité de','أقلية من'],['à peine','بالكاد'],['tout au plus','على الأكثر'],['d’autant plus que','ولا سيما أن'],['ne… guère','نادراً / ليس كثيراً'],['une quantité','كمية'],['une réserve','تحفظ']
@@ -706,7 +706,7 @@ L(69, "Les expressions de quantité, de restriction et de nuance", [
 ['«La plupart de» est suivi d’un nom qui indique…',['un ensemble majoritaire','une négation totale','une comparaison obligatoire'],'un ensemble majoritaire','La locution désigne la majorité d’un groupe.'],
 ['«À peine» signifie ici…',['presque pas ou tout juste','en grande quantité','avec certitude absolue'],'presque pas ou tout juste','À peine marque une quantité ou une intensité très faible.'],
 ['«Ne… guère» exprime…',['une négation atténuée','une obligation','une cause'],'une négation atténuée','Guère signifie peu ou pas beaucoup dans une construction négative.'],
-['Quelle phrase est correcte ?',['La plupart des dossiers sont complets.','La plupart de dossiers est complet.','La plupart les dossiers sont complet.'],'La plupart des dossiers sont complets.','La plupart de se contracte en des devant les, et le verbe s’accorde généralement avec le sens pluriel.']
+['Quelle formulation exprime correctement une nuance de quantité ?',['La plupart des dossiers sont complets.','La plupart de dossiers est complet.','La plupart les dossiers sont complet.'],'La plupart des dossiers sont complets.','La plupart de se contracte en des devant les, et le verbe s’accorde généralement avec le sens pluriel.']
 ]),
 L(70, "La rédaction structurée et la cohésion d’un texte", [
 ['une introduction','مقدمة'],['une transition','انتقال بين الأفكار'],['un paragraphe argumentatif','فقرة حجاجية'],['une thèse','أطروحة'],['un exemple pertinent','مثال مناسب'],['une conclusion','خاتمة'],['la cohésion','تماسك النص'],['un fil conducteur','خيط ناظم']
@@ -756,7 +756,7 @@ L(87, "La cause, la conséquence et le but", [
 L(88, "Le discours rapporté au présent et au passé", [
 ["rapporter des propos","ينقل أقوالاً"],["selon lui","وفقاً له"],["affirmer","يؤكد"],["prétendre","يزعم"],["reconnaître","يعترف"],["un témoignage","شهادة"],["une déclaration","تصريح"],["un malentendu","سوء فهم"]
 ], [
-["Elle affirme qu’elle connaît déjà la procédure.","تؤكد أنها تعرف الإجراء بالفعل."],["Selon le témoin, le bus est arrivé en retard.","وفقاً للشاهد، وصلت الحافلة متأخرة."],["Il a reconnu qu’il avait oublié le rendez-vous.","اعترف بأنه نسي الموعد."],["La responsable a déclaré que les résultats seraient publiés le lendemain.","صرحت المسؤولة بأن النتائج ستُنشر في اليوم التالي."]
+["La porte-parole confirme que la procédure est déjà connue.","تؤكد أنها تعرف الإجراء بالفعل."],["Selon le témoin, le bus est arrivé en retard.","وفقاً للشاهد، وصلت الحافلة متأخرة."],["Il a reconnu qu’il avait oublié le rendez-vous.","اعترف بأنه نسي الموعد."],["La responsable a déclaré que les résultats seraient publiés le lendemain.","صرحت المسؤولة بأن النتائج ستُنشر في اليوم التالي."]
 ], [
 ["Rapporter des propos consiste à…",["présenter ce qu’une personne a dit","modifier les faits","supprimer la source"],"présenter ce qu’une personne a dit","Le discours rapporté transmet les paroles d’une autre personne."],
 ["Choisissez la phrase correcte : «Il affirme qu’il…»",["est disponible","soit disponible","être disponible"],"est disponible","Après affirmer que à l’indicatif, on emploie ici est."],
@@ -768,7 +768,7 @@ L(89, "La négociation et la recherche d’un compromis", [
 ], [
 ["Les deux équipes cherchent un compromis acceptable.","يبحث الفريقان عن حل وسط مقبول."],["Nous pouvons faire une concession sur le calendrier, mais pas sur la qualité.","يمكننا تقديم تنازل بشأن الجدول الزمني، لا بشأن الجودة."],["Un argument précis facilite la discussion.","تسهل الحجة الدقيقة النقاش."],["Ils sont parvenus à un accord après plusieurs échanges.","توصلوا إلى اتفاق بعد عدة نقاشات."]
 ], [
-["Un compromis est…",["une solution qui tient compte de plusieurs positions","une décision imposée sans discussion","un refus définitif"],"une solution qui tient compte de plusieurs positions","Le compromis rapproche des intérêts différents."],
+["Quelle définition correspond à un compromis négocié ?",["une solution qui tient compte de plusieurs positions","une décision imposée sans discussion","un refus définitif"],"une solution qui tient compte de plusieurs positions","Le compromis rapproche des intérêts différents."],
 ["Faire une concession signifie…",["accepter de céder sur un point","interrompre toute discussion","répéter la même demande"],"accepter de céder sur un point","Une concession consiste à abandonner une partie de sa demande."],
 ["Quelle formule ouvre une négociation de façon constructive ?",["Serait-il possible d’envisager une autre solution ?","Votre avis ne compte pas.","Il n’y a rien à discuter."],"Serait-il possible d’envisager une autre solution ?","Une question ouverte invite à examiner des possibilités."],
 ["«Parvenir à un accord» signifie…",["arriver à une entente","aggraver un désaccord","refuser une proposition"],"arriver à une entente","Parvenir à marque l’aboutissement d’un processus."]
@@ -794,14 +794,14 @@ L(91, "Les médias et la vérification de l’information", [
 ["Un fait vérifiable peut…",["être contrôlé à partir d’éléments précis","dépendre uniquement d’une impression","changer selon les préférences"],"être contrôlé à partir d’éléments précis","La vérification repose sur des preuves ou des sources consultables."],
 ["Pourquoi distinguer fait et opinion ?",["pour éviter de présenter une interprétation comme une preuve","pour supprimer tout débat","pour rendre les titres plus longs"],"pour éviter de présenter une interprétation comme une preuve","Un point de vue exprime une interprétation, contrairement à un fait établi."]
 ]),
-L(92, "La santé publique et la prévention", [
+L(92, "Les politiques de prévention et l’accès aux soins — سياسات الوقاية والوصول إلى الرعاية", [
 ["la prévention","الوقاية"],["un dépistage","فحص مبكر"],["une campagne de sensibilisation","حملة توعية"],["un facteur de risque","عامل خطر"],["une mesure sanitaire","إجراء صحي"],["un suivi médical","متابعة طبية"],["un accès aux soins","إمكانية الحصول على الرعاية"],["une habitude bénéfique","عادة مفيدة"]
 ], [
-["La prévention permet parfois de réduire les risques avant l’apparition d’un problème.","قد تساعد الوقاية على تقليل المخاطر قبل ظهور المشكلة."],["Une campagne de sensibilisation doit s’appuyer sur des informations compréhensibles.","ينبغي أن تستند حملة التوعية إلى معلومات واضحة."],["L’accès aux soins varie selon les territoires et les ressources disponibles.","تختلف إمكانية الحصول على الرعاية بحسب المناطق والموارد المتاحة."],["Le dépistage doit être accompagné d’une information adaptée.","ينبغي أن يصاحب الفحص المبكر تقديم معلومات مناسبة."]
+["Les actions de proximité peuvent limiter certaines complications lorsqu’elles sont accessibles.","قد تساعد الوقاية على تقليل المخاطر قبل ظهور المشكلة."],["Les messages sanitaires gagnent en efficacité lorsqu’ils sont adaptés aux publics visés.","ينبغي أن تستند حملة التوعية إلى معلومات واضحة."],["L’accès aux soins varie selon les territoires et les ressources disponibles.","تختلف إمكانية الحصول على الرعاية بحسب المناطق والموارد المتاحة."],["Un suivi régulier aide à interpréter les résultats et à organiser la suite du parcours.","ينبغي أن يصاحب الفحص المبكر تقديم معلومات مناسبة."]
 ], [
 ["La prévention vise principalement à…",["réduire les risques avant qu’un problème survienne","remplacer tous les traitements","éviter toute information"],"réduire les risques avant qu’un problème survienne","La prévention agit en amont pour limiter la probabilité d’un problème."],
 ["Une campagne de sensibilisation sert à…",["informer et encourager des comportements adaptés","garantir un résultat individuel","remplacer les services de santé"],"informer et encourager des comportements adaptés","La sensibilisation transmet des informations utiles au public."],
-["Un facteur de risque est…",["un élément associé à une probabilité accrue de problème","une garantie de guérison","un document administratif"],"un élément associé à une probabilité accrue de problème","Un facteur augmente une probabilité sans déterminer à lui seul un résultat."],
+["Quel élément peut augmenter la probabilité d’un problème sanitaire ?",["un élément associé à une probabilité accrue de problème","une garantie de guérison","un document administratif"],"un élément associé à une probabilité accrue de problème","Un facteur augmente une probabilité sans déterminer à lui seul un résultat."],
 ["L’accès aux soins désigne…",["la possibilité d’obtenir des services de santé","la durée d’une campagne publicitaire","le prix d’un équipement sportif"],"la possibilité d’obtenir des services de santé","L’accès concerne la disponibilité et la possibilité d’utiliser les services."]
 ]),
 L(93, "Les démarches administratives et les recours", [
@@ -809,7 +809,7 @@ L(93, "Les démarches administratives et les recours", [
 ], [
 ["Veuillez joindre un justificatif de domicile à votre demande.","يرجى إرفاق إثبات السكن بطلبك."],["Tout dossier incomplet risque de retarder le traitement.","قد يؤدي أي ملف غير مكتمل إلى تأخير المعالجة."],["Un accusé de réception confirme que la demande a été reçue.","يؤكد إشعار الاستلام أن الطلب قد وصل."],["Le recours doit être présenté avant l’échéance indiquée.","ينبغي تقديم التظلم قبل الموعد النهائي المحدد."]
 ], [
-["Un justificatif sert à…",["apporter une preuve","remplacer une signature dans tous les cas","annuler une échéance"],"apporter une preuve","Un justificatif documente une information déclarée."],
+["Quelle fonction remplit un justificatif dans un dossier administratif ?",["apporter une preuve","remplacer une signature dans tous les cas","annuler une échéance"],"apporter une preuve","Un justificatif documente une information déclarée."],
 ["Un accusé de réception confirme…",["la réception d’un document ou d’une demande","l’acceptation automatique du dossier","la fin de toute procédure"],"la réception d’un document ou d’une demande","La réception ne signifie pas nécessairement que la demande est acceptée."],
 ["Un dossier incomplet peut…",["retarder son traitement","garantir une réponse immédiate","supprimer les délais"],"retarder son traitement","Les pièces manquantes peuvent empêcher l’examen du dossier."],
 ["Un recours est…",["une démarche visant à contester une décision","une simple pièce jointe","un reçu de paiement"],"une démarche visant à contester une décision","Le recours permet de demander le réexamen d’une décision."]
