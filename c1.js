@@ -1132,7 +1132,7 @@ L(70, 'التنوع والشمول', [
 ], [
   ['يثري التعدد الثقافي النقاش العام.', 'Cultural plurality enriches public debate.'],
   ['الشمول أساسي.', 'Inclusion is essential.'],
-  ['يظل الوصول العادل هدفاً محورياً.', 'Fair access remains a central objective.'],
+  ['تظل الفرص المتكافئة هدفاً أساسياً.', 'Equal opportunities remain a key objective.'],
   ['التمثيل مهم.', 'Representation is important.']
 ], [
   ['___ is a strength.', ['Diversity', 'Bias', 'Privilege'], 'Diversity', 'تنوع.'],
