@@ -64,3 +64,5 @@ jobs:
         run: node scripts/validate-italian-c1.mjs
       - name: Audit curriculum outcomes and content repetition
         run: node scripts/audit-curriculum.mjs
+      - name: Audit repetition across every published language and level
+        run: node scripts/audit-published-curricula.mjs
