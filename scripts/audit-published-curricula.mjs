@@ -49,7 +49,7 @@ for (const language of catalogue.languages || []) {
       let exampleCount = 0;
       for (const lesson of lessons) {
         const title = normalize(lesson.t);
-        if (title) titles.set(title, (titles.get(title) || 0) + 1);
+        if (title) { if (!titles.has(title)) titles.set(title, []); titles.get(title).push({ lesson: lesson.id, text: lesson.t }); }
         const review = /review|revision|repaso|ripasso|révision|مراجعة|اختبار/i.test(lesson.t || '');
         for (const question of lesson.c || []) {
           const prompt = normalize(question && question[0]);
@@ -62,13 +62,28 @@ for (const language of catalogue.languages || []) {
           const example = normalize(Array.isArray(pair) ? pair[1] : '');
           if (!example) continue;
           exampleCount++;
-          examples.set(example, (examples.get(example) || 0) + 1);
+          if (!examples.has(example)) examples.set(example, []);
+          examples.get(example).push({ lesson: lesson.id, text: String(pair[1]) });
         }
       }
       const repeatedGroups = [...prompts.entries()].filter(([, items]) => items.filter(item => !item.review).length > 1);
       const repeatedPrompts = repeatedGroups.length;
-      const repeatedExamples = [...examples.values()].filter(count => count > 1).length;
-      const repeatedTitles = [...titles.values()].filter(count => count > 1).length;
+      const repeatedExampleGroups = [...examples.entries()].filter(([, items]) => items.length > 1);
+      const repeatedTitleGroups = [...titles.entries()].filter(([, items]) => items.length > 1);
+      const repeatedExamples = repeatedExampleGroups.length;
+      const repeatedTitles = repeatedTitleGroups.length;
+      for (const [example, items] of repeatedExampleGroups) {
+        reports.push({
+          duplicateExample: language.code + ' ' + level + ': ' + example,
+          lessons: items.map(item => item.lesson).join(', ')
+        });
+      }
+      for (const [title, items] of repeatedTitleGroups) {
+        reports.push({
+          duplicateTitle: language.code + ' ' + level + ': ' + title,
+          lessons: items.map(item => item.lesson).join(', ')
+        });
+      }
       for (const [prompt, items] of repeatedGroups) {
         reports.push({
           duplicatePrompt: language.code + ' ' + level + ': ' + prompt,
