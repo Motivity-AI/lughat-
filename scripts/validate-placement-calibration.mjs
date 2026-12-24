@@ -65,6 +65,12 @@ assert.equal(smallSample.passedLevels, 0);
 assert.ok(smallSample.levelAssessment.every(item => !item.evidenceSufficient && !item.passed));
 
 assert.throws(
+  () => engine.create({ A1: [{ id: 'ambiguous', c: [['Choose one', ['Yes', ' yes '], 'Yes', 'Duplicate after normalization']] }] }, { perLevel: 1 }),
+  /Insufficient valid placement questions for A1: expected 1, found 0/,
+  'placement sampling must reject duplicate options even when their spacing differs'
+);
+
+assert.throws(
   () => engine.grade(questions, allCorrect.slice(0, -1)),
   /Answers must match the placement question count/
 );
