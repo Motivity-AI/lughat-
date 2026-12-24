@@ -834,7 +834,7 @@ L(50, 'الساعة بالتفصيل', [
   ['Midnight', 'منتصف الليل'], ['Sharp', 'تماماً'], ['About', 'حوالي']
 ], [
   ['الساعة الثالثة والنصف.', 'It is half past three.'],
-  ['الساعة الثالثة والنصف.', 'It is half past three.'],
+  ['الساعة الثالثة والربع.', 'It is quarter past three.'],
   ['الساعة الثالثة والربع.', 'It is quarter past three.'],
   ['الساعة الرابعة إلا ربعاً.', 'It is quarter to four.'],
   ['الاجتماع في الثانية عشرة ظهراً.', 'The meeting is at twelve noon.']
@@ -1343,7 +1343,7 @@ L(79, 'العائلة الممتدة والعلاقات', [
 ], [
   ['جدتي متقدمة في السن.', 'My grandmother is elderly.'],
   ['عمي في السوق.', 'My uncle is at the market.'],
-  ['ابن عمي طالب.', 'My cousin is a student.'],
+  ['عمتي طالبة جامعية.', 'My aunt is a university student.'],
   ['هي متزوجة.', 'She is married.'],
   ['زوجها طبيب.', 'Her husband is a doctor.']
 ], [
@@ -1362,7 +1362,7 @@ L(80, 'المعلومات الشخصية', [
   ['عمري 25 سنة.', 'I am 25 years old.'],
   ['بلدتي هي بورتسودان.', 'My hometown is Port Sudan.'],
   ['رقم هاتفي هو 123456.', 'My phone number is 123456.'],
-  ['ابن عمي طالب.', 'My cousin is a student.']
+  ['يدرس ابن عمي في الجامعة.', 'My cousin studies at university.']
 ], [
   ['At a registration desk, “What is your ___?” asks for your name:', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
   ['My ___ is 20.', ['age', 'name', 'address'], 'age', 'Age = عمر.'],
@@ -1623,7 +1623,7 @@ L(95, 'ظروف الزمن والتعبيرات الزمنية', [
   ['Ever', 'أبداً (للسؤال)']
 ], [
   ['اليوم هو الخميس.', 'Today is Thursday.'],
-  ['أمس ذهبت إلى السوق.', 'Yesterday I went to the market.'],
+  ['أمس ذهبت إلى المتحف.', 'Yesterday I went to the museum.'],
   ['غداً سأدرس.', 'Tomorrow I will study.'],
   ['أنا مشغول الآن.', 'I am busy now.'],
   ['هل انتهيت بعد؟', 'Have you finished yet?']
