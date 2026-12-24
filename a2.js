@@ -1442,7 +1442,7 @@ L(93, 'الطلبات المهذبة', [
   ['Could you', 'هل يمكنك'], ['Would you mind', 'هل تمانع'], ['May I', 'هل يمكنني'], ['Do you mind if', 'هل تمانع إذا'],
   ['I was wondering if', 'كنت أتساءل إذا'], ['Please', 'من فضلك'], ['Kindly', 'بلطف'], ['Sorry to bother you', 'آسف على الإزعاج']
 ], [
-  ['هل يمكنك فتح النافذة؟', 'Could you open the window?'],
+  ['هل يمكنك إغلاق الباب بهدوء؟', 'Could you close the door quietly?'],
   ['هل تمانع في إغلاق الباب؟', 'Would you mind closing the door?'],
   ['هل يمكنني الجلوس هنا؟', 'May I sit here?'],
   ['كنت أتساءل إن كان بإمكانك المساعدة.', 'I was wondering if you could help.']
@@ -1457,7 +1457,7 @@ L(94, 'تقديم النصيحة', [
   ['Should', 'ينبغي'], ['Ought to', 'ينبغي'], ['Had better', 'من الأفضل'], ['Why don’t you', 'لمَ لا'],
   ['If I were you', 'لو كنت مكانك'], ['Try to', 'حاول أن'], ['It’s a good idea', 'فكرة جيدة'], ['Suggest', 'يقترح']
 ], [
-  ['ينبغي أن ترتاح.', 'You should rest.'],
+  ['ينبغي لك أن تأخذ استراحة قصيرة.', 'You should take a short break.'],
   ['من الأفضل أن ترى الطبيب.', 'You had better see a doctor.'],
   ['لو كنت مكانك، سأعتذر.', 'If I were you, I would apologize.'],
   ['لمَ لا تحاول مرة أخرى؟', 'Why don’t you try again?']
@@ -1488,7 +1488,7 @@ L(96, 'الموافقة والاختلاف', [
   ['That’s true', 'هذا صحيح'], ['I see your point', 'أفهم وجهة نظرك'], ['I’m afraid I disagree', 'أخشى أنني لا أوافق'], ['Exactly', 'بالضبط']
 ], [
   ['أوافق معك.', 'I agree with you.'],
-  ['لا أوافق.', 'I disagree.'],
+  ['لا أتفق مع هذا الاقتراح.', 'I do not agree with this proposal.'],
   ['أنت على حق تماماً.', 'You are absolutely right.'],
   ['أخشى أنني لا أوافق.', 'I’m afraid I disagree.']
 ], [

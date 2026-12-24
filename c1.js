@@ -674,7 +674,7 @@ L(41, 'العلوم والاكتشاف', [
   ['The laboratory\'s unexpected ___ challenged an established scientific assumption.', ['discovery', 'paradigm', 'observation'], 'discovery', 'اكتشاف.'],
   ['The team repeated the ___ under controlled conditions to check the result.', ['experiment', 'theory', 'law'], 'experiment', 'تجربة.'],
   ['"paradigm" means:', ['نموذج', 'نظرية', 'قانون'], 'نموذج', 'نموذج.'],
-  ['"empirical" means:', ['تجريبي', 'نظري', 'ملاحظة'], 'تجريبي', 'تجريبي.']
+  ['In a laboratory report, "empirical" refers to:', ['تجريبي', 'نظري', 'ملاحظة'], 'تجريبي', 'تجريبي.']
 ]),
 
 L(42, 'التكنولوجيا والابتكار', [
@@ -717,7 +717,7 @@ L(44, 'البيانات والخصوصية', [
   ['الخصوصية مهمة.', 'Privacy is important.'],
   ['الموافقة ضرورية.', 'Consent is essential.'],
   ['الاختراق خطير.', 'The breach is serious.'],
-  ['التنظيم مطلوب.', 'Regulation is required.']
+  ['الرقابة المستقلة مطلوبة.', 'Independent oversight is required.']
 ], [
   ['The platform collects location data, raising concerns about personal ___.', ['Privacy', 'Consent', 'Surveillance'], 'Privacy', 'خصوصية.'],
   ['A researcher must obtain informed ___ before collecting participants\' personal data.', ['Consent', 'Data', 'Breach'], 'Consent', 'موافقة.'],
@@ -876,7 +876,7 @@ L(54, 'العمارة والتصميم', [
 ], [
   ['العمارة الحديثة مهمة.', 'Modern architecture is important.'],
   ['الوظيفية أساس.', 'Functionality is essential.'],
-  ['الاستدامة أولوية.', 'Sustainability is a priority.'],
+  ['المرونة طويلة الأمد أولوية استراتيجية.', 'Long-term resilience is a strategic priority.'],
   ['الحفظ ضروري.', 'Preservation is essential.']
 ], [
   ['Modern ___ is important.', ['architecture', 'facade', 'renovation'], 'architecture', 'عمارة.'],
@@ -925,12 +925,12 @@ L(57, 'الاستدامة', [
   ['الاستدامة أساس.', 'Sustainability is fundamental.'],
   ['الاقتصاد الدائري بديل.', 'The circular economy is an alternative.'],
   ['المرونة مطلوبة.', 'Resilience is required.'],
-  ['الإنصاف هدف.', 'Equity is a goal.']
+  ['يظل الوصول العادل هدفاً محورياً.', 'Fair access remains a central objective.']
 ], [
   ['___ is fundamental.', ['Sustainability', 'Footprint', 'Governance'], 'Sustainability', 'استدامة.'],
   ['The ___ economy is an alternative.', ['circular', 'renewable', 'equitable'], 'circular', 'دائري.'],
   ['"stewardship" means:', ['رعاية', 'استدامة', 'حفظ'], 'رعاية', 'رعاية.'],
-  ['"equity" means:', ['إنصاف', 'استدامة', 'شفافية'], 'إنصاف', 'إنصاف.']
+  ['In sustainability policy, what does "equity" refer to:', ['إنصاف', 'استدامة', 'شفافية'], 'إنصاف', 'إنصاف.']
 ]),
 
 L(58, 'الصحة العامة', [
@@ -955,7 +955,7 @@ L(59, 'الطب وأخلاقياته', [
   ['Transplant', 'زرع'], ['Euthanasia', 'قتل رحيم']
 ], [
   ['أخلاقيات الطب مهمة.', 'Medical ethics is important.'],
-  ['الموافقة ضرورية.', 'Consent is essential.'],
+  ['الموافقة المستنيرة لا غنى عنها.', 'Informed consent is indispensable.'],
   ['الاستقلالية حق.', 'Autonomy is a right.'],
   ['الرعاية التلطيفية إنسانية.', 'Palliative care is humane.']
 ], [
@@ -1116,7 +1116,7 @@ L(69, 'العمل التطوعي', [
 ], [
   ['التطوع مهم.', 'Volunteering is important.'],
   ['العمل الخيري يحدث أثراً.', 'Philanthropy makes an impact.'],
-  ['المناصرة تدعم الحقوق.', 'Advocacy supports rights.'],
+  ['يمكن للحملات العامة تعزيز تكافؤ الوصول.', 'Public campaigns can advance equal access.'],
   ['الاستدامة أساسية.', 'Sustainability is essential.']
 ], [
   ['The charity expanded its ___ programme to connect skilled residents with local projects.', ['Volunteering', 'Impact', 'Outreach'], 'Volunteering', 'تطوع.'],
@@ -1130,9 +1130,9 @@ L(70, 'التنوع والشمول', [
   ['Representation', 'تمثيل'], ['Marginalisation', 'تهميش'], ['Bias', 'تحيز'], ['Privilege', 'امتياز'],
   ['Accessibility', 'إمكانية الوصول'], ['Accommodation', 'تكييف']
 ], [
-  ['التنوع قوة.', 'Diversity is a strength.'],
+  ['يثري التعدد الثقافي النقاش العام.', 'Cultural plurality enriches public debate.'],
   ['الشمول أساسي.', 'Inclusion is essential.'],
-  ['الإنصاف هدف.', 'Equity is a goal.'],
+  ['تظل الفرص المتكافئة هدفاً أساسياً.', 'Equal opportunities remain a key objective.'],
   ['التمثيل مهم.', 'Representation is important.']
 ], [
   ['___ is a strength.', ['Diversity', 'Bias', 'Privilege'], 'Diversity', 'تنوع.'],
@@ -1329,7 +1329,7 @@ L(82, 'المناظرات', [
 ], [
   ['المناظرة حامية.', 'The debate is heated.'],
   ['الحجة قوية.', 'The argument is strong.'],
-  ['الدحض مقنع.', 'The rebuttal is convincing.'],
+  ['تصمد الحجة المضادة أمام التدقيق.', 'The counterargument withstands scrutiny.'],
   ['البلاغة مهمة.', 'Rhetoric is important.']
 ], [
   ['The televised ___ became heated when candidates disagreed over the proposed reform.', ['debate', 'rebuttal', 'motion'], 'debate', 'مناظرة.'],
@@ -1407,8 +1407,8 @@ L(87, 'الحذر والتخفيف', [
   ['Tend to', 'يميل إلى'], ['May well', 'قد جيداً'], ['Broadly', 'بشكل عام'], ['Generally', 'عموماً'],
   ['To some extent', 'إلى حد ما'], ['Arguably', 'قد يقال']
 ], [
-  ['ربما يكون صحيحاً.', 'It may be true.'],
-  ['يبدو أن القرار صحيح.', 'It seems that the decision is right.'],
+  ['الأدلة قد تكون غير مكتملة.', 'The evidence may be incomplete.'],
+  ['يبدو أن السياسة تحتاج إلى مراجعة.', 'It appears that the policy needs revision.'],
   ['بشكل عام، النتائج إيجابية.', 'Broadly speaking, the results are positive.'],
   ['إلى حد ما، أنا أوافق.', 'To some extent, I agree.']
 ], [
@@ -1441,7 +1441,7 @@ L(89, 'تنويع السجل', [
 ], [
   ['الكتابة الأكاديمية رسمية.', 'Academic writing is formal.'],
   ['اللغة العامة غير مناسبة.', 'Colloquial language is inappropriate.'],
-  ['السياق يحدد السجل.', 'Context determines register.'],
+  ['تشكل توقعات الجمهور السجل اللغوي المناسب.', 'Audience expectations shape the appropriate register.'],
   ['الجمهور والغرض مهمان.', 'Audience and purpose are important.']
 ], [
   ['Academic writing is ___.', ['formal', 'informal', 'colloquial'], 'formal', 'رسمي.'],
@@ -1557,9 +1557,9 @@ L(96, 'المفردات الأكاديمية', [
   ['Empirical', 'تجريبي'], ['Paradigm', 'نموذج'], ['Framework', 'إطار'], ['Significance', 'دلالة'],
   ['Implication', 'تضمين'], ['Limitation', 'قيد']
 ], [
-  ['الفرضية قابلة للاختبار.', 'The hypothesis is testable.'],
+  ['يمكن اختبار الفرضية تجريبياً.', 'The hypothesis can be tested empirically.'],
   ['التحليل شامل.', 'The analysis is comprehensive.'],
-  ['المنهجية دقيقة.', 'The methodology is rigorous.'],
+  ['تصميم البحث متين من الناحية المنهجية.', 'The research design is methodologically robust.'],
   ['الدلالة واضحة.', 'The significance is clear.']
 ], [
   ['A strong academic ___ states a claim that evidence can support or challenge.', ['hypothesis', 'analysis', 'framework'], 'hypothesis', 'فرضية.'],
@@ -1606,7 +1606,7 @@ L(99, 'التفكير الناقد المتقدم', [
   ['Logical', 'منطقي'], ['Sound', 'سليم']
 ], [
   ['التفكير الناقد مهم.', 'Critical thinking is important.'],
-  ['نحتاج إلى تقييم الأدلة.', 'We need to evaluate evidence.'],
+  ['ينبغي لنا موازنة الأدلة المتاحة.', 'We must weigh the available evidence.'],
   ['الافتراضات خطرة.', 'Assumptions are dangerous.'],
   ['الاستدلال المنطقي أساسي.', 'Logical reasoning is essential.']
 ], [

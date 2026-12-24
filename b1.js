@@ -118,7 +118,7 @@ L(7, 'المستقبل التام (Future Perfect)', [
 ], [
   ['By 5 PM, I ___ finished.', ['will have', 'will be', 'have'], 'will have', 'المستقبل التام.'],
   ['Future perfect structure:', ['will have + V3', 'will be + V-ing', 'have + V3'], 'will have + V3', 'التركيب الصحيح.'],
-  ['It describes:', ['حدث مكتمل قبل وقت مستقبلي', 'حدث مستمر', 'عادة'], 'حدث مكتمل قبل وقت مستقبلي', 'مكتمل قبل مستقبل.'],
+  ['The future perfect describes:', ['حدث مكتمل قبل وقت مستقبلي', 'حدث مستمر', 'عادة'], 'حدث مكتمل قبل وقت مستقبلي', 'مكتمل قبل مستقبل.'],
   ['"By" in future perfect means:', ['بحلول', 'بعد', 'خلال'], 'بحلول', 'بحلول.']
 ]),
 
@@ -1515,7 +1515,7 @@ L(92, 'الاقتراحات والتوصيات', [
   ['Let’s', 'دعنا'], ['Shall we', 'هل'], ['It might be a good idea', 'قد تكون فكرة جيدة'], ['You could', 'يمكنك'],
   ['Consider', 'يفكر في'], ['Try', 'يحاول']
 ], [
-  ['أقترح الذهاب.', 'I suggest going.'],
+  ['أقترح الاجتماع بعد الغداء.', 'I suggest meeting after lunch.'],
   ['أوصي بهذا المطعم.', 'I recommend this restaurant.'],
   ['ما رأيك في فيلم؟', 'How about a movie?'],
   ['لمَ لا نجرب؟', 'Why don’t we try?']

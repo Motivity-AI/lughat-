@@ -295,7 +295,7 @@ L(19, 'الأفعال اليومية والروتين', [
   ['Drink', 'يشرب'], ['Go', 'يذهب'], ['Study', 'يدرس'], ['Work', 'يعمل'],
   ['Come back', 'يعود'], ['Sleep', 'ينام']
 ], [
-  ['أستيقظ في السادسة صباحاً.', 'I wake up at six in the morning.'],
+  ['يستيقظ والدي في السادسة صباحاً.', 'My father wakes up at six in the morning.'],
   ['أغسل وجهي كل صباح.', 'I wash my face every morning.'],
   ['أذهب إلى العمل في الثامنة.', 'I go to work at eight.'],
   ['أعود إلى المنزل مساءً.', 'I come back home in the evening.']
@@ -382,7 +382,7 @@ L(24, 'أسماء الإشارة والمكان', [
   ['Those', 'أولئك / تلك للجمع البعيد'], ['Here', 'هنا'], ['There', 'هناك'],
   ['Near', 'قريب'], ['Far', 'بعيد'], ['Next to', 'بجانب'], ['Between', 'بين']
 ], [
-  ['هذا كتابي.', 'This is my book.'],
+  ['هذا دفتري الجديد.', 'This is my new notebook.'],
   ['تلك سيارة جميلة.', 'That is a beautiful car.'],
   ['هؤلاء أصدقائي.', 'These are my friends.'],
   ['المدرسة بجانب المسجد.', 'The school is next to the mosque.'],
@@ -487,7 +487,7 @@ L(30, 'الساعة والمواعيد والحياة اليومية', [
   ['لدي موعد في الساعة العاشرة.', 'I have an appointment at ten o’clock.'],
   ['أنا متأخر خمس دقائق.', 'I am five minutes late.'],
   ['سأراك غداً.', 'I will see you tomorrow.'],
-  ['أذهب إلى العمل مبكراً.', 'I go to work early.'],
+  ['تبدأ والدتي عملها مبكراً.', 'My mother starts work early.'],
   ['أمس ذهبت إلى السوق.', 'Yesterday, I went to the market.']
 ], [
   ['The meeting starts ___ eight.', ['at', 'on', 'under'], 'at', 'نستخدم at مع الساعة المحددة.'],
@@ -641,7 +641,7 @@ L(39, 'أدوات التعريف a / an / the', [
   ['Apple', 'تفاحة'], ['Book', 'كتاب'], ['Egg', 'بيضة'], ['Hour', 'ساعة'], ['University', 'جامعة'],
   ['Hospital', 'مستشفى'], ['Sun', 'الشمس']
 ], [
-  ['أنا طالب.', 'I am a student.'],
+  ['ابن عمي طالب.', 'My cousin is a student.'],
   ['أريد تفاحة.', 'I want an apple.'],
   ['القمر مضيء.', 'The moon is bright.'],
   ['هذه ساعة.', 'This is an hour.'],
@@ -658,7 +658,7 @@ L(40, 'صيغ الجمع', [
   ['Feet', 'أقدام'], ['Teeth', 'أسنان'], ['People', 'أشخاص'], ['Sheep', 'خراف'],
   ['Fish', 'أسماك'], ['Mice', 'فئران']
 ], [
-  ['لدي ثلاثة كتب.', 'I have three books.'],
+  ['توجد ثلاثة كتب على مكتبي.', 'There are three books on my desk.'],
   ['الأطفال يلعبون.', 'The children are playing.'],
   ['النساء يعملن.', 'The women are working.'],
   ['هناك أرجل كثيرة.', 'There are many feet.'],
@@ -704,7 +704,7 @@ L(42, 'ظروف التكرار', [
   ['أذهب مرتين في الأسبوع.', 'I go twice a week.']
 ], [
   ['I ___ wake up early.', ['always', 'always to', 'to always'], 'always', 'ظرف التكرار قبل الفعل الأساسي.'],
-  ['"never" means:', ['أبداً', 'دائماً', 'غالباً'], 'أبداً', 'Never تعني أبداً.'],
+  ['In the sentence "I never go", what does "never" mean?', ['أبداً', 'دائماً', 'غالباً'], 'أبداً', 'Never تعني أبداً.'],
   ['"always" means:', ['دائماً', 'أبداً', 'أحياناً'], 'دائماً', 'Always تعني دائماً.'],
   ['Position of frequency adverb:', ['قبل الفعل الأساسي', 'بعد الفعل', 'آخر الجملة'], 'قبل الفعل الأساسي', 'يوضع عادةً قبل الفعل الأساسي.']
 ]),
@@ -769,7 +769,7 @@ L(46, 'ضمائر المفعول (Object Pronouns)', [
   ['أعرفه.', 'I know him.'],
   ['ساعدهم.', 'Help them.'],
   ['شاهدتها.', 'I saw her.'],
-  ['هل يمكنك مساعدتي؟', 'Can you help me?']
+  ['هل يمكنك إرشادي إلى المحطة؟', 'Can you show me the way to the station?']
 ], [
   ['I love ___ (she).', ['her', 'she', 'hers'], 'her', 'ضمير مفعول she هو her.'],
   ['She helped ___ (I).', ['me', 'I', 'my'], 'me', 'ضمير مفعول I هو me.'],
@@ -833,9 +833,9 @@ L(50, 'الساعة بالتفصيل', [
   ['Quarter to', 'إلا ربعاً'], ['A.M.', 'صباحاً'], ['P.M.', 'مساءً'], ['Noon', 'الظهر'],
   ['Midnight', 'منتصف الليل'], ['Sharp', 'تماماً'], ['About', 'حوالي']
 ], [
-  ['الساعة الآن الثالثة تماماً.', 'It is three o’clock.'],
   ['الساعة الثالثة والنصف.', 'It is half past three.'],
   ['الساعة الثالثة والربع.', 'It is quarter past three.'],
+  ['الساعة الثالثة وعشر دقائق.', 'It is ten past three.'],
   ['الساعة الرابعة إلا ربعاً.', 'It is quarter to four.'],
   ['الاجتماع في الثانية عشرة ظهراً.', 'The meeting is at twelve noon.']
 ], [
@@ -1064,7 +1064,7 @@ L(63, 'وصف المظهر', [
   ['Old', 'كبير'], ['Beautiful', 'جميل'], ['Handsome', 'وسيم'], ['Curly hair', 'شعر مجعد'],
   ['Straight hair', 'شعر مستقيم']
 ], [
-  ['أخي طويل.', 'My brother is tall.'],
+  ['أختي طويلة.', 'My sister is tall.'],
   ['صديقتي جميلة.', 'My friend is beautiful.'],
   ['جدي كبير السن.', 'My grandfather is old.'],
   ['شعري مجعد.', 'My hair is curly.'],
@@ -1311,7 +1311,7 @@ L(77, 'الطقس والنشرة الجوية', [
   ['ستمطر غداً.', 'It will rain tomorrow.'],
   ['درجة الحرارة ثلاثون.', 'The temperature is thirty degrees.'],
   ['هناك عاصفة قادمة.', 'There is a storm coming.'],
-  ['الجو بارد في الشتاء.', 'The weather is cold in winter.']
+  ['غالباً ما تمطر في الشتاء.', 'It often rains in winter.']
 ], [
   ['The ___ will rain tomorrow.', ['forecast', 'degree', 'sun'], 'forecast', 'Forecast = توقعات الجو.'],
   ['"temperature" means:', ['درجة الحرارة', 'مطر', 'رياح'], 'درجة الحرارة', 'Temperature = درجة الحرارة.'],
@@ -1341,9 +1341,9 @@ L(79, 'العائلة الممتدة والعلاقات', [
   ['Cousin', 'ابن عم / خال'], ['Nephew', 'ابن أخ / أخت'], ['Niece', 'ابنة أخ / أخت'],
   ['Husband', 'زوج'], ['Wife', 'زوجة'], ['Married', 'متزوج']
 ], [
-  ['جدي كبير السن.', 'My grandfather is old.'],
+  ['جدتي متقدمة في السن.', 'My grandmother is elderly.'],
   ['عمي في السوق.', 'My uncle is at the market.'],
-  ['ابن عمي طالب.', 'My cousin is a student.'],
+  ['عمتي طالبة جامعية.', 'My aunt is a university student.'],
   ['هي متزوجة.', 'She is married.'],
   ['زوجها طبيب.', 'Her husband is a doctor.']
 ], [
@@ -1358,11 +1358,11 @@ L(80, 'المعلومات الشخصية', [
   ['Email', 'بريد إلكتروني'], ['Nationality', 'جنسية'], ['Married', 'متزوج'], ['Single', 'أعزب'],
   ['Occupation', 'مهنة'], ['City', 'مدينة']
 ], [
-  ['ما اسمك؟', 'What is your name?'],
+  ['ما اسم عائلتك؟', 'What is your family name?'],
   ['عمري 25 سنة.', 'I am 25 years old.'],
-  ['أنا من السودان.', 'I am from Sudan.'],
+  ['بلدتي هي بورتسودان.', 'My hometown is Port Sudan.'],
   ['رقم هاتفي هو 123456.', 'My phone number is 123456.'],
-  ['أنا طالب.', 'I am a student.']
+  ['يدرس ابن عمي في الجامعة.', 'My cousin studies at university.']
 ], [
   ['At a registration desk, “What is your ___?” asks for your name:', ['name', 'address', 'age'], 'name', 'Name = اسم.'],
   ['My ___ is 20.', ['age', 'name', 'address'], 'age', 'Age = عمر.'],
@@ -1397,7 +1397,7 @@ L(82, 'مراجعة أدوات الاستفهام', [
   ['How many', 'كم (عدد)']
 ], [
   ['ما هذا؟', 'What is this?'],
-  ['أين تعيش؟', 'Where do you live?'],
+  ['في أي مدينة تسكن؟', 'Which city do you live in?'],
   ['من هو؟', 'Who is he?'],
   ['كم عمرك؟', 'How old are you?'],
   ['لماذا أنت حزين؟', 'Why are you sad?']
@@ -1447,11 +1447,11 @@ L(85, 'مراجعة حروف جر المكان', [
   ['Behind', 'خلف'], ['In front of', 'أمام'], ['Between', 'بين'], ['Among', 'بين (أكثر من 2)'],
   ['Near', 'قريب من']
 ], [
-  ['الكتاب على الطاولة.', 'The book is on the table.'],
-  ['القطة تحت الكرسي.', 'The cat is under the chair.'],
+  ['المفاتيح على الطاولة.', 'The keys are on the table.'],
+  ['الكلب تحت الكرسي.', 'The dog is under the chair.'],
   ['أنا في المنزل.', 'I am at home.'],
   ['البنك بين المدرسة والمستشفى.', 'The bank is between the school and the hospital.'],
-  ['السيارة أمام المنزل.', 'The car is in front of the house.']
+  ['الحافلة أمام المدرسة.', 'The bus is in front of the school.']
 ], [
   ['The pen is ___ the desk.', ['on', 'in', 'under'], 'on', 'On = على.'],
   ['I am ___ home.', ['at', 'in', 'on'], 'at', 'At home تعبير ثابت.'],
@@ -1484,7 +1484,7 @@ L(87, 'الفرق بين like و would like', [
   ['أحب القهوة.', 'I like coffee.'],
   ['أود قهوة.', 'I would like a coffee.'],
   ['هل تود الجلوس؟', 'Would you like to sit?'],
-  ['أفضل الشاي.', 'I prefer tea.'],
+  ['هو يفضل الشاي الأخضر.', 'He prefers green tea.'],
   ['أريد بعض الماء.', 'I want some water.']
 ], [
   ['I ___ some water now.', ['would like', 'like', 'love'], 'would like', 'Would like = يود (محدد).'],
@@ -1498,7 +1498,7 @@ L(88, 'too / very / really', [
   ['Quite', 'إلى حد ما'], ['Enough', 'كفاية'], ['Much', 'كثير'], ['A little', 'قليلاً'],
   ['Extremely', 'للغاية'], ['Fairly', 'إلى حد ما']
 ], [
-  ['هذا كبير جداً.', 'This is too big.'],
+  ['هذا الحذاء كبير جداً.', 'These shoes are too big.'],
   ['أنا متعب جداً.', 'I am very tired.'],
   ['الفيلم ممتع حقاً.', 'The movie is really interesting.'],
   ['هذا صعب جداً.', 'This is so difficult.'],
@@ -1515,7 +1515,7 @@ L(89, 'مراجعة some / any / much / many', [
   ['A lot of', 'الكثير من'], ['Few', 'قليل (معدود)'], ['Little', 'قليل (غير معدود)'],
   ['All', 'كل'], ['None', 'لا شيء'], ['Enough', 'كفاية']
 ], [
-  ['عندي بعض الماء.', 'I have some water.'],
+  ['يوجد بعض الماء في الزجاجة.', 'There is some water in the bottle.'],
   ['ليس لدي أطفال.', 'I don’t have any children.'],
   ['كم من الوقت؟', 'How much time?'],
   ['كثير من الناس.', 'A lot of people.'],
@@ -1588,7 +1588,7 @@ L(93, 'مراجعة: تكوين الأسئلة', [
   ['Is', 'هل هو/هي'], ['Are', 'هل أنتم/هم'], ['Was', 'هل كان'], ['Were', 'هل كانوا'],
   ['Wh-words', 'أدوات الاستفهام'], ['Auxiliary', 'فعل مساعد']
 ], [
-  ['هل تعرف أحمد؟', 'Do you know Ahmed?'],
+  ['هل سبق أن قابلت أحمد؟', 'Have you met Ahmed?'],
   ['أين ذهبت؟', 'Where did you go?'],
   ['متى ستأتي؟', 'When will you come?'],
   ['لماذا تأخرت؟', 'Why were you late?'],
@@ -1605,11 +1605,11 @@ L(94, 'الأرقام والكميات', [
   ['Half', 'نصف'], ['Quarter', 'ربع'], ['Double', 'ضعف'], ['Pair', 'زوج'],
   ['Dozen', 'دستة']
 ], [
-  ['مئة قلم.', 'One hundred pens.'],
-  ['ألف شخص.', 'One thousand people.'],
-  ['نصف الكعكة.', 'Half the cake.'],
-  ['كيلو تفاح.', 'A kilo of apples.'],
-  ['اشتريت دستة بيض.', 'I bought a dozen eggs.']
+  ['يحتوي الصندوق على مئة قلم.', 'The box contains one hundred pencils.'],
+  ['يتسع الملعب لألف شخص.', 'The stadium holds one thousand people.'],
+  ['أكلت نصف الشطيرة.', 'I ate half the sandwich.'],
+  ['نحتاج إلى كيلو من البطاطس.', 'We need a kilo of potatoes.'],
+  ['اشترت هي دستة برتقال.', 'She bought a dozen oranges.']
 ], [
   ['Write the number 100 in words:', ['one hundred', 'one thousand', 'ten'], 'one hundred', '100 = one hundred.'],
   ['Which words represent 1,000?', ['one thousand', 'one hundred', 'one million'], 'one thousand', '1,000 = one thousand.'],
@@ -1622,8 +1622,8 @@ L(95, 'ظروف الزمن والتعبيرات الزمنية', [
   ['Soon', 'قريباً'], ['Already', 'بالفعل'], ['Still', 'لا يزال'], ['Yet', 'بعد'],
   ['Ever', 'أبداً (للسؤال)']
 ], [
-  ['اليوم هو الاثنين.', 'Today is Monday.'],
-  ['أمس ذهبت إلى السوق.', 'Yesterday I went to the market.'],
+  ['اليوم هو الخميس.', 'Today is Thursday.'],
+  ['أمس ذهبت إلى المتحف.', 'Yesterday I went to the museum.'],
   ['غداً سأدرس.', 'Tomorrow I will study.'],
   ['أنا مشغول الآن.', 'I am busy now.'],
   ['هل انتهيت بعد؟', 'Have you finished yet?']
@@ -1643,7 +1643,7 @@ L(96, 'الروتين اليومي الموسع', [
   ['أستحم.', 'I take a shower.'],
   ['أرتدي ملابسي.', 'I get dressed.'],
   ['أتناول الإفطار.', 'I eat breakfast.'],
-  ['أذهب إلى العمل في الثامنة.', 'I go to work at eight.']
+  ['يفتح المتجر أبوابه في الثامنة.', 'The shop opens at eight.']
 ], [
   ['First, I ___ up at 7.', ['wake', 'woke', 'waking'], 'wake', 'Wake up = يستيقظ.'],
   ['Then I eat ___.', ['breakfast', 'lunch', 'dinner'], 'breakfast', 'Breakfast = إفطار.'],
