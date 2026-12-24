@@ -23,11 +23,13 @@ for (const token of [
   'rootElement.lang=session.code',
   'seen=nextSeen;ALL=nextAll;WORDS=nextWords;IPA_MAP=nextIpa;ACTIVE_LANGUAGE=session.code',
   "try{speechSynthesis.cancel();pickVoice()}catch(error)"
-  "createRecognition(SR,ACTIVE_LANGUAGE)",
-  "createRecognition(SR,'en')" // legacy hard-coded locale must not be used for the active microphone
+  "createRecognition(SR,ACTIVE_LANGUAGE)"
 ]) {
   assert.ok(inline.includes(token), 'missing multilingual runtime invariant: ' + token);
 }
+
+assert.ok(inline.includes("createRecognition(SR,ACTIVE_LANGUAGE)"), 'microphone recognition must follow the active learning language');
+assert.ok(!inline.includes("createRecognition(SR,'en')"), 'microphone recognition must not be hard-coded to English');
 
 const saveStart = inline.indexOf('const save=()=>');
 const saveEnd = inline.indexOf('\n};', saveStart);
