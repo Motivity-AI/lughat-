@@ -8,7 +8,7 @@ const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const lessons = window.LESSONS_C1;
 assert.ok(Array.isArray(lessons), 'French C1 must register LESSONS_C1');
-assert.equal(lessons.length, 80, 'French C1 foundation batch must contain eighty lessons');
+assert.equal(lessons.length, 100, 'French C1 foundation must contain one hundred lessons');
 for (const [i, lesson] of lessons.entries()) {
   const id = 'fr-c1-' + String(i + 1).padStart(3, '0');
   assert.equal(lesson.id, id);
