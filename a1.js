@@ -835,7 +835,7 @@ L(50, 'الساعة بالتفصيل', [
 ], [
   ['الساعة الثالثة والنصف.', 'It is half past three.'],
   ['الساعة الثالثة والربع.', 'It is quarter past three.'],
-  ['الساعة الثالثة والربع.', 'It is quarter past three.'],
+  ['الساعة الثالثة وعشر دقائق.', 'It is ten past three.'],
   ['الساعة الرابعة إلا ربعاً.', 'It is quarter to four.'],
   ['الاجتماع في الثانية عشرة ظهراً.', 'The meeting is at twelve noon.']
 ], [
