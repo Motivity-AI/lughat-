@@ -811,7 +811,7 @@ function mic(scope,target){
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(!SR){pr={scope,err:'المتصفح لا يدعم التعرف على الصوت. جرّب Chrome أو Edge.'};return render()}
   if(rec){try{rec.stop()}catch(e){}rec=null;pr=null;return render()}
-  const r=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.createRecognition(SR,'en'):new SR();rec=r;if(!window.LUGHAT_LOCALE_CORE){r.lang='en-US';r.interimResults=false;}
+  const r=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.createRecognition(SR,ACTIVE_LANGUAGE):new SR();rec=r;if(!window.LUGHAT_LOCALE_CORE){r.lang=({en:'en-US',es:'es-ES',it:'it-IT',fr:'fr-FR',de:'de-DE',tr:'tr-TR',ar:'ar-SA'})[ACTIVE_LANGUAGE]||'en-US';r.interimResults=false;}
   pr={scope,wait:true};
   r.onresult=e=>{
     const c=compare(target,e.results[0][0].transcript);
