@@ -10,6 +10,7 @@
     const [q, options, answer, explanation = ''] = raw;
     if (typeof q !== 'string' || !q.trim() || !Array.isArray(options) ||
         options.length < 2 || options.some(x => typeof x !== 'string' || !x.trim()) ||
+        new Set(options.map(option => option.trim().normalize('NFKC').toLocaleLowerCase())).size !== options.length ||
         typeof answer !== 'string' || !options.includes(answer)) return null;
     return Object.freeze({ q, options: options.slice(), answer, explanation: String(explanation || ''), level, lessonId });
   }
