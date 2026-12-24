@@ -85,8 +85,21 @@
       "nativeName": "Français",
       "speechLocale": "fr-FR",
       "direction": "ltr",
-      "status": "planned",
-      "levels": []
+      "status": "available",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "courseFiles": {
+        "A1": "fr-a1.js",
+        "A2": "fr-a2.js",
+        "B1": "fr-b1.js",
+        "B2": "fr-b2.js",
+        "C1": "fr-c1.js"
+      }
     },
     {
       "code": "tr",
