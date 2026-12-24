@@ -16,6 +16,7 @@ const summary = [];
 
 function fail(message) { failures.push(message); }
 function nonEmpty(value) { return typeof value === "string" && value.trim().length > 0; }
+function normalizeChoice(value) { return String(value).normalize("NFKC").trim().toLocaleLowerCase(); }
 function validPair(pair) {
   return Array.isArray(pair) && pair.length >= 2 && nonEmpty(pair[0]) && nonEmpty(pair[1]);
 }
@@ -42,7 +43,7 @@ function validateLesson(lesson, language, level, index) {
     if (!validPair(pair)) fail(label + ": malformed example sentence pair");
   }
   const vocabulary = (lesson.w || []).map(pair =>
-    Array.isArray(pair) && nonEmpty(pair[0]) ? pair[0].trim().toLocaleLowerCase() : "");
+    Array.isArray(pair) && nonEmpty(pair[0]) ? normalizeChoice(pair[0]) : "");
   if (new Set(vocabulary).size !== vocabulary.length) {
     fail(label + ": duplicate vocabulary headword");
   }
@@ -51,7 +52,7 @@ function validateLesson(lesson, language, level, index) {
     if (!Array.isArray(question) || question.length < 4 ||
         !nonEmpty(question[0]) || !Array.isArray(question[1]) ||
         question[1].length < 2 || question[1].some(option => !nonEmpty(option)) ||
-        new Set(question[1]).size !== question[1].length ||
+        new Set(question[1].map(normalizeChoice)).size !== question[1].length ||
         !nonEmpty(question[2]) || !question[1].includes(question[2]) ||
         !nonEmpty(question[3])) {
       fail(qLabel + ": requires a prompt, distinct options, a valid answer, and an explanation");
