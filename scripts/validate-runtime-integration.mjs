@@ -288,4 +288,104 @@ for (const level of dynamicPreparedItalian.levels) {
 }
 assert.equal(dynamicPreparedItalian.courses.C1[99].id, 'it-c1-100');
 
-console.log('Multilingual runtime integration, Italian A1–C1 dynamic loading, progress resume, transactional activation and 50-question placement passed.');
+
+/* French A1–C1 release acceptance: all five 100-lesson courses must pass
+   the same preparation, persistence, speech-locale and placement contracts. */
+const frenchFiles = { A1: 'fr-a1.js', A2: 'fr-a2.js', B1: 'fr-b1.js', B2: 'fr-b2.js', C1: 'fr-c1.js' };
+const frenchCourses = {};
+for (const level of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+  const source = fs.readFileSync(new URL('../' + frenchFiles[level], import.meta.url), 'utf8');
+  new vm.Script(source, { filename: frenchFiles[level] });
+  const courseWindow = {};
+  vm.runInNewContext(source, { window: courseWindow }, { timeout: 5000 });
+  const lessons = courseWindow['LESSONS_' + level];
+  assert.ok(Array.isArray(lessons), 'French ' + level + ' payload must load');
+  assert.equal(lessons.length, 100, 'French ' + level + ' must contain exactly one hundred lessons');
+  assert.equal(lessons[0].id, 'fr-' + level.toLowerCase() + '-001');
+  assert.equal(lessons[99].id, 'fr-' + level.toLowerCase() + '-100');
+  frenchCourses[level] = lessons;
+}
+const publishedFrench = courseRegistry.language(catalogue, 'fr');
+assert.equal(publishedFrench.status, 'available');
+assert.deepEqual(publishedFrench.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of publishedFrench.levels) {
+  assert.equal(courseRegistry.resolve(catalogue, 'fr', level), 'fr-' + level.toLowerCase() + '.js');
+}
+assert.ok(courseRegistry.available(catalogue).some(item => item.code === 'fr'));
+assert.equal(localeCore.get('fr').speech, 'fr-FR');
+assert.equal(localeCore.get('fr').direction, 'ltr');
+assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'fr-FR' }, { lang: 'en-US' }] }, 'fr').length, 1);
+
+const frenchLanguage = {
+  code: 'fr', name: 'French', nativeName: 'Français', direction: 'ltr',
+  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+};
+const frenchRegistry = {
+  language: (_catalogue, code) => code === 'fr' ? frenchLanguage : null,
+  loadCourse: async (code, level) => {
+    assert.equal(code, 'fr');
+    if (!frenchCourses[level]) throw new Error('Unexpected French level: ' + level);
+    return frenchCourses[level];
+  }
+};
+const frenchSessionAdapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
+  registry: frenchRegistry, store: isolatedStore, locale: localeCore
+});
+const preparedFrench = await frenchSessionAdapter.prepare('fr', { languages: [frenchLanguage] });
+assert.equal(preparedFrench.code, 'fr');
+assert.deepEqual(preparedFrench.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of preparedFrench.levels) {
+  assert.equal(preparedFrench.courses[level].length, 100);
+  assert.equal(preparedFrench.courses[level][0].id, 'fr-' + level.toLowerCase() + '-001');
+  assert.equal(preparedFrench.courses[level][99].id, 'fr-' + level.toLowerCase() + '-100');
+}
+assert.equal(preparedFrench.speech, 'fr-FR');
+assert.equal(preparedFrench.progress, null);
+isolatedStore.write('fr', { xp: 480, activeLv: 'C1', completed: ['fr-c1-100'] });
+assert.equal(isolatedStore.read('fr').xp, 480);
+assert.equal(isolatedStore.read('it').xp, 321);
+const resumedFrench = await frenchSessionAdapter.prepare('fr', { languages: [frenchLanguage] });
+assert.equal(resumedFrench.progress.activeLv, 'C1');
+
+let appliedFrench = null;
+const frenchRuntime = runtimeWindow.LUGHAT_LANGUAGE_RUNTIME.create({
+  session: frenchSessionAdapter,
+  catalogue: async () => ({ languages: [frenchLanguage] }),
+  apply: prepared => { appliedFrench = prepared; }
+});
+const frenchActivation = await frenchRuntime.switchTo('fr');
+assert.equal(frenchActivation.status, 'active');
+assert.equal(frenchRuntime.current().code, 'fr');
+assert.equal(appliedFrench.courses.C1[99].id, 'fr-c1-100');
+
+// French placement uses the same five-band evidence model as Italian.
+const frenchPlacement = placementWindow.LUGHAT_PLACEMENT_ENGINE.create({
+  A1: preparedFrench.courses.A1,
+  A2: preparedFrench.courses.A2,
+  B1: preparedFrench.courses.B1,
+  B2: preparedFrench.courses.B2,
+  C1: preparedFrench.courses.C1
+}, { perLevel: 10, seed: 20261224 });
+assert.equal(frenchPlacement.length, 50);
+assert.ok(frenchPlacement.every(item => /^fr-(a1|a2|b1|b2|c1)-/.test(item.lessonId)));
+assert.equal(placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(
+  frenchPlacement, frenchPlacement.map(item => item.answer)
+).recommendation, 'C1');
+const frenchFiveMistakes = frenchPlacement.map((item, index) =>
+  index % 10 === 0 ? '__intentionally_wrong__' : item.answer
+);
+const frenchFiveMistakesResult = placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(frenchPlacement, frenchFiveMistakes);
+assert.equal(frenchFiveMistakesResult.correct, 45);
+assert.equal(frenchFiveMistakesResult.recommendation, 'C1');
+
+// Exercise real script injection for all five French courses from the catalogue.
+const dynamicPreparedFrench = await dynamicSessionAdapter.prepare('fr', dynamicCatalogue);
+assert.deepEqual(dynamicPreparedFrench.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of dynamicPreparedFrench.levels) {
+  assert.equal(dynamicPreparedFrench.courses[level].length, 100);
+  assert.equal(dynamicPreparedFrench.courses[level][0].id, 'fr-' + level.toLowerCase() + '-001');
+  assert.equal(dynamicPreparedFrench.courses[level][99].id, 'fr-' + level.toLowerCase() + '-100');
+}
+assert.equal(dynamicPreparedFrench.speech, 'fr-FR');
+
+console.log('Multilingual runtime integration passed: Italian and French A1–C1 dynamic loading, isolated progress, transactional activation, speech locales and calibrated 50-question placement.');
