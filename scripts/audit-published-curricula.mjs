@@ -15,7 +15,7 @@ const reports = [];
 
 function normalize(value) {
   return String(value || '').normalize('NFKC').toLocaleLowerCase()
-    .replace(/[\\s\\p{P}]+/gu, ' ').trim();
+    .replace(/[\s\p{P}]+/gu, ' ').trim();
 }
 function loadCourse(file, language, level) {
   const fullPath = path.join(root, file);
