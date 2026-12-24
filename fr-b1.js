@@ -631,7 +631,7 @@ L(61, "Le discours indirect et la concordance des temps", [
 L(62, "Les pronoms relatifs composés", [
 ['auquel','الذي / التي إليه'],['à laquelle','التي إليها'],['auxquels','الذين / التي إليهم'],['duquel','الذي منه'],['de laquelle','التي منها'],['desquels','الذين منهم'],['au sujet duquel','الذي بشأنه'],['un antécédent','اسم سابق يعود عليه الضمير']
 ], [
-['Le projet auquel elle participe sera présenté demain.','المشروع الذي تشارك فيه سيُعرض غداً.'],['Voici la question à laquelle nous devons répondre.','هذا هو السؤال الذي علينا الإجابة عنه.'],['Les organismes auprès desquels nous intervenons ont adopté un nouveau calendrier.','الشركاء الذين نعمل معهم ذوو خبرة.'],['Le contexte dans lequel cette décision a été prise est complexe.','السياق الذي اتُّخذ فيه هذا القرار معقد.']
+['Le projet auquel elle participe sera présenté demain.','المشروع الذي تشارك فيه سيُعرض غداً.'],['Voici la question à laquelle nous devons répondre.','هذا هو السؤال الذي علينا الإجابة عنه.'],['Les organismes auprès desquels nous intervenons ont adopté un nouveau calendrier.','الهيئات التي نتعاون معها اعتمدت جدولاً جديداً.'],['Le contexte dans lequel cette décision a été prise est complexe.','السياق الذي اتُّخذ فيه هذا القرار معقد.']
 ], [
 ['«Participer à un projet» devient «le projet…»',['auquel je participe','duquel je participe','que je participe'],'auquel je participe','Le verbe participer se construit avec à ; on emploie auquel pour reprendre projet.'],
 ['Le féminin singulier de «auquel» est…',['à laquelle','duquel','auxquels'],'à laquelle','Le pronom s’accorde en genre et en nombre avec son antécédent.'],
@@ -756,7 +756,7 @@ L(87, "La cause, la conséquence et le but", [
 L(88, "Le discours rapporté au présent et au passé", [
 ["rapporter des propos","ينقل أقوالاً"],["selon lui","وفقاً له"],["affirmer","يؤكد"],["prétendre","يزعم"],["reconnaître","يعترف"],["un témoignage","شهادة"],["une déclaration","تصريح"],["un malentendu","سوء فهم"]
 ], [
-["La porte-parole confirme que la procédure est déjà connue.","تؤكد أنها تعرف الإجراء بالفعل."],["Selon le témoin, le bus est arrivé en retard.","وفقاً للشاهد، وصلت الحافلة متأخرة."],["Il a reconnu qu’il avait oublié le rendez-vous.","اعترف بأنه نسي الموعد."],["La responsable a déclaré que les résultats seraient publiés le lendemain.","صرحت المسؤولة بأن النتائج ستُنشر في اليوم التالي."]
+["La porte-parole confirme que la procédure est déjà connue.","أوضحت المتحدثة أن الخطوات معروفة لديها مسبقاً."],["Selon le témoin, le bus est arrivé en retard.","وفقاً للشاهد، وصلت الحافلة متأخرة."],["Il a reconnu qu’il avait oublié le rendez-vous.","اعترف بأنه نسي الموعد."],["La responsable a déclaré que les résultats seraient publiés le lendemain.","صرحت المسؤولة بأن النتائج ستُنشر في اليوم التالي."]
 ], [
 ["Rapporter des propos consiste à…",["présenter ce qu’une personne a dit","modifier les faits","supprimer la source"],"présenter ce qu’une personne a dit","Le discours rapporté transmet les paroles d’une autre personne."],
 ["Choisissez la phrase correcte : «Il affirme qu’il…»",["est disponible","soit disponible","être disponible"],"est disponible","Après affirmer que à l’indicatif, on emploie ici est."],
