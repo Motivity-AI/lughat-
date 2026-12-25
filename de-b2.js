@@ -12,7 +12,7 @@ const L = (n, t, w, s, c) => ({
 window.LESSONS_B2.push(
 
 L(1, 'Gemischt Konditionalsätze', [
-  ['hätte gemacht', 'كان قد فعل'], ['wäre gegangen', 'كان قد ذهب'], ['wäre', 'سيكون'], ['hätte gemacht', 'كان سيفعل'],
+  ['hätte gemacht', 'كان قد فعل'], ['wäre gegangen', 'كان قد ذهب'], ['wäre', 'سيكون'], ['hätte gelernt', 'كان قد درس'],
   ['Vergangenheit', 'الماضي'], ['Gegenwart', 'الحاضر'], ['Hypothese', 'فرضية'], ['Bedauern', 'ندم']
 ], [
   ['Wenn ich studiert hätte, wäre ich jetzt an der Universität.', 'لو درست، لكنت الآن في الجامعة.'],
@@ -620,7 +620,7 @@ L(39, 'Spaltsätze (Cleft sentences)', [
 
 L(40, 'Ellipse und Ersatz (Ich auch / Ich nicht)', [
   ['Ich auch', 'وأنا أيضاً'], ['Ich nicht', 'وأنا لا'], ['Ich auch nicht', 'وأنا أيضاً (نفي)'], ['Ich schon', 'أنا نعم'],
-  ['Ich nicht', 'أنا لا'], ['So ist es', 'هكذا هو'], ['Das stimmt', 'هذا صحيح'], ['Das stimmt nicht', 'هذا غير صحيح']
+  ['ich ebenfalls nicht', 'وأنا كذلك لا'], ['So ist es', 'هكذا هو'], ['Das stimmt', 'هذا صحيح'], ['Das stimmt nicht', 'هذا غير صحيح']
 ], [
   ['أحب القهوة. - وأنا أيضاً.', 'Ich mag Kaffee. - Ich auch.'],
   ['لا أحب الشاي. - وأنا أيضاً.', 'Ich mag keinen Tee. - Ich auch nicht.'],
