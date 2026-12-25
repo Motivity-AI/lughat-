@@ -18,6 +18,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Validate Turkish A1 foundation draft
+        run: node scripts/validate-turkish-a1-draft.mjs
       - name: Validate lesson data, JSON and offline assets
         run: node scripts/validate-courses.mjs
       - name: Validate app entry point and offline shell
