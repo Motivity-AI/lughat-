@@ -1597,7 +1597,7 @@ L(98, 'Vorhersagen', [
 ]),
 
 L(99, 'Vergleichen und Kontrastieren', [
-  ['im Vergleich zu', 'مقارنة بـ'], ['im Gegensatz dazu', 'على النقيض'], ['während', 'بينما'], ['während'],
+  ['im Vergleich zu', 'مقارنة بـ'], ['im Gegensatz dazu', 'على النقيض'], ['während', 'بينما'], ['hingegen', 'في المقابل'],
   ['andererseits', 'من ناحية أخرى'], ['ähnlich', 'بالمثل'], ['ebenso', 'كذلك'], ['beide', 'كلا'],
   ['keiner', 'لا هذا ولا ذاك'], ['dasselbe wie', 'نفس']
 ], [
