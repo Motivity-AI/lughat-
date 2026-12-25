@@ -11,14 +11,15 @@ const voices = [
   { name: 'Spanish Spain', lang: 'es-ES' },
   { name: 'Italian Voice', lang: 'it-IT' },
   { name: 'French Voice', lang: 'fr-FR' },
-  { name: 'German Voice', lang: 'de-DE' }
+  { name: 'German Voice', lang: 'de-DE' },
+  { name: 'Turkish Voice', lang: 'tr-TR' }
 ];
 class MockUtterance {
   constructor(text) { this.text = text; this.lang = ''; this.rate = 1; this.voice = null; }
 }
 let currentVoices = voices;
 const engine = window.LUGHAT_SPEECH_ENGINE.create({
-  localeFor: code => ({ es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', de: 'de-DE' })[code] || 'en-US',
+  localeFor: code => ({ es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR' })[code] || 'en-US',
   voicesFor: () => currentVoices,
   Utterance: MockUtterance
 });
@@ -53,6 +54,13 @@ assert.equal(german.lang, 'de-DE');
 assert.equal(german.voice.lang, 'de-DE');
 assert.equal(german.rate, 0.88);
 
+assert.deepEqual(Array.from(engine.listVoices('tr'), v => v.lang), ['tr-TR']);
+assert.equal(engine.selectVoice('tr').lang, 'tr-TR');
+const turkish = engine.createUtterance('Merhaba, nasılsınız?', 'tr', engine.selectVoice('tr'), 0.86);
+assert.equal(turkish.lang, 'tr-TR');
+assert.equal(turkish.voice.lang, 'tr-TR');
+assert.equal(turkish.rate, 0.86);
+
 const safeFallback = engine.createUtterance('Hola', 'es', { name: 'Wrong', lang: 'en-US' }, 2);
 assert.equal(safeFallback.lang, 'es-ES', 'a mismatched voice must never override the requested language');
 assert.equal(safeFallback.voice, null);
@@ -78,11 +86,11 @@ const localeWindow = {};
 vm.runInNewContext(localeSource, { window: localeWindow }, { timeout: 3000 });
 const localeCore = localeWindow.LUGHAT_LOCALE_CORE;
 class MockRecognition { constructor() { this.lang = ''; this.interimResults = true; } }
-for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], ['fr','fr-FR'], ['de','de-DE']]) {
+for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], ['fr','fr-FR'], ['de','de-DE'], ['tr','tr-TR']]) {
   const recognition = localeCore.createRecognition(MockRecognition, code);
   assert.equal(recognition.lang, expected, code + ' microphone recognition locale');
   assert.equal(recognition.interimResults, false);
 }
 assert.equal(localeCore.createRecognition(null, 'it'), null);
 
-console.log('Speech engine passed browser facade, Spanish, Italian, French and German locales, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
+console.log('Speech engine passed browser facade, Spanish, Italian, French, German and Turkish locales, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
