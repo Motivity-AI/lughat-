@@ -20,7 +20,7 @@ for (const [index, lesson] of lessons.entries()) {
   assert.ok(!ids.has(lesson.id), lesson.id + ': duplicate lesson ID');
   ids.add(lesson.id);
   assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': title required');
-  const title = lesson.t.normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+  const title = lesson.t.normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/[\s\p{P}]+/gu, ' ').trim();
   assert.ok(!titles.has(title), lesson.id + ': duplicate title');
   titles.add(title);
 
