@@ -150,7 +150,7 @@ L(9, 'Konditional III (Irrealis der Vergangenheit)', [
 
 L(10, 'Gemischte Konditionalsätze', [
   ['hätte gemacht', 'كان قد فعل'], ['wäre gegangen', 'كان قد ذهب'], ['wenn', 'لو'], ['wäre', 'سيكون'],
-  ['hätte gemacht', 'كان سيفعل'], ['jetzt', 'الآن'], ['dann', 'حينها'], ['sich vorstellen', 'يتخيل']
+  ['hätte gelernt', 'كان قد درس'], ['jetzt', 'الآن'], ['dann', 'حينها'], ['sich vorstellen', 'يتخيل']
 ], [
   ['Wenn ich mehr gelernt hätte, wäre ich jetzt an der Universität.', 'لو درست بجد، لكنت الآن في الجامعة.'],
   ['Wenn ich reich wäre, hätte ich letztes Jahr reisen können.', 'لو كنت غنياً، لسافرت العام الماضي.'],
@@ -625,7 +625,7 @@ L(39, 'Spaltsätze (Cleft sentences)', [
 
 L(40, 'Ellipse und Ersatz (Ich auch / Ich nicht)', [
   ['Ich auch', 'وأنا أيضاً'], ['Ich nicht', 'وأنا لا'], ['Ich auch nicht', 'وأنا أيضاً (نفي)'], ['Ich schon', 'أنا نعم'],
-  ['Ich nicht', 'أنا لا'], ['So ist es', 'هكذا هو'], ['Das stimmt', 'هذا صحيح'], ['Das stimmt nicht', 'هذا غير صحيح']
+  ['ich ebenfalls nicht', 'وأنا كذلك لا'], ['So ist es', 'هكذا هو'], ['Das stimmt', 'هذا صحيح'], ['Das stimmt nicht', 'هذا غير صحيح']
 ], [
   ['Ich mag Kaffee. - Ich auch.', 'أحب القهوة. - وأنا أيضاً.'],
   ['Ich mag keinen Tee. - Ich auch nicht.', 'لا أحب الشاي. - وأنا أيضاً.'],
@@ -1581,8 +1581,8 @@ L(97, 'Wünsche und Bedauern', [
 ]),
 
 L(98, 'Vorhersagen', [
-  ['vorhersagen', 'يتنبأ'], ['Prognose', 'توقعات'], ['wird', 'سوف'], ['wird', 'سوف'],
-  ['könnte', 'قد'], ['wahrscheinlich', 'على الأرجح'], ['definitiv', 'بالتأكيد'], ['wahrscheinlich', 'محتمل'],
+  ['vorhersagen', 'يتنبأ'], ['Prognose', 'توقعات'], ['wird', 'سوف'], ['dürfte', 'من المرجح'],
+  ['könnte', 'قد'], ['wahrscheinlich', 'على الأرجح'], ['definitiv', 'بالتأكيد'], ['vermutlich', 'على الأرجح'],
   ['unwahrscheinlich', 'غير محتمل'], ['erwarten', 'يتوقع']
 ], [
   ['Ich erwarte, dass es regnet.', 'أتوقع أن تمطر.'],
