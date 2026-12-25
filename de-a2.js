@@ -103,7 +103,7 @@ L(6, 'المضارع التام مقابل الماضي البسيط', [
 
 L(7, 'المستقبل مع werden', [
   ['werde', 'سوف (أنا)'], ['wirst', 'سوف (أنت)'], ['wird', 'سوف (هو)'], ['werden', 'سوف (نحن)'],
-  ['werdet', 'سوف (أنتم)'], ['werden', 'سوف (هم)'], ['morgen', 'غداً'], ['bald', 'قريباً']
+  ['werdet', 'سوف (أنتم)'], ['sie werden', 'سوف (هم)'], ['morgen', 'غداً'], ['bald', 'قريباً']
 ], [
   ['سأساعدك.', 'Ich werde dir helfen.'],
   ['أعتقد أنها ستمطر.', 'Ich glaube, es wird regnen.'],
@@ -212,7 +212,7 @@ L(13, 'الأفعال الناقصة: sollte / sollte nicht', [
 ]),
 
 L(14, 'الأفعال الناقصة: könnte / vielleicht', [
-  ['könnte', 'قد'], ['vielleicht', 'ربما'], ['möglicherweise', 'ممكن'], ['wahrscheinlich', 'على الأرجح'],
+  ['könnte', 'قد'], ['eventuell', 'ربما'], ['möglicherweise', 'ممكن'], ['wahrscheinlich', 'على الأرجح'],
   ['sicher', 'مؤكد'], ['Zukunft', 'مستقبل'], ['regnen', 'مطر'], ['vielleicht', 'ربما']
 ], [
   ['قد تمطر غداً.', 'Es könnte morgen regnen.'],
@@ -258,7 +258,7 @@ L(16, 'الأفعال الناقصة: müssen / nicht müssen / dürfen nicht', 
 
 L(17, 'التعبير عن العادات في الماضي: früher / pflegte zu', [
   ['früher', 'في الماضي'], ['pflegte zu', 'كان يعتاد'], ['Gewohnheit', 'عادة'], ['Kind', 'طفل'],
-  ['jetzt', 'الآن'], ['spielen', 'يلعب'], ['wohnen', 'يعيش'], ['früher', 'سابقاً']
+  ['jetzt', 'الآن'], ['spielen', 'يلعب'], ['wohnen', 'يعيش'], ['damals', 'آنذاك']
 ], [
   ['كنت ألعب كرة القدم عندما كنت صغيراً.', 'Früher habe ich als Kind Fußball gespielt.'],
   ['لم أكن أستيقظ مبكراً.', 'Früher bin ich nicht früh aufgestanden.'],
@@ -583,7 +583,7 @@ L(37, 'حروف الجر بعد الأفعال والصفات', [
 ]),
 
 L(38, 'ظروف الدرجة', [
-  ['sehr', 'جداً'], ['ziemlich', 'إلى حد ما'], ['recht', 'إلى حد ما'], ['einigermaßen', 'إلى حد ما'],
+  ['sehr', 'جداً'], ['relativ', 'نسبياً'], ['recht', 'إلى حد ما'], ['einigermaßen', 'إلى حد ما'],
   ['extrem', 'للغاية'], ['total', 'تماماً'], ['wirklich', 'حقاً'], ['ziemlich', 'إلى حد ما']
 ], [
   ['هذا صعب جداً.', 'Das ist sehr schwierig.'],
