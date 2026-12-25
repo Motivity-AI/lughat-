@@ -502,8 +502,8 @@ L(32, 'الكلام المنقول: الجمل (Indirekte Rede)', [
 ], [
   ['„Ich bin müde“ → Er sagte, er ___ müde.', ['sei', 'ist', 'war'], 'sei', 'Konjunktiv I: sei.'],
   ['„Ich komme“ → Sie sagte, sie ___ kommen.', ['würde', 'wird', 'kommt'], 'würde', 'Konjunktiv II: würde.'],
-  ['Sagen +', ['dass + Satz'], 'dass + Satz', 'Sagen + dass + جملة.'],
-  ['Erzählen +', ['Person + dass + Satz'], 'Person + dass + Satz', 'Erzählen + مفعول + جملة.']
+  ['Sagen +', ['dass + Satz', 'zu + Infinitiv', 'ob + Satz'], 'dass + Satz', 'Sagen + dass + جملة.'],
+  ['Erzählen +', ['Person + dass + Satz', 'zu + Infinitiv', 'ob + Satz'], 'Person + dass + Satz', 'Erzählen + مفعول + جملة.']
 ]),
 
 L(33, 'الكلام المنقول: الأسئلة', [
@@ -1382,7 +1382,7 @@ L(89, 'التلازم اللفظي: haben / nehmen', [
   ['خذ استراحة قصيرة.', 'Mach eine kurze Pause.']
 ], [
   ['I am ___.', ['hungrig', 'Hunger', 'Durst'], 'hungrig', 'تعبير: Hunger haben.'],
-  ['You are ___.', ['Recht', 'recht', 'richtig'], 'Recht', 'Recht haben.'],
+  ['You are ___.', ['Recht', 'korrekt', 'richtig'], 'Recht', 'Recht haben.'],
   ['„Durst haben“ bedeutet:', ['عطشان', 'نائم', 'حالم'], 'عطشان', 'عطشان.'],
   ['„sich kümmern um“ bedeutet:', ['يعتني بـ', 'يترك', 'يأخذ'], 'يعتني بـ', 'يعتني بـ.']
 ]),
