@@ -544,7 +544,7 @@ L(34, 'Formelle Anträge und Genehmigungen', [
   ['تلقيت الإشعار.', 'Ich habe den Bescheid erhalten.']
 ], [
   ['Ich ___ einen Antrag.', ['stelle', 'mache', 'gebe'], 'stelle', 'Einen Antrag stellen.'],
-  ['Ich ___ die Genehmigung.', ['beantrage', 'beantrage', 'beantrage'], 'beantrage', 'Beantragen.'],
+  ['Ich ___ die Genehmigung.', ['beantrage', 'bewillige', 'erteile'], 'beantrage', 'Beantragen.'],
   ['« die Ablehnung » bedeutet:', ['الرفض', 'الموافقة', 'الطلب'], 'الرفض', 'الرفض.'],
   ['« der Bescheid » bedeutet:', ['الإشعار', 'الطلب', 'الموافقة'], 'الإشعار', 'الإشعار.']
 ]),
