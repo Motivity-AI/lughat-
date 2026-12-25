@@ -846,7 +846,7 @@ L(53, 'Soziologie und Gesellschaft (C1)', [
 
 L(54, 'Wirtschaftspolitik (C1)', [
   ['die Wirtschaftspolitik', 'السياسة الاقتصادية'], ['die Steuer', 'الضريبة'], ['der Haushalt', 'الميزانية'], ['die Schulden', 'الديون'],
-  ['der Haushalt', 'الميزانية'], ['die Subvention', 'الدعم'], ['die Reform', 'الإصلاح'], ['die Krise', 'الأزمة']
+  ['der Etat', 'الموازنة'], ['die Subvention', 'الدعم'], ['die Reform', 'الإصلاح'], ['die Krise', 'الأزمة']
 ], [
   ['السياسة الاقتصادية مهمة.', 'Die Wirtschaftspolitik ist wichtig.'],
   ['الضرائب مرتفعة.', 'Die Steuern sind hoch.'],
