@@ -26,4 +26,17 @@ for (const [i, lesson] of lessons.entries()) {
     assert.equal(new Set(q[1]).size, q[1].length, lesson.id + ': duplicate distractors');
   }
 }
+const coreFamily = lessons.find(lesson => lesson.id === 'fr-a1-006');
+const extendedFamily = lessons.find(lesson => lesson.id === 'fr-a1-021');
+assert.ok(coreFamily && extendedFamily, 'Both family lessons must exist');
+const coreTerms = new Set(coreFamily.w.map(pair => pair[0].normalize('NFKC').trim().toLocaleLowerCase()));
+const extendedTerms = extendedFamily.w.map(pair => pair[0].normalize('NFKC').trim().toLocaleLowerCase());
+assert.equal(extendedTerms.length, 8, 'Extended-family lesson must contain eight terms');
+assert.equal(extendedTerms.filter(term => coreTerms.has(term)).length, 0,
+  'Extended-family lesson must not repeat the core-family vocabulary set');
+for (const term of ['un grand-père', 'une grand-mère', 'un oncle', 'une tante',
+                    'un cousin', 'une cousine', 'un neveu', 'une nièce']) {
+  assert.ok(extendedTerms.includes(term), 'Missing extended-family term: ' + term);
+}
+
 console.log('French A1 foundation: 100 lessons, ' + lessons.reduce((n,l)=>n+l.w.length,0) + ' vocabulary entries, ' + lessons.reduce((n,l)=>n+l.s.length,0) + ' examples, ' + lessons.reduce((n,l)=>n+l.c.length,0) + ' explained checks.');
