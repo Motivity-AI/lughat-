@@ -1590,7 +1590,7 @@ L(98, 'Vorhersagen', [
   ['Es könnte passieren.', 'ربما يحدث.'],
   ['Ich werde definitiv gehen.', 'بالتأكيد سأذهب.']
 ], [
-  ['Es ist ___ Regen.', ['wahrscheinlich', 'definitiv', 'wahrscheinlich'], 'wahrscheinlich', 'محتمل.'],
+  ['Es ist ___ Regen.', ['wahrscheinlich', 'definitiv', 'unwahrscheinlich'], 'wahrscheinlich', 'محتمل.'],
   ['Es ___ passieren.', ['könnte', 'muss', 'sollte'], 'könnte', 'قد.'],
   ['"Prognose" means:', ['توقعات', 'تنبؤ', 'احتمال'], 'توقعات', 'التوقعات.'],
   ['"vorhersagen" means:', ['يتنبأ', 'يتوقع', 'يعرف'], 'يتنبأ', 'يتنبأ.']
