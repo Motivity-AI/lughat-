@@ -513,5 +513,107 @@
       ['ما العبارة المهذبة لطلب المساعدة؟',['Yardım edebilir misiniz?','Nerede yaşıyorsun?','Dün geldim.'],'Yardım edebilir misiniz?','صيغة -ebilir misiniz تجعل الطلب مهذباً.']
     ])
 
+,
+    L(51, 'Yemek hazırlama ve tarifler — إعداد الطعام والوصفات', [
+      ['doğramak','يقطّع'],['karıştırmak','يخلط'],['kaynatmak','يغلي'],['kızartmak','يقلي'],['fırınlamak','يخبز في الفرن'],['tencere','قدر'],['tava','مقلاة'],['tarif','وصفة']
+    ], [
+      ['Önce soğanı doğrayın, sonra yağla karıştırın.','قطّع البصل أولاً ثم اخلطه بالزيت.'],['Suyu büyük bir tencerede kaynatıyorum.','أغلي الماء في قدر كبير.'],['Bu tarifi fırında hazırlayabilirsiniz.','يمكنك إعداد هذه الوصفة في الفرن.']
+    ], [
+      ['«Doğramak» ne demek?',['يقطّع','يغلي','يخلط'],'يقطّع','Doğramak الطعام إلى قطع صغيرة.'],
+      ['«Tencere» hangi eşyadır?',['قدر','مقلاة','سكين'],'قدر','Tencere تُستخدم للطبخ والغلي.'],
+      ['كيف تقول «أخلط المكونات»؟',['Malzemeleri karıştırıyorum.','Malzemeleri kaynatıyorum.','Malzemeleri kesiyorum.'],'Malzemeleri karıştırıyorum.','Karıştırmak يعني يخلط.'],
+      ['«Tarif» تعني…',['وصفة','فاتورة','قائمة سفر'],'وصفة','Tarif هي وصفة إعداد الطعام أو طريقة عمل شيء.']
+    ]),
+    L(52, 'Sosyal davetler — الدعوات الاجتماعية', [
+      ['davet etmek','يدعو'],['katılmak','يشارك / يحضر'],['maalesef','للأسف'],['memnuniyetle','بكل سرور'],['uygun olmak','يكون مناسباً'],['başka bir gün','يوماً آخر'],['kutlama','احتفال'],['hediye','هدية']
+    ], [
+      ['Cumartesi akşamı seni yemeğe davet ediyorum.','أدعوك إلى العشاء مساء السبت.'],['Memnuniyetle katılırım, teşekkür ederim.','سأحضر بكل سرور، شكراً لك.'],['Maalesef gelemiyorum; başka bir gün görüşelim.','للأسف لا أستطيع الحضور؛ لنلتقِ يوماً آخر.']
+    ], [
+      ['«Davet etmek» تعني…',['يدعو','يعتذر','يؤجل'],'يدعو','Davet etmek تعبير عن توجيه دعوة.'],
+      ['ما الرد الإيجابي المهذب؟',['Memnuniyetle katılırım.','Maalesef gelemiyorum.','Başka bir gün.'],'Memnuniyetle katılırım.','Memnuniyetle تعني بكل سرور.'],
+      ['«Maalesef» تستخدم للتعبير عن…',['الأسف','التهنئة','الموافقة'],'الأسف','Maalesef تُستخدم عند الاعتذار أو ذكر أمر مؤسف.'],
+      ['كيف تقترح يوماً آخر؟',['Başka bir gün görüşelim.','Hemen gidiyorum.','Hediye alıyorum.'],'Başka bir gün görüşelim.','العبارة تقترح اللقاء في يوم مختلف.']
+    ]),
+    L(53, 'Fikir ve neden belirtme — الرأي وذكر السبب', [
+      ['bence','في رأيي'],['çünkü','لأن'],['bu yüzden','لذلك'],['düşünmek','يفكر / يعتقد'],['katılmak','يوافق'],['katılmamak','لا يوافق'],['faydalı','مفيد'],['zor','صعب']
+    ], [
+      ['Bence bu kitap çok faydalı.','في رأيي هذا الكتاب مفيد جداً.'],['Evde kalıyorum çünkü hava soğuk.','أبقى في المنزل لأن الطقس بارد.'],['Otobüs gelmedi, bu yüzden yürüdük.','لم تأتِ الحافلة، لذلك مشينا.']
+    ], [
+      ['«Bence» تعني…',['في رأيي','غداً','بسرعة'],'في رأيي','Bence تُقدّم رأياً شخصياً.'],
+      ['أي كلمة تعني «لأن»؟',['çünkü','bu yüzden','bence'],'çünkü','Çünkü تربط النتيجة بسببها.'],
+      ['«Bu yüzden» تُستخدم لذكر…',['النتيجة','السؤال','التحية'],'النتيجة','Bu yüzden تعني لذلك وتقدم نتيجة السبب.'],
+      ['كيف تقول «في رأيي هذا صعب»؟',['Bence bu zor.','Çünkü bu bence.','Bu yüzden zor mu?'],'Bence bu zor.','Bence تأتي قبل الرأي الذي تريد التعبير عنه.']
+    ]),
+    L(54, 'Gereklilik ve rica — الضرورة والطلب المهذب', [
+      ['gerek','لازم / ضروري'],['lazım','مطلوب / ينبغي'],['zorunda olmak','يكون مضطراً'],['-ebilmek','يستطيع'],['yardım edebilir misiniz?','هل يمكنك المساعدة؟'],['beklemek','ينتظر'],['hazırlanmak','يستعد'],['erken','مبكراً']
+    ], [
+      ['Yarın erken kalkmam gerekiyor.','يجب أن أستيقظ مبكراً غداً.'],['Biraz beklemeniz lazım.','ينبغي أن تنتظر قليلاً.'],['Bu çantayı taşıyabilir misiniz?','هل يمكنك حمل هذه الحقيبة؟']
+    ], [
+      ['«Gerekiyor» تدل على…',['الضرورة','الماضي','المقارنة'],'الضرورة','Gerekiyor تعبر عن الحاجة أو الوجوب.'],
+      ['«Lazım» تعني…',['ضروري','بعيد','رخيص'],'ضروري','Lazım تأتي في تعبيرات تدل على ما يلزم.'],
+      ['أي صيغة تسأل بها «هل تستطيع المساعدة؟»؟',['Yardım edebilir misiniz?','Yardım ettim.','Yardım istemiyorum.'],'Yardım edebilir misiniz?','-ebilir misiniz صيغة مهذبة للسؤال عن القدرة.'],
+      ['«Zorunda olmak» تعني…',['مضطر إلى','يرغب في','يفكر في'],'مضطر إلى','Zorunda olmak يعبر عن الاضطرار أو الالتزام.']
+    ]),
+    L(55, 'Tarihler ve planlı randevular — التواريخ والمواعيد العملية', [
+      ['tarih','تاريخ'],['takvim','تقويم'],['ayın başı','بداية الشهر'],['ayın ortası','منتصف الشهر'],['ayın sonu','نهاية الشهر'],['gelecek hafta','الأسبوع القادم'],['randevuyu değiştirmek','يغيّر الموعد'],['boş olmak','يكون متاحاً']
+    ], [
+      ['Toplantı gelecek haftanın salı günü.','الاجتماع يوم الثلاثاء من الأسبوع القادم.'],['Ayın sonunda kısa bir tatil yapacağız.','سنقضي إجازة قصيرة في نهاية الشهر.'],['Randevuyu cuma gününe değiştirebilir miyiz?','هل يمكننا تغيير الموعد إلى يوم الجمعة؟']
+    ], [
+      ['«Takvim» تعني…',['تقويم','ساعة يد','تذكرة'],'تقويم','Takvim هو التقويم الذي نرتب فيه الأيام والمواعيد.'],
+      ['«Ayın ortası» تعني…',['منتصف الشهر','بداية الشهر','نهاية الأسبوع'],'منتصف الشهر','Orta تعني الوسط.'],
+      ['كيف تقول «الأسبوع القادم»؟',['Gelecek hafta','Geçen hafta','Her hafta'],'Gelecek hafta','Gelecek تعني القادم أو المستقبل.'],
+      ['«Randevuyu değiştirmek» تعني…',['تغيير الموعد','تأكيد الحضور','إلغاء الرحلة'],'تغيير الموعد','Değiştirmek يعني يغيّر.']
+    ]),
+    L(56, 'Mevsimler ve mevsimlik etkinlikler — الفصول والأنشطة الموسمية', [
+      ['ilkbahar','الربيع'],['yaz','الصيف'],['sonbahar','الخريف'],['kış','الشتاء'],['çiçek açmak','يزهر'],['yaprak','ورقة شجر'],['kayak yapmak','يتزلج'],['piknik yapmak','يقيم نزهة']
+    ], [
+      ['İlkbaharda ağaçlar çiçek açar.','تزهر الأشجار في الربيع.'],['Kışın ailemle kayak yapıyoruz.','نتزلج مع أسرتي في الشتاء.'],['Yazın göl kenarında piknik yapmayı seviyorum.','أحب إقامة نزهة قرب البحيرة في الصيف.']
+    ], [
+      ['«Sonbahar» هو فصل…',['الخريف','الربيع','الصيف'],'الخريف','Sonbahar هو فصل الخريف.'],
+      ['«Çiçek açmak» تعني…',['يزهر','يتساقط','يتجمد'],'يزهر','Çiçek تعني زهرة وaçmak هنا يبدأ بالتفتح.'],
+      ['في أي فصل نقول «Kışın»؟',['الشتاء','الصيف','الربيع'],'الشتاء','Kış تعني الشتاء واللاحقة تحدد الزمن أو الظرف.'],
+      ['«Piknik yapmak» تعني…',['يقيم نزهة','يتزلج','يعمل في مكتب'],'يقيم نزهة','Piknik yapmak هو القيام بنزهة خارجية.']
+    ]),
+    L(57, 'Doğa ve çevre — الطبيعة والبيئة', [
+      ['orman','غابة'],['nehir','نهر'],['göl','بحيرة'],['dağ','جبل'],['deniz kıyısı','ساحل البحر'],['çevre','بيئة'],['çöp','قمامة'],['geri dönüşüm','إعادة التدوير']
+    ], [
+      ['Hafta sonu ormanda yürüyüş yaptık.','تنزهنا في الغابة خلال عطلة نهاية الأسبوع.'],['Nehir çok temiz görünüyor.','يبدو النهر نظيفاً جداً.'],['Plastik şişeleri geri dönüşüm kutusuna atalım.','لنضع الزجاجات البلاستيكية في حاوية إعادة التدوير.']
+    ], [
+      ['«Orman» تعني…',['غابة','جبل','شاطئ'],'غابة','Orman هي مساحة واسعة من الأشجار.'],
+      ['«Çevre» تعني…',['بيئة','طقس','مدينة'],'بيئة','Çevre تعني البيئة أو المحيط.'],
+      ['أين نضع المواد القابلة لإعادة التدوير؟',['Geri dönüşüm kutusuna','Yatağın altına','Denize'],'Geri dönüşüm kutusuna','حاوية إعادة التدوير مخصصة للمواد التي يعاد تدويرها.'],
+      ['«Nehir» تعني…',['نهر','بحيرة','غابة'],'نهر','Nehir تعني مجرى مائياً طبيعياً.']
+    ]),
+    L(58, 'Seyahat ve konaklama — السفر والإقامة', [
+      ['rezervasyon','حجز'],['konaklamak','يقيم / يبيت'],['resepsiyon','استقبال الفندق'],['tek kişilik oda','غرفة لشخص واحد'],['çift kişilik oda','غرفة مزدوجة'],['kahvaltı dahil','الإفطار مشمول'],['anahtar kartı','بطاقة مفتاح'],['çıkış yapmak','يسجل المغادرة']
+    ], [
+      ['İki gece için rezervasyonum var.','لدي حجز لليلتين.'],['Kahvaltı fiyata dahil mi?','هل الإفطار مشمول في السعر؟'],['Oda kartımı resepsiyonda unuttum.','نسيت بطاقة الغرفة عند الاستقبال.']
+    ], [
+      ['«Rezervasyon» تعني…',['حجز','رحلة','حقيبة'],'حجز','Rezervasyon تُستخدم لحجز غرفة أو خدمة.'],
+      ['«Resepsiyon» هي…',['استقبال الفندق','المطعم','المطار'],'استقبال الفندق','Resepsiyon هو مكتب استقبال الفندق.'],
+      ['كيف تسأل «هل الإفطار مشمول؟»؟',['Kahvaltı dahil mi?','Oda nerede?','Saat kaç?'],'Kahvaltı dahil mi?','Dahil mi تعني هل هو مشمول؟'],
+      ['«Çıkış yapmak» في الفندق تعني…',['تسجيل المغادرة','حجز غرفة','طلب الإفطار'],'تسجيل المغادرة','Çıkış yapmak تعني إتمام إجراءات المغادرة.']
+    ]),
+    L(59, 'Ağrı ve belirtileri anlatma — وصف الألم والأعراض', [
+      ['baş ağrısı','صداع'],['karın ağrısı','ألم البطن'],['boğaz ağrısı','ألم الحلق'],['baş dönmesi','دوار'],['yorgun','متعب'],['mide bulantısı','غثيان'],['belirti','عَرَض'],['ne zamandır','منذ متى']
+    ], [
+      ['İki gündür baş ağrım var.','أعاني من صداع منذ يومين.'],['Boğazım ağrıyor ve kendimi yorgun hissediyorum.','حلقي يؤلمني وأشعر بالتعب.'],['Bu belirtiler ne zamandır devam ediyor?','منذ متى تستمر هذه الأعراض؟']
+    ], [
+      ['«Baş ağrısı» تعني…',['صداع','ألم بطن','دوار'],'صداع','Baş تعني رأس وağrı ألم.'],
+      ['«Yorgun» تعني…',['متعب','سعيد','جائع'],'متعب','Yorgun تصف حالة التعب.'],
+      ['كيف تقول «حلقي يؤلمني»؟',['Boğazım ağrıyor.','Başım dönüyor.','Karnım aç.'],'Boğazım ağrıyor.','Boğazım تعني حلقي وağrıyor تعني يؤلم.'],
+      ['«Ne zamandır» تسأل عن…',['المدة منذ متى','المكان','السعر'],'المدة منذ متى','Ne zamandır تسأل عن بداية استمرار الحالة.']
+    ]),
+    L(60, 'A1 bütünleşik iletişim — مهمة تواصلية متكاملة', [
+      ['özetlemek','يلخّص'],['tercih etmek','يفضّل'],['neden','سبب / لماذا'],['sonuç','نتيجة'],['plan yapmak','يضع خطة'],['yardım istemek','يطلب المساعدة'],['davet kabul etmek','يقبل دعوة'],['bilgi vermek','يقدم معلومات']
+    ], [
+      ['Bence bu otel daha uygun çünkü kahvaltı dahil.','في رأيي هذا الفندق أنسب لأن الإفطار مشمول.'],['Yarın için bir plan yapalım ve saatini birlikte seçelim.','لنضع خطة للغد ونختر وقتها معاً.'],['Davetiniz için teşekkür ederim; memnuniyetle geleceğim.','شكراً على دعوتكم؛ سأحضر بكل سرور.']
+    ], [
+      ['«Tercih etmek» تعني…',['يفضّل','يؤجل','ينسى'],'يفضّل','Tercih etmek يعني اختيار شيء على غيره.'],
+      ['أي كلمة تقدم سبباً؟',['çünkü','bu yüzden','sonuç'],'çünkü','Çünkü تربط الفكرة بالسبب.'],
+      ['ما العبارة المناسبة لقبول دعوة؟',['Memnuniyetle geleceğim.','Maalesef gelemiyorum.','Randevuyu değiştirelim.'],'Memnuniyetle geleceğim.','Memnuniyetle تعني بكل سرور.'],
+      ['«Plan yapmak» تعني…',['يضع خطة','يصف ألماً','يسجل المغادرة'],'يضع خطة','Plan yapmak هو إعداد خطة أو ترتيب ما سيحدث.']
+    ])
+
   ];
 })();

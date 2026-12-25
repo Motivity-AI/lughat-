@@ -8,7 +8,7 @@ const sandbox = { window: {} };
 vm.runInNewContext(source, sandbox, { timeout: 3000 });
 const lessons = sandbox.window.LUGHAT_DRAFTS_TR_A1;
 assert.ok(Array.isArray(lessons), 'Turkish A1 draft must register an array');
-assert.equal(lessons.length, 50, 'Turkish A1 foundation draft must contain fifty lessons');
+assert.equal(lessons.length, 60, 'Turkish A1 foundation draft must contain sixty lessons');
 const ids = new Set();
 for (const [index, lesson] of lessons.entries()) {
   assert.equal(lesson.id, 'tr-a1-' + String(index + 1).padStart(3, '0'));
@@ -33,5 +33,5 @@ for (const [index, lesson] of lessons.entries()) {
     assert.ok(question[3] && question[3].trim(), lesson.id + ': explanation required');
   }
 }
-console.log('PASS — Turkish A1 draft: 50 lessons, ' + ids.size + ' unique IDs, vocabulary/sentences/questions structurally valid.');
-console.log('NOT PUBLISHED — this is only the first 50 of the required 100 A1 lessons.');
+console.log('PASS — Turkish A1 draft: 60 lessons, ' + ids.size + ' unique IDs, vocabulary/sentences/questions structurally valid.');
+console.log('NOT PUBLISHED — this is only the first 60 of the required 100 A1 lessons.');
