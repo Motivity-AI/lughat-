@@ -214,15 +214,15 @@ L(20, 'Demander son chemin — السؤال عن الطريق', [
 
 /* Foundation batch 021–030: everyday routines, family, food and practical communication. */
 window.LESSONS_A1.push(
-L(21, 'La famille et les proches — الأسرة والأقارب', [
-['la famille','الأسرة'],['les parents','الوالدان'],['le père','الأب'],['la mère','الأم'],['le frère','الأخ'],['la sœur','الأخت'],['le fils','الابن'],['la fille','الابنة']
+L(21, 'La famille élargie — العائلة الممتدة', [
+['un grand-père','جد'],['une grand-mère','جدة'],['un oncle','عم أو خال'],['une tante','عمة أو خالة'],['un cousin','ابن العم أو الخال'],['une cousine','ابنة العم أو الخال'],['un neveu','ابن الأخ أو الأخت'],['une nièce','ابنة الأخ أو الأخت']
 ], [
-['Ma famille habite à Lyon.','تعيش أسرتي في ليون.'],['Mon père travaille à l’hôpital.','يعمل أبي في المستشفى.'],['J’ai deux sœurs et un frère.','لدي أختان وأخ واحد.'],['Leur fille va à l’école.','ابنتهما تذهب إلى المدرسة.']
+['Mon grand-père habite à Marseille.','يسكن جدي في مارسيليا.'],['Ma tante a deux enfants.','لدى عمتي طفلان.'],['Mon cousin étudie le français.','يدرس ابن عمي اللغة الفرنسية.'],['Nous visitons nos grands-parents dimanche.','نزور جدينا يوم الأحد.']
 ], [
-['« La mère » تعني…',['الأم','الأخت','الابنة'],'الأم','Mère هي الأم.'],
-['كيف تقول «أخي»؟',['mon frère','ma sœur','mon père'],'mon frère','Frère اسم مذكر، ومع mon نقول mon frère.'],
-['أي أفراد الأسرة تشير إليهم عبارة «les parents»؟',['الوالدان','الأطفال','الأصدقاء'],'الوالدان','Parents تعني الأب والأم معاً.'],
-['« J’ai deux sœurs » تعني…',['لدي أختان','لدي أخوان','لدي ابنتان'],'لدي أختان','Deux تعني اثنين وsœurs تعني أخوات.']
+['« Un grand-père » تعني…',['جد','خال','ابن عم'],'جد','Grand-père تعني الجد.'],
+['كيف تقول «خالتي أو عمتي» بالفرنسية؟',['une tante','une cousine','une nièce'],'une tante','Tante تُستخدم للعمة أو الخالة.'],
+['« Un neveu » هو…',['ابن الأخ أو الأخت','ابن العم أو الخال','الجد'],'ابن الأخ أو الأخت','Neveu تعني ابن الأخ أو الأخت.'],
+['« Nous visitons nos grands-parents » تعني…',['نزور جدينا','نزور أعمامنا','نزور أبناءنا'],'نزور جدينا','Grands-parents تعني الجد والجدة.']
 ]),
 L(22, 'La routine quotidienne — الروتين اليومي', [
 ['se réveiller','يستيقظ'],['se lever','ينهض من السرير'],['se laver','يغتسل'],['s’habiller','يرتدي ملابسه'],['prendre le petit-déjeuner','يتناول الإفطار'],['partir','يغادر'],['rentrer','يعود إلى المنزل'],['se coucher','يذهب إلى النوم']
