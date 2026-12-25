@@ -388,4 +388,88 @@ for (const level of dynamicPreparedFrench.levels) {
 }
 assert.equal(dynamicPreparedFrench.speech, 'fr-FR');
 
-console.log('Multilingual runtime integration passed: Italian and French A1–C1 dynamic loading, isolated progress, transactional activation, speech locales and calibrated 50-question placement.');
+
+/* German A1–C1 release acceptance: verify all five source files through the
+   course-session, isolated progress, speech-locale and placement contracts. */
+const germanFiles = { A1: 'de-a1.js', A2: 'de-a2.js', B1: 'de-b1.js', B2: 'de-b2.js', C1: 'de-c1.js' };
+const germanCourses = {};
+for (const level of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+  const file = germanFiles[level];
+  const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+  new vm.Script(source, { filename: file });
+  const courseWindow = {};
+  vm.runInNewContext(source, { window: courseWindow }, { timeout: 5000 });
+  const lessons = courseWindow['LESSONS_' + level];
+  assert.ok(Array.isArray(lessons), 'German ' + level + ' payload must load');
+  assert.equal(lessons.length, 100, 'German ' + level + ' must contain exactly one hundred lessons');
+  assert.ok(lessons[0].id.startsWith('de-' + level.toLowerCase() + '-'));
+  assert.ok(lessons[99].id.endsWith('100'));
+  germanCourses[level] = lessons;
+}
+const publishedGerman = courseRegistry.language(catalogue, 'de');
+assert.equal(publishedGerman.status, 'available');
+assert.deepEqual(publishedGerman.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of publishedGerman.levels) {
+  assert.equal(courseRegistry.resolve(catalogue, 'de', level), 'de-' + level.toLowerCase() + '.js');
+}
+assert.equal(localeCore.get('de').speech, 'de-DE');
+assert.equal(localeCore.get('de').direction, 'ltr');
+assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'de-DE' }, { lang: 'en-US' }] }, 'de').length, 1);
+
+const germanLanguage = {
+  code: 'de', name: 'German', nativeName: 'Deutsch', direction: 'ltr',
+  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+};
+const germanRegistry = {
+  language: (_catalogue, code) => code === 'de' ? germanLanguage : null,
+  loadCourse: async (code, level) => {
+    assert.equal(code, 'de');
+    if (!germanCourses[level]) throw new Error('Unexpected German level: ' + level);
+    return germanCourses[level];
+  }
+};
+const germanSessionAdapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
+  registry: germanRegistry, store: isolatedStore, locale: localeCore
+});
+const preparedGerman = await germanSessionAdapter.prepare('de', { languages: [germanLanguage] });
+assert.equal(preparedGerman.code, 'de');
+assert.deepEqual(preparedGerman.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+assert.equal(preparedGerman.speech, 'de-DE');
+for (const level of preparedGerman.levels) assert.equal(preparedGerman.courses[level].length, 100);
+isolatedStore.write('de', { xp: 275, activeLv: 'B2', completed: ['de-b2-100'] });
+assert.equal(isolatedStore.read('de').xp, 275);
+assert.equal(isolatedStore.read('it').xp, 321);
+const resumedGerman = await germanSessionAdapter.prepare('de', { languages: [germanLanguage] });
+assert.equal(resumedGerman.progress.activeLv, 'B2');
+
+let appliedGerman = null;
+const germanRuntime = runtimeWindow.LUGHAT_LANGUAGE_RUNTIME.create({
+  session: germanSessionAdapter,
+  catalogue: async () => ({ languages: [germanLanguage] }),
+  apply: prepared => { appliedGerman = prepared; }
+});
+const germanActivation = await germanRuntime.switchTo('de');
+assert.equal(germanActivation.status, 'active');
+assert.equal(germanRuntime.current().code, 'de');
+assert.equal(appliedGerman.courses.C1[99].id, 'de-c1-100');
+
+const germanPlacement = placementWindow.LUGHAT_PLACEMENT_ENGINE.create({
+  A1: preparedGerman.courses.A1,
+  A2: preparedGerman.courses.A2,
+  B1: preparedGerman.courses.B1,
+  B2: preparedGerman.courses.B2,
+  C1: preparedGerman.courses.C1
+}, { perLevel: 10, seed: 20261225 });
+assert.equal(germanPlacement.length, 50);
+assert.ok(germanPlacement.every(item => /^de-(a1|a2|b1|b2|c1)-/.test(item.lessonId)));
+assert.equal(placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(
+  germanPlacement, germanPlacement.map(item => item.answer)
+).recommendation, 'C1');
+const germanFiveMistakes = germanPlacement.map((item, index) =>
+  index % 10 === 0 ? '__intentionally_wrong__' : item.answer
+);
+assert.equal(placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(
+  germanPlacement, germanFiveMistakes
+).correct, 45);
+
+console.log('Multilingual runtime integration passed: Italian, French and German A1–C1 course loading, isolated progress, transactional activation, speech locales and calibrated 50-question placement.');
