@@ -95,8 +95,8 @@ L(6, 'Inversion in formellen Fragen', [
   ['هل لديك وقت؟', 'Haben Sie Zeit?'],
   ['هل هي معلمة؟', 'Ist sie Lehrerin?']
 ], [
-  ['هل تتحدث الإنجليزية؟', '___ Sie Englisch?', ['Sprechen', 'Sprichst', 'Spricht'], 'Sprechen', 'Inversion: Verb + Subjekt.'],
-  ['هل يمكنني الدخول؟', '___ ich eintreten?', ['Darf', 'Dürfte', 'Darfst'], 'Darf', 'Inversion: darf + ich.'],
+  ['___ Sie Englisch? (هل تتحدث الإنجليزية؟)', ['Sprechen', 'Sprichst', 'Spricht'], 'Sprechen', 'Inversion: Verb + Subjekt.'],
+  ['___ ich eintreten? (هل يمكنني الدخول؟)', ['Darf', 'Dürfte', 'Darfst'], 'Darf', 'Inversion: darf + ich.'],
   ['Inversion bedeutet:', ['Verb vor Subjekt', 'Subjekt vor Verb', 'kein Subjekt'], 'Verb vor Subjekt', 'الفعل قبل الفاعل.'],
   ['Inversion wird verwendet in:', ['der Hochsprache', 'der Umgangssprache', 'im Slang'], 'der Hochsprache', 'في اللغة الفصحى.']
 ]),
