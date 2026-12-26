@@ -23,6 +23,136 @@ L(16,"Şikâyetleri ve sorunları çözmek — معالجة الشكاوى وح�
 L(17,"Eğitim ve öğrenme stratejileri — التعليم واستراتيجيات التعلم",[["öğrenme hedefi","هدف التعلم"],["kaynak taramak","يبحث في المصادر"],["not çıkarmak","يدون ملاحظات"],["bilgiyi pekiştirmek","يرسخ المعلومة"],["öz değerlendirme","تقييم ذاتي"],["akademik başarı","نجاح أكاديمي"],["araştırma yöntemi","منهج البحث"],["eleştirel düşünmek","يفكر نقدياً"]],[["أضع هدفاً واضحاً لكل أسبوع.","Her hafta için açık bir öğrenme hedefi belirliyorum."],["يساعد تدوين الملاحظات على ترسيخ المعلومات.","Not çıkarmak bilgiyi pekiştirmeye yardımcı olur."],["ينبغي تقييم تقدمنا بانتظام.","İlerlememizi düzenli olarak değerlendirmeliyiz."],["التفكير النقدي مهم في البحث العلمي.","Eleştirel düşünmek bilimsel araştırmada önemlidir."]],[["«Öz değerlendirme» تعني…",["تقييم ذاتي","امتحان شفهي","بحث ميداني"],"تقييم ذاتي","Öz تعني ذات وdeğerlendirme تقييم."],["«Pekiştirmek» تعني…",["يرسخ","ينسى","يختصر"],"يرسخ","تستخدم لتقوية المعرفة أو المهارة."],["كيف تقول «يدون ملاحظات»؟",["Not çıkarmak","Kaynak taramak","Hedef belirlemek"],"Not çıkarmak","تعبير شائع لتسجيل الملاحظات."],["«Eleştirel düşünmek» تعني…",["يفكر نقدياً","يحفظ حرفياً","يؤجل الدراسة"],"يفكر نقدياً","Eleştirel تعني نقدي."]]),
 L(18,"Sağlık hizmetleri ve bilinçli kararlar — الخدمات الصحية والقرارات الواعية",[["uzmana danışmak","يستشير مختصاً"],["tetkik yaptırmak","يجري فحصاً"],["yan etki","أثر جانبي"],["tedavi seçeneği","خيار علاجي"],["sağlık güvencesi","تغطية صحية"],["belirti göstermek","يظهر أعراضاً"],["önleyici bakım","رعاية وقائية"],["iyileşme süreci","مرحلة التعافي"]],[["قبل اتخاذ القرار استشر مختصاً.","Karar vermeden önce bir uzmana danış."],["قد يسبب الدواء آثاراً جانبية.","İlaç yan etkilere neden olabilir."],["أريد معرفة خيارات العلاج المتاحة.","Mevcut tedavi seçeneklerini öğrenmek istiyorum."],["تختلف مرحلة التعافي من شخص إلى آخر.","İyileşme süreci kişiden kişiye değişir."]],[["«Yan etki» تعني…",["أثر جانبي","نتيجة إيجابية","موعد متابعة"],"أثر جانبي","Yan تعني جانبي وetki تأثير."],["«Uzmana danışmak» تعني…",["يستشير مختصاً","يشتري دواءً","يغير موعداً"],"يستشير مختصاً","Uzman هو المختص."],["كيف تقول «مرحلة التعافي»؟",["İyileşme süreci","Tedavi seçeneği","Sağlık güvencesi"],"İyileşme süreci","İyileşme تعني التعافي وsüreç مسار."],["«Önleyici bakım» تعني…",["رعاية وقائية","علاج طارئ","فحص نهائي"],"رعاية وقائية","Önleyici تعني وقائي."]]),
 L(19,"Kültürler arası iletişim — التواصل بين الثقافات",[["kültürel farklılık","اختلاف ثقافي"],["önyargı","تحيز مسبق"],["hoşgörü","تسامح"],["yanlış anlaşılma","سوء فهم"],["beden dili","لغة الجسد"],["gelenek","تقليد"],["uyum sağlamak","يتأقلم"],["saygı göstermek","يبدي احتراماً"]],[["قد تؤدي الاختلافات الثقافية إلى سوء فهم.","Kültürel farklılıklar yanlış anlaşılmalara yol açabilir."],["من المهم احترام التقاليد المختلفة.","Farklı geleneklere saygı göstermek önemlidir."],["ينبغي تجنب الأحكام المسبقة.","Önyargılardan kaçınmalıyız."],["ساعدني تعلم لغة الجسد على التواصل.","Beden dilini öğrenmek iletişim kurmama yardımcı oldu."]],[["«Önyargı» تعني…",["تحيز مسبق","تسامح","تقليد"],"تحيز مسبق","Önyargı حكم مسبق دون معرفة كافية."],["«Hoşgörü» تعني…",["تسامح","سوء فهم","اختلاف"],"تسامح","Hoşgörü تعني تقبل الآخرين."],["كيف تقول «يتأقلم»؟",["Uyum sağlamak","Saygı göstermek","Yanlış anlamak"],"Uyum sağlamak","Uyum تعني انسجاماً أو تكيفاً."],["«Beden dili» تعني…",["لغة الجسد","لغة رسمية","لهجة محلية"],"لغة الجسد","Beden جسد وdil لغة."]]),
-L(20,"B1 bütünleşik iletişim görevi — مهمة تواصل متكاملة B1",[["iddiasını savunmak","يدافع عن رأيه"],["kanıta dayanmak","يستند إلى دليل"],["karşılaştırmalı değerlendirmek","يقيم بالمقارنة"],["uzlaşma önermek","يقترح تسوية"],["sonuç çıkarmak","يستخلص نتيجة"],["ayrıntılandırmak","يفصل"],["tutarlı olmak","يكون متسقاً"],["çözüm odaklı","يركز على الحل"]],[["ادعم رأيك بدليل واضح.","Görüşünü açık bir kanıta dayanarak savun."],["قيّم الخيارين بالمقارنة.","İki seçeneği karşılaştırmalı olarak değerlendir."],["اقترح تسوية تراعي مصالح الطرفين.","İki tarafın çıkarlarını gözeten bir uzlaşma öner."],["استخلص نتيجة من المعلومات المتاحة.","Mevcut bilgilerden bir sonuç çıkar."]],[["«Kanıta dayanmak» تعني…",["يستند إلى دليل","يغير رأيه","يتجنب النقاش"],"يستند إلى دليل","Kanıt دليل وdayanmak يستند."],["«Tutarlı olmak» تعني…",["يكون متسقاً","يكون متسرعاً","يكون غامضاً"],"يكون متسقاً","Tutarlı تعني منسجم الأجزاء وغير متناقض."],["كيف تقول «يستخلص نتيجة»؟",["Sonuç çıkarmak","Uzlaşma önermek","Ayrıntılandırmak"],"Sonuç çıkarmak","Sonuç نتيجة وçıkarmak يستخرج."],["ما الذي يميز المهمة الختامية؟",["دمج الرأي والدليل والمقارنة والتفاوض","حفظ كلمات منفصلة فقط","اختيار إجابة دون سياق"],"دمج الرأي والدليل والمقارنة والتفاوض","المهمة تجمع وظائف التواصل المتوقعة في B1."]])
+L(20,"B1 bütünleşik iletişim görevi — مهمة تواصل متكاملة B1",[["iddiasını savunmak","يدافع عن رأيه"],["kanıta dayanmak","يستند إلى دليل"],["karşılaştırmalı değerlendirmek","يقيم بالمقارنة"],["uzlaşma önermek","يقترح تسوية"],["sonuç çıkarmak","يستخلص نتيجة"],["ayrıntılandırmak","يفصل"],["tutarlı olmak","يكون متسقاً"],["çözüm odaklı","يركز على الحل"]],[["ادعم رأيك بدليل واضح.","Görüşünü açık bir kanıta dayanarak savun."],["قيّم الخيارين بالمقارنة.","İki seçeneği karşılaştırmalı olarak değerlendir."],["اقترح تسوية تراعي مصالح الطرفين.","İki tarafın çıkarlarını gözeten bir uzlaşma öner."],["استخلص نتيجة من المعلومات المتاحة.","Mevcut bilgilerden bir sonuç çıkar."]],[["«Kanıta dayanmak» تعني…",["يستند إلى دليل","يغير رأيه","يتجنب النقاش"],"يستند إلى دليل","Kanıt دليل وdayanmak يستند."],["«Tutarlı olmak» تعني…",["يكون متسقاً","يكون متسرعاً","يكون غامضاً"],"يكون متسقاً","Tutarlı تعني منسجم الأجزاء وغير متناقض."],["كيف تقول «يستخلص نتيجة»؟",["Sonuç çıkarmak","Uzlaşma önermek","Ayrıntılandırmak"],"Sonuç çıkarmak","Sonuç نتيجة وçıkarmak يستخرج."],["ما الذي يميز المهمة الختامية؟",["دمج الرأي والدليل والمقارنة والتفاوض","حفظ كلمات منفصلة فقط","اختيار إجابة دون سياق"],"دمج الرأي والدليل والمقارنة والتفاوض","المهمة تجمع وظائف التواصل المتوقعة في B1."]]),
+L(21,"Bağımsız seyahat ve beklenmedik durumlar — السفر المستقل والمواقف غير المتوقعة",[
+["aktarma","رحلة مواصلة / تبديل وسيلة"],["rezervasyonu doğrulamak","يؤكد الحجز"],["konaklama","إقامة"],["gecikme yaşanmak","يحدث تأخير"],["alternatif güzergâh","مسار بديل"],["şikâyet kaydı","تسجيل شكوى"],["seyahat sigortası","تأمين سفر"],["yerel ulaşım","النقل المحلي"]
+],[
+["بسبب إلغاء الرحلة، اضطررنا إلى البحث عن مسار بديل.","Uçuş iptal edildiği için alternatif bir güzergâh aramak zorunda kaldık."],
+["قبل المغادرة، أكدت الحجز مع الفندق.","Yola çıkmadan önce otel rezervasyonumu doğruladım."],
+["تأخر القطار، ولذلك فاتتنا رحلة المواصلة.","Tren gecikti, bu yüzden aktarmayı kaçırdık."],
+["من الأفضل معرفة خيارات النقل المحلي مسبقاً.","Yerel ulaşım seçeneklerini önceden öğrenmek daha iyi."]
+],[
+["«Konaklama» تعني…",["إقامة","تذكرة","تأخير"],"إقامة","Konaklama تعني المكان أو الترتيب الذي تقيم فيه أثناء السفر."],
+["«Alternatif güzergâh» تعني…",["مسار بديل","موعد الوصول","تأمين سفر"],"مسار بديل","Güzergâh هو المسار، وalternatif تعني بديلاً."],
+["أكمل: Uçuş iptal edildiği için başka bir yol…",["aramak zorunda kaldık","rezervasyonu doğruladım","yerel ulaşım kullandım"],"aramak zorunda kaldık","Zorunda kalmak يعبّر عن الاضطرار بسبب ظرف."],
+["«Gecikme yaşanmak» تعني…",["يحدث تأخير","يتم تأكيد الحجز","تبدأ الإقامة"],"يحدث تأخير","Gecikme تعني تأخيراً، وyaşanmak حدوث أو اختبار موقف."]
+]),
+L(22,"Çevre sorunları ve geri dönüşüm — المشكلات البيئية وإعادة التدوير",[
+["geri dönüşüm","إعادة التدوير"],["atık ayrıştırmak","يفرز النفايات"],["karbon ayak izi","البصمة الكربونية"],["yenilenebilir enerji","طاقة متجددة"],["su tasarrufu","ترشيد المياه"],["hava kirliliği","تلوث الهواء"],["doğal kaynak","مورد طبيعي"],["çevresel etki","أثر بيئي"]
+],[
+["ينبغي فرز النفايات قبل إرسالها لإعادة التدوير.","Atıklar geri dönüşüme gönderilmeden önce ayrıştırılmalı."],
+["يمكن للطاقة المتجددة أن تقلل البصمة الكربونية.","Yenilenebilir enerji karbon ayak izini azaltabilir."],
+["يؤثر تلوث الهواء في صحة سكان المدن.","Hava kirliliği şehir sakinlerinin sağlığını etkiliyor."],
+["يساعد ترشيد المياه على حماية الموارد الطبيعية.","Su tasarrufu doğal kaynakları korumaya yardımcı olur."]
+],[
+["«Karbon ayak izi» تعني…",["البصمة الكربونية","إعادة التدوير","مورد طبيعي"],"البصمة الكربونية","المصطلح يشير إلى إجمالي انبعاثات الغازات المرتبطة بنشاط ما."],
+["«Atık ayrıştırmak» تعني…",["يفرز النفايات","يحرق الوقود","ينقي الهواء"],"يفرز النفايات","Ayrıştırmak تعني فصل الأشياء إلى مجموعات."],
+["أي مصدر طاقة يوصف بأنه متجدد؟",["Yenilenebilir enerji","Fosil yakıt","Tek kullanımlık plastik"],"Yenilenebilir enerji","Yenilenebilir تعني قابلاً للتجدد."],
+["«Çevresel etki» تعني…",["أثر بيئي","توفير مالي","قرار إداري"],"أثر بيئي","Çevre تعني البيئة وetki تعني التأثير."]
+]),
+L(23,"Medya okuryazarlığı ve bilgi doğrulama — الثقافة الإعلامية والتحقق من المعلومات",[
+["güvenilir kaynak","مصدر موثوق"],["yanıltıcı bilgi","معلومة مضللة"],["iddianın doğruluğu","صحة الادعاء"],["kaynağı kontrol etmek","يتحقق من المصدر"],["kanıtlamak","يثبت"],["bağlam","سياق"],["manşet","عنوان رئيسي"],["paylaşmadan önce","قبل المشاركة"]
+],[
+["ينبغي التحقق من المصدر قبل مشاركة الخبر.","Haberi paylaşmadan önce kaynağı kontrol etmeliyiz."],
+["قد يكون العنوان مضللاً إذا تجاهل السياق.","Manşet bağlamı göz ardı ederse yanıltıcı olabilir."],
+["لا تثبت صورة واحدة صحة الادعاء دائماً.","Tek bir fotoğraf iddianın doğruluğunu her zaman kanıtlamaz."],
+["قارن المعلومات مع مصادر موثوقة أخرى.","Bilgileri başka güvenilir kaynaklarla karşılaştır."]
+],[
+["«Yanıltıcı bilgi» تعني…",["معلومة مضللة","مصدر موثوق","خبر عاجل"],"معلومة مضللة","Yanıltıcı تعني ما قد يقود إلى فهم خاطئ."],
+["«Bağlam» تعني…",["سياق","عنوان","تعليق"],"سياق","Bağlam هو الظروف والمعلومات المحيطة بالموضوع."],
+["ما الخطوة الأنسب قبل مشاركة خبر؟",["Kaynağı kontrol etmek","Sadece manşeti okumak","Hemen paylaşmak"],"Kaynağı kontrol etmek","التحقق من المصدر يساعد على تقليل نشر المعلومات غير الدقيقة."],
+["«Güvenilir kaynak» تعني…",["مصدر موثوق","معلومة مجهولة","إعلان تجاري"],"مصدر موثوق","Güvenilir تعني جدير بالثقة."]
+]),
+L(24,"Verileri ve eğilimleri açıklamak — وصف البيانات والاتجاهات",[
+["oran","نسبة"],["artış göstermek","يظهر ارتفاعاً"],["azalma eğilimi","اتجاه نحو الانخفاض"],["önceki dönem","الفترة السابقة"],["ortalama değer","قيمة متوسطة"],["karşılaştırmak","يقارن"],["kayda değer","ملحوظ"],["veriye dayanarak","استناداً إلى البيانات"]
+],[
+["ارتفعت المبيعات مقارنة بالفترة السابقة.","Satışlar önceki döneme kıyasla arttı."],
+["تشير البيانات إلى انخفاض طفيف في الطلب.","Veriler talepte hafif bir azalma olduğunu gösteriyor."],
+["بلغ متوسط القيمة عشرة في المئة.","Ortalama değer yüzde ona ulaştı."],
+["استناداً إلى البيانات، يمكن ملاحظة اتجاه واضح.","Veriye dayanarak belirgin bir eğilim gözlemlenebilir."]
+],[
+["«Oran» تعني…",["نسبة","مخزن","تقرير"],"نسبة","Oran تستخدم للتعبير عن نسبة أو معدل."],
+["«Kayda değer» تعني…",["ملحوظ","غير قانوني","مؤقت"],"ملحوظ","Kayda değer تعني يستحق الانتباه أو ملحوظ."],
+["أكمل: Satışlar geçen aya göre…",["artış gösterdi","kaynağı kontrol etti","konaklama yaptı"],"artış gösterdi","Artış göstermek تعبير شائع عن الارتفاع."],
+["«Önceki dönem» تعني…",["الفترة السابقة","الفترة القادمة","القيمة المتوسطة"],"الفترة السابقة","Önceki تعني سابق وdönem فترة."]
+]),
+L(25,"Uzaktan çalışma ve zaman yönetimi — العمل عن بعد وإدارة الوقت",[
+["uzaktan çalışma","عمل عن بعد"],["esnek çalışma saatleri","ساعات عمل مرنة"],["önceliklendirmek","يرتب حسب الأولوية"],["dikkat dağıtıcı","مشتت للانتباه"],["verimlilik","إنتاجية"],["iş-yaşam dengesi","التوازن بين العمل والحياة"],["teslim tarihi","موعد التسليم"],["çevrim içi toplantı","اجتماع عبر الإنترنت"]
+],[
+["أرتب المهام حسب الأولوية في بداية اليوم.","Günün başında görevleri önceliklerine göre sıralıyorum."],
+["قد تؤثر المشتتات في الإنتاجية أثناء العمل عن بعد.","Dikkat dağıtıcı unsurlar uzaktan çalışırken verimliliği etkileyebilir."],
+["تساعد ساعات العمل المرنة على تحقيق التوازن.","Esnek çalışma saatleri denge kurmaya yardımcı olur."],
+["يجب تسليم التقرير قبل الموعد المحدد.","Raporu teslim tarihinden önce teslim etmeliyiz."]
+],[
+["«Verimlilik» تعني…",["إنتاجية","إجازة","مراسلة"],"إنتاجية","Verimlilik تعني القدرة على إنجاز العمل بكفاءة."],
+["«Teslim tarihi» تعني…",["موعد التسليم","تاريخ التوظيف","موعد الاجتماع"],"موعد التسليم","Teslim تعني تسليم وtarih تاريخ."],
+["كيف تقول «يرتب حسب الأولوية»؟",["Önceliklendirmek","Ertelemek","Karşılaştırmak"],"Önceliklendirmek","Öncelik تعني أولوية، والفعل يعني ترتيب الأشياء وفقها."],
+["«İş-yaşam dengesi» تعني…",["التوازن بين العمل والحياة","تقسيم المكتب","زيادة ساعات العمل"],"التوازن بين العمل والحياة","Denge تعني التوازن."]
+]),
+L(26,"Varsayımlar ve gerçekleşmemiş durumlar — الافتراضات والحالات غير المتحققة",[
+["varsayım","افتراض"],["-seydi / -saydı","صيغة الشرط الماضي"],["keşke","ليت"],["aksi olsaydı","لو كان الأمر خلاف ذلك"],["pişman olmak","يندم"],["mümkün görünmek","يبدو ممكناً"],["gerçekleşmemek","لا يتحقق"],["olasılığı değerlendirmek","يقيّم الاحتمال"]
+],[
+["لو غادرت مبكراً، لما فاتتني الحافلة.","Erken çıksaydım otobüsü kaçırmazdım."],
+["ليتني تعلمت هذه القاعدة من قبل.","Keşke bu kuralı daha önce öğrenseydim."],
+["لو كان الطقس أفضل، لأقمنا الاجتماع في الخارج.","Hava daha iyi olsaydı toplantıyı dışarıda yapardık."],
+["من الصعب تقييم الاحتمال دون معلومات كافية.","Yeterli bilgi olmadan olasılığı değerlendirmek zor."]
+],[
+["«Keşke» تستخدم للتعبير عن…",["تمنٍ أو ندم","تأكيد موعد","طلب رسمي"],"تمنٍ أو ندم","Keşke تقدم أمنية أو تعبر عن الندم."],
+["أكمل: Daha erken gelseydin seni…",["görürdüm","görüyorum","göreceğim"],"görürdüm","في الشرط الافتراضي الماضي يأتي غالباً -seydi مع نتيجة -irdi."],
+["«Varsayım» تعني…",["افتراض","نتيجة مؤكدة","تعليمات"],"افتراض","Varsayım فكرة تُقبل مؤقتاً لغرض التفكير."],
+["«Gerçekleşmemek» تعني…",["لا يتحقق","يُعلن","يُقارن"],"لا يتحقق","Gerçekleşmek يعني يتحقق، والنفي يضيف معنى عدم الحدوث."]
+]),
+L(27,"Sanat, kültür ve gelenekler — الفن والثقافة والتقاليد",[
+["sergi açmak","يقيم معرضاً"],["sahneye koymak","يعرض على المسرح"],["kültürel miras","تراث ثقافي"],["el sanatları","حرف يدوية"],["kuşaktan kuşağa","من جيل إلى جيل"],["eser","عمل فني"],["sanatsal ifade","تعبير فني"],["etkinlik düzenlemek","ينظم فعالية"]
+],[
+["افتتح المتحف معرضاً عن التراث الثقافي.","Müze, kültürel miras hakkında bir sergi açtı."],
+["تنتقل بعض التقاليد من جيل إلى جيل.","Bazı gelenekler kuşaktan kuşağa aktarılır."],
+["عُرضت المسرحية على خشبة المسرح الأسبوع الماضي.","Oyun geçen hafta sahneye kondu."],
+["تمنح الحرف اليدوية كل منطقة طابعاً مميزاً.","El sanatları her bölgeye kendine özgü bir kimlik kazandırır."]
+],[
+["«Kültürel miras» تعني…",["تراث ثقافي","تذكرة دخول","نقد فني"],"تراث ثقافي","Kültürel صفة ثقافي وmiras تعني تراث."],
+["«Kuşaktan kuşağa» تعني…",["من جيل إلى جيل","من مدينة إلى أخرى","من يوم إلى آخر"],"من جيل إلى جيل","Kușak تعني جيل، والتكرار يدل على الانتقال بين الأجيال."],
+["«Sergi açmak» تعني…",["يقيم معرضاً","يغلق متحفاً","يكتب مراجعة"],"يقيم معرضاً","Sergi معرض وaçmak يفتح أو يقيم."],
+["«Eser» في سياق الفن تعني…",["عمل فني","قاعة انتظار","موعد"],"عمل فني","Eser تشير إلى نتاج فني أو أدبي."]
+]),
+L(28,"Dijital teknoloji ve kişisel gizlilik — التقنية الرقمية والخصوصية الشخصية",[
+["kişisel veri","بيانات شخصية"],["gizlilik ayarı","إعداد الخصوصية"],["veri ihlali","خرق بيانات"],["şifreleme","تشفير"],["iki aşamalı doğrulama","التحقق بخطوتين"],["izin vermek","يمنح إذناً"],["güvenlik açığı","ثغرة أمنية"],["verileri korumak","يحمي البيانات"]
+],[
+["لا تشارك بياناتك الشخصية مع مواقع غير موثوقة.","Kişisel verilerini güvenilir olmayan sitelerle paylaşma."],
+["يساعد التحقق بخطوتين على تعزيز أمان الحساب.","İki aşamalı doğrulama hesap güvenliğini artırmaya yardımcı olur."],
+["ينبغي مراجعة إعدادات الخصوصية بانتظام.","Gizlilik ayarları düzenli olarak gözden geçirilmeli."],
+["قد يؤدي خرق البيانات إلى مخاطر جدية.","Veri ihlali ciddi risklere yol açabilir."]
+],[
+["«Kişisel veri» تعني…",["بيانات شخصية","بيانات عامة","نسخة احتياطية"],"بيانات شخصية","Kişisel تعني شخصي وveri تعني بيانات."],
+["«Şifreleme» تعني…",["تشفير","حذف","مشاركة"],"تشفير","Şifreleme عملية تحويل البيانات إلى صيغة محمية."],
+["ما المقصود بـ «iki aşamalı doğrulama»؟",["التحقق بخطوتين","تسجيل خروج تلقائي","تغيير اسم المستخدم"],"التحقق بخطوتين","Aşama تعني مرحلة وdoğrulama تعني تحقق."],
+["«Güvenlik açığı» تعني…",["ثغرة أمنية","كلمة مرور قوية","إعداد لغة"],"ثغرة أمنية","Açık تعني فجوة أو نقطة ضعف في هذا السياق."]
+]),
+L(29,"Çatışma çözümü ve arabuluculuk — حل النزاعات والوساطة",[
+["anlaşmazlık","خلاف"],["arabulucu","وسيط"],["tarafsız kalmak","يبقى محايداً"],["ortak nokta bulmak","يجد نقطة مشتركة"],["uzlaşmacı yaklaşım","نهج تصالحي"],["gerilimi azaltmak","يخفف التوتر"],["karşılıklı anlayış","تفاهم متبادل"],["çözüm sürecini kolaylaştırmak","يسهل عملية الحل"]
+],[
+["حاول الوسيط الاستماع إلى الطرفين دون تحيز.","Arabulucu iki tarafı da önyargısız dinlemeye çalıştı."],
+["يساعد العثور على نقطة مشتركة في تخفيف التوتر.","Ortak bir nokta bulmak gerilimi azaltmaya yardımcı olur."],
+["يتطلب حل الخلاف تفاهمًا متبادلاً.","Anlaşmazlığı çözmek karşılıklı anlayış gerektirir."],
+["حافظت المديرة على الحياد أثناء النقاش.","Müdür tartışma sırasında tarafsız kaldı."]
+],[
+["«Arabulucu» تعني…",["وسيط","شاهد","مدير مشروع"],"وسيط","Arabulucu هو الشخص الذي يساعد الأطراف على التوصل إلى حل."],
+["«Tarafsız kalmak» تعني…",["يبقى محايداً","ينحاز لطرف","ينهي النقاش"],"يبقى محايداً","Taraf تعني طرف، وtarafsız تعني بلا انحياز."],
+["«Gerilimi azaltmak» تعني…",["يخفف التوتر","يزيد الخلاف","يؤجل القرار"],"يخفف التوتر","Gerilim توتر وazaltmak تقليل."],
+["«Karşılıklı anlayış» تعني…",["تفاهم متبادل","قرار فردي","اعتراض رسمي"],"تفاهم متبادل","Karşılıklı تعني متبادل وanlayış تعني تفهم."]
+]),
+L(30,"B1 kapsamlı okuma, yazma ve konuşma görevi — مهمة قراءة وكتابة ومحادثة متكاملة B1",[
+["ana fikri belirlemek","يحدد الفكرة الرئيسية"],["ayrıntılı açıklama","شرح مفصل"],["görüşünü temellendirmek","يدعم رأيه"],["metni özetlemek","يلخص النص"],["tutarlı paragraf","فقرة مترابطة"],["sözlü sunum","عرض شفهي"],["örnekle desteklemek","يدعم بمثال"],["sonuç bölümüne ulaşmak","يصل إلى الخاتمة"]
+],[
+["حدد الفكرة الرئيسية قبل تلخيص النص.","Metni özetlemeden önce ana fikri belirle."],
+["ادعم رأيك بمثال من النص.","Görüşünü metinden bir örnekle destekle."],
+["ينبغي أن تتكون الفقرة من جمل مترابطة.","Paragraf tutarlı cümlelerden oluşmalı."],
+["في العرض الشفهي، اشرح النتيجة بوضوح.","Sözlü sunumda sonucu açıkça açıkla."]
+],[
+["«Ana fikir» تعني…",["الفكرة الرئيسية","التفصيل الثانوي","عنوان البريد"],"الفكرة الرئيسية","Ana تعني رئيسي وfikir تعني فكرة."],
+["«Metni özetlemek» تعني…",["يلخص النص","يترجم كل كلمة","ينسخ النص"],"يلخص النص","Özetlemek يعني تقديم أهم الأفكار باختصار."],
+["كيف تقول «عرض شفهي»؟",["Sözlü sunum","Yazılı başvuru","Gizlilik ayarı"],"Sözlü sunum","Sözlü تعني شفهي وsunum تعني عرض."],
+["ما الذي يجعل الفقرة متماسكة؟",["جمل مترابطة تدعم فكرة واضحة","جمل منفصلة بلا رابط","تكرار العنوان فقط"],"جمل مترابطة تدعم فكرة واضحة","الترابط المنطقي ووحدة الفكرة من خصائص الكتابة الجيدة في B1."]
+])
 );
 })();
