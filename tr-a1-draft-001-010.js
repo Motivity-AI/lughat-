@@ -615,5 +615,107 @@
       ['«Plan yapmak» تعني…',['يضع خطة','يصف ألماً','يسجل المغادرة'],'يضع خطة','Plan yapmak هو إعداد خطة أو ترتيب ما سيحدث.']
     ])
 
+,
+    L(61, 'Şehirde kamu hizmetleri — الخدمات العامة في المدينة', [
+      ['belediye','بلدية'],['nüfus müdürlüğü','دائرة الأحوال المدنية'],['başvuru formu','استمارة طلب'],['sıra numarası','رقم الدور'],['çalışma saatleri','ساعات العمل'],['belge teslim etmek','يسلّم مستنداً'],['randevu almak','يحجز موعداً'],['hizmet binası','مبنى الخدمات']
+    ], [
+      ['Belediyeden yeni bir belge almam gerekiyor.','أحتاج إلى استخراج مستند جديد من البلدية.'],['Başvuru formunu doldurup görevliye teslim ettim.','ملأت استمارة الطلب وسلمتها للموظف.'],['Nüfus müdürlüğü hangi saatlerde açık?','في أي ساعات تكون دائرة الأحوال المدنية مفتوحة؟']
+    ], [
+      ['«Belediye» تعني…',['بلدية','مكتبة','محطة'],'بلدية','Belediye هي الإدارة المحلية للمدينة.'],
+      ['«Başvuru formu» تعني…',['استمارة طلب','بطاقة سفر','فاتورة'],'استمارة طلب','Başvuru تعني طلباً أو تقديم طلب، وformu تعني الاستمارة.'],
+      ['كيف تقول «سلّمت المستند»؟',['Belgeyi teslim ettim.','Belgeyi kaybettim.','Belgeyi satın aldım.'],'Belgeyi teslim ettim.','Teslim etmek تعني التسليم.'],
+      ['«Çalışma saatleri» تعني…',['ساعات العمل','أيام العطلة','رقم الدور'],'ساعات العمل','Çalışma saatleri هي الأوقات التي تقدم فيها الجهة خدماتها.']
+    ]),
+    L(62, 'Alışveriş ve ürün iadesi — التسوق وإرجاع المنتجات', [
+      ['fiş','إيصال'],['fatura','فاتورة'],['ürün iade etmek','يعيد منتجاً'],['değişim yapmak','يستبدل'],['beden','مقاس'],['kusurlu','معيب'],['garanti süresi','مدة الضمان'],['para iadesi','استرداد المال']
+    ], [
+      ['Bu ürünü fişiyle birlikte iade etmek istiyorum.','أريد إرجاع هذا المنتج مع الإيصال.'],['Aldığım gömleğin bedeni bana küçük geldi.','مقاس القميص الذي اشتريته صغير عليّ.'],['Garanti süresi ne kadar?','كم مدة الضمان؟']
+    ], [
+      ['«Fiş» تعني…',['إيصال','مقاس','ضمان'],'إيصال','Fiş هو الإيصال الذي يثبت عملية الشراء.'],
+      ['«Kusurlu» تعني…',['معيب','جديد','مناسب'],'معيب','Kusurlu تصف منتجاً فيه عيب.'],
+      ['كيف تطلب استرداد المال؟',['Para iadesi istiyorum.','Bedenimi ölçüyorum.','Fişi kaybettim.'],'Para iadesi istiyorum.','Para iadesi تعني إعادة المبلغ المدفوع.'],
+      ['«Değişim yapmak» تعني…',['يستبدل','يصلح','يستعير'],'يستبدل','Değişim تعني التبديل أو الاستبدال.']
+    ]),
+    L(63, 'Hava durumu ve uyarılar — الطقس والتنبيهات', [
+      ['sağanak yağış','أمطار غزيرة'],['sisli','ضبابي'],['buzlanma','تكوّن الجليد'],['fırtına','عاصفة'],['şemsiye','مظلة'],['hava tahmini','توقعات الطقس'],['uyarı','تحذير'],['önlem almak','يتخذ احتياطاً']
+    ], [
+      ['Akşam sağanak yağış bekleniyor.','من المتوقع هطول أمطار غزيرة مساءً.'],['Sis nedeniyle görüş mesafesi azaldı.','انخفض مدى الرؤية بسبب الضباب.'],['Fırtına uyarısını dikkate alıp önlem almalıyız.','ينبغي أن نأخذ تحذير العاصفة بجدية ونتخذ الاحتياطات.']
+    ], [
+      ['«Sağanak yağış» تعني…',['أمطار غزيرة','طقس مشمس','رياح خفيفة'],'أمطار غزيرة','Sağanak تصف المطر الغزير أو المنهمر.'],
+      ['«Sisli» تعني…',['ضبابي','ثلجي','حار'],'ضبابي','Sis تعني الضباب واللاحقة -li تعني ذو أو مليء بـ.'],
+      ['«Önlem almak» تعني…',['يتخذ احتياطاً','يتوقع المطر','يغيّر الملابس'],'يتخذ احتياطاً','Önlem almak تعبير يعني اتخاذ إجراء وقائي.'],
+      ['ما الكلمة التي تعني «تحذير»؟',['uyarı','şemsiye','tahmin'],'uyarı','Uyarı تعني تحذيراً أو تنبيهاً.']
+    ]),
+    L(64, 'Yol tarifi ve şehir içi ulaşım — الاتجاهات والتنقل داخل المدينة', [
+      ['kavşak','تقاطع'],['trafik ışığı','إشارة مرور'],['karşıya geçmek','يعبر إلى الجهة الأخرى'],['düz devam etmek','يواصل مستقيماً'],['köşeyi dönmek','ينعطف عند الزاوية'],['yakınında','بالقرب من'],['toplu taşıma','النقل العام'],['aktarma yapmak','يبدّل وسيلة النقل']
+    ], [
+      ['İkinci kavşaktan sola dönün.','انعطف يساراً عند التقاطع الثاني.'],['Müzeye gitmek için iki durak sonra aktarma yapın.','للوصول إلى المتحف بدّل وسيلة النقل بعد محطتين.'],['Eczane trafik ışıklarının karşısında.','الصيدلية مقابل إشارة المرور.']
+    ], [
+      ['«Kavşak» تعني…',['تقاطع','رصيف','نفق'],'تقاطع','Kavşak هو المكان الذي تلتقي فيه الطرق.'],
+      ['«Düz devam etmek» تعني…',['يواصل مستقيماً','يرجع للخلف','يتوقف فوراً'],'يواصل مستقيماً','Düz تعني مستقيماً وdevam etmek تعني يواصل.'],
+      ['كيف تقول «انعطف يساراً»؟',['Sola dönün.','Sağa dönün.','Düz gidin.'],'Sola dönün.','Sol تعني اليسار واللاحقة -a تحدد الاتجاه.'],
+      ['«Toplu taşıma» تعني…',['النقل العام','سيارة خاصة','موقف الدراجات'],'النقل العام','Toplu taşıma تشمل الحافلات والقطارات ووسائل النقل المشتركة.']
+    ]),
+    L(65, 'İş hayatında günlük iletişim — التواصل اليومي في العمل', [
+      ['mesai','دوام العمل'],['vardiya','نوبة عمل'],['izin istemek','يطلب إجازة'],['iş arkadaşı','زميل عمل'],['görev dağılımı','توزيع المهام'],['teslim tarihi','موعد التسليم'],['toplantı notu','ملاحظات الاجتماع'],['işe başlamak','يبدأ العمل']
+    ], [
+      ['Bugün vardiyam saat dokuzda başlıyor.','تبدأ نوبة عملي اليوم في التاسعة.'],['Teslim tarihini ekiple tekrar paylaşır mısınız?','هل يمكنك مشاركة موعد التسليم مع الفريق مرة أخرى؟'],['Cuma günü için izin istemem gerekiyor.','أحتاج إلى طلب إجازة ليوم الجمعة.']
+    ], [
+      ['«Vardiya» تعني…',['نوبة عمل','راتب','مكتب'],'نوبة عمل','Vardiya هي فترة عمل ضمن جدول المناوبات.'],
+      ['«İzin istemek» تعني…',['يطلب إجازة','يقدّم استقالة','يبدأ اجتماعاً'],'يطلب إجازة','İzin تعني إذناً أو إجازة وistemek يعني يطلب.'],
+      ['«Teslim tarihi» تعني…',['موعد التسليم','تاريخ الميلاد','موعد السفر'],'موعد التسليم','Teslim تعني تسليم وtarih تعني تاريخ.'],
+      ['أي عبارة تعني «زميل عمل»؟',['iş arkadaşı','iş yeri','iş başvurusu'],'iş arkadaşı','Arkadaş تعني صديق أو زميل بحسب السياق.']
+    ]),
+    L(66, 'Hobiler ve boş zaman — الهوايات ووقت الفراغ', [
+      ['el işi','أعمال يدوية'],['fotoğraf çekmek','يلتقط الصور'],['enstrüman çalmak','يعزف آلة موسيقية'],['kamp yapmak','يخيّم'],['satranç oynamak','يلعب الشطرنج'],['sergi gezmek','يزور معرضاً'],['boş zaman','وقت الفراغ'],['kulübe katılmak','ينضم إلى نادٍ']
+    ], [
+      ['Boş zamanlarımda fotoğraf çekmeyi seviyorum.','أحب التقاط الصور في أوقات فراغي.'],['Hafta sonu arkadaşlarımla kamp yapacağız.','سنخيّم مع أصدقائي في عطلة نهاية الأسبوع.'],['Üniversitenin satranç kulübüne katıldım.','انضممت إلى نادي الشطرنج في الجامعة.']
+    ], [
+      ['«Boş zaman» تعني…',['وقت الفراغ','وقت الدوام','وقت النوم'],'وقت الفراغ','Boş zaman هو الوقت غير المخصص للعمل أو الدراسة.'],
+      ['«Enstrüman çalmak» تعني…',['يعزف آلة موسيقية','يصلح جهازاً','يشتري تذكرة'],'يعزف آلة موسيقية','Enstrüman تعني آلة موسيقية وçalmak تعني يعزف.'],
+      ['«Kamp yapmak» تعني…',['يخيّم','يسبح','يتسوق'],'يخيّم','Kamp yapmak هو قضاء الوقت في مخيم أو في الطبيعة.'],
+      ['كيف تقول «ألتقط الصور»؟',['Fotoğraf çekiyorum.','Fotoğraf satıyorum.','Fotoğraf okuyorum.'],'Fotoğraf çekiyorum.','Fotoğraf çekmek هو التقاط الصور.']
+    ]),
+    L(67, 'Telefon görüşmeleri ve mesajlar — المكالمات الهاتفية والرسائل', [
+      ['meşgul','مشغول'],['hat kesilmek','ينقطع الخط'],['geri aramak','يعاود الاتصال'],['sesli mesaj','رسالة صوتية'],['mesaj bırakmak','يترك رسالة'],['çekim gücü','قوة الإشارة'],['ulaşmak','يتمكن من الوصول'],['telefonu sessize almak','يكتم صوت الهاتف']
+    ], [
+      ['Şu anda meşgulüm, sizi sonra arayacağım.','أنا مشغول الآن، سأتصل بك لاحقاً.'],['Hat kesildiği için konuşmayı duyamadım.','لم أسمع الحديث لأن الخط انقطع.'],['Müsait olduğunuzda beni geri arar mısınız?','هل يمكنك معاودة الاتصال بي عندما تكون متاحاً؟']
+    ], [
+      ['«Geri aramak» تعني…',['يعاود الاتصال','يرسل بريداً','يغلق الهاتف'],'يعاود الاتصال','Geri aramak تعني الاتصال بالشخص مرة أخرى.'],
+      ['«Meşgul» تعني…',['مشغول','متاح','صامت'],'مشغول','Meşgul تصف شخصاً أو خطاً مشغولاً.'],
+      ['كيف تطلب ترك رسالة؟',['Mesaj bırakabilir misiniz?','Telefonu satın alabilir miyim?','Nerede oturuyorsunuz?'],'Mesaj bırakabilir misiniz?','Mesaj bırakmak تعني ترك رسالة.'],
+      ['«Hat kesilmek» تعني…',['ينقطع الخط','تتحسن الإشارة','يُشحن الهاتف'],'ينقطع الخط','Hat هو خط الاتصال وkesilmek تعني ينقطع.']
+    ]),
+    L(68, 'Teknoloji ve çevrim içi işlemler — التقنية والمعاملات عبر الإنترنت', [
+      ['kullanıcı adı','اسم المستخدم'],['şifre','كلمة مرور'],['dosya yüklemek','يرفع ملفاً'],['dosya indirmek','ينزّل ملفاً'],['güncelleme','تحديث'],['bağlantı kurmak','ينشئ اتصالاً'],['çevrim içi ödeme','دفع إلكتروني'],['işlemi onaylamak','يؤكد العملية']
+    ], [
+      ['Hesabınıza giriş yapmak için kullanıcı adınızı yazın.','اكتب اسم المستخدم لتسجيل الدخول إلى حسابك.'],['Belgeyi sisteme yükledim.','رفعت المستند إلى النظام.'],['Ödemeyi onaylamadan önce bilgileri kontrol edin.','تحقق من المعلومات قبل تأكيد الدفع.']
+    ], [
+      ['«Kullanıcı adı» تعني…',['اسم المستخدم','كلمة المرور','اسم الملف'],'اسم المستخدم','Kullanıcı هو المستخدم وadı هو اسمه.'],
+      ['«Dosya yüklemek» تعني…',['يرفع ملفاً','يحذف ملفاً','يطبع ملفاً'],'يرفع ملفاً','Yüklemek تعني رفع أو تحميل ملف إلى النظام.'],
+      ['«Güncelleme» تعني…',['تحديث','إلغاء','نسخة ورقية'],'تحديث','Güncelleme هي عملية تحديث البرنامج أو المعلومات.'],
+      ['ما العبارة التي تعني «أكد العملية»؟',['İşlemi onayladı.','İşlemi unuttu.','İşlemi erteledi.'],'İşlemi onayladı.','Onaylamak تعني يؤكد أو يوافق.']
+    ]),
+    L(69, 'Kutlamalar ve özel günler — الاحتفالات والمناسبات الخاصة', [
+      ['özel gün','مناسبة خاصة'],['tebrik etmek','يهنئ'],['iyi dilek','أمنية طيبة'],['davetli','مدعو'],['kutlama yapmak','يحتفل'],['hediye paketi','علبة هدية'],['hatıra fotoğrafı','صورة تذكارية'],['bir araya gelmek','يجتمع']
+    ], [
+      ['Yeni işin için seni tebrik ederim.','أهنئك على عملك الجديد.'],['Kutlamada bütün aile bir araya geldi.','اجتمعت الأسرة كلها في الاحتفال.'],['Bu güzel gün için en iyi dileklerimi gönderiyorum.','أرسل أطيب تمنياتي بهذه المناسبة الجميلة.']
+    ], [
+      ['«Tebrik etmek» تعني…',['يهنئ','يعتذر','يستأذن'],'يهنئ','Tebrik etmek تُستخدم لتقديم التهنئة.'],
+      ['«Davetli» تعني…',['مدعو','منظّم','بائع'],'مدعو','Davetli هو الشخص الذي تلقى دعوة.'],
+      ['«Bir araya gelmek» تعني…',['يجتمع','يفترق','يتأخر'],'يجتمع','التعبير يعني الالتقاء في مكان واحد.'],
+      ['كيف تقول «أهنئك»؟',['Seni tebrik ederim.','Seni bekliyorum.','Seni arıyorum.'],'Seni tebrik ederim.','Tebrik ederim هي صيغة التهنئة.']
+    ]),
+    L(70, 'A1 genel tekrar ve iletişim görevi — مراجعة عامة ومهمة تواصلية', [
+      ['bilgi istemek','يطلب معلومات'],['karar vermek','يتخذ قراراً'],['seçenek','خيار'],['karşılaştırma','مقارنة'],['açıklama yapmak','يقدم توضيحاً'],['öneride bulunmak','يقدم اقتراحاً'],['anlaşmak','يتفاهم / يتفق'],['kendinden emin','واثق من نفسه']
+    ], [
+      ['İki seçeneği karşılaştırıp birlikte karar verelim.','لنقارن الخيارين ونتخذ قراراً معاً.'],['Anlamadığım noktayı tekrar açıklayabilir misiniz?','هل يمكنك توضيح النقطة التي لم أفهمها مرة أخرى؟'],['Önerinizi anladım ve sizinle aynı fikirdeyim.','فهمت اقتراحك وأنا أتفق معك.']
+    ], [
+      ['«Seçenek» تعني…',['خيار','نتيجة','سؤال'],'خيار','Seçenek هو أحد البدائل الممكنة.'],
+      ['«Karar vermek» تعني…',['يتخذ قراراً','يطلب إجازة','يترك رسالة'],'يتخذ قراراً','Karar vermek تعبير يعني اتخاذ قرار.'],
+      ['أي عبارة تطلب توضيحاً؟',['Tekrar açıklayabilir misiniz?','Kararımı verdim.','Sizi tebrik ederim.'],'Tekrar açıklayabilir misiniz?','Açıklamak تعني يشرح أو يوضح.'],
+      ['«Aynı fikirdeyim» تعني…',['أنا أتفق','أنا متأخر','أنا مشغول'],'أنا أتفق','Aynı fikirde olmak تعني مشاركة الشخص الرأي نفسه.']
+    ])
+
   ];
 })();
