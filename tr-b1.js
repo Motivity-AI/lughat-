@@ -543,6 +543,136 @@ L(60,"B1 iletişim görevi: sorun, öneri ve çözüm — مهمة تواصل B1
 ["«Çözüm önermek» تعني…",["يقترح حلاً","يرفض النقاش","يكرر السؤال"],"يقترح حلاً","Çözüm تعني حل وönermek تعني اقتراح."],
 ["كيف تقول «يتلقى ملاحظات»؟",["Geri bildirim almak","Gerekçe sunmak","Karar vermek"],"Geri bildirim almak","Geri bildirim تعني تغذية راجعة أو ملاحظات."],
 ["ما الترتيب المنطقي للمهمة؟",["تحديد المشكلة ثم اقتراح الحل وتبريره ثم تقييمه","إعلان النتيجة قبل فهم المشكلة","تجاهل البدائل"],"تحديد المشكلة ثم اقتراح الحل وتبريره ثم تقييمه","التواصل الفعال يبدأ بفهم المشكلة ثم عرض الحل وأسبابه."]
+]),
+L(61,"İklim değişikliği ve çevresel etkiler — تغير المناخ وآثاره البيئية",[
+["iklim değişikliği","تغير المناخ"],["sera gazı","غاز دفيئة"],["karbon ayak izi","بصمة كربونية"],["yenilenebilir enerji","طاقة متجددة"],["aşırı hava olayı","ظاهرة جوية متطرفة"],["çevresel etki","أثر بيئي"],["emisyonu azaltmak","يقلل الانبعاثات"],["iklim politikası","سياسة مناخية"]
+],[
+["يؤثر تغير المناخ في النظم البيئية.","İklim değişikliği ekosistemleri etkiliyor."],
+["يمكن للطاقة المتجددة أن تقلل الانبعاثات.","Yenilenebilir enerji emisyonları azaltabilir."],
+["تزيد بعض الظواهر الجوية المتطرفة من المخاطر.","Bazı aşırı hava olayları riskleri artırıyor."],
+["يمكن للأفراد تقليل بصمتهم الكربونية بتغيير عاداتهم.","İnsanlar alışkanlıklarını değiştirerek karbon ayak izlerini azaltabilir."]
+],[
+["«Sera gazı» تعني…",["غاز دفيئة","غاز طبي","بخار ماء"],"غاز دفيئة","Sera تعني دفيئة وgaz تعني غاز."],
+["«Yenilenebilir enerji» تعني…",["طاقة متجددة","طاقة نووية","طاقة حركية"],"طاقة متجددة","Yenilenebilir تعني قابلاً للتجدد."],
+["كيف تقول «بصمة كربونية»؟",["Karbon ayak izi","Çevresel etki","İklim politikası"],"Karbon ayak izi","Karbon تعني كربون وayak izi تعني بصمة."],
+["«Emisyonu azaltmak» تعني…",["يقلل الانبعاثات","يزيد الاستهلاك","يقيس الحرارة"],"يقلل الانبعاثات","Azaltmak تعني التقليل."]
+]),
+L(62,"Uzaktan çalışma ve dijital iş birliği — العمل عن بُعد والتعاون الرقمي",[
+["uzaktan çalışma","عمل عن بُعد"],["çevrim içi toplantı","اجتماع عبر الإنترنت"],["ortak belge","مستند مشترك"],["iş akışı","سير العمل"],["dosya paylaşımı","مشاركة الملفات"],["zaman farkı","فرق التوقيت"],["verimli iletişim","تواصل فعّال"],["ekip koordinasyonu","تنسيق الفريق"]
+],[
+["يتطلب العمل عن بُعد تنظيماً جيداً.","Uzaktan çalışma iyi bir organizasyon gerektirir."],
+["شاركنا المستند مع أعضاء الفريق.","Ortak belgeyi ekip üyeleriyle paylaştık."],
+["قد يصعّب فرق التوقيت تحديد موعد مناسب.","Zaman farkı uygun bir saat belirlemeyi zorlaştırabilir."],
+["تساعد الاجتماعات القصيرة على تنسيق الفريق.","Kısa toplantılar ekip koordinasyonuna yardımcı olur."]
+],[
+["«Uzaktan çalışma» تعني…",["عمل عن بُعد","عمل إضافي","عمل موسمي"],"عمل عن بُعد","Uzaktan تعني عن بعد."],
+["«Dosya paylaşımı» تعني…",["مشاركة الملفات","حذف الملفات","ضغط الملفات"],"مشاركة الملفات","Dosya ملف وpaylaşım مشاركة."],
+["كيف تقول «فرق التوقيت»؟",["Zaman farkı","İş akışı","Ortak belge"],"Zaman farkı","Zaman تعني وقت وfark فرق."],
+["«Ekip koordinasyonu» تعني…",["تنسيق الفريق","تقييم المنتج","تغيير الخطة"],"تنسيق الفريق","Ekip تعني فريق وkoordinasyon تنسيق."]
+]),
+L(63,"Medya okuryazarlığı ve bilgi doğrulama — الثقافة الإعلامية والتحقق من المعلومات",[
+["medya okuryazarlığı","الثقافة الإعلامية"],["güvenilir kaynak","مصدر موثوق"],["yanıltıcı bilgi","معلومات مضللة"],["bilgiyi doğrulamak","يتحقق من المعلومات"],["başlığı incelemek","يفحص العنوان"],["kaynağın tarihi","تاريخ المصدر"],["bağlamı değerlendirmek","يقيّم السياق"],["kanıt aramak","يبحث عن دليل"]
+],[
+["تحقق من مصدر الخبر قبل مشاركته.","Haberi paylaşmadan önce kaynağını doğrula."],
+["قد يكون العنوان مضللاً إذا قرأناه دون سياق.","Başlık bağlam olmadan okunursa yanıltıcı olabilir."],
+["قارن المعلومات بمصدر موثوق آخر.","Bilgileri başka bir güvenilir kaynakla karşılaştır."],
+["تساعد الثقافة الإعلامية على تقييم المحتوى النقدي.","Medya okuryazarlığı içeriği eleştirel değerlendirmeye yardımcı olur."]
+],[
+["«Yanıltıcı bilgi» تعني…",["معلومات مضللة","معلومات مؤكدة","معلومات شخصية"],"معلومات مضللة","Yanıltıcı تعني مضلل."],
+["«Güvenilir kaynak» تعني…",["مصدر موثوق","مصدر مجهول","مصدر قديم"],"مصدر موثوق","Güvenilir تعني جدير بالثقة."],
+["كيف تقول «يتحقق من المعلومات»؟",["Bilgiyi doğrulamak","Başlığı incelemek","Kanıt aramak"],"Bilgiyi doğrulamak","Doğrulamak تعني التحقق أو التأكيد."],
+["لماذا نفحص تاريخ المصدر؟",["لمعرفة مدى حداثة المعلومات","لتغيير عنوان الخبر","لتجاهل السياق"],"لمعرفة مدى حداثة المعلومات","تاريخ النشر يساعد على تقدير صلاحية المعلومة."]
+]),
+L(64,"Kişisel finans ve tasarruf planı — التمويل الشخصي وخطة الادخار",[
+["aylık bütçe","ميزانية شهرية"],["gelir kaynağı","مصدر دخل"],["gider kalemi","بند مصروفات"],["tasarruf hedefi","هدف ادخار"],["acil durum fonu","صندوق طوارئ"],["borç yönetimi","إدارة الديون"],["faiz oranı","معدل الفائدة"],["harcamaları takip etmek","يتابع النفقات"]
+],[
+["أعد ميزانية شهرية لمتابعة المصروفات.","Giderleri takip etmek için aylık bütçe hazırlıyorum."],
+["يساعد صندوق الطوارئ في مواجهة النفقات غير المتوقعة.","Acil durum fonu beklenmedik masraflarla başa çıkmaya yardımcı olur."],
+["ينبغي مقارنة معدلات الفائدة قبل اتخاذ القرار.","Karar vermeden önce faiz oranları karşılaştırılmalı."],
+["حدد هدف ادخار يناسب دخلك.","Gelirine uygun bir tasarruf hedefi belirle."]
+],[
+["«Aylık bütçe» تعني…",["ميزانية شهرية","دخل سنوي","قرض قصير"],"ميزانية شهرية","Aylık تعني شهري وbütçe ميزانية."],
+["«Acil durum fonu» تعني…",["صندوق طوارئ","حساب استثماري","راتب شهري"],"صندوق طوارئ","Acil durum تعني حالة طارئة وfonu صندوق."],
+["كيف تقول «بند مصروفات»؟",["Gider kalemi","Gelir kaynağı","Faiz oranı"],"Gider kalemi","Gider تعني مصروف وkalem بند."],
+["«Harcamaları takip etmek» تعني…",["يتابع النفقات","يزيد الدخل","يسدد قرضاً"],"يتابع النفقات","Harcama تعني إنفاق وtakip etmek متابعة."]
+]),
+L(65,"Turizm ve sorumlu seyahat — السياحة والسفر المسؤول",[
+["sorumlu turizm","سياحة مسؤولة"],["yerel ekonomiyi desteklemek","يدعم الاقتصاد المحلي"],["doğal alan","منطقة طبيعية"],["kültürel hassasiyet","حساسية ثقافية"],["atık miktarı","كمية النفايات"],["çevre dostu ulaşım","نقل صديق للبيئة"],["turist yoğunluğu","كثافة السياح"],["yerel rehber","مرشد محلي"]
+],[
+["يمكن للسياحة المسؤولة دعم المجتمعات المحلية.","Sorumlu turizm yerel toplulukları destekleyebilir."],
+["احترم العادات المحلية عند زيارة منطقة جديدة.","Yeni bir bölgeyi ziyaret ederken yerel geleneklere saygı göster."],
+["يساعد النقل الصديق للبيئة على تقليل الأثر البيئي.","Çevre dostu ulaşım çevresel etkiyi azaltmaya yardımcı olur."],
+["قد يؤثر الازدحام السياحي في المواقع الطبيعية.","Turist yoğunluğu doğal alanları etkileyebilir."]
+],[
+["«Sorumlu turizm» تعني…",["سياحة مسؤولة","سياحة علاجية","سياحة تجارية"],"سياحة مسؤولة","Sorumlu تعني مسؤول."],
+["«Yerel rehber» تعني…",["مرشد محلي","سائق حافلة","موظف فندق"],"مرشد محلي","Yerel محلي وrehber مرشد."],
+["كيف تقول «منطقة طبيعية»؟",["Doğal alan","Atık miktarı","Turist yoğunluğu"],"Doğal alan","Doğal تعني طبيعي وalan منطقة."],
+["«Yerel ekonomiyi desteklemek» تعني…",["يدعم الاقتصاد المحلي","يرفع أسعار التذاكر","يغير مسار الرحلة"],"يدعم الاقتصاد المحلي","Ekonomi تعني اقتصاد وdesteklemek دعم."]
+]),
+L(66,"Resmî yazışma ve takip mesajları — المراسلات الرسمية ورسائل المتابعة",[
+["resmî yazışma","مراسلة رسمية"],["hitap şekli","صيغة المخاطبة"],["ek dosya","ملف مرفق"],["bilgi talep etmek","يطلب معلومات"],["yanıt süresi","مدة الرد"],["hatırlatma mesajı","رسالة تذكير"],["konuyu netleştirmek","يوضح الموضوع"],["saygılı kapanış","ختام مهذب"]
+],[
+["أرفقت الملف المطلوب برسالتي.","Gerekli dosyayı mesajıma ekledim."],
+["استخدم صيغة مخاطبة مناسبة في الرسالة الرسمية.","Resmî yazışmada uygun bir hitap şekli kullan."],
+["أرسل رسالة تذكير إذا لم يصل الرد.","Yanıt gelmezse bir hatırlatma mesajı gönder."],
+["يرجى توضيح الموضوع قبل نهاية الأسبوع.","Lütfen konuyu hafta sonuna kadar netleştirin."]
+],[
+["«Ek dosya» تعني…",["ملف مرفق","ملف محذوف","ملف مؤقت"],"ملف مرفق","Ek تعني مضاف أو مرفق وdosya ملف."],
+["«Hatırlatma mesajı» تعني…",["رسالة تذكير","رسالة ترحيب","رسالة اعتذار"],"رسالة تذكير","Hatırlatma تعني تذكير."],
+["كيف تقول «مدة الرد»؟",["Yanıt süresi","Hitap şekli","Saygılı kapanış"],"Yanıt süresi","Yanıt رد وsüre مدة."],
+["«Konuyu netleştirmek» تعني…",["يوضح الموضوع","يغير العنوان","ينهي المراسلة"],"يوضح الموضوع","Netleştirmek تعني جعل الشيء واضحاً."]
+]),
+L(67,"Sanat, edebiyat ve eleştiri — الفن والأدب والنقد",[
+["sanat eseri","عمل فني"],["edebî akım","تيار أدبي"],["ana karakter","الشخصية الرئيسية"],["anlatım biçimi","أسلوب السرد"],["eleştirel yorum","تعليق نقدي"],["seyirci tepkisi","رد فعل الجمهور"],["yaratıcı ifade","تعبير إبداعي"],["eseri yorumlamak","يفسر العمل الفني"]
+],[
+["يعكس العمل الفني أحياناً قضايا المجتمع.","Sanat eseri bazen toplumun sorunlarını yansıtır."],
+["تتغير طريقة السرد بحسب الكاتب.","Anlatım biçimi yazara göre değişir."],
+["قد تختلف ردود فعل الجمهور تجاه الفيلم.","Seyircinin filme verdiği tepkiler farklı olabilir."],
+["حاول تفسير الشخصية الرئيسية اعتماداً على النص.","Ana karakteri metne dayanarak yorumlamaya çalış."]
+],[
+["«Sanat eseri» تعني…",["عمل فني","خبر صحفي","خطة عمل"],"عمل فني","Sanat فن وeser عمل أو أثر."],
+["«Ana karakter» تعني…",["الشخصية الرئيسية","الشخصية الثانوية","المؤلف"],"الشخصية الرئيسية","Ana تعني رئيسي وkarakter شخصية."],
+["كيف تقول «تيار أدبي»؟",["Edebî akım","Anlatım biçimi","Seyirci tepkisi"],"Edebî akım","Edebî أدبي وakım تيار."],
+["«Eseri yorumlamak» تعني…",["يفسر العمل الفني","يترجم العنوان","ينشر الإعلان"],"يفسر العمل الفني","Yorumlamak تعني تفسير أو إبداء رأي."]
+]),
+L(68,"Kriz iletişimi ve acil durum planı — التواصل وقت الأزمات وخطة الطوارئ",[
+["kriz yönetimi","إدارة الأزمات"],["acil durum planı","خطة طوارئ"],["resmî açıklama","تصريح رسمي"],["doğru bilgi akışı","تدفق معلومات صحيح"],["risk değerlendirmesi","تقييم المخاطر"],["öncelikli ihtiyaç","احتياج ذو أولوية"],["iletişim kanalı","قناة تواصل"],["durumu güncellemek","يحدث الموقف"]
+],[
+["تتطلب إدارة الأزمات تواصلاً واضحاً.","Kriz yönetimi açık bir iletişim gerektirir."],
+["ينبغي تحديث المعلومات عند ظهور تفاصيل جديدة.","Yeni ayrıntılar ortaya çıktığında bilgiler güncellenmeli."],
+["يساعد تقييم المخاطر على تحديد الأولويات.","Risk değerlendirmesi öncelikleri belirlemeye yardımcı olur."],
+["يجب نشر التصريحات الرسمية عبر قنوات موثوقة.","Resmî açıklamalar güvenilir kanallar aracılığıyla yayımlanmalı."]
+],[
+["«Kriz yönetimi» تعني…",["إدارة الأزمات","إدارة المخزون","إدارة الوقت"],"إدارة الأزمات","Kriz تعني أزمة وyönetim إدارة."],
+["«Resmî açıklama» تعني…",["تصريح رسمي","رسالة شخصية","تقرير مالي"],"تصريح رسمي","Resmî تعني رسمي وaçıklama تصريح أو توضيح."],
+["كيف تقول «تقييم المخاطر»؟",["Risk değerlendirmesi","Acil durum planı","İletişim kanalı"],"Risk değerlendirmesi","Risk هي المخاطر وdeğerlendirme تقييم."],
+["«Durumu güncellemek» تعني…",["يحدث الموقف","ينهي الخطة","يخفي المعلومات"],"يحدث الموقف","Güncellemek تعني تحديث."]
+]),
+L(69,"Farklı görüşleri tartışmak — مناقشة وجهات النظر المختلفة",[
+["bakış açısı","وجهة نظر"],["karşı görüş","رأي مخالف"],["iddiasını savunmak","يدافع عن ادعائه"],["örnekle desteklemek","يدعم بمثال"],["tartışma ortamı","بيئة نقاش"],["saygılı diyalog","حوار محترم"],["ortak payda","قاسم مشترك"],["kanıt sunmak","يقدم دليلاً"]
+],[
+["استمع إلى وجهة النظر المخالفة قبل الرد.","Yanıt vermeden önce karşı görüşü dinle."],
+["ادعم ادعاءك بأمثلة واضحة.","İddianı açık örneklerle destekle."],
+["يساعد الحوار المحترم على فهم الاختلاف.","Saygılı diyalog farklılıkları anlamaya yardımcı olur."],
+["يمكن للطرفين إيجاد قاسم مشترك رغم اختلافهما.","İki taraf farklı düşünse de ortak payda bulabilir."]
+],[
+["«Bakış açısı» تعني…",["وجهة نظر","خطة عمل","نتيجة نهائية"],"وجهة نظر","Bakış تعني نظرة وaçı زاوية."],
+["«Karşı görüş» تعني…",["رأي مخالف","رأي متفق عليه","قرار إداري"],"رأي مخالف","Karşı تعني مقابل وgörüş رأي."],
+["كيف تقول «يدعم ادعاءه»؟",["İddiasını savunmak","Kanıt sunmak","Ortak payda"],"İddiasını savunmak","İddia ادعاء وsavunmak دفاع."],
+["«Ortak payda» تعني…",["قاسم مشترك","خلاف حاد","هدف بعيد"],"قاسم مشترك","تعبير مجازي عن نقطة اتفاق بين أطراف."]
+]),
+L(70,"B1 bütünleşik görev: görüş bildir, gerekçelendir, öner — مهمة B1 متكاملة: أبدِ رأيك وبرره واقترح",[
+["görüş bildirmek","يبدي رأيه"],["gerekçelendirmek","يبرر"],["seçenek sunmak","يقدم خيارات"],["avantajı belirtmek","يذكر الميزة"],["dezavantajı açıklamak","يوضح العيب"],["öneriyi savunmak","يدافع عن الاقتراح"],["sonuca varmak","يصل إلى نتيجة"],["tutarlı konuşmak","يتحدث باتساق"]
+],[
+["ابدأ بإبداء رأيك بوضوح.","Görüşünü açıkça bildirerek başla."],
+["اشرح أسباب اختيارك وقارن البدائل.","Seçimini gerekçelendir ve alternatifleri karşılaştır."],
+["اذكر ميزة وعيباً لكل خيار.","Her seçenek için bir avantaj ve bir dezavantaj belirt."],
+["اختم بالوصول إلى نتيجة منطقية.","Konuşmanı mantıklı bir sonuca vararak bitir."]
+],[
+["«Görüş bildirmek» تعني…",["يبدي رأيه","يغير الموضوع","يطلب موعداً"],"يبدي رأيه","Görüş تعني رأي وbildirmek تعني يعلن أو يبدي."],
+["«Dezavantajı açıklamak» تعني…",["يوضح العيب","يذكر الميزة","يعرض النتيجة"],"يوضح العيب","Dezavantaj تعني عيب أو مساوئ."],
+["كيف تقول «يصل إلى نتيجة»؟",["Sonuca varmak","Seçenek sunmak","Öneriyi savunmak"],"Sonuca varmak","Sonuç تعني نتيجة وvarmak الوصول."],
+["ما الذي يجعل الرأي مقنعاً؟",["تقديم أسباب وأمثلة مترابطة","تكرار الرأي دون دليل","تجاهل وجهات النظر الأخرى"],"تقديم أسباب وأمثلة مترابطة","الرأي المقنع يحتاج إلى تبرير وأدلة وتنظيم واضح."]
 ])
 );
 })();
