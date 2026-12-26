@@ -15,5 +15,5 @@ for(const [i,lesson] of lessons.entries()){
  for(const pair of lesson.s)assert.ok(/[؀-ۿ]/.test(pair[0])&&/[Ѐ-ӿ]/.test(pair[1]),'Examples must be Arabic-first and Russian-second');
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
-console.log('PASS — Russian B1 batch: 40 lessons, 320 vocabulary items, 160 bilingual examples, 160 explained questions.');
+console.log('PASS — Russian B1 batch: 60 lessons, 480 vocabulary items, 240 bilingual examples, 240 explained questions.');
 console.log('DRAFT — This is a 60/100 lesson foundation batch; native-speaker review and runtime integration remain required.');
