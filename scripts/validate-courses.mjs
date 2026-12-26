@@ -233,10 +233,12 @@ if (!fs.existsSync(registryPath)) {
         registry.resolve(catalogue, "en", "C1") !== "c1.js") {
       fail("Course registry does not resolve published English courses");
     }
-    for (const code of ["tr", "ar"]) {
-      if (registry.resolve(catalogue, code, "A1") !== null) {
-        fail("Course registry exposed a planned language: " + code);
-      }
+    if (registry.resolve(catalogue, "tr", "A1") !== "tr-a1.js" ||
+        registry.resolve(catalogue, "tr", "C1") !== "tr-c1.js") {
+      fail("Course registry does not resolve the published Turkish A1–C1 curriculum");
+    }
+    if (registry.resolve(catalogue, "ar", "A1") !== null) {
+      fail("Course registry exposed the planned Arabic language");
     }
     for (const level of ["A1", "A2", "B1", "B2", "C1"]) {
       if (registry.resolve(catalogue, "es", level) !== "es-" + level.toLowerCase() + ".js") {
@@ -244,11 +246,11 @@ if (!fs.existsSync(registryPath)) {
       }
     }
     const availableLanguages = registry.available(catalogue).map(item => item.code);
-    if (availableLanguages.length !== 5 ||
+    if (availableLanguages.length !== 6 ||
         !availableLanguages.includes("en") || !availableLanguages.includes("it") ||
         !availableLanguages.includes("es") || !availableLanguages.includes("fr") ||
-        !availableLanguages.includes("de")) {
-      fail("Course registry available-language list must contain English, Italian, Spanish, French and German");
+        !availableLanguages.includes("de") || !availableLanguages.includes("tr")) {
+      fail("Course registry available-language list must contain English, Italian, Spanish, French, German and Turkish");
     }
     if (registry.resolve(catalogue, "it", "A1") !== "it-a1.js" ||
         registry.resolve(catalogue, "it", "C1") !== "it-c1.js") {
@@ -268,8 +270,8 @@ if (!fs.existsSync(registryPath)) {
       fail("Course registry did not reuse the existing English lesson payload");
     }
     let plannedRejected = false;
-    try { await registry.loadCourse("tr", "A1"); } catch (error) { plannedRejected = true; }
-    if (!plannedRejected) fail("Course registry allowed loading a planned language");
+    try { await registry.loadCourse("ar", "A1"); } catch (error) { plannedRejected = true; }
+    if (!plannedRejected) fail("Course registry allowed loading the planned Arabic language");
     let malformedRejected = false;
     try {
       registry.available({ languages: [{ code: "en", status: "available", levels: ["A1"] }], baseLanguage: "en" });
