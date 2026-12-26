@@ -134,5 +134,136 @@ L(10,"B2 bütünleşik görev: müzakere ve sunum — مهمة B2 المتكام
 ["أي فعل يعني تبرير الاعتراض؟",["İtirazı gerekçelendirmek","Alternatif önermek","Öncelikleri sıralamak"],"İtirazı gerekçelendirmek","Gerekçe سبب أو مبرر، وgerekçelendirmek تقديم المبررات."],
 ["ما المهارة التي تقيسها المهمة المتكاملة؟",["التفاوض وبناء عرض مدعوم","حفظ قائمة كلمات فقط","ترجمة كلمات منفصلة"],"التفاوض وبناء عرض مدعوم","مستوى B2 يتطلب عرض الحجج والتفاعل والتوصل إلى حلول."]
 ])
+
+L(11,"İsim-fiiller ve soyut anlatım — المصادر والتعبير عن المفاهيم المجردة",[
+["-ış / -iş","مصدر يدل على كيفية الفعل"],["-ma / -me","مصدر فعلي"],["sorumluluk almak","يتحمل المسؤولية"],["karar alma süreci","عملية اتخاذ القرار"],["uygulamaya koymak","يضع موضع التنفيذ"],["önem arz etmek","يشكل أهمية"],["farkındalık yaratmak","يخلق وعياً"],["katkıda bulunmak","يساهم"]
+],[
+["تتطلب عملية اتخاذ القرار تحليلاً دقيقاً.","Karar alma süreci dikkatli bir analiz gerektirir."],
+["يساهم التعليم في زيادة الوعي المجتمعي.","Eğitim, toplumsal farkındalığın artmasına katkıda bulunur."],
+["من المهم وضع الاقتراح موضع التنفيذ.","Öneriyi uygulamaya koymak önem arz ediyor."],
+["يتطلب المشروع تحمل مسؤولية مشتركة.","Proje, ortak sorumluluk almayı gerektiriyor."]
+],[
+["«Katkıda bulunmak» تعني…",["يساهم","ينسحب","يعترض"],"يساهم","Katkı مساهمة وbulunmak هنا يفيد تقديمها."],
+["«Karar alma süreci» تعني…",["عملية اتخاذ القرار","نتيجة التصويت","تأجيل الاجتماع"],"عملية اتخاذ القرار","تسمية مركبة تشير إلى المراحل المؤدية إلى القرار."],
+["«Önem arz etmek» تعبير…",["رسمي يعني يشكل أهمية","عامي يعني يمازح","يعني يرفض"],"رسمي يعني يشكل أهمية","يشيع في اللغة الرسمية والأكاديمية."],
+["اختر المصدر في الجملة: «Okumak ufkumu genişletti.»",["Okumak","ufkumu","genişletti"],"Okumak","Okumak مصدر الفعل ويعمل اسماً في الجملة."]
+]),
+L(12,"Karşıtlık ve taviz bildiren yapılar — تراكيب التنازل والتعارض",[
+["her ne kadar","مهما / على الرغم من أن"],["-se de","حتى لو / وإن"],["rağmen","رغم"],["bile","حتى"],["aksine","على العكس"],["tersine","بعكس ذلك"],["buna karşın","على النقيض من ذلك"],["oysa ki","في حين أن"]
+],[
+["على الرغم من ضيق الوقت، أكملنا العمل.","Zamanımız kısıtlı olmasına rağmen işi tamamladık."],
+["حتى لو اختلفنا، يمكننا مواصلة الحوار.","Farklı düşünsek de diyaloğu sürdürebiliriz."],
+["لم يكن القرار سهلاً؛ على العكس، تطلب دراسة طويلة.","Karar kolay değildi; aksine uzun bir inceleme gerektirdi."],
+["مهما كانت الظروف، ينبغي احترام الاتفاق.","Koşullar ne olursa olsun anlaşmaya saygı gösterilmeli."]
+],[
+["«Buna karşın» تعني…",["على النقيض من ذلك","لهذا السبب","قبل ذلك"],"على النقيض من ذلك","تقدم فكرة مخالفة لما سبق."],
+["«-se de» تؤدي معنى…",["حتى لو / وإن","لأن","بعد أن"],"حتى لو / وإن","تربط شرطاً أو تنازلاً بنتيجة لا يمنعها."],
+["اختر معنى «aksine».",["على العكس","بالتأكيد","بالتدريج"],"على العكس","Aksine تستخدم لتصحيح توقع أو بيان العكس."],
+["أي جملة فيها تنازل؟",["Yorgun olsam da çalışacağım.","Yorgunum çünkü çalıştım.","Çalıştıktan sonra dinlendim."],"Yorgun olsam da çalışacağım.","-sam da تفيد: حتى إن كنت متعباً."]
+]),
+L(13,"Olasılık, çıkarım ve kesinlik dereceleri — الاحتمال والاستنتاج ودرجات اليقين",[
+["kuvvetle muhtemel","مرجح جداً"],["olası görünmek","يبدو محتملاً"],["çıkarım yapmak","يستنتج"],["kanıtlanmış olmak","يكون مثبتاً"],["şüphe uyandırmak","يثير الشك"],["kesin olmamak","لا يكون مؤكداً"],["öngörüde bulunmak","يتنبأ"],["ihtimal dışı","مستبعد"]
+],[
+["من المرجح أن يتأخر الإعلان بسبب المراجعة.","Duyurunun inceleme nedeniyle gecikmesi kuvvetle muhtemel."],
+["لا يمكن استخلاص نتيجة مؤكدة من هذه البيانات وحدها.","Yalnızca bu verilerden kesin bir sonuç çıkarılamaz."],
+["يثير التناقض في التقرير بعض الشكوك.","Rapordaki çelişki bazı şüpheler uyandırıyor."],
+["يبدو أن الطلب سيزداد في الأشهر المقبلة.","Önümüzdeki aylarda talebin artması olası görünüyor."]
+],[
+["«Çıkarım yapmak» تعني…",["يستنتج","يعلن","يؤجل"],"يستنتج","Çıkarım هو استنتاج مبني على معلومات."],
+["«İhtimal dışı» تعني…",["مستبعد","مؤكد","ضروري"],"مستبعد","تصف أمراً يقع خارج نطاق الاحتمال المتوقع."],
+["أي صيغة تعبر عن يقين أقل؟",["Olası görünüyor.","Kesin olarak kanıtlandı.","Hiç şüphe yok."],"Olası görünüyor.","Görünüyor تعبر عن تقدير أو انطباع لا عن يقين قطعي."],
+["«Öngörüde bulunmak» تعني…",["يتنبأ","يتذكر","يعتذر"],"يتنبأ","Öngörü توقع مبني على تحليل."]
+]),
+L(14,"Eleştiri, değerlendirme ve yapıcı geri bildirim — النقد والتقييم والملاحظات البنّاءة",[
+["yapıcı eleştiri","نقد بنّاء"],["ölçüt","معيار"],["eksik yön","جانب ناقص"],["güçlü taraf","نقطة قوة"],["iyileştirme alanı","مجال للتحسين"],["nesnel değerlendirme","تقييم موضوعي"],["geri bildirimi dikkate almak","يأخذ الملاحظات في الحسبان"],["öneri geliştirmek","يطور اقتراحاً"]
+],[
+["ينبغي أن يستند التقييم إلى معايير واضحة.","Değerlendirme açık ölçütlere dayanmalı."],
+["ركزت الملاحظات على الجوانب التي يمكن تحسينها.","Geri bildirim, geliştirilebilecek yönlere odaklandı."],
+["يساعد النقد البنّاء على تطوير الأداء.","Yapıcı eleştiri performansın gelişmesine yardımcı olur."],
+["أخذ الفريق الملاحظات في الحسبان وعدّل خطته.","Ekip geri bildirimi dikkate alarak planını değiştirdi."]
+],[
+["«Ölçüt» تعني…",["معيار","انطباع","عقبة"],"معيار","Ölçüt هو أساس أو معيار التقييم."],
+["«Yapıcı eleştiri» تعني…",["نقد بنّاء","هجوم شخصي","رفض مطلق"],"نقد بنّاء","هدفه تحسين العمل لا التقليل من الشخص."],
+["أي عبارة تصف تقييماً موضوعياً؟",["Belirlenen ölçütlere göre değerlendirdik.","Hiç beğenmedim.","Bence herkes yanılıyor."],"Belirlenen ölçütlere göre değerlendirdik.","ربط التقييم بمعايير معلنة يجعله أكثر موضوعية."],
+["«Güçlü taraf» تعني…",["نقطة قوة","جانب ناقص","مشكلة طارئة"],"نقطة قوة","Güçlü قوي وtaraf جانب."]
+]),
+L(15,"Müzakere ve uzlaşma stratejileri — استراتيجيات التفاوض والتوصل إلى اتفاق",[
+["karşılıklı taviz","تنازل متبادل"],["uzlaşma zemini","أرضية للتوافق"],["müzakereci","مفاوض"],["çıkar çatışması","تضارب مصالح"],["anlaşma şartı","شرط الاتفاق"],["orta yol bulmak","يجد حلاً وسطاً"],["teklif sunmak","يقدم عرضاً"],["anlaşmazlığı gidermek","يعالج الخلاف"]
+],[
+["بحث الطرفان عن أرضية مشتركة للتوافق.","Taraflar uzlaşma zemini aradı."],
+["ساعد التنازل المتبادل على إنهاء الخلاف.","Karşılıklı taviz, anlaşmazlığın sona ermesine yardımcı oldu."],
+["ينبغي توضيح شروط الاتفاق قبل التوقيع.","İmzalamadan önce anlaşma şartları açıklığa kavuşturulmalı."],
+["اقترح الوسيط حلاً وسطاً يراعي مصالح الطرفين.","Arabulucu, iki tarafın çıkarlarını gözeten bir orta yol önerdi."]
+],[
+["«Çıkar çatışması» تعني…",["تضارب مصالح","تعاون ناجح","تبادل خبرات"],"تضارب مصالح","Çıkar مصلحة وçatışma صراع."],
+["«Orta yol bulmak» تعني…",["يجد حلاً وسطاً","يرفض كل الحلول","يؤجل القرار"],"يجد حلاً وسطاً","تعبير اصطلاحي عن الوصول إلى حل مقبول للطرفين."],
+["«Karşılıklı» تعني…",["متبادل","فردي","نهائي"],"متبادل","تصف فعلاً أو علاقة بين طرفين أو أكثر."],
+["ما المقصود بـ«uzlaşma zemini»؟",["أرضية للتوافق","سبب الخلاف","نتيجة التصويت"],"أرضية للتوافق","هي النقاط المشتركة التي تسمح ببدء التسوية."]
+]),
+L(16,"Medya dili ve eleştirel okuma — لغة الإعلام والقراءة النقدية",[
+["manşet","عنوان رئيسي"],["editoryal çizgi","الخط التحريري"],["kaynak güvenilirliği","موثوقية المصدر"],["bağlamından koparmak","يخرج من سياقه"],["kamuoyu oluşturmak","يشكل الرأي العام"],["yanlı haber","خبر متحيز"],["iddianın doğrulanması","التحقق من الادعاء"],["algı yönetimi","إدارة التصورات"]
+],[
+["قد يؤدي إخراج التصريح من سياقه إلى سوء الفهم.","Açıklamayı bağlamından koparmak yanlış anlaşılmaya yol açabilir."],
+["ينبغي التحقق من الادعاء قبل نشره.","İddia yayımlanmadan önce doğrulanmalı."],
+["يمكن للعنوان الرئيسي أن يؤثر في تصور القارئ.","Manşet, okuyucunun algısını etkileyebilir."],
+["تختلف موثوقية المصادر الإعلامية من مؤسسة إلى أخرى.","Medya kaynaklarının güvenilirliği kurumdan kuruma değişir."]
+],[
+["«Manşet» تعني…",["عنوان رئيسي","تعليق ختامي","مصدر مجهول"],"عنوان رئيسي","Manşet هو العنوان الأبرز في الخبر."],
+["«Yanlı haber» تعني…",["خبر متحيز","خبر مؤكد","خبر قديم"],"خبر متحيز","Yanlı تعني منحازاً أو غير محايد."],
+["«Bağlamından koparmak» تعني…",["يخرج من سياقه","يترجم حرفياً","يلخص بدقة"],"يخرج من سياقه","قد يغير المعنى عندما تفصل العبارة عن سياقها."],
+["ما السؤال النقدي الأهم عند قراءة خبر؟",["هل يمكن التحقق من المصدر والادعاء؟","هل العنوان مثير فقط؟","هل يوافق رأيي؟"],"هل يمكن التحقق من المصدر والادعاء؟","القراءة النقدية تفحص المصدر والأدلة والسياق."]
+]),
+L(17,"Çevre politikaları ve sürdürülebilir kalkınma — السياسات البيئية والتنمية المستدامة",[
+["karbon ayak izi","بصمة كربونية"],["yenilenebilir kaynak","مصدر متجدد"],["atık yönetimi","إدارة النفايات"],["doğal yaşam alanı","موطن طبيعي"],["kaynak verimliliği","كفاءة الموارد"],["iklim uyumu","التكيف المناخي"],["emisyon azaltımı","خفض الانبعاثات"],["sürdürülebilir kalkınma","تنمية مستدامة"]
+],[
+["تهدف السياسة إلى خفض الانبعاثات على المدى الطويل.","Politika, uzun vadede emisyonları azaltmayı hedefliyor."],
+["تساعد كفاءة الموارد على تقليل الهدر.","Kaynak verimliliği israfı azaltmaya yardımcı olur."],
+["تتطلب التنمية المستدامة توازناً بين الاقتصاد والبيئة.","Sürdürülebilir kalkınma, ekonomi ile çevre arasında denge gerektirir."],
+["ينبغي حماية المواطن الطبيعية عند التخطيط للمشروعات.","Projeler planlanırken doğal yaşam alanları korunmalı."]
+],[
+["«Karbon ayak izi» تعني…",["بصمة كربونية","تلوث ضوضائي","ممر بيئي"],"بصمة كربونية","تقدر انبعاثات الغازات المرتبطة بنشاط أو جهة."],
+["«Yenilenebilir kaynak» تعني…",["مصدر متجدد","مورد نادر","نفاية صناعية"],"مصدر متجدد","مصدر يمكن تجدد طاقته أو موارده طبيعياً."],
+["«Kaynak verimliliği» تعني…",["كفاءة الموارد","زيادة الاستهلاك","تأجيل الصيانة"],"كفاءة الموارد","تعني تحقيق فائدة أكبر باستخدام موارد أقل."],
+["أي تعبير يشير إلى خفض الانبعاثات؟",["Emisyon azaltımı","Atık birikimi","Doğal yaşam"],"Emisyon azaltımı","Azaltım تعني التخفيض."]
+]),
+L(18,"İş dünyasında liderlik ve kurumsal kültür — القيادة وثقافة المؤسسات",[
+["yetki devretmek","يفوض الصلاحيات"],["hesap verebilirlik","المساءلة"],["kurumsal kültür","ثقافة مؤسسية"],["paydaş","صاحب مصلحة"],["stratejik hedef","هدف استراتيجي"],["şeffaf yönetim","إدارة شفافة"],["performans göstergesi","مؤشر أداء"],["ekip motivasyonu","تحفيز الفريق"]
+],[
+["يعزز تفويض الصلاحيات استقلالية الفريق.","Yetki devretmek ekibin bağımsızlığını güçlendirir."],
+["تتطلب الإدارة الشفافة مساءلة واضحة.","Şeffaf yönetim açık bir hesap verebilirlik gerektirir."],
+["ينبغي إشراك أصحاب المصلحة في التخطيط.","Paydaşlar planlama sürecine dahil edilmeli."],
+["تؤثر الثقافة المؤسسية في طريقة التعاون.","Kurumsal kültür iş birliği biçimini etkiler."]
+],[
+["«Paydaş» تعني…",["صاحب مصلحة","منافس","عميل مؤقت"],"صاحب مصلحة","Paydaş هو طرف يتأثر بالمشروع أو يؤثر فيه."],
+["«Yetki devretmek» تعني…",["يفوض الصلاحيات","يلغي المسؤولية","يرفض التعاون"],"يفوض الصلاحيات","Yetki صلاحية وdevretmek نقل أو تفويض."],
+["«Hesap verebilirlik» تعني…",["المساءلة","السرية","المرونة"],"المساءلة","تشير إلى وجوب تفسير القرارات وتحمل نتائجها."],
+["«Performans göstergesi» تعني…",["مؤشر أداء","خطة تسويق","سجل حضور"],"مؤشر أداء","Göstergesi تعني مؤشر أو مقياس."]
+]),
+L(19,"Kültürel miras ve toplumsal dönüşüm — التراث الثقافي والتحول المجتمعي",[
+["kültürel miras","تراث ثقافي"],["kuşaklar arası aktarım","انتقال بين الأجيال"],["toplumsal dönüşüm","تحول مجتمعي"],["somut olmayan miras","تراث غير مادي"],["koruma altına almak","يضع تحت الحماية"],["yerel kimlik","هوية محلية"],["geleneksel zanaat","حرفة تقليدية"],["kültürel süreklilik","استمرارية ثقافية"]
+],[
+["ينبغي نقل التراث الثقافي إلى الأجيال القادمة.","Kültürel miras gelecek kuşaklara aktarılmalı."],
+["تسهم الحرف التقليدية في الحفاظ على الهوية المحلية.","Geleneksel zanaatlar yerel kimliğin korunmasına katkı sağlar."],
+["يتغير المجتمع مع الحفاظ على بعض عناصره الثقافية.","Toplum, bazı kültürel unsurlarını koruyarak dönüşür."],
+["أُدرجت الممارسة ضمن التراث غير المادي.","Uygulama somut olmayan miras kapsamına alındı."]
+],[
+["«Somut olmayan miras» تعني…",["تراث غير مادي","مبنى تاريخي","قطعة أثرية"],"تراث غير مادي","يشمل الممارسات والمعارف والتقاليد غير الملموسة."],
+["«Yerel kimlik» تعني…",["هوية محلية","لغة أجنبية","هوية رقمية"],"هوية محلية","تشير إلى السمات التي تميز مجتمعاً أو مكاناً."],
+["«Kuşaklar arası aktarım» تعني…",["انتقال بين الأجيال","هجرة جماعية","تغير موسمي"],"انتقال بين الأجيال","Kuşak جيل وaktarım نقل."],
+["«Koruma altına almak» تعني…",["يضع تحت الحماية","يترك دون رعاية","يستبدل"],"يضع تحت الحماية","تعبير يعني اتخاذ تدابير للحفاظ على شيء."]
+]),
+L(20,"B2 bütünleşik görev: analiz, tartışma ve raporlama — مهمة B2 المتكاملة: التحليل والنقاش وإعداد التقرير",[
+["verileri yorumlamak","يفسر البيانات"],["ana sav","الحجة الرئيسية"],["karşı argüman","حجة مضادة"],["kanıta dayandırmak","يستند إلى دليل"],["rapor taslağı","مسودة تقرير"],["tutarlı sonuç","استنتاج متماسك"],["sözlü savunma","دفاع شفهي"],["kaynakça hazırlamak","يعد قائمة مراجع"]
+],[
+["فسر البيانات قبل صياغة الاستنتاج.","Sonucu oluşturmadan önce verileri yorumla."],
+["ادعم حجتك الرئيسية بأدلة موثوقة.","Ana savını güvenilir kanıtlarla destekle."],
+["تناول التقرير الحجة المضادة أيضاً.","Rapor, karşı argümanı da ele aldı."],
+["قدم الفريق دفاعاً شفهياً عن توصياته.","Ekip önerilerini sözlü olarak savundu."]
+],[
+["«Karşı argüman» تعني…",["حجة مضادة","عنوان التقرير","مصدر أولي"],"حجة مضادة","Argüman حجة وkarşı مضاد."],
+["«Kaynakça hazırlamak» تعني…",["يعد قائمة مراجع","يحذف المصادر","يترجم العنوان"],"يعد قائمة مراجع","Kaynakça هي قائمة المصادر والمراجع."],
+["ما الذي يدعم الحجة الأكاديمية؟",["أدلة ومصادر موثوقة","التكرار وحده","الانطباع الشخصي فقط"],"أدلة ومصادر موثوقة","الحجة القوية تستند إلى أدلة قابلة للفحص."],
+["أي ترتيب أنسب للتقرير؟",["سؤال ومنهج ونتائج واستنتاج","استنتاج ثم عنوان فقط","قائمة كلمات بلا سياق"],"سؤال ومنهج ونتائج واستنتاج","التقرير المنظم يعرض السؤال والمنهج والنتائج ثم الاستنتاج."]
+]),
 );
 })();
