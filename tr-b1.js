@@ -283,6 +283,136 @@ L(40,"B1 tartışma ve proje sunumu — مناقشة وعرض مشروع بمس�
 ["«Vurgulamak» تعني…",["يبرز أو يؤكد","يخفي","يؤجل"],"يبرز أو يؤكد","Vurgulamak يعني جعل نقطة أكثر وضوحاً وأهمية."],
 ["كيف تقول «يبرر الاقتراح»؟",["Öneriyi gerekçelendirmek","Sonuçları paylaşmak","Soru yöneltmek"],"Öneriyi gerekçelendirmek","Gerekçe تعني مبرر وgerekçelendirmek يوضح المبررات."],
 ["ما الترتيب الأنسب لعرض مشروع؟",["الهدف ثم النقاط والأدلة ثم النتائج","النتائج دون شرح","الأسئلة قبل معرفة الموضوع"],"الهدف ثم النقاط والأدلة ثم النتائج","التنظيم الواضح يساعد الجمهور على متابعة الفكرة."]
+]),
+L(41,"Su kaynakları ve sürdürülebilir kullanım — الموارد المائية والاستخدام المستدام",[
+["su kaynağı","مصدر مياه"],["kuraklık","جفاف"],["su tasarrufu sağlamak","يوفر المياه"],["damla sulama","ري بالتنقيط"],["yer altı suyu","مياه جوفية"],["arıtma tesisi","محطة معالجة"],["tüketimi azaltmak","يقلل الاستهلاك"],["sürdürülebilir kullanım","استخدام مستدام"]
+],[
+["تؤثر فترات الجفاف الطويلة في مصادر المياه.","Uzun süren kuraklık dönemleri su kaynaklarını etkiler."],
+["يمكن للري بالتنقيط أن يقلل استهلاك المياه.","Damla sulama su tüketimini azaltabilir."],
+["ينبغي حماية المياه الجوفية من التلوث.","Yer altı suları kirlilikten korunmalı."],
+["تساعد محطات المعالجة على تحسين جودة المياه.","Arıtma tesisleri su kalitesini iyileştirmeye yardımcı olur."]
+],[
+["«Kuraklık» تعني…",["جفاف","فيضانات","رطوبة"],"جفاف","Kuraklık تعني نقص الأمطار والمياه لفترة طويلة."],
+["«Damla sulama» تعني…",["ري بالتنقيط","ري بالغمر","مياه جوفية"],"ري بالتنقيط","Damla تعني قطرة وsulama تعني الري."],
+["كيف تقول «مصدر مياه»؟",["Su kaynağı","Arıtma tesisi","Yer altı suyu"],"Su kaynağı","Kaynak تعني مصدر."],
+["«Sürdürülebilir kullanım» تعني…",["استخدام مستدام","استهلاك عشوائي","استخدام مؤقت"],"استخدام مستدام","Sürdürülebilir تعني قابلاً للاستمرار."]
+]),
+L(42,"Göç, uyum ve çok kültürlü toplum — الهجرة والاندماج والمجتمع متعدد الثقافات",[
+["göç etmek","يهاجر"],["uyum süreci","عملية الاندماج"],["kültürel çeşitlilik","تنوع ثقافي"],["dil engeli","حاجز لغوي"],["yerleşmek","يستقر"],["toplumsal katılım","مشاركة مجتمعية"],["karşılıklı saygı","احترام متبادل"],["aidiyet duygusu","شعور بالانتماء"]
+],[
+["قد تستغرق عملية الاندماج وقتاً.","Uyum süreci zaman alabilir."],
+["يساعد تعلم اللغة على تجاوز الحاجز اللغوي.","Dil öğrenmek dil engelini aşmaya yardımcı olur."],
+["يثري التنوع الثقافي المجتمع.","Kültürel çeşitlilik toplumu zenginleştirir."],
+["تعزز المشاركة المجتمعية الشعور بالانتماء.","Toplumsal katılım aidiyet duygusunu güçlendirir."]
+],[
+["«Dil engeli» تعني…",["حاجز لغوي","اختلاف زمني","حدود جغرافية"],"حاجز لغوي","Dil تعني لغة وengel تعني عائقاً."],
+["«Aidiyet duygusu» تعني…",["شعور بالانتماء","شعور بالقلق","رغبة في السفر"],"شعور بالانتماء","Aidiyet تعني الانتماء وduygu تعني شعور."],
+["كيف تقول «احترام متبادل»؟",["Karşılıklı saygı","Kültürel çeşitlilik","Uyum süreci"],"Karşılıklı saygı","Karşılıklı تعني متبادل وsaygı تعني احترام."],
+["«Göç etmek» تعني…",["يهاجر","يستقر نهائياً","يتطوع"],"يهاجر","Göç تعني هجرة."]
+]),
+L(43,"Toplantı yönetimi ve ekip çalışması — إدارة الاجتماعات والعمل الجماعي",[
+["gündem maddesi","بند جدول الأعمال"],["toplantıyı yönetmek","يدير الاجتماع"],["söz almak","يأخذ الكلمة"],["karar tutanağı","محضر قرار"],["iş bölümü","تقسيم العمل"],["ortak hedef","هدف مشترك"],["sorumluluk üstlenmek","يتحمل المسؤولية"],["süreyi verimli kullanmak","يستغل الوقت بكفاءة"]
+],[
+["أرسل جدول الأعمال قبل الاجتماع.","Toplantıdan önce gündem maddelerini gönder."],
+["أخذ كل عضو الكلمة لعرض اقتراحه.","Her üye önerisini sunmak için söz aldı."],
+["يساعد تقسيم العمل على إنجاز المهمة.","İş bölümü görevin tamamlanmasına yardımcı olur."],
+["ينبغي توثيق القرارات في محضر الاجتماع.","Kararlar toplantı tutanağına kaydedilmeli."]
+],[
+["«Gündem maddesi» تعني…",["بند جدول الأعمال","موعد المغادرة","هدف شخصي"],"بند جدول الأعمال","Gündem هو جدول الأعمال وmadde بند."],
+["«Söz almak» تعني…",["يأخذ الكلمة","يكتب تقريراً","يغير الموعد"],"يأخذ الكلمة","تعبير يستخدم عند المشاركة في نقاش."],
+["كيف تقول «تقسيم العمل»؟",["İş bölümü","Ortak hedef","Karar tutanağı"],"İş bölümü","İş تعني عمل وbölüm تعني قسم أو تقسيم."],
+["«Sorumluluk üstlenmek» تعني…",["يتحمل المسؤولية","ينقل الاجتماع","يلغي القرار"],"يتحمل المسؤولية","Sorumluluk تعني مسؤولية وüstlenmek يتولى."]
+]),
+L(44,"Duyguları ifade etmek ve empati kurmak — التعبير عن المشاعر والتعاطف",[
+["hayal kırıklığı","خيبة أمل"],["endişe duymak","يشعر بالقلق"],["rahatlamak","يشعر بالارتياح"],["empati kurmak","يتعاطف"],["duygularını paylaşmak","يشارك مشاعره"],["yanlış anlaşılmak","يُساء فهمه"],["destekleyici tutum","موقف داعم"],["kendini ifade etmek","يعبر عن نفسه"]
+],[
+["شعرت بخيبة أمل لأن النتيجة كانت مختلفة.","Sonuç farklı olduğu için hayal kırıklığına uğradım."],
+["حاولت أن أفهم وجهة نظره وأن أتعاطف معه.","Onun bakış açısını anlamaya ve empati kurmaya çalıştım."],
+["من المهم التعبير عن المشاعر بهدوء.","Duyguları sakin bir şekilde ifade etmek önemlidir."],
+["قد يحدث سوء فهم عندما لا نستمع جيداً.","İyi dinlemediğimizde yanlış anlaşılmalar yaşanabilir."]
+],[
+["«Hayal kırıklığı» تعني…",["خيبة أمل","سعادة كبيرة","فضول"],"خيبة أمل","تعبير تركي شائع عن الشعور بالإحباط."],
+["«Empati kurmak» تعني…",["يتعاطف","ينتقد","يتجاهل"],"يتعاطف","Empati kurmak يعني محاولة فهم مشاعر وتجربة شخص آخر."],
+["كيف تقول «يشعر بالقلق»؟",["Endişe duymak","Rahatlamak","Söz almak"],"Endişe duymak","Endişe تعني قلقاً."],
+["«Kendini ifade etmek» تعني…",["يعبر عن نفسه","يغير رأيه","يطلب إجازة"],"يعبر عن نفسه","İfade etmek تعني التعبير."]
+]),
+L(45,"Planlama, hedefler ve öncelikler — التخطيط والأهداف والأولويات",[
+["gerçekçi hedef","هدف واقعي"],["uzun vadeli plan","خطة طويلة الأمد"],["kısa vadeli hedef","هدف قصير الأمد"],["öncelik sırası","ترتيب الأولويات"],["ilerleme kaydetmek","يحرز تقدماً"],["hedefe ulaşmak","يحقق الهدف"],["planı gözden geçirmek","يراجع الخطة"],["kaynakları değerlendirmek","يقيّم الموارد"]
+],[
+["وضعت هدفاً واقعياً لهذا العام.","Bu yıl için gerçekçi bir hedef belirledim."],
+["نراجع الخطة كل شهر لقياس التقدم.","İlerlemeyi ölçmek için planı her ay gözden geçiriyoruz."],
+["يساعد ترتيب الأولويات على استخدام الوقت جيداً.","Öncelik sırası zamanı iyi kullanmaya yardımcı olur."],
+["يمكن تعديل الخطة إذا تغيرت الظروف.","Koşullar değişirse plan yeniden düzenlenebilir."]
+],[
+["«Gerçekçi hedef» تعني…",["هدف واقعي","هدف مستحيل","موعد نهائي"],"هدف واقعي","Gerçekçi تعني واقعياً وhedef تعني هدفاً."],
+["«İlerleme kaydetmek» تعني…",["يحرز تقدماً","يؤجل العمل","يفقد التركيز"],"يحرز تقدماً","تعبير يدل على إحراز تقدم في عمل أو عملية."],
+["كيف تقول «خطة طويلة الأمد»؟",["Uzun vadeli plan","Kısa vadeli hedef","Öncelik sırası"],"Uzun vadeli plan","Uzun تعني طويل وvade تعني مدة."],
+["«Planı gözden geçirmek» تعني…",["يراجع الخطة","يلغي الهدف","يبدأ الاجتماع"],"يراجع الخطة","Gözden geçirmek تعبير يعني المراجعة وإعادة النظر."]
+]),
+L(46,"Hizmet kalitesi ve müşteri deneyimi — جودة الخدمة وتجربة العملاء",[
+["hizmet kalitesi","جودة الخدمة"],["müşteri deneyimi","تجربة العميل"],["beklenti karşılamak","يلبي التوقعات"],["geri dönüş süresi","مدة الاستجابة"],["çözüm odaklı","يركز على الحلول"],["memnuniyet düzeyi","مستوى الرضا"],["şikâyeti değerlendirmek","يقيّم الشكوى"],["hizmeti geliştirmek","يطور الخدمة"]
+],[
+["تعتمد جودة الخدمة على عدة عوامل.","Hizmet kalitesi birkaç faktöre bağlıdır."],
+["ينبغي الرد على استفسارات العملاء بسرعة.","Müşteri sorularına hızlı cevap verilmelidir."],
+["نقيس مستوى الرضا من خلال الاستبيانات.","Memnuniyet düzeyini anketlerle ölçüyoruz."],
+["يساعد تقييم الشكاوى على تطوير الخدمة.","Şikâyetleri değerlendirmek hizmeti geliştirmeye yardımcı olur."]
+],[
+["«Müşteri deneyimi» تعني…",["تجربة العميل","تكلفة المنتج","موعد التسليم"],"تجربة العميل","Müşteri هو العميل وdeneyim هي التجربة."],
+["«Çözüm odaklı» تعني…",["يركز على الحلول","يركز على المشكلة فقط","يتجنب التواصل"],"يركز على الحلول","Çözüm تعني حل وodaklı تعني متمحور حول."],
+["كيف تقول «مستوى الرضا»؟",["Memnuniyet düzeyi","Hizmet kalitesi","Geri dönüş süresi"],"Memnuniyet düzeyi","Memnuniyet تعني رضا وdüzey مستوى."],
+["«Beklenti karşılamak» تعني…",["يلبي التوقعات","يغير الفاتورة","يؤجل الخدمة"],"يلبي التوقعات","Beklenti تعني توقع وkarşılamak تلبية."]
+]),
+L(47,"Fotoğraf, haber ve görsel anlatım — التصوير والأخبار والسرد البصري",[
+["görsel içerik","محتوى بصري"],["fotoğraf karesi","لقطة فوتوغرافية"],["haber değeri","قيمة خبرية"],["olayı yansıtmak","يعكس الحدث"],["görüntü kalitesi","جودة الصورة"],["çekim açısı","زاوية التصوير"],["görsel kanıt","دليل بصري"],["etik yayıncılık","نشر مهني أخلاقي"]
+],[
+["قد تؤثر زاوية التصوير في فهم المشهد.","Çekim açısı sahnenin anlaşılmasını etkileyebilir."],
+["ينبغي التحقق من سياق الصورة قبل نشرها.","Fotoğrafı yayımlamadan önce bağlamını doğrulamak gerekir."],
+["لا تعكس كل لقطة الحدث كاملاً.","Her fotoğraf karesi olayı bütünüyle yansıtmaz."],
+["تتطلب الصحافة احترام قواعد النشر الأخلاقي.","Gazetecilik etik yayıncılık ilkelerine uymayı gerektirir."]
+],[
+["«Görsel içerik» تعني…",["محتوى بصري","محتوى صوتي","نص قانوني"],"محتوى بصري","Görsel تعني بصري وiçerik تعني محتوى."],
+["«Çekim açısı» تعني…",["زاوية التصوير","مدة العرض","حجم الملف"],"زاوية التصوير","Çekim هي التصوير وaçı هي زاوية."],
+["كيف تقول «دليل بصري»؟",["Görsel kanıt","Haber değeri","Görüntü kalitesi"],"Görsel kanıt","Kanıt تعني دليل أو إثبات."],
+["«Etik yayıncılık» تعني…",["نشر مهني أخلاقي","إعلان تجاري","بث مباشر"],"نشر مهني أخلاقي","Etik تعني أخلاقي وyayıncılık تعني النشر أو البث."]
+]),
+L(48,"Eğitim yöntemleri ve yaşam boyu öğrenme — أساليب التعليم والتعلم مدى الحياة",[
+["öğrenme yöntemi","طريقة تعلم"],["eleştirel düşünme","تفكير نقدي"],["uygulamalı eğitim","تعليم عملي"],["bilgiyi pekiştirmek","يرسخ المعرفة"],["öz değerlendirme","تقييم ذاتي"],["öğrenme hedefi","هدف تعليمي"],["kaynak taramak","يبحث في المصادر"],["yaşam boyu öğrenme","تعلم مدى الحياة"]
+],[
+["يساعد التفكير النقدي على تقييم المعلومات.","Eleştirel düşünme bilgileri değerlendirmeye yardımcı olur."],
+["يرسخ التطبيق العملي المعرفة النظرية.","Uygulamalı eğitim teorik bilgiyi pekiştirir."],
+["أستخدم التقييم الذاتي لمتابعة تقدمي.","İlerlememi takip etmek için öz değerlendirme yapıyorum."],
+["التعلم مدى الحياة يفتح فرصاً جديدة.","Yaşam boyu öğrenme yeni fırsatlar sunar."]
+],[
+["«Eleştirel düşünme» تعني…",["تفكير نقدي","حفظ آلي","تعلم عشوائي"],"تفكير نقدي","Eleştirel تعني نقدي وdüşünme تعني تفكير."],
+["«Öz değerlendirme» تعني…",["تقييم ذاتي","اختبار جماعي","تقرير سنوي"],"تقييم ذاتي","Öz تعني الذات وdeğerlendirme تعني تقييم."],
+["كيف تقول «تعليم عملي»؟",["Uygulamalı eğitim","Öğrenme hedefi","Kaynak taramak"],"Uygulamalı eğitim","Uygulamalı تعني تطبيقي أو عملي."],
+["«Bilgiyi pekiştirmek» تعني…",["يرسخ المعرفة","ينسى المعلومات","يغير المصدر"],"يرسخ المعرفة","Pekiştirmek تعني تعزيز الشيء وترسيخه."]
+]),
+L(49,"Teklif, anlaşma ve müzakere — العرض والاتفاق والتفاوض",[
+["teklif sunmak","يقدم عرضاً"],["koşulları müzakere etmek","يتفاوض حول الشروط"],["anlaşmaya varmak","يتوصل إلى اتفاق"],["karşı teklif","عرض مقابل"],["uzlaşma sağlamak","يحقق توافقاً"],["sözleşme maddesi","بند تعاقدي"],["ödeme koşulu","شرط دفع"],["karşılıklı fayda","منفعة متبادلة"]
+],[
+["قدمنا عرضاً جديداً بعد مناقشة الشروط.","Koşulları görüştükten sonra yeni bir teklif sunduk."],
+["توصل الطرفان إلى اتفاق في نهاية الاجتماع.","İki taraf toplantının sonunda anlaşmaya vardı."],
+["تضمنت الوثيقة شروط الدفع بوضوح.","Belge ödeme koşullarını açıkça içeriyordu."],
+["يسعى التفاوض الناجح إلى تحقيق منفعة متبادلة.","Başarılı müzakere karşılıklı fayda sağlamayı amaçlar."]
+],[
+["«Karşı teklif» تعني…",["عرض مقابل","فاتورة نهائية","طلب إجازة"],"عرض مقابل","Karşı تعني مقابل وteklif تعني عرض."],
+["«Anlaşmaya varmak» تعني…",["يتوصل إلى اتفاق","يرفض كل الشروط","ينهي المشروع"],"يتوصل إلى اتفاق","تعبير يستخدم عند الوصول إلى اتفاق بين الأطراف."],
+["كيف تقول «شرط دفع»؟",["Ödeme koşulu","Sözleşme maddesi","Karşılıklı fayda"],"Ödeme koşulu","Ödeme تعني دفع وkoşul شرط."],
+["«Uzlaşma sağlamak» تعني…",["يحقق توافقاً","يبدأ خلافاً","يؤجل التفاوض"],"يحقق توافقاً","Uzlaşma تعني تسوية أو توافقاً."]
+]),
+L(50,"B1 ara değerlendirme ve bütünleşik iletişim — تقييم مرحلي وتواصل متكامل B1",[
+["anlama becerisi","مهارة الفهم"],["sözlü anlatım","تعبير شفهي"],["yazılı iletişim","تواصل كتابي"],["dil bilgisi doğruluğu","دقة القواعد"],["akıcı konuşmak","يتحدث بطلاقة"],["fikir geliştirmek","يطور فكرة"],["örnek sunmak","يقدم مثالاً"],["performansı değerlendirmek","يقيّم الأداء"]
+],[
+["يقيس التقييم مهارات الفهم والتعبير.","Değerlendirme anlama ve anlatım becerilerini ölçer."],
+["حاول تطوير فكرتك باستخدام أمثلة واضحة.","Fikrini açık örnekler kullanarak geliştirmeye çalış."],
+["تساعد الممارسة المنتظمة على التحدث بطلاقة أكبر.","Düzenli pratik daha akıcı konuşmaya yardımcı olur."],
+["راجع الأخطاء لتقييم تقدمك اللغوي.","Dil gelişimini değerlendirmek için hatalarını gözden geçir."]
+],[
+["«Anlama becerisi» تعني…",["مهارة الفهم","سرعة الكتابة","قواعد الإملاء"],"مهارة الفهم","Anlama تعني الفهم وbeceri تعني مهارة."],
+["«Akıcı konuşmak» تعني…",["يتحدث بطلاقة","يتحدث بصوت منخفض","يتوقف كثيراً"],"يتحدث بطلاقة","Akıcı تعني سلس أو طليق وkonuşmak يتحدث."],
+["كيف تقول «تواصل كتابي»؟",["Yazılı iletişim","Sözlü anlatım","Anlama becerisi"],"Yazılı iletişim","Yazılı تعني كتابي وiletişim تعني تواصل."],
+["ما أفضل طريقة لمراجعة الأداء؟",["مراجعة الأخطاء وملاحظة التقدم","تجاهل الملاحظات","الاعتماد على التخمين"],"مراجعة الأخطاء وملاحظة التقدم","التقييم الجيد يجمع بين تحديد الأخطاء وملاحظة التطور."]
 ])
 );
 })();
