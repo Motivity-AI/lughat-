@@ -237,8 +237,10 @@ if (!fs.existsSync(registryPath)) {
         registry.resolve(catalogue, "tr", "C1") !== "tr-c1.js") {
       fail("Course registry does not resolve the published Turkish A1–C1 curriculum");
     }
-    if (registry.resolve(catalogue, "ar", "A1") !== null) {
-      fail("Course registry exposed the planned Arabic language");
+    for (const code of ["ar", "ru"]) {
+      if (registry.resolve(catalogue, code, "A1") !== null) {
+        fail("Course registry exposed a planned language: " + code);
+      }
     }
     for (const level of ["A1", "A2", "B1", "B2", "C1"]) {
       if (registry.resolve(catalogue, "es", level) !== "es-" + level.toLowerCase() + ".js") {
@@ -270,8 +272,8 @@ if (!fs.existsSync(registryPath)) {
       fail("Course registry did not reuse the existing English lesson payload");
     }
     let plannedRejected = false;
-    try { await registry.loadCourse("ar", "A1"); } catch (error) { plannedRejected = true; }
-    if (!plannedRejected) fail("Course registry allowed loading the planned Arabic language");
+    try { await registry.loadCourse("ru", "A1"); } catch (error) { plannedRejected = true; }
+    if (!plannedRejected) fail("Course registry allowed loading the planned Russian language");
     let malformedRejected = false;
     try {
       registry.available({ languages: [{ code: "en", status: "available", levels: ["A1"] }], baseLanguage: "en" });
