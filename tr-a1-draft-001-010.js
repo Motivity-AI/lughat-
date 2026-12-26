@@ -717,5 +717,107 @@
       ['«Aynı fikirdeyim» تعني…',['أنا أتفق','أنا متأخر','أنا مشغول'],'أنا أتفق','Aynı fikirde olmak تعني مشاركة الشخص الرأي نفسه.']
     ])
 
+,
+    L(71, 'Bankacılık ve para işlemleri — الخدمات المصرفية والمعاملات المالية', [
+      ['hesap açmak','يفتح حساباً'],['banka kartı','بطاقة مصرفية'],['nakit para','نقد'],['havale yapmak','يحوّل مالاً'],['bakiye','رصيد'],['şifre girmek','يدخل كلمة المرور'],['para çekmek','يسحب المال'],['dekont','إشعار التحويل']
+    ], [
+      ['Yeni bir banka hesabı açmak istiyorum.','أريد فتح حساب مصرفي جديد.'],['Kartımla para çekebilir miyim?','هل يمكنني سحب المال ببطاقتي؟'],['Havale yaptıktan sonra dekontu kaydettim.','حفظت إشعار التحويل بعد إجراء الحوالة.']
+    ], [
+      ['«Bakiye» تعني…',['رصيد','فاتورة','قرض'],'رصيد','Bakiye هو المبلغ المتاح في الحساب.'],
+      ['«Nakit para» تعني…',['نقد','بطاقة','شيك'],'نقد','Nakit para هو المال الورقي أو النقدي.'],
+      ['كيف تقول «أريد سحب المال»؟',['Para çekmek istiyorum.','Hesap açmak istiyorum.','Kartımı kaybettim.'],'Para çekmek istiyorum.','Para çekmek تعني سحب المال.'],
+      ['«Dekont» هو…',['إشعار معاملة','رقم الهاتف','دفتر ملاحظات'],'إشعار معاملة','Dekont هو مستند يثبت إجراء معاملة مالية.']
+    ]),
+    L(72, 'Ev işleri ve günlük sorumluluklar — الأعمال المنزلية والمسؤوليات اليومية', [
+      ['çamaşır yıkamak','يغسل الملابس'],['bulaşık yıkamak','يغسل الصحون'],['ütü yapmak','يكوي الملابس'],['çöpü çıkarmak','يخرج القمامة'],['alışveriş listesi','قائمة التسوق'],['evi toplamak','يرتب المنزل'],['bitki sulamak','يسقي النباتات'],['sorumluluk paylaşmak','يتقاسم المسؤولية']
+    ], [
+      ['Akşam yemeğinden sonra bulaşıkları yıkıyorum.','أغسل الصحون بعد العشاء.'],['Hafta sonu evi birlikte toparlayacağız.','سنرتب المنزل معاً في عطلة نهاية الأسبوع.'],['Ev işlerini aile içinde paylaşmalıyız.','ينبغي أن نتقاسم الأعمال المنزلية داخل الأسرة.']
+    ], [
+      ['«Çamaşır yıkamak» تعني…',['يغسل الملابس','يغسل السيارة','ينظف النافذة'],'يغسل الملابس','Çamaşır تعني الغسيل أو الملابس.'],
+      ['«Ütü yapmak» تعني…',['يكوي الملابس','يطبخ الطعام','يسقي النبات'],'يكوي الملابس','Ütü هي المكواة وütü yapmak يعني الكي.'],
+      ['ما معنى «alışveriş listesi»؟',['قائمة التسوق','قائمة الضيوف','جدول الدوام'],'قائمة التسوق','Alışveriş تعني التسوق وliste تعني قائمة.'],
+      ['«Bitki sulamak» تعني…',['يسقي النباتات','يقطع الأشجار','يشتري الزهور'],'يسقي النباتات','Sulamak تعني يسقي وbitki تعني نبات.']
+    ]),
+    L(73, 'Yemek siparişi ve restoran — طلب الطعام والمطعم', [
+      ['menü','قائمة الطعام'],['sipariş vermek','يطلب'],['hesabı istemek','يطلب الفاتورة'],['garson','نادل'],['bahşiş','إكرامية'],['paket servis','توصيل الطعام'],['yanında','بجانبه / معه'],['az pişmiş','قليل النضج']
+    ], [
+      ['Bir mercimek çorbası ve salata sipariş edeceğim.','سأطلب شوربة عدس وسلطة.'],['Hesabı alabilir miyiz, lütfen?','هل يمكننا الحصول على الفاتورة من فضلك؟'],['Kahvemi şekersiz istiyorum.','أريد قهوتي من دون سكر.']
+    ], [
+      ['«Menü» تعني…',['قائمة الطعام','المطبخ','الحساب'],'قائمة الطعام','Menü تعرض الأطعمة والمشروبات المتاحة.'],
+      ['«Garson» هو…',['نادل','طباخ','زبون'],'نادل','Garson هو الشخص الذي يخدم الزبائن في المطعم.'],
+      ['كيف تطلب الفاتورة؟',['Hesabı alabilir miyiz?','Menüyü değiştirebilir miyim?','Nerede oturuyorsunuz?'],'Hesabı alabilir miyiz?','Hesap تعني الحساب وalabilir miyiz صيغة طلب مهذبة.'],
+      ['«Paket servis» تعني…',['توصيل الطعام','بوفيه مفتوح','حجز طاولة'],'توصيل الطعام','Paket servis خدمة تجهيز الطعام للتوصيل.']
+    ]),
+    L(74, 'Seyahat planı ve biletler — خطة السفر والتذاكر', [
+      ['gidiş bileti','تذكرة ذهاب'],['dönüş bileti','تذكرة عودة'],['tek yön','اتجاه واحد'],['gidiş dönüş','ذهاب وعودة'],['seyahat tarihi','تاريخ السفر'],['koltuk seçmek','يختار مقعداً'],['erken rezervasyon','حجز مبكر'],['seyahat sigortası','تأمين سفر']
+    ], [
+      ['Gidiş dönüş bileti almak istiyorum.','أريد شراء تذكرة ذهاب وعودة.'],['Pencere kenarında bir koltuk seçebilir miyim?','هل يمكنني اختيار مقعد بجانب النافذة؟'],['Seyahat tarihimi internetten değiştirdim.','غيّرت تاريخ سفري عبر الإنترنت.']
+    ], [
+      ['«Dönüş bileti» تعني…',['تذكرة عودة','تذكرة ذهاب','بطاقة صعود'],'تذكرة عودة','Dönüş تعني العودة وbilet تعني تذكرة.'],
+      ['«Tek yön» تعني…',['اتجاه واحد','ذهاب وعودة','رحلة مؤجلة'],'اتجاه واحد','Tek تعني واحد وyön تعني اتجاه.'],
+      ['كيف تقول «مقعد بجانب النافذة»؟',['Pencere kenarında koltuk','Koridorun sonunda','Boş bir oda'],'Pencere kenarında koltuk','Pencere تعني نافذة وkenarında تعني بجانبها.'],
+      ['«Erken rezervasyon» تعني…',['حجز مبكر','إلغاء الحجز','تغيير المقعد'],'حجز مبكر','Erken تعني مبكر وrezervasyon تعني حجز.']
+    ]),
+    L(75, 'Eğitim ve okul yaşamı — التعليم والحياة المدرسية', [
+      ['ders programı','جدول الدروس'],['devamsızlık','غياب'],['not ortalaması','المعدل'],['sınıf arkadaşı','زميل الصف'],['öğretim görevlisi','محاضر'],['kayıt yaptırmak','يسجل'],['mezun olmak','يتخرج'],['kütüphaneden ödünç almak','يستعير من المكتبة']
+    ], [
+      ['Yeni dönem için ders programımı kontrol ettim.','تحققت من جدول دروسي للفصل الجديد.'],['Üniversite kütüphanesinden iki kitap ödünç aldım.','استعرت كتابين من مكتبة الجامعة.'],['Kardeşim gelecek yıl mezun olacak.','سيتخرج أخي العام القادم.']
+    ], [
+      ['«Devamsızlık» تعني…',['غياب','نجاح','تسجيل'],'غياب','Devamsızlık تعني عدم الحضور.'],
+      ['«Not ortalaması» تعني…',['المعدل','جدول الدروس','رقم الصف'],'المعدل','Not ortalaması هو متوسط الدرجات.'],
+      ['«Mezun olmak» تعني…',['يتخرج','يسجل','يستعير'],'يتخرج','Mezun olmak تعبير يعني إكمال الدراسة والتخرج.'],
+      ['كيف تقول «استعرت كتاباً»؟',['Bir kitap ödünç aldım.','Bir kitap sattım.','Bir kitap kaybettim.'],'Bir kitap ödünç aldım.','Ödünç almak تعني الاستعارة.']
+    ]),
+    L(76, 'Sağlıklı alışkanlıklar — العادات الصحية', [
+      ['düzenli uyumak','ينام بانتظام'],['su tüketmek','يشرب الماء'],['egzersiz yapmak','يمارس التمارين'],['dengeli öğün','وجبة متوازنة'],['açık havada yürümek','يمشي في الهواء الطلق'],['ekran süresi','وقت استخدام الشاشة'],['dinlenme arası','استراحة'],['alışkanlık kazanmak','يكتسب عادة']
+    ], [
+      ['Gün boyunca yeterince su tüketmeye çalışıyorum.','أحاول شرب كمية كافية من الماء خلال اليوم.'],['Her saat kısa bir dinlenme arası veriyorum.','آخذ استراحة قصيرة كل ساعة.'],['Düzenli egzersiz yapmak kendimi iyi hissettiriyor.','ممارسة التمارين بانتظام تجعلني أشعر بتحسن.']
+    ], [
+      ['«Su tüketmek» تعني…',['يشرب الماء','يقلل النوم','يشتري الطعام'],'يشرب الماء','Su تعني ماء وtüketmek تعني يستهلك.'],
+      ['«Dinlenme arası» تعني…',['استراحة','موعد طبي','حصة دراسية'],'استراحة','Dinlenme تعني الراحة وara تعني فترة فاصلة.'],
+      ['كيف تقول «أمارس التمارين»؟',['Egzersiz yapıyorum.','Yemek hazırlıyorum.','Ders çalışıyorum.'],'Egzersiz yapıyorum.','Egzersiz yapmak تعني ممارسة التمارين.'],
+      ['«Düzenli uyumak» تعني…',['ينام بانتظام','ينام متأخراً دائماً','لا ينام'],'ينام بانتظام','Düzenli تعني منتظم وuyumak تعني ينام.']
+    ]),
+    L(77, 'Duygular ve kişisel durumlar — المشاعر والحالات الشخصية', [
+      ['heyecanlı','متحمس'],['endişeli','قلق'],['rahatlamak','يسترخي'],['şaşırmak','يتفاجأ'],['gurur duymak','يفتخر'],['sabırlı','صبور'],['moral vermek','يرفع المعنويات'],['kendini yalnız hissetmek','يشعر بالوحدة']
+    ], [
+      ['Yeni işimin ilk günü için heyecanlıyım.','أنا متحمس لليوم الأول في عملي الجديد.'],['Sınavdan önce biraz endişeliydim.','كنت قلقاً قليلاً قبل الامتحان.'],['Arkadaşım zor bir günde bana moral verdi.','رفع صديقي معنوياتي في يوم صعب.']
+    ], [
+      ['«Heyecanlı» تعني…',['متحمس','غاضب','متعب'],'متحمس','Heyecanlı تصف الحماس أو الترقب.'],
+      ['«Endişeli» تعني…',['قلق','مرتاح','فخور'],'قلق','Endişeli تصف حالة القلق.'],
+      ['«Gurur duymak» تعني…',['يفتخر','يعتذر','ينتظر'],'يفتخر','Gurur duymak تعبير يعني الشعور بالفخر.'],
+      ['كيف تقول «أنا متحمس»؟',['Heyecanlıyım.','Yorgunum.','Üzgünüm.'],'Heyecanlıyım.','Heyecanlıyım تعني أنا متحمس.']
+    ]),
+    L(78, 'Komşuluk ve toplumsal yaşam — الجيرة والحياة المجتمعية', [
+      ['komşu','جار'],['apartman','مبنى سكني'],['ortak alan','مساحة مشتركة'],['gürültü yapmak','يُحدث ضوضاء'],['şikâyette bulunmak','يقدم شكوى'],['yardımlaşmak','يتعاون'],['çöp saatleri','مواعيد إخراج القمامة'],['toplantı düzenlemek','ينظم اجتماعاً']
+    ], [
+      ['Yeni komşularımıza hoş geldiniz dedik.','رحبنا بجيراننا الجدد.'],['Apartmanda gece geç saatlerde gürültü yapmayalım.','دعونا لا نحدث ضوضاء في المبنى في وقت متأخر من الليل.'],['Komşularla ortak alanların temizliğini konuşacağız.','سنتحدث مع الجيران عن نظافة المساحات المشتركة.']
+    ], [
+      ['«Komşu» تعني…',['جار','زميل','ضيف'],'جار','Komşu هو الشخص الذي يسكن بالقرب منك.'],
+      ['«Ortak alan» تعني…',['مساحة مشتركة','غرفة خاصة','موقف بعيد'],'مساحة مشتركة','Ortak تعني مشترك وalan تعني مساحة.'],
+      ['«Yardımlaşmak» تعني…',['يتعاون','يتشاجر','ينتقل'],'يتعاون','Yardımlaşmak تعني مساعدة الناس بعضهم بعضاً.'],
+      ['كيف تقول «لا تحدثوا ضوضاء»؟',['Gürültü yapmayın.','Yüksek sesle konuşun.','Kapıyı açın.'],'Gürültü yapmayın.','صيغة النهي للجمع تستخدم هنا yapmayın.']
+    ]),
+    L(79, 'Kültür ve şehir etkinlikleri — الثقافة والفعاليات في المدينة', [
+      ['konser bileti','تذكرة حفلة موسيقية'],['tiyatro oyunu','مسرحية'],['bilet gişesi','شباك التذاكر'],['başlangıç saati','وقت البداية'],['etkinlik alanı','موقع الفعالية'],['rehberli tur','جولة مع مرشد'],['müze kartı','بطاقة متحف'],['yer ayırtmak','يحجز مكاناً']
+    ], [
+      ['Bu akşamki konser için iki bilet aldım.','اشتريت تذكرتين لحفلة الليلة.'],['Tiyatro oyunu saat sekizde başlayacak.','ستبدأ المسرحية في الساعة الثامنة.'],['Müze için rehberli bir tur ayırtmak istiyoruz.','نريد حجز جولة مع مرشد في المتحف.']
+    ], [
+      ['«Tiyatro oyunu» تعني…',['مسرحية','مباراة','محاضرة'],'مسرحية','Tiyatro هو المسرح وoyun هنا عرض مسرحي.'],
+      ['«Bilet gişesi» تعني…',['شباك التذاكر','بوابة الخروج','قاعة العرض'],'شباك التذاكر','Gişe هي شباك بيع التذاكر.'],
+      ['«Yer ayırtmak» تعني…',['يحجز مكاناً','يغير الموعد','يلغي التذكرة'],'يحجز مكاناً','Yer تعني مكان وayırtmak تعني يحجز أو يخصص.'],
+      ['ما العبارة التي تسأل عن وقت البداية؟',['Başlangıç saati kaçta?','Bilet nerede?','Müze bugün kapalı mı?'],'Başlangıç saati kaçta?','Başlangıç saati تعني وقت البداية.']
+    ]),
+    L(80, 'A1 iletişim projesi — مشروع تواصل ختامي للمستوى A1', [
+      ['kendini ve aileni tanıtmak','يعرّف بنفسه وأسرته'],['günlük program anlatmak','يصف برنامجه اليومي'],['yol sormak','يسأل عن الطريق'],['sipariş vermek','يطلب طعاماً'],['randevu ayarlamak','يرتب موعداً'],['tercihini açıklamak','يوضح تفضيله'],['geçmişten söz etmek','يتحدث عن الماضي'],['gelecek planı paylaşmak','يشارك خطة مستقبلية']
+    ], [
+      ['Kendimi, ailemi ve günlük programımı kısaca tanıtabilirim.','أستطيع التعريف بنفسي وأسرتي وبرنامجي اليومي باختصار.'],['Restoranda sipariş verebilir ve hesabı isteyebilirim.','أستطيع طلب الطعام في المطعم وطلب الفاتورة.'],['Geçen hafta ne yaptığımı ve gelecek hafta ne yapacağımı anlatabilirim.','أستطيع وصف ما فعلته الأسبوع الماضي وما سأفعله الأسبوع القادم.']
+    ], [
+      ['«Yol sormak» تعني…',['يسأل عن الطريق','يشتري تذكرة','يطلب الطعام'],'يسأل عن الطريق','Yol تعني طريق وsormak تعني يسأل.'],
+      ['أي عبارة تصف القدرة على طلب الطعام؟',['Restoranda sipariş verebilirim.','Dün evdeydim.','Saat dokuzda uyudum.'],'Restoranda sipariş verebilirim.','Sipariş vermek تعني تقديم طلب في المطعم أو المتجر.'],
+      ['«Gelecek planı paylaşmak» تعني…',['يشارك خطة مستقبلية','يروي ذكرى قديمة','يطلب إجازة'],'يشارك خطة مستقبلية','Gelecek تعني المستقبل وplanı تعني الخطة.'],
+      ['ما الهدف من مشروع A1 الختامي؟',['استخدام اللغة في مواقف يومية','حفظ كلمات بلا سياق','دراسة قواعد متقدمة فقط'],'استخدام اللغة في مواقف يومية','المهمة تجمع مهارات التعريف والسؤال والطلب والوصف والتخطيط.']
+    ])
+
   ];
 })();
