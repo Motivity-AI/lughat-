@@ -7,7 +7,7 @@ const sandbox={window:{}};
 vm.runInNewContext(source,sandbox,{timeout:3000});
 const lessons=sandbox.window.LESSONS_A2;
 assert.ok(Array.isArray(lessons),'Turkish A2 must register LESSONS_A2');
-assert.equal(lessons.length,40,'A2 foundation batch must contain 40 lessons');
+assert.equal(lessons.length,50,'A2 foundation batch must contain 50 lessons');
 const ids=new Set();
 for(const [i,lesson] of lessons.entries()){
  assert.equal(lesson.id,'tr-a2-'+String(i+1).padStart(3,'0'));
@@ -25,5 +25,5 @@ for(const [i,lesson] of lessons.entries()){
   assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());
  }
 }
-console.log('PASS — Turkish A2 foundation batch: 40 lessons; '+lessons.reduce((n,x)=>n+x.w.length,0)+' vocabulary items; '+lessons.reduce((n,x)=>n+x.c.length,0)+' explained practice questions.');
+console.log('PASS — Turkish A2 foundation batch: 50 lessons; '+lessons.reduce((n,x)=>n+x.w.length,0)+' vocabulary items; '+lessons.reduce((n,x)=>n+x.c.length,0)+' explained practice questions.');
 console.log('DRAFT — continue to 100 lessons, validate level coverage and native-speaker review before publication.');
