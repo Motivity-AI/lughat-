@@ -19,4 +19,4 @@ for(const [i,lesson] of lessons.entries()){
  for(const pair of [...lesson.w,...lesson.s]) assert.ok(Array.isArray(pair)&&pair.length>=2&&pair.every(x=>typeof x==='string'&&x.trim()));
  for(const q of lesson.c){assert.ok(Array.isArray(q)&&q.length>=4);assert.ok(Array.isArray(q[1])&&q[1].length>=3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
-console.log('Turkish B1 draft validation passed: '+lessons.length+' lessons');
+console.log('Turkish B1 beta structural validation passed: '+lessons.length+' lessons');
