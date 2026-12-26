@@ -28,6 +28,8 @@ jobs:
         run: node scripts/validate-turkish-b2.mjs
       - name: Validate Turkish C1 course
         run: node scripts/validate-turkish-c1.mjs
+      - name: Validate Russian B1 foundation batch
+        run: node scripts/validate-russian-b1.mjs
       - name: Validate lesson data, JSON and offline assets
         run: node scripts/validate-courses.mjs
       - name: Validate app entry point and offline shell
