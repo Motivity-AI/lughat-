@@ -413,6 +413,136 @@ L(50,"B1 ara değerlendirme ve bütünleşik iletişim — تقييم مرحلي
 ["«Akıcı konuşmak» تعني…",["يتحدث بطلاقة","يتحدث بصوت منخفض","يتوقف كثيراً"],"يتحدث بطلاقة","Akıcı تعني سلس أو طليق وkonuşmak يتحدث."],
 ["كيف تقول «تواصل كتابي»؟",["Yazılı iletişim","Sözlü anlatım","Anlama becerisi"],"Yazılı iletişim","Yazılı تعني كتابي وiletişim تعني تواصل."],
 ["ما أفضل طريقة لمراجعة الأداء؟",["مراجعة الأخطاء وملاحظة التقدم","تجاهل الملاحظات","الاعتماد على التخمين"],"مراجعة الأخطاء وملاحظة التقدم","التقييم الجيد يجمع بين تحديد الأخطاء وملاحظة التطور."]
+]),
+L(51,"İş yerinde çatışma çözümü — حل النزاعات في مكان العمل",[
+["anlaşmazlık","خلاف"],["çatışma çözümü","حل النزاع"],["ortak nokta","نقطة مشتركة"],["uzlaşmacı yaklaşım","نهج توفيقي"],["tarafsız kalmak","يبقى محايداً"],["görüş ayrılığı","اختلاف في الرأي"],["sorunu ele almak","يتناول المشكلة"],["yapıcı eleştiri","نقد بنّاء"]
+],[
+["حاول المدير حل الخلاف بهدوء.","Müdür anlaşmazlığı sakin bir şekilde çözmeye çalıştı."],
+["من الأفضل البحث عن نقطة مشتركة.","Ortak bir nokta bulmak daha iyidir."],
+["ينبغي تناول المشكلة دون اتهام الآخرين.","Sorunu başkalarını suçlamadan ele almak gerekir."],
+["يساعد النقد البنّاء على تحسين العمل.","Yapıcı eleştiri işi geliştirmeye yardımcı olur."]
+],[
+["«Anlaşmazlık» تعني…",["خلاف","اتفاق","مكافأة"],"خلاف","Anlaşmazlık تعني عدم التوافق أو الخلاف."],
+["«Tarafsız kalmak» تعني…",["يبقى محايداً","ينحاز لطرف","ينسحب من العمل"],"يبقى محايداً","Tarafsız تعني محايد وkalmak تعني يبقى."],
+["كيف تقول «نقد بنّاء»؟",["Yapıcı eleştiri","Görüş ayrılığı","Ortak nokta"],"Yapıcı eleştiri","Yapıcı تعني بنّاء وeleştiri تعني نقد."],
+["«Sorunu ele almak» تعني…",["يتناول المشكلة","يتجاهل المشكلة","يؤجل الاجتماع"],"يتناول المشكلة","Ele almak تعبير يعني معالجة موضوع أو تناوله."]
+]),
+L(52,"Konut, kira ve tüketici hakları — السكن والإيجار وحقوق المستهلك",[
+["kira sözleşmesi","عقد إيجار"],["depozito","تأمين الإيجار"],["ev sahibi","مالك العقار"],["kiracı","مستأجر"],["bakım masrafı","تكلفة الصيانة"],["ayıplı ürün","منتج معيب"],["iade talebi","طلب إرجاع"],["yasal hak","حق قانوني"]
+],[
+["اقرأ عقد الإيجار قبل التوقيع.","İmzalamadan önce kira sözleşmesini okuyun."],
+["يجب توضيح مسؤولية تكاليف الصيانة.","Bakım masraflarının sorumluluğu açıklanmalı."],
+["قدم العميل طلب إرجاع للمنتج المعيب.","Müşteri ayıplı ürün için iade talebi sundu."],
+["من المهم معرفة الحقوق القانونية للمستأجر.","Kiracının yasal haklarını bilmek önemlidir."]
+],[
+["«Kiracı» تعني…",["مستأجر","مالك","وسيط"],"مستأجر","Kiracı هو الشخص الذي يستأجر العقار."],
+["«Depozito» تعني…",["تأمين الإيجار","فاتورة الكهرباء","رسوم النقل"],"تأمين الإيجار","Depozito مبلغ ضمان يدفع عادة عند الاستئجار."],
+["كيف تقول «منتج معيب»؟",["Ayıplı ürün","Yasal hak","Kira sözleşmesi"],"Ayıplı ürün","Ayıplı تعني معيب وürün تعني منتج."],
+["«İade talebi» تعني…",["طلب إرجاع","طلب توظيف","طلب صيانة"],"طلب إرجاع","İade تعني إرجاع وtalep تعني طلب."]
+]),
+L(53,"Sağlıklı yaşam ve günlük alışkanlıklar — الحياة الصحية والعادات اليومية",[
+["dengeli beslenme","تغذية متوازنة"],["düzenli egzersiz","تمارين منتظمة"],["uyku düzeni","نظام النوم"],["stres yönetimi","إدارة التوتر"],["alışkanlık kazanmak","يكتسب عادة"],["sağlık taraması","فحص صحي"],["hareketsiz yaşam","نمط حياة قليل الحركة"],["önlem almak","يتخذ إجراءً وقائياً"]
+],[
+["تساعد التغذية المتوازنة على الحفاظ على الصحة.","Dengeli beslenme sağlığın korunmasına yardımcı olur."],
+["أحاول ممارسة التمارين بانتظام.","Düzenli egzersiz yapmaya çalışıyorum."],
+["يؤثر نظام النوم في مستوى النشاط.","Uyku düzeni enerji düzeyini etkiler."],
+["من الأفضل اتخاذ إجراءات وقائية مبكراً.","Erken dönemde önlem almak daha iyidir."]
+],[
+["«Dengeli beslenme» تعني…",["تغذية متوازنة","وجبة سريعة","حمية مؤقتة"],"تغذية متوازنة","Dengeli تعني متوازن وbeslenme تعني تغذية."],
+["«Stres yönetimi» تعني…",["إدارة التوتر","زيادة السرعة","تنظيم السفر"],"إدارة التوتر","Yönetim تعني إدارة."],
+["كيف تقول «نظام النوم»؟",["Uyku düzeni","Sağlık taraması","Düzenli egzersiz"],"Uyku düzeni","Uyku تعني نوم وdüzen تعني نظام."],
+["«Önlem almak» تعني…",["يتخذ إجراءً وقائياً","يؤجل العلاج","يغير العادة"],"يتخذ إجراءً وقائياً","تعبير يعني اتخاذ احتياط أو إجراء لمنع مشكلة."]
+]),
+L(54,"Ulaşım, trafik ve şehir planlaması — النقل والمرور والتخطيط الحضري",[
+["toplu taşıma","نقل عام"],["trafik yoğunluğu","ازدحام مروري"],["bisiklet yolu","مسار دراجات"],["yaya geçidi","ممر مشاة"],["ulaşım ağı","شبكة مواصلات"],["trafik güvenliği","سلامة المرور"],["alternatif güzergâh","مسار بديل"],["şehir planlaması","تخطيط المدن"]
+],[
+["يخفف النقل العام الازدحام في وسط المدينة.","Toplu taşıma şehir merkezindeki trafik yoğunluğunu azaltır."],
+["ينبغي إنشاء مسارات آمنة للدراجات.","Bisikletler için güvenli yollar yapılmalı."],
+["اخترنا مساراً بديلاً بسبب أعمال الطرق.","Yol çalışmaları nedeniyle alternatif bir güzergâh seçtik."],
+["يؤثر تخطيط المدن في جودة الحياة.","Şehir planlaması yaşam kalitesini etkiler."]
+],[
+["«Toplu taşıma» تعني…",["نقل عام","نقل خاص","شحن جوي"],"نقل عام","Toplu تعني جماعي وtaşıma تعني نقل."],
+["«Yaya geçidi» تعني…",["ممر مشاة","موقف حافلات","مسار دراجات"],"ممر مشاة","Yaya هو المشاة وgeçit هو معبر."],
+["كيف تقول «ازدحام مروري»؟",["Trafik yoğunluğu","Ulaşım ağı","Alternatif güzergâh"],"Trafik yoğunluğu","Yoğunluk تعني كثافة أو ازدحام."],
+["«Şehir planlaması» تعني…",["تخطيط المدن","إدارة المستشفى","تنظيم الرحلات"],"تخطيط المدن","Şehir تعني مدينة وplanlama تعني تخطيط."]
+]),
+L(55,"Kültürel miras ve gelenekler — التراث الثقافي والتقاليد",[
+["kültürel miras","تراث ثقافي"],["tarihi eser","أثر تاريخي"],["somut olmayan miras","تراث غير مادي"],["kuşaktan kuşağa","من جيل إلى جيل"],["gelenekleri yaşatmak","يحافظ على التقاليد"],["yerel zanaat","حرفة محلية"],["koruma altına almak","يضع تحت الحماية"],["kültürel etkinlik","فعالية ثقافية"]
+],[
+["ينتقل التراث الثقافي من جيل إلى جيل.","Kültürel miras kuşaktan kuşağa aktarılır."],
+["تساعد المهرجانات على إحياء التقاليد المحلية.","Festivaller yerel gelenekleri yaşatmaya yardımcı olur."],
+["وضعت البلدية الأثر التاريخي تحت الحماية.","Belediye tarihi eseri koruma altına aldı."],
+["تُعد الحرف المحلية جزءاً من هوية المجتمع.","Yerel zanaatlar toplumun kimliğinin bir parçasıdır."]
+],[
+["«Kültürel miras» تعني…",["تراث ثقافي","تطور تقني","مبنى حديث"],"تراث ثقافي","Kültürel تعني ثقافي وmiras تعني تراث."],
+["«Kuşaktan kuşağa» تعني…",["من جيل إلى جيل","من مدينة إلى أخرى","من يوم إلى يوم"],"من جيل إلى جيل","Kuşak تعني جيل."],
+["كيف تقول «حرفة محلية»؟",["Yerel zanaat","Tarihi eser","Kültürel etkinlik"],"Yerel zanaat","Yerel تعني محلي وzanaat تعني حرفة."],
+["«Gelenekleri yaşatmak» تعني…",["يحافظ على التقاليد","ينسى التاريخ","يغير اللغة"],"يحافظ على التقاليد","Yaşatmak تعني إبقاء الشيء حياً أو مستمراً."]
+]),
+L(56,"Bilimsel araştırma ve kanıta dayalı düşünme — البحث العلمي والتفكير القائم على الأدلة",[
+["araştırma sorusu","سؤال بحثي"],["veri toplamak","يجمع البيانات"],["bulguları incelemek","يفحص النتائج"],["kanıta dayalı","قائم على الأدلة"],["varsayım geliştirmek","يضع فرضية"],["sonuç çıkarmak","يستخلص نتيجة"],["kaynak göstermek","يوثق المصدر"],["araştırma yöntemi","منهج البحث"]
+],[
+["بدأ الفريق بتحديد سؤال البحث.","Ekip araştırma sorusunu belirleyerek başladı."],
+["جمع الباحثون البيانات من مصادر مختلفة.","Araştırmacılar farklı kaynaklardan veri topladı."],
+["ينبغي دعم الادعاءات بأدلة موثوقة.","İddialar güvenilir kanıtlarla desteklenmeli."],
+["لاستخلاص نتيجة صحيحة، يجب فحص النتائج بعناية.","Doğru bir sonuç çıkarmak için bulgular dikkatle incelenmeli."]
+],[
+["«Veri toplamak» تعني…",["يجمع البيانات","ينشر إعلاناً","يكتب رواية"],"يجمع البيانات","Veri تعني بيانات وtoplamak تعني جمع."],
+["«Kanıta dayalı» تعني…",["قائم على الأدلة","قائم على الشائعات","قائم على التخمين"],"قائم على الأدلة","Kanıt تعني دليل وdayalı تعني قائم على."],
+["كيف تقول «منهج البحث»؟",["Araştırma yöntemi","Araştırma sorusu","Sonuç çıkarmak"],"Araştırma yöntemi","Yöntem تعني منهج أو طريقة."],
+["«Kaynak göstermek» تعني…",["يوثق المصدر","يخفي النتائج","يجمع العينات"],"يوثق المصدر","Kaynak göstermek يعني الإشارة إلى المصدر."]
+]),
+L(57,"Dijital güvenlik ve kişisel veriler — الأمن الرقمي والبيانات الشخصية",[
+["kişisel veri","بيانات شخصية"],["güçlü parola","كلمة مرور قوية"],["iki aşamalı doğrulama","التحقق بخطوتين"],["gizlilik ayarı","إعداد الخصوصية"],["şüpheli bağlantı","رابط مشبوه"],["kimlik avı","تصيد احتيالي"],["veri ihlali","اختراق بيانات"],["hesabı güvenceye almak","يؤمّن الحساب"]
+],[
+["لا تشارك بياناتك الشخصية مع جهات مجهولة.","Kişisel verilerini bilinmeyen kişilerle paylaşma."],
+["يضيف التحقق بخطوتين طبقة حماية أخرى.","İki aşamalı doğrulama ek bir güvenlik katmanı sağlar."],
+["لا تفتح الروابط المشبوهة في الرسائل.","Mesajlardaki şüpheli bağlantıları açma."],
+["غيّر كلمة المرور إذا شككت في اختراق الحساب.","Hesabının ele geçirildiğinden şüphelenirsen parolanı değiştir."]
+],[
+["«Kişisel veri» تعني…",["بيانات شخصية","بيانات عامة","بيانات مناخية"],"بيانات شخصية","Kişisel تعني شخصي وveri تعني بيانات."],
+["«Kimlik avı» تعني…",["تصيد احتيالي","نسخ احتياطي","تحديث نظام"],"تصيد احتيالي","Kimlik avı هو أسلوب احتيال للحصول على بيانات حساسة."],
+["كيف تقول «كلمة مرور قوية»؟",["Güçlü parola","Şüpheli bağlantı","Gizlilik ayarı"],"Güçlü parola","Güçlü تعني قوي وparola كلمة مرور."],
+["«Hesabı güvenceye almak» تعني…",["يؤمّن الحساب","يحذف الرسائل","ينشر البيانات"],"يؤمّن الحساب","Güvenceye almak يعني وضع الشيء في حالة آمنة."]
+]),
+L(58,"Gönüllülük ve toplumsal dayanışma — التطوع والتكافل المجتمعي",[
+["gönüllü olmak","يتطوع"],["yardım kampanyası","حملة مساعدة"],["bağış toplamak","يجمع التبرعات"],["ihtiyaç sahibi","محتاج"],["dayanışma ağı","شبكة تضامن"],["sosyal sorumluluk","مسؤولية اجتماعية"],["yerel girişim","مبادرة محلية"],["katkıda bulunmak","يساهم"]
+],[
+["شارك الموظفون في حملة مساعدة محلية.","Çalışanlar yerel bir yardım kampanyasına katıldı."],
+["تجمع الجمعية التبرعات للأسر المحتاجة.","Dernek ihtiyaç sahibi aileler için bağış topluyor."],
+["يمكن لكل شخص أن يساهم بوقته أو خبرته.","Herkes zamanı veya deneyimiyle katkıda bulunabilir."],
+["تعزز شبكات التضامن التعاون داخل المجتمع.","Dayanışma ağları toplum içindeki iş birliğini güçlendirir."]
+],[
+["«Gönüllü olmak» تعني…",["يتطوع","يتقاعد","يسافر"],"يتطوع","Gönüllü تعني متطوع."],
+["«Bağış toplamak» تعني…",["يجمع التبرعات","ينفق الراتب","يشتري معدات"],"يجمع التبرعات","Bağış تعني تبرع وtoplamak تعني جمع."],
+["كيف تقول «مسؤولية اجتماعية»؟",["Sosyal sorumluluk","Yerel girişim","Dayanışma ağı"],"Sosyal sorumluluk","Sosyal تعني اجتماعي وsorumluluk مسؤولية."],
+["«Katkıda bulunmak» تعني…",["يساهم","يعترض","ينسحب"],"يساهم","تعبير شائع بمعنى تقديم مساهمة."]
+]),
+L(59,"Başvuru, öz geçmiş ve iş görüşmesi — التقديم والسيرة الذاتية ومقابلة العمل",[
+["iş başvurusu","طلب وظيفة"],["öz geçmiş","سيرة ذاتية"],["ön yazı","رسالة تقديم"],["iş görüşmesi","مقابلة عمل"],["mesleki deneyim","خبرة مهنية"],["referans mektubu","خطاب توصية"],["güçlü yön","نقطة قوة"],["kariyer hedefi","هدف مهني"]
+],[
+["أرفقت سيرتي الذاتية مع طلب الوظيفة.","İş başvuruma öz geçmişimi ekledim."],
+["توضح رسالة التقديم سبب اهتمامي بالوظيفة.","Ön yazı, işle neden ilgilendiğimi açıklıyor."],
+["تحدث عن خبرتك المهنية بأمثلة محددة.","Mesleki deneyimini belirli örneklerle anlat."],
+["سألني مدير الموارد البشرية عن أهدافي المهنية.","İnsan kaynakları müdürü bana kariyer hedeflerimi sordu."]
+],[
+["«Öz geçmiş» تعني…",["سيرة ذاتية","عقد عمل","بطاقة دوام"],"سيرة ذاتية","Öz geçmiş هو المصطلح التركي للسيرة الذاتية."],
+["«İş görüşmesi» تعني…",["مقابلة عمل","اجتماع عائلي","دورة تدريبية"],"مقابلة عمل","İş تعني عمل وgörüşme تعني مقابلة."],
+["كيف تقول «خبرة مهنية»؟",["Mesleki deneyim","Kariyer hedefi","Referans mektubu"],"Mesleki deneyim","Mesleki تعني مهني وdeneyim تعني خبرة."],
+["«Güçlü yön» تعني…",["نقطة قوة","نقطة ضعف","موعد نهائي"],"نقطة قوة","Güçlü تعني قوي وyön تعني جانب أو ناحية."]
+]),
+L(60,"B1 iletişim görevi: sorun, öneri ve çözüm — مهمة تواصل B1: المشكلة والاقتراح والحل",[
+["durumu açıklamak","يشرح الموقف"],["sorun tanımlamak","يحدد المشكلة"],["çözüm önermek","يقترح حلاً"],["gerekçe sunmak","يقدم مبرراً"],["sonuçları karşılaştırmak","يقارن النتائج"],["karar vermek","يتخذ قراراً"],["geri bildirim almak","يتلقى ملاحظات"],["süreci değerlendirmek","يقيّم العملية"]
+],[
+["اشرح الموقف قبل اقتراح الحل.","Çözüm önermeden önce durumu açıkla."],
+["قارن النتائج المحتملة لكل خيار.","Her seçeneğin olası sonuçlarını karşılaştır."],
+["قدم مبررات واضحة لقرارك.","Kararın için açık gerekçeler sun."],
+["بعد تنفيذ الخطة، قيّم العملية واطلب الملاحظات.","Planı uyguladıktan sonra süreci değerlendir ve geri bildirim al."]
+],[
+["«Sorun tanımlamak» تعني…",["يحدد المشكلة","يخفي المشكلة","يؤجل القرار"],"يحدد المشكلة","Sorun تعني مشكلة وtanımlamak تعني تحديد أو تعريف."],
+["«Çözüm önermek» تعني…",["يقترح حلاً","يرفض النقاش","يكرر السؤال"],"يقترح حلاً","Çözüm تعني حل وönermek تعني اقتراح."],
+["كيف تقول «يتلقى ملاحظات»؟",["Geri bildirim almak","Gerekçe sunmak","Karar vermek"],"Geri bildirim almak","Geri bildirim تعني تغذية راجعة أو ملاحظات."],
+["ما الترتيب المنطقي للمهمة؟",["تحديد المشكلة ثم اقتراح الحل وتبريره ثم تقييمه","إعلان النتيجة قبل فهم المشكلة","تجاهل البدائل"],"تحديد المشكلة ثم اقتراح الحل وتبريره ثم تقييمه","التواصل الفعال يبدأ بفهم المشكلة ثم عرض الحل وأسبابه."]
 ])
 );
 })();
