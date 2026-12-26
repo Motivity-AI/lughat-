@@ -673,6 +673,136 @@ L(70,"B1 bütünleşik görev: görüş bildir, gerekçelendir, öner — مهم
 ["«Dezavantajı açıklamak» تعني…",["يوضح العيب","يذكر الميزة","يعرض النتيجة"],"يوضح العيب","Dezavantaj تعني عيب أو مساوئ."],
 ["كيف تقول «يصل إلى نتيجة»؟",["Sonuca varmak","Seçenek sunmak","Öneriyi savunmak"],"Sonuca varmak","Sonuç تعني نتيجة وvarmak الوصول."],
 ["ما الذي يجعل الرأي مقنعاً؟",["تقديم أسباب وأمثلة مترابطة","تكرار الرأي دون دليل","تجاهل وجهات النظر الأخرى"],"تقديم أسباب وأمثلة مترابطة","الرأي المقنع يحتاج إلى تبرير وأدلة وتنظيم واضح."]
+]),
+L(71,"Tarım, gıda güvenliği ve üretim — الزراعة وسلامة الغذاء والإنتاج",[
+["tarımsal üretim","إنتاج زراعي"],["gıda güvenliği","سلامة الغذاء"],["hasat dönemi","موسم الحصاد"],["verimli toprak","تربة خصبة"],["ürün kaybı","فقد المحاصيل"],["soğuk zincir","سلسلة التبريد"],["üretim maliyeti","تكلفة الإنتاج"],["yerli ürün","منتج محلي"]
+],[
+["تتأثر المحاصيل بتغيرات الطقس.","Tarımsal ürünler hava koşullarındaki değişikliklerden etkilenir."],
+["تضمن سلسلة التبريد نقل الأغذية في ظروف مناسبة.","Soğuk zincir gıdaların uygun koşullarda taşınmasını sağlar."],
+["يساعد تحسين التربة على زيادة الإنتاج.","Toprağın iyileştirilmesi üretimi artırmaya yardımcı olur."],
+["ارتفعت تكلفة الإنتاج هذا الموسم.","Bu sezon üretim maliyeti arttı."]
+],[
+["«Gıda güvenliği» تعني…",["سلامة الغذاء","إنتاج زراعي","تخزين الملابس"],"سلامة الغذاء","Gıda تعني غذاء وgüvenlik تعني سلامة أو أمان."],
+["«Hasat dönemi» تعني…",["موسم الحصاد","فترة التخزين","موعد التصدير"],"موسم الحصاد","Hasat هو الحصاد وdönem فترة."],
+["كيف تقول «سلسلة التبريد»؟",["Soğuk zincir","Yerli ürün","Ürün kaybı"],"Soğuk zincir","Soğuk تعني بارد وzincir سلسلة."],
+["«Üretim maliyeti» تعني…",["تكلفة الإنتاج","جودة المنتج","سعر البيع"],"تكلفة الإنتاج","Üretim تعني إنتاج وmaliyet تعني تكلفة."]
+]),
+L(72,"Enerji verimliliği ve tüketim — كفاءة الطاقة والاستهلاك",[
+["enerji verimliliği","كفاءة الطاقة"],["elektrik tüketimi","استهلاك الكهرباء"],["yalıtım sistemi","نظام العزل"],["ısı kaybı","فقدان الحرارة"],["tasarruflu cihaz","جهاز موفر للطاقة"],["enerji kaynağı","مصدر طاقة"],["tüketim alışkanlığı","عادة استهلاك"],["maliyetleri düşürmek","يخفض التكاليف"]
+],[
+["يقلل العزل الجيد فقدان الحرارة في الشتاء.","İyi yalıtım kışın ısı kaybını azaltır."],
+["تستهلك الأجهزة الموفرة طاقة أقل.","Tasarruflu cihazlar daha az enerji tüketir."],
+["يمكن تغيير عادات الاستهلاك لتقليل الفاتورة.","Faturayı azaltmak için tüketim alışkanlıkları değiştirilebilir."],
+["تساعد كفاءة الطاقة على خفض التكاليف.","Enerji verimliliği maliyetleri düşürmeye yardımcı olur."]
+],[
+["«Enerji verimliliği» تعني…",["كفاءة الطاقة","مصدر المياه","تكلفة الصيانة"],"كفاءة الطاقة","Verimlilik تعني الكفاءة."],
+["«Isı kaybı» تعني…",["فقدان الحرارة","توليد الكهرباء","تخزين الطاقة"],"فقدان الحرارة","Isı تعني حرارة وkayıp فقدان."],
+["كيف تقول «جهاز موفر للطاقة»؟",["Tasarruflu cihaz","Enerji kaynağı","Yalıtım sistemi"],"Tasarruflu cihaz","Tasarruflu تعني موفر وcihaz جهاز."],
+["«Elektrik tüketimi» تعني…",["استهلاك الكهرباء","إنتاج الوقود","شبكة النقل"],"استهلاك الكهرباء","Elektrik تعني كهرباء وtüketim استهلاك."]
+]),
+L(73,"Hukuk, vatandaşlık ve toplumsal sorumluluk — القانون والمواطنة والمسؤولية المجتمعية",[
+["vatandaşlık hakkı","حق المواطنة"],["hukuki yükümlülük","التزام قانوني"],["kamu hizmeti","خدمة عامة"],["eşit muamele","معاملة متساوية"],["yasal düzenleme","تنظيم قانوني"],["başvuru süreci","إجراءات التقديم"],["itiraz hakkı","حق الاعتراض"],["toplumsal sorumluluk","مسؤولية مجتمعية"]
+],[
+["ينبغي أن يحصل الجميع على معاملة متساوية.","Herkes eşit muamele görmelidir."],
+["توضح اللائحة القانونية حقوق المواطنين وواجباتهم.","Yasal düzenleme vatandaşların haklarını ve görevlerini açıklar."],
+["يمكن تقديم اعتراض وفق الإجراءات المحددة.","Belirlenen süreç doğrultusunda itiraz edilebilir."],
+["تعد المشاركة في الخدمات العامة مسؤولية مجتمعية.","Kamu hizmetlerine katılım toplumsal sorumluluğun bir parçasıdır."]
+],[
+["«Kamu hizmeti» تعني…",["خدمة عامة","خدمة شخصية","خدمة تجارية"],"خدمة عامة","Kamu تعني عام وhizmet خدمة."],
+["«İtiraz hakkı» تعني…",["حق الاعتراض","حق الملكية","حق السفر"],"حق الاعتراض","İtiraz هو اعتراض وhak حق."],
+["كيف تقول «التزام قانوني»؟",["Hukuki yükümlülük","Vatandaşlık hakkı","Eşit muamele"],"Hukuki yükümlülük","Hukuki تعني قانوني وyükümlülük التزام."],
+["«Eşit muamele» تعني…",["معاملة متساوية","قرار مؤقت","مساعدة مالية"],"معاملة متساوية","Eşit تعني متساوٍ وmuamele تعني معاملة."]
+]),
+L(74,"Bilim ve teknoloji günlük yaşamda — العلم والتكنولوجيا في الحياة اليومية",[
+["teknolojik gelişme","تطور تكنولوجي"],["yapay zekâ","ذكاء اصطناعي"],["otomasyon sistemi","نظام أتمتة"],["veri analizi","تحليل البيانات"],["kullanıcı deneyimi","تجربة المستخدم"],["dijital araç","أداة رقمية"],["teknik destek","دعم فني"],["yenilikçi çözüm","حل مبتكر"]
+],[
+["أصبحت الأدوات الرقمية جزءاً من الحياة اليومية.","Dijital araçlar günlük yaşamın bir parçası hâline geldi."],
+["يساعد تحليل البيانات على فهم الاتجاهات.","Veri analizi eğilimleri anlamaya yardımcı olur."],
+["يقدم فريق الدعم الفني المساعدة للمستخدمين.","Teknik destek ekibi kullanıcılara yardım sunar."],
+["يمكن للحلول المبتكرة أن تسهل بعض المهام.","Yenilikçi çözümler bazı görevleri kolaylaştırabilir."]
+],[
+["«Yapay zekâ» تعني…",["ذكاء اصطناعي","ذاكرة رقمية","شبكة اجتماعية"],"ذكاء اصطناعي","Yapay تعني اصطناعي وzekâ تعني ذكاء."],
+["«Veri analizi» تعني…",["تحليل البيانات","تخزين الصور","تصميم المواقع"],"تحليل البيانات","Veri بيانات وanaliz تحليل."],
+["كيف تقول «دعم فني»؟",["Teknik destek","Kullanıcı deneyimi","Otomasyon sistemi"],"Teknik destek","Teknik تعني فني وdestek دعم."],
+["«Yenilikçi çözüm» تعني…",["حل مبتكر","مشكلة قديمة","خطة مؤقتة"],"حل مبتكر","Yenilikçi تعني مبتكر وçözüm تعني حل."]
+]),
+L(75,"İş etiği ve profesyonel davranış — أخلاقيات العمل والسلوك المهني",[
+["iş etiği","أخلاقيات العمل"],["profesyonel davranış","سلوك مهني"],["gizli bilgiyi korumak","يحافظ على المعلومات السرية"],["çıkar çatışması","تضارب المصالح"],["adil karar","قرار عادل"],["güven oluşturmak","يبني الثقة"],["sorumlu davranmak","يتصرف بمسؤولية"],["etik ilke","مبدأ أخلاقي"]
+],[
+["تحمي أخلاقيات العمل الثقة داخل المؤسسة.","İş etiği kurum içindeki güveni korur."],
+["ينبغي عدم مشاركة المعلومات السرية دون إذن.","Gizli bilgiler izinsiz paylaşılmamalıdır."],
+["قد يؤثر تضارب المصالح في عدالة القرار.","Çıkar çatışması kararın adilliğini etkileyebilir."],
+["يبني السلوك المسؤول علاقات مهنية مستقرة.","Sorumlu davranış istikrarlı mesleki ilişkiler kurar."]
+],[
+["«İş etiği» تعني…",["أخلاقيات العمل","ساعات العمل","تكلفة الإنتاج"],"أخلاقيات العمل","Etik تعني أخلاقي وiş تعني عمل."],
+["«Çıkar çatışması» تعني…",["تضارب المصالح","تعاون الفريق","تغيير الوظيفة"],"تضارب المصالح","Çıkar تعني مصلحة وçatışma تعني تعارض."],
+["كيف تقول «قرار عادل»؟",["Adil karar","Etik ilke","Profesyonel davranış"],"Adil karar","Adil تعني عادل وkarar قرار."],
+["«Gizli bilgiyi korumak» تعني…",["يحافظ على المعلومات السرية","ينشر البيانات العامة","يحذف المستندات"],"يحافظ على المعلومات السرية","Gizli تعني سري وkorumak تعني يحمي."]
+]),
+L(76,"Seyahat planlama ve beklenmedik durumlar — تخطيط السفر والظروف الطارئة",[
+["seyahat güzergâhı","مسار الرحلة"],["rezervasyonu değiştirmek","يغير الحجز"],["uçuş iptali","إلغاء الرحلة الجوية"],["bagaj hakkı","حق الأمتعة"],["seyahat sigortası","تأمين السفر"],["alternatif ulaşım","نقل بديل"],["konaklama seçeneği","خيار الإقامة"],["planı uyarlamak","يكيّف الخطة"]
+],[
+["تحقق من مسار الرحلة قبل المغادرة.","Yola çıkmadan önce seyahat güzergâhını kontrol et."],
+["اضطررنا إلى تغيير الحجز بسبب الظروف.","Koşullar nedeniyle rezervasyonu değiştirmek zorunda kaldık."],
+["قد يغطي تأمين السفر بعض النفقات غير المتوقعة.","Seyahat sigortası bazı beklenmedik masrafları karşılayabilir."],
+["إذا ألغيت الرحلة، ابحث عن وسيلة نقل بديلة.","Uçuş iptal edilirse alternatif ulaşım ara."]
+],[
+["«Uçuş iptali» تعني…",["إلغاء الرحلة الجوية","تأكيد الحجز","تأخير الحافلة"],"إلغاء الرحلة الجوية","Uçuş تعني رحلة جوية وiptal تعني إلغاء."],
+["«Seyahat sigortası» تعني…",["تأمين السفر","تذكرة العودة","حقيبة السفر"],"تأمين السفر","Seyahat تعني سفر وsigorta تأمين."],
+["كيف تقول «مسار الرحلة»؟",["Seyahat güzergâhı","Bagaj hakkı","Konaklama seçeneği"],"Seyahat güzergâhı","Güzergâh تعني مسار."],
+["«Planı uyarlamak» تعني…",["يكيّف الخطة","يلغي الرحلة","يحجز فندقاً"],"يكيّف الخطة","Uyarlamak تعني تكييف الشيء ليتناسب مع الظروف."]
+]),
+L(77,"İletişimde beden dili ve sunum — لغة الجسد والعرض التقديمي",[
+["beden dili","لغة الجسد"],["göz teması","تواصل بصري"],["ses tonu","نبرة الصوت"],["sunum tekniği","تقنية العرض"],["dinleyici kitlesi","الجمهور المستمع"],["vurgulamak","يؤكد أو يبرز"],["slayt düzeni","تنسيق الشرائح"],["soru-cevap bölümü","فقرة الأسئلة والأجوبة"]
+],[
+["يساعد التواصل البصري على جذب انتباه الجمهور.","Göz teması dinleyicilerin dikkatini çekmeye yardımcı olur."],
+["يجب أن تتناسب نبرة الصوت مع موضوع العرض.","Ses tonu sunumun konusuna uygun olmalıdır."],
+["استخدم الشرائح لتوضيح الأفكار الرئيسية لا لقراءة النص كاملاً.","Slaytları metnin tamamını okumak için değil, ana fikirleri açıklamak için kullan."],
+["خصص وقتاً للأسئلة في نهاية العرض.","Sunumun sonunda sorular için zaman ayır."]
+],[
+["«Beden dili» تعني…",["لغة الجسد","لغة مكتوبة","لغة تقنية"],"لغة الجسد","Beden تعني جسد وdil تعني لغة."],
+["«Göz teması» تعني…",["تواصل بصري","نبرة الصوت","حركة اليد"],"تواصل بصري","Göz تعني عين وtemas تعني تواصل أو تماس."],
+["كيف تقول «الجمهور المستمع»؟",["Dinleyici kitlesi","Sunum tekniği","Slayt düzeni"],"Dinleyici kitlesi","Dinleyici هو المستمع وkitle هي الجمهور."],
+["«Vurgulamak» تعني…",["يؤكد أو يبرز","يختصر","يترجم"],"يؤكد أو يبرز","Vurgulamak يعني إبراز نقطة وجعلها أكثر وضوحاً."]
+]),
+L(78,"Ekonomi, enflasyon ve fiyatlar — الاقتصاد والتضخم والأسعار",[
+["enflasyon oranı","معدل التضخم"],["satın alma gücü","القوة الشرائية"],["fiyat artışı","ارتفاع الأسعار"],["piyasa koşulları","ظروف السوق"],["temel ihtiyaç","احتياج أساسي"],["ekonomik büyüme","نمو اقتصادي"],["maliyet hesabı","حساب التكلفة"],["fiyat karşılaştırması","مقارنة الأسعار"]
+],[
+["يؤثر التضخم في القوة الشرائية للأسر.","Enflasyon ailelerin satın alma gücünü etkiler."],
+["ارتفعت أسعار بعض السلع الأساسية هذا الشهر.","Bazı temel ihtiyaç ürünlerinin fiyatları bu ay arttı."],
+["تختلف الأسعار بحسب ظروف السوق.","Fiyatlar piyasa koşullarına göre değişir."],
+["تساعد مقارنة الأسعار على اتخاذ قرار مناسب.","Fiyat karşılaştırması uygun bir karar vermeye yardımcı olur."]
+],[
+["«Satın alma gücü» تعني…",["القوة الشرائية","تكلفة الإنتاج","الدخل الشهري"],"القوة الشرائية","Satın alma تعني شراء وgüç تعني قوة."],
+["«Enflasyon oranı» تعني…",["معدل التضخم","معدل التوظيف","معدل الادخار"],"معدل التضخم","Enflasyon هو التضخم وoran هو المعدل."],
+["كيف تقول «ظروف السوق»؟",["Piyasa koşulları","Temel ihtiyaç","Maliyet hesabı"],"Piyasa koşulları","Piyasa تعني سوق وkoşullar ظروف."],
+["«Fiyat artışı» تعني…",["ارتفاع الأسعار","انخفاض الطلب","تثبيت الأجور"],"ارتفاع الأسعار","Fiyat تعني سعر وartış زيادة."]
+]),
+L(79,"Toplumsal değişim ve kuşaklar arası iletişim — التغير الاجتماعي والتواصل بين الأجيال",[
+["toplumsal değişim","تغير اجتماعي"],["kuşak farkı","فجوة الأجيال"],["ortak değer","قيمة مشتركة"],["geleneksel yaklaşım","نهج تقليدي"],["yeni eğilim","اتجاه جديد"],["kuşaklar arası diyalog","حوار بين الأجيال"],["değişime uyum sağlamak","يتكيف مع التغيير"],["deneyim aktarmak","ينقل الخبرة"]
+],[
+["قد تؤثر التكنولوجيا في العلاقات بين الأجيال.","Teknoloji kuşaklar arasındaki ilişkileri etkileyebilir."],
+["يساعد الحوار على فهم الاختلافات بين الأجيال.","Diyalog kuşaklar arasındaki farklılıkları anlamaya yardımcı olur."],
+["يمكن نقل الخبرة مع احترام الأفكار الجديدة.","Yeni fikirlere saygı göstererek deneyim aktarılabilir."],
+["تحتاج المجتمعات إلى التكيف مع التغيرات.","Toplumların değişime uyum sağlaması gerekir."]
+],[
+["«Kuşak farkı» تعني…",["فجوة الأجيال","اختلاف المناخ","فرق التوقيت"],"فجوة الأجيال","Kuşak تعني جيل وfark فرق."],
+["«Ortak değer» تعني…",["قيمة مشتركة","قرار فردي","معلومة سرية"],"قيمة مشتركة","Ortak تعني مشترك وdeğer قيمة."],
+["كيف تقول «ينقل الخبرة»؟",["Deneyim aktarmak","Değişime uyum sağlamak","Yeni eğilim"],"Deneyim aktarmak","Deneyim خبرة وaktarmak نقل."],
+["«Toplumsal değişim» تعني…",["تغير اجتماعي","تخطيط مالي","نمو سكاني"],"تغير اجتماعي","Toplumsal تعني مجتمعي وdeğişim تعني تغير."]
+]),
+L(80,"B1 proje görevi: araştır, planla ve sun — مهمة مشروع B1: ابحث وخطط واعرض",[
+["proje konusu","موضوع المشروع"],["bilgi toplamak","يجمع المعلومات"],["görev dağılımı","توزيع المهام"],["zaman çizelgesi","جدول زمني"],["kaynakça hazırlamak","يعد قائمة المصادر"],["taslak oluşturmak","يعد مسودة"],["sonuçları sunmak","يعرض النتائج"],["öz değerlendirme yapmak","يجري تقييماً ذاتياً"]
+],[
+["اختر موضوع المشروع وحدد هدفه.","Proje konusunu seç ve amacını belirle."],
+["وزع المهام وفق مهارات أعضاء الفريق.","Görevleri ekip üyelerinin becerilerine göre dağıt."],
+["أعد جدولاً زمنياً واقعياً للمراحل.","Aşamalar için gerçekçi bir zaman çizelgesi hazırla."],
+["في النهاية اعرض النتائج وقيّم أداء الفريق.","Sonunda sonuçları sun ve ekibin performansını değerlendir."]
+],[
+["«Görev dağılımı» تعني…",["توزيع المهام","موضوع المشروع","قائمة المصادر"],"توزيع المهام","Görev تعني مهمة وdağılım توزيع."],
+["«Zaman çizelgesi» تعني…",["جدول زمني","مسودة المشروع","تقرير نهائي"],"جدول زمني","Zaman تعني وقت وçizelge جدول."],
+["كيف تقول «قائمة المصادر»؟",["Kaynakça","Proje konusu","Taslak"],"Kaynakça","Kaynakça هي قائمة المراجع والمصادر."],
+["ما الترتيب الأنسب لإنجاز مشروع؟",["اختيار الموضوع ثم البحث والتخطيط والتنفيذ والعرض","العرض أولاً ثم اختيار الموضوع","توزيع المهام دون تحديد هدف"],"اختيار الموضوع ثم البحث والتخطيط والتنفيذ والعرض","تسلسل المشروع المنطقي يبدأ بتحديد الموضوع والهدف ثم البحث والتخطيط والتنفيذ."]
 ])
 );
 })();
