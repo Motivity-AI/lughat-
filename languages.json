@@ -120,8 +120,23 @@
       "nativeName": "Türkçe",
       "speechLocale": "tr-TR",
       "direction": "ltr",
-      "status": "planned",
-      "levels": []
+      "status": "available",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "courseFiles": {
+        "A1": "tr-a1.js",
+        "A2": "tr-a2.js",
+        "B1": "tr-b1.js",
+        "B2": "tr-b2.js",
+        "C1": "tr-c1.js"
+      },
+      "releaseStage": "beta",
+      "editorialNote": "Structural and runtime validation completed; native-speaker editorial review remains recommended."
     },
     {
       "code": "ar",
