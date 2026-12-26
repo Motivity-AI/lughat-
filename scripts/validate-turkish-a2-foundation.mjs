@@ -25,5 +25,5 @@ for(const [i,lesson] of lessons.entries()){
   assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());
  }
 }
-console.log('PASS — Turkish A2 foundation batch: 70 lessons; '+lessons.reduce((n,x)=>n+x.w.length,0)+' vocabulary items; '+lessons.reduce((n,x)=>n+x.c.length,0)+' explained practice questions.');
-console.log('DRAFT — continue to 100 lessons, validate level coverage and native-speaker review before publication.');
+console.log('PASS — Turkish A2 foundation batch: 100 lessons; '+lessons.reduce((n,x)=>n+x.w.length,0)+' vocabulary items; '+lessons.reduce((n,x)=>n+x.c.length,0)+' explained practice questions.');
+console.log('DRAFT — 100 lessons structurally validated; level coverage and native-speaker review remain required before publication.');
