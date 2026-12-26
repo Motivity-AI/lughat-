@@ -153,6 +153,136 @@ L(30,"B1 kapsamlı okuma, yazma ve konuşma görevi — مهمة قراءة وك
 ["«Metni özetlemek» تعني…",["يلخص النص","يترجم كل كلمة","ينسخ النص"],"يلخص النص","Özetlemek يعني تقديم أهم الأفكار باختصار."],
 ["كيف تقول «عرض شفهي»؟",["Sözlü sunum","Yazılı başvuru","Gizlilik ayarı"],"Sözlü sunum","Sözlü تعني شفهي وsunum تعني عرض."],
 ["ما الذي يجعل الفقرة متماسكة؟",["جمل مترابطة تدعم فكرة واضحة","جمل منفصلة بلا رابط","تكرار العنوان فقط"],"جمل مترابطة تدعم فكرة واضحة","الترابط المنطقي ووحدة الفكرة من خصائص الكتابة الجيدة في B1."]
+]),
+L(31,"Şehir yaşamı ve kentsel dönüşüm — الحياة الحضرية والتطوير العمراني",[
+["kentsel dönüşüm","تطوير عمراني"],["altyapı","بنية تحتية"],["toplu taşıma","نقل عام"],["yeşil alan","مساحة خضراء"],["nüfus yoğunluğu","كثافة سكانية"],["ulaşım ağı","شبكة مواصلات"],["imar planı","مخطط عمراني"],["yaşam kalitesi","جودة الحياة"]
+],[
+["يمكن أن يحسن النقل العام جودة الحياة في المدينة.","Toplu taşıma şehirde yaşam kalitesini artırabilir."],
+["تحتاج الأحياء الجديدة إلى بنية تحتية قوية.","Yeni mahallelerin güçlü bir altyapıya ihtiyacı var."],
+["تؤثر الكثافة السكانية في احتياجات النقل.","Nüfus yoğunluğu ulaşım ihtiyaçlarını etkiliyor."],
+["ينبغي حماية المساحات الخضراء أثناء التطوير العمراني.","Kentsel dönüşüm sırasında yeşil alanlar korunmalı."]
+],[
+["«Altyapı» تعني…",["بنية تحتية","مبنى تاريخي","مساحة تجارية"],"بنية تحتية","Altyapı تشمل الطرق وشبكات المياه والطاقة والخدمات الأساسية."],
+["«Nüfus yoğunluğu» تعني…",["كثافة سكانية","معدل البطالة","جودة الهواء"],"كثافة سكانية","Nüfus تعني السكان وyoğunluk الكثافة."],
+["كيف تقول «نقل عام»؟",["Toplu taşıma","Yeşil alan","İmar planı"],"Toplu taşıma","Toplu تعني جماعي وtaşıma تعني نقل."],
+["«Yaşam kalitesi» تعني…",["جودة الحياة","مخطط البناء","شبكة الطرق"],"جودة الحياة","Kalite تعني جودة وyaşam تعني الحياة."]
+]),
+L(32,"Tüketici hakları ve alışveriş — حقوق المستهلك والتسوق",[
+["tüketici hakkı","حق المستهلك"],["iade koşulları","شروط الإرجاع"],["garanti belgesi","شهادة الضمان"],["ayıplı ürün","منتج معيب"],["ücret iadesi","استرداد المبلغ"],["fatura talep etmek","يطلب فاتورة"],["satış sözleşmesi","عقد بيع"],["müşteri hizmetleri","خدمة العملاء"]
+],[
+["أريد معرفة شروط إرجاع هذا المنتج.","Bu ürünün iade koşullarını öğrenmek istiyorum."],
+["يحق للمستهلك طلب فاتورة.","Tüketicinin fatura talep etme hakkı vardır."],
+["وصل المنتج معيباً، لذلك طلبت استرداد المبلغ.","Ürün ayıplı geldiği için ücret iadesi istedim."],
+["احتفظ بشهادة الضمان طوال مدة الضمان.","Garanti belgesini garanti süresi boyunca sakla."]
+],[
+["«Ayıplı ürün» تعني…",["منتج معيب","منتج مخفض","منتج مستعمل"],"منتج معيب","Ayıplı تعني فيه عيب أو خلل."],
+["«Ücret iadesi» تعني…",["استرداد المبلغ","رسوم التوصيل","دفعة مقدمة"],"استرداد المبلغ","İade تعني إعادة، وücret تعني مبلغاً أو رسماً."],
+["كيف تقول «شروط الإرجاع»؟",["İade koşulları","Satış sözleşmesi","Garanti belgesi"],"İade koşulları","Koşul تعني شرط."],
+["«Müşteri hizmetleri» تعني…",["خدمة العملاء","قسم المحاسبة","مخزن البضائع"],"خدمة العملاء","Müşteri تعني العميل وhizmet تعني خدمة."]
+]),
+L(33,"Bilimsel gelişmeler ve günlük hayat — التطورات العلمية والحياة اليومية",[
+["bilimsel gelişme","تطور علمي"],["araştırma sonucu","نتيجة بحث"],["deney yapmak","يجري تجربة"],["kanıt elde etmek","يحصل على دليل"],["teknolojik yenilik","ابتكار تقني"],["günlük yaşama uyarlamak","يوائم مع الحياة اليومية"],["uzman görüşü","رأي خبير"],["etkisini ölçmek","يقيس تأثيره"]
+],[
+["تؤثر بعض الابتكارات التقنية في حياتنا اليومية.","Bazı teknolojik yenilikler günlük hayatımızı etkiliyor."],
+["توصل الباحثون إلى نتائج مهمة.","Araştırmacılar önemli araştırma sonuçlarına ulaştı."],
+["ينبغي قياس تأثير التقنية قبل تعميمها.","Teknolojinin etkisi yaygınlaştırılmadan önce ölçülmeli."],
+["استند التقرير إلى رأي خبراء مستقلين.","Rapor bağımsız uzman görüşlerine dayandı."]
+],[
+["«Araştırma sonucu» تعني…",["نتيجة بحث","خطة سفر","فاتورة شراء"],"نتيجة بحث","Araştırma تعني بحث وsonuç تعني نتيجة."],
+["«Deney yapmak» تعني…",["يجري تجربة","يكتب ملخصاً","يقدم شكوى"],"يجري تجربة","Deney تعني تجربة علمية."],
+["كيف تقول «ابتكار تقني»؟",["Teknolojik yenilik","Bilimsel sonuç","Uzman görüşü"],"Teknolojik yenilik","Yenilik تعني ابتكاراً أو جديداً."],
+["«Etkisini ölçmek» تعني…",["يقيس تأثيره","يغير عنوانه","يؤجل نشره"],"يقيس تأثيره","Etki تعني تأثير وölçmek تعني يقيس."]
+]),
+L(34,"Beslenme alışkanlıkları ve bilinçli yaşam — العادات الغذائية ونمط الحياة الواعي",[
+["dengeli beslenmek","يتغذى بتوازن"],["besin değeri","قيمة غذائية"],["porsiyon miktarı","حجم الحصة"],["işlenmiş gıda","غذاء معالج"],["alışkanlık edinmek","يكتسب عادة"],["düzenli öğün","وجبة منتظمة"],["etiket bilgisi","معلومات الملصق"],["tüketimi sınırlamak","يحد من الاستهلاك"]
+],[
+["من المفيد قراءة المعلومات الغذائية على الملصق.","Etiketteki besin değerlerini okumak faydalıdır."],
+["أحاول الحد من استهلاك الأطعمة المعالجة.","İşlenmiş gıda tüketimini sınırlamaya çalışıyorum."],
+["يساعد تناول وجبات منتظمة على تنظيم اليوم.","Düzenli öğünler yemek günlük düzeni sağlamaya yardımcı olur."],
+["اكتساب عادات متوازنة يحتاج إلى وقت.","Dengeli alışkanlıklar edinmek zaman gerektirir."]
+],[
+["«Besin değeri» تعني…",["قيمة غذائية","سعر البيع","تاريخ الإنتاج"],"قيمة غذائية","Besin تعني غذاء وdeğer تعني قيمة."],
+["«İşlenmiş gıda» تعني…",["غذاء معالج","غذاء طازج","ماء معدني"],"غذاء معالج","İşlenmiş تعني تمت معالجته."],
+["كيف تقول «يتغذى بتوازن»؟",["Dengeli beslenmek","Tüketimi sınırlamak","Etiket okumak"],"Dengeli beslenmek","Dengeli تعني متوازن وbeslenmek تعني يتغذى."],
+["«Porsiyon miktarı» تعني…",["حجم الحصة","قائمة الطعام","موعد الوجبة"],"حجم الحصة","Porsiyon هي الحصة وmiktar الكمية."]
+]),
+L(35,"Komşuluk ve toplumsal dayanışma — الجيرة والتكافل المجتمعي",[
+["dayanışma","تضامن"],["komşuluk ilişkisi","علاقة الجوار"],["gönüllü çalışma","عمل تطوعي"],["yardım kampanyası","حملة مساعدة"],["ihtiyaç sahibi","محتاج"],["katkıda bulunmak","يساهم"],["ortak etkinlik","نشاط مشترك"],["sosyal bağ","رابطة اجتماعية"]
+],[
+["تساعد الأنشطة المشتركة على تقوية العلاقات بين الجيران.","Ortak etkinlikler komşuluk ilişkilerini güçlendirmeye yardımcı olur."],
+["ساهم كثير من السكان في حملة المساعدة.","Birçok sakin yardım kampanyasına katkıda bulundu."],
+["يشارك الشباب في العمل التطوعي.","Gençler gönüllü çalışmalara katılıyor."],
+["التضامن يقوي الروابط الاجتماعية.","Dayanışma sosyal bağları güçlendirir."]
+],[
+["«Dayanışma» تعني…",["تضامن","منافسة","عزلة"],"تضامن","Dayanışma تعني التعاون والمساندة المتبادلة."],
+["«Gönüllü çalışma» تعني…",["عمل تطوعي","عمل إضافي مدفوع","دوام ليلي"],"عمل تطوعي","Gönüllü تعني طوعي أو متطوع."],
+["«İhtiyaç sahibi» تعني…",["محتاج","متخصص","زائر"],"محتاج","İhtiyaç تعني حاجة وsahibi صاحبها."],
+["كيف تقول «يساهم»؟",["Katkıda bulunmak","Uzaklaşmak","Şikâyet etmek"],"Katkıda bulunmak","Katkı تعني مساهمة."]
+]),
+L(36,"İş başvurusu ve mesleki gelişim — التقدم للوظائف والتطور المهني",[
+["özgeçmiş hazırlamak","يعد سيرة ذاتية"],["iş ilanı","إعلان وظيفة"],["iş görüşmesi","مقابلة عمل"],["mesleki beceri","مهارة مهنية"],["deneyim kazanmak","يكتسب خبرة"],["referans göstermek","يقدم مرجعاً"],["kariyer hedefi","هدف مهني"],["görev tanımı","وصف وظيفي"]
+],[
+["عدلت سيرتي الذاتية وفق متطلبات الوظيفة.","Özgeçmişimi iş ilanının gerekliliklerine göre düzenledim."],
+["تمنح مقابلة العمل فرصة لعرض مهاراتك.","İş görüşmesi becerilerini göstermek için bir fırsat sunar."],
+["أريد اكتساب خبرة في هذا المجال.","Bu alanda deneyim kazanmak istiyorum."],
+["يجب أن يكون وصف الوظيفة واضحاً.","Görev tanımı açık olmalı."]
+],[
+["«Özgeçmiş» تعني…",["سيرة ذاتية","خطاب شكوى","عقد عمل"],"سيرة ذاتية","Özgeçmiş هو ملخص التعليم والخبرة المهنية."],
+["«İş ilanı» تعني…",["إعلان وظيفة","مقابلة عمل","راتب شهري"],"إعلان وظيفة","İlan تعني إعلان."],
+["كيف تقول «يكتسب خبرة»؟",["Deneyim kazanmak","Referans göstermek","Görev vermek"],"Deneyim kazanmak","Deneyim تعني خبرة وkazanmak يكتسب."],
+["«Kariyer hedefi» تعني…",["هدف مهني","وصف وظيفي","مكان العمل"],"هدف مهني","Kariyer تعني مسار مهني وhedef هدف."]
+]),
+L(37,"Hukuk, kurallar ve kamusal sorumluluk — القانون والقواعد والمسؤولية العامة",[
+["yasal düzenleme","تنظيم قانوني"],["hak ve sorumluluk","حق ومسؤولية"],["yürürlüğe girmek","يدخل حيز التنفيذ"],["kurala uymak","يلتزم بالقاعدة"],["başvuru süresi","مدة التقديم"],["resmî belge","وثيقة رسمية"],["itiraz hakkı","حق الاعتراض"],["kamu yararı","المصلحة العامة"]
+],[
+["دخل التنظيم الجديد حيز التنفيذ هذا الشهر.","Yeni düzenleme bu ay yürürlüğe girdi."],
+["لكل شخص حقوق ومسؤوليات.","Herkesin hakları ve sorumlulukları vardır."],
+["يجب الالتزام بالقواعد المشتركة.","Ortak kurallara uymak gerekir."],
+["تحقق من مدة التقديم قبل إرسال الوثائق.","Belgeleri göndermeden önce başvuru süresini kontrol et."]
+],[
+["«Yürürlüğe girmek» تعني…",["يدخل حيز التنفيذ","يقدم اعتراضاً","ينتهي العقد"],"يدخل حيز التنفيذ","تعبير قانوني شائع لبدء سريان قاعدة أو قانون."],
+["«Kamu yararı» تعني…",["المصلحة العامة","المصلحة الشخصية","الرسوم الرسمية"],"المصلحة العامة","Kamu تعني عام وyarar تعني منفعة."],
+["«İtiraz hakkı» تعني…",["حق الاعتراض","حق الملكية","حق الإجازة"],"حق الاعتراض","İtiraz اعتراض وhak حق."],
+["كيف تقول «يلتزم بالقاعدة»؟",["Kurala uymak","Kuralı kaldırmak","Belge düzenlemek"],"Kurala uymak","Uymak تعني يمتثل أو يلتزم."]
+]),
+L(38,"Doğal afetler ve hazırlıklı olmak — الكوارث الطبيعية والاستعداد لها",[
+["doğal afet","كارثة طبيعية"],["acil durum planı","خطة طوارئ"],["tahliye etmek","يُخلي"],["toplanma alanı","منطقة تجمع"],["önceden hazırlık","استعداد مسبق"],["risk değerlendirmesi","تقييم المخاطر"],["güvenli bölge","منطقة آمنة"],["yetkililerden bilgi almak","يحصل على معلومات من الجهات المختصة"]
+],[
+["ينبغي إعداد خطة طوارئ مسبقاً.","Önceden bir acil durum planı hazırlamalıyız."],
+["انتقل السكان إلى منطقة آمنة.","Sakinler güvenli bir bölgeye geçti."],
+["يجب معرفة أقرب منطقة تجمع.","En yakın toplanma alanını bilmek gerekir."],
+["تساعد تقييمات المخاطر على تحسين الاستعداد.","Risk değerlendirmeleri hazırlığı geliştirmeye yardımcı olur."]
+],[
+["«Tahliye etmek» تعني…",["يُخلي","يُصلح","يُعلن"],"يُخلي","Tahliye تعني إخلاء المكان."],
+["«Toplanma alanı» تعني…",["منطقة تجمع","مركز تسوق","موقف سيارات"],"منطقة تجمع","Toplanma تعني تجمع وalan مساحة."],
+["كيف تقول «خطة طوارئ»؟",["Acil durum planı","Güvenli bölge","Risk değerlendirmesi"],"Acil durum planı","Acil durum تعني حالة طارئة."],
+["«Önceden hazırlık» تعني…",["استعداد مسبق","تأخير غير متوقع","إجراء لاحق"],"استعداد مسبق","Önceden تعني مسبقاً وhazırlık استعداد."]
+]),
+L(39,"Edebiyat, film ve eleştiri — الأدب والسينما والنقد",[
+["ana karakter","الشخصية الرئيسية"],["konu örgüsü","حبكة القصة"],["yönetmenin bakış açısı","وجهة نظر المخرج"],["eleştiri yazısı","مقال نقدي"],["izleyici üzerinde etki","تأثير في المشاهد"],["anlatım biçimi","أسلوب السرد"],["uyarlama","اقتباس / تحويل"],["kişisel yorum","رأي شخصي"]
+],[
+["كانت الشخصية الرئيسية مقنعة في الفيلم.","Ana karakter filmde inandırıcıydı."],
+["أعجبني أسلوب السرد أكثر من الحبكة نفسها.","Anlatım biçimini olay örgüsünden daha çok beğendim."],
+["يعكس الفيلم وجهة نظر المخرج تجاه المجتمع.","Film, yönetmenin topluma bakış açısını yansıtıyor."],
+["كتبت مقالاً نقدياً عن الرواية.","Roman hakkında bir eleştiri yazısı yazdım."]
+],[
+["«Ana karakter» تعني…",["الشخصية الرئيسية","كاتب السيناريو","المشاهد"],"الشخصية الرئيسية","Karakter تعني شخصية وana تعني رئيسي."],
+["«Uyarlama» تعني…",["اقتباس أو تحويل","تذكرة عرض","مراجعة حجز"],"اقتباس أو تحويل","Uyarlama هي نقل عمل إلى شكل أو وسيط آخر."],
+["كيف تقول «مقال نقدي»؟",["Eleştiri yazısı","Kişisel yorum","Konu örgüsü"],"Eleştiri yazısı","Eleştiri تعني نقد وyazı تعني كتابة أو مقال."],
+["«Anlatım biçimi» تعني…",["أسلوب السرد","مكان التصوير","مدة الفيلم"],"أسلوب السرد","Anlatım طريقة التعبير وbiçim شكل."]
+]),
+L(40,"B1 tartışma ve proje sunumu — مناقشة وعرض مشروع بمستوى B1",[
+["sunumun amacı","هدف العرض"],["dinleyici kitlesi","الجمهور المستمع"],["önemli noktaları vurgulamak","يبرز النقاط المهمة"],["soru yöneltmek","يطرح سؤالاً"],["görüş ayrılığı","اختلاف في الرأي"],["öneriyi gerekçelendirmek","يبرر الاقتراح"],["geri bildirim değerlendirmek","يقيم الملاحظات"],["sonuçları paylaşmak","يشارك النتائج"]
+],[
+["ابدأ العرض بتوضيح هدف المشروع.","Sunuma projenin amacını açıklayarak başla."],
+["ينبغي إبراز النقاط المهمة بوضوح.","Önemli noktalar açıkça vurgulanmalı."],
+["اطرح سؤالاً إذا كانت هناك نقطة غير واضحة.","Anlaşılmayan bir nokta varsa soru yönelt."],
+["قيّم الملاحظات قبل تعديل الخطة.","Planı değiştirmeden önce geri bildirimleri değerlendir."]
+],[
+["«Dinleyici kitlesi» تعني…",["الجمهور المستمع","فريق المشروع","لجنة التوظيف"],"الجمهور المستمع","Dinleyici هو المستمع وkitle مجموعة."],
+["«Vurgulamak» تعني…",["يبرز أو يؤكد","يخفي","يؤجل"],"يبرز أو يؤكد","Vurgulamak يعني جعل نقطة أكثر وضوحاً وأهمية."],
+["كيف تقول «يبرر الاقتراح»؟",["Öneriyi gerekçelendirmek","Sonuçları paylaşmak","Soru yöneltmek"],"Öneriyi gerekçelendirmek","Gerekçe تعني مبرر وgerekçelendirmek يوضح المبررات."],
+["ما الترتيب الأنسب لعرض مشروع؟",["الهدف ثم النقاط والأدلة ثم النتائج","النتائج دون شرح","الأسئلة قبل معرفة الموضوع"],"الهدف ثم النقاط والأدلة ثم النتائج","التنظيم الواضح يساعد الجمهور على متابعة الفكرة."]
 ])
 );
 })();
