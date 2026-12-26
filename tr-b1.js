@@ -803,6 +803,136 @@ L(80,"B1 proje görevi: araştır, planla ve sun — مهمة مشروع B1: ا�
 ["«Zaman çizelgesi» تعني…",["جدول زمني","مسودة المشروع","تقرير نهائي"],"جدول زمني","Zaman تعني وقت وçizelge جدول."],
 ["كيف تقول «قائمة المصادر»؟",["Kaynakça","Proje konusu","Taslak"],"Kaynakça","Kaynakça هي قائمة المراجع والمصادر."],
 ["ما الترتيب الأنسب لإنجاز مشروع؟",["اختيار الموضوع ثم البحث والتخطيط والتنفيذ والعرض","العرض أولاً ثم اختيار الموضوع","توزيع المهام دون تحديد هدف"],"اختيار الموضوع ثم البحث والتخطيط والتنفيذ والعرض","تسلسل المشروع المنطقي يبدأ بتحديد الموضوع والهدف ثم البحث والتخطيط والتنفيذ."]
+]),
+L(81,"Sağlık hizmetleri ve hasta hakları — الخدمات الصحية وحقوق المرضى",[
+["sağlık hizmeti","خدمة صحية"],["hasta hakları","حقوق المرضى"],["randevu almak","يحجز موعداً"],["muayene olmak","يخضع للفحص"],["tıbbi geçmiş","تاريخ طبي"],["reçeteli ilaç","دواء بوصفة"],["önleyici sağlık","الصحة الوقائية"],["uzman görüşü","رأي مختص"]
+],[
+["احجز موعداً قبل زيارة الطبيب.","Doktora gitmeden önce randevu al."],
+["من المهم إبلاغ الطبيب بتاريخك الطبي.","Doktora tıbbi geçmişini anlatmak önemlidir."],
+["تساعد الفحوص الوقائية على اكتشاف بعض المشكلات مبكراً.","Önleyici sağlık kontrolleri bazı sorunları erken fark etmeye yardımcı olur."],
+["يمكن للمريض طلب رأي مختص آخر.","Hasta başka bir uzmanın görüşünü isteyebilir."]
+],[
+["«Hasta hakları» تعني…",["حقوق المرضى","واجبات الطبيب","تكاليف العلاج"],"حقوق المرضى","Hasta تعني مريض وhaklar حقوق."],
+["«Randevu almak» تعني…",["يحجز موعداً","يلغي العلاج","يكتب وصفة"],"يحجز موعداً","Randevu موعد وalmak أخذ أو حجز."],
+["كيف تقول «تاريخ طبي»؟",["Tıbbi geçmiş","Uzman görüşü","Sağlık hizmeti"],"Tıbbi geçmiş","Tıbbi تعني طبي وgeçmiş تعني ماضٍ."],
+["«Önleyici sağlık» تشير إلى…",["الصحة الوقائية","العلاج الطارئ","التأمين الصحي"],"الصحة الوقائية","Önleyici تعني وقائي."]
+]),
+L(82,"Eğitim, öğrenme stratejileri ve geri bildirim — التعليم واستراتيجيات التعلم والتغذية الراجعة",[
+["öğrenme hedefi","هدف التعلم"],["çalışma yöntemi","طريقة الدراسة"],["geri bildirim","تغذية راجعة"],["öz güven","ثقة بالنفس"],["ilerlemeyi ölçmek","يقيس التقدم"],["öğrenme süreci","عملية التعلم"],["eksik yön","جانب يحتاج إلى تحسين"],["başarı ölçütü","معيار النجاح"]
+],[
+["حدد هدفاً واضحاً لكل أسبوع.","Her hafta için açık bir öğrenme hedefi belirle."],
+["تساعد التغذية الراجعة على تحسين الأداء.","Geri bildirim performansı geliştirmeye yardımcı olur."],
+["يمكن قياس التقدم بمراجعة النتائج بانتظام.","İlerleme, sonuçları düzenli olarak gözden geçirerek ölçülebilir."],
+["الثقة بالنفس تزداد مع الممارسة المستمرة.","Düzenli pratikle öz güven artar."]
+],[
+["«Geri bildirim» تعني…",["تغذية راجعة","خطة دراسية","اختبار نهائي"],"تغذية راجعة","Geri bildirim هو إبداء ملاحظات تساعد على التطور."],
+["«Öğrenme hedefi» تعني…",["هدف التعلم","وقت الاستراحة","نتيجة الامتحان"],"هدف التعلم","Öğrenme تعني تعلم وhedef هدف."],
+["كيف تقول «يقيس التقدم»؟",["İlerlemeyi ölçmek","Çalışma yöntemi","Öz güven"],"İlerlemeyi ölçmek","İlerleme تقدم وölçmek قياس."],
+["«Eksik yön» تعني…",["جانب يحتاج إلى تحسين","نقطة قوة","خطة مستقبلية"],"جانب يحتاج إلى تحسين","Eksik تعني ناقص وyön جانب."]
+]),
+L(83,"Şehir yaşamı, ulaşım ve erişilebilirlik — الحياة الحضرية والنقل وإمكانية الوصول",[
+["toplu taşıma","النقل العام"],["trafik yoğunluğu","كثافة المرور"],["yaya yolu","مسار المشاة"],["erişilebilirlik","إمكانية الوصول"],["bisiklet yolu","مسار الدراجات"],["altyapı yatırımı","استثمار البنية التحتية"],["ulaşım ağı","شبكة النقل"],["şehir planlaması","التخطيط الحضري"]
+],[
+["يساعد النقل العام على تقليل الازدحام.","Toplu taşıma trafik yoğunluğunu azaltmaya yardımcı olur."],
+["ينبغي أن تكون المباني العامة متاحة للجميع.","Kamu binaları herkes için erişilebilir olmalıdır."],
+["تحتاج المدينة إلى مسارات آمنة للمشاة والدراجات.","Şehrin güvenli yaya ve bisiklet yollarına ihtiyacı var."],
+["تؤثر استثمارات البنية التحتية في جودة الحياة.","Altyapı yatırımları yaşam kalitesini etkiler."]
+],[
+["«Toplu taşıma» تعني…",["النقل العام","النقل البحري","النقل الخاص"],"النقل العام","Toplu تعني جماعي وtaşıma نقل."],
+["«Erişilebilirlik» تعني…",["إمكانية الوصول","كثافة المرور","سرعة المركبة"],"إمكانية الوصول","Erişilebilir تعني يمكن الوصول إليه."],
+["كيف تقول «التخطيط الحضري»؟",["Şehir planlaması","Ulaşım ağı","Yaya yolu"],"Şehir planlaması","Şehir مدينة وplanlama تخطيط."],
+["«Bisiklet yolu» تعني…",["مسار الدراجات","موقف الحافلات","طريق سريع"],"مسار الدراجات","Bisiklet دراجة وyol طريق."]
+]),
+L(84,"Kültürel etkinlikler ve toplumsal katılım — الفعاليات الثقافية والمشاركة المجتمعية",[
+["kültürel etkinlik","فعالية ثقافية"],["gönüllü katılım","مشاركة تطوعية"],["sergi açmak","يقيم معرضاً"],["yerel sanatçı","فنان محلي"],["toplum merkezi","مركز مجتمعي"],["katılım oranı","نسبة المشاركة"],["ortak etkinlik","فعالية مشتركة"],["kültürel miras","تراث ثقافي"]
+],[
+["ينظم المركز المجتمعي فعالية ثقافية كل شهر.","Toplum merkezi her ay kültürel bir etkinlik düzenliyor."],
+["تمنح المعارض الفنانين المحليين فرصة لعرض أعمالهم.","Sergiler yerel sanatçılara eserlerini tanıtma fırsatı verir."],
+["تزيد المشاركة التطوعية من الترابط بين السكان.","Gönüllü katılım sakinler arasındaki dayanışmayı artırır."],
+["يساعد الحفاظ على التراث الثقافي الأجيال القادمة.","Kültürel mirası korumak gelecek kuşaklara yardımcı olur."]
+],[
+["«Kültürel miras» تعني…",["تراث ثقافي","مركز تجاري","نشاط رياضي"],"تراث ثقافي","Kültürel ثقافي وmiras تراث."],
+["«Gönüllü katılım» تعني…",["مشاركة تطوعية","مشاركة إجبارية","منافسة رسمية"],"مشاركة تطوعية","Gönüllü تعني تطوعي وkatılım مشاركة."],
+["كيف تقول «فنان محلي»؟",["Yerel sanatçı","Toplum merkezi","Ortak etkinlik"],"Yerel sanatçı","Yerel محلي وsanatçı فنان."],
+["«Katılım oranı» تعني…",["نسبة المشاركة","موعد الفعالية","تكلفة المعرض"],"نسبة المشاركة","Oran تعني نسبة."]
+]),
+L(85,"Tüketici davranışları ve bilinçli alışveriş — سلوك المستهلك والتسوق الواعي",[
+["bilinçli tüketim","استهلاك واعٍ"],["ürün etiketi","ملصق المنتج"],["garanti süresi","مدة الضمان"],["iade koşulu","شروط الإرجاع"],["fiyat-performans","السعر مقابل الأداء"],["ihtiyaç listesi","قائمة الاحتياجات"],["reklam etkisi","تأثير الإعلان"],["alışveriş tercihi","تفضيل التسوق"]
+],[
+["اقرأ ملصق المنتج قبل شرائه.","Ürünü satın almadan önce etiketini oku."],
+["تحقق من شروط الإرجاع ومدة الضمان.","İade koşullarını ve garanti süresini kontrol et."],
+["لا تجعل الإعلان وحده يحدد قرار الشراء.","Satın alma kararını yalnızca reklamın belirlemesine izin verme."],
+["تساعد قائمة الاحتياجات على تجنب الإنفاق غير الضروري.","İhtiyaç listesi gereksiz harcamaları önlemeye yardımcı olur."]
+],[
+["«Bilinçli tüketim» تعني…",["استهلاك واعٍ","استهلاك سريع","إنتاج صناعي"],"استهلاك واعٍ","Bilinçli تعني واعٍ وtüketim استهلاك."],
+["«Garanti süresi» تعني…",["مدة الضمان","سعر المنتج","تاريخ الشراء"],"مدة الضمان","Garanti ضمان وsüre مدة."],
+["كيف تقول «شروط الإرجاع»؟",["İade koşulu","Ürün etiketi","Reklam etkisi"],"İade koşulu","İade تعني إرجاع وkoşul شرط."],
+["«Gereksiz harcamalar» تعني…",["نفقات غير ضرورية","مشتريات أساسية","مدخرات شهرية"],"نفقات غير ضرورية","Gereksiz تعني غير ضروري وharcama إنفاق."]
+]),
+L(86,"İş görüşmesi ve kariyer gelişimi — مقابلة العمل والتطور المهني",[
+["iş görüşmesi","مقابلة عمل"],["kariyer hedefi","هدف مهني"],["iş deneyimi","خبرة عملية"],["güçlü yön","نقطة قوة"],["gelişim alanı","مجال للتطوير"],["başvuru mektubu","خطاب تقديم"],["referans göstermek","يقدم مرجعاً"],["mesleki beceri","مهارة مهنية"]
+],[
+["استعد لمقابلة العمل بمراجعة خبراتك.","İş görüşmesine deneyimlerini gözden geçirerek hazırlan."],
+["اشرح نقاط قوتك بأمثلة واقعية.","Güçlü yönlerini gerçek örneklerle açıkla."],
+["حدد مجالاً مهنياً ترغب في تطويره.","Geliştirmek istediğin bir mesleki alan belirle."],
+["يمكن أن يوضح خطاب التقديم سبب اهتمامك بالوظيفة.","Başvuru mektubu işle neden ilgilendiğini açıklayabilir."]
+],[
+["«İş deneyimi» تعني…",["خبرة عملية","مقابلة عمل","راتب أساسي"],"خبرة عملية","İş عمل وdeneyim خبرة."],
+["«Kariyer hedefi» تعني…",["هدف مهني","جدول دوام","مسمى وظيفي"],"هدف مهني","Kariyer تعني مسار مهني وhedef هدف."],
+["كيف تقول «نقطة قوة»؟",["Güçlü yön","Gelişim alanı","Başvuru mektubu"],"Güçlü yön","Güçlü تعني قوي وyön جانب."],
+["«Mesleki beceri» تعني…",["مهارة مهنية","هواية شخصية","خطة سفر"],"مهارة مهنية","Mesleki تعني مهني وbeceri مهارة."]
+]),
+L(87,"Bilimsel düşünme ve problem çözme — التفكير العلمي وحل المشكلات",[
+["bilimsel yöntem","منهج علمي"],["hipotez kurmak","يضع فرضية"],["veri toplamak","يجمع بيانات"],["sonuç çıkarmak","يستخلص نتيجة"],["problemi tanımlamak","يحدد المشكلة"],["çözüm önermek","يقترح حلاً"],["kanıta dayanmak","يستند إلى دليل"],["deney yapmak","يجري تجربة"]
+],[
+["ابدأ بتحديد المشكلة بوضوح.","Problemi açıkça tanımlayarak başla."],
+["اختبر الفرضية بجمع البيانات المناسبة.","Uygun verileri toplayarak hipotezi test et."],
+["ينبغي أن تستند النتيجة إلى الأدلة.","Sonuç kanıtlara dayanmalıdır."],
+["قد تساعد تجربة بسيطة على مقارنة الحلول.","Basit bir deney çözümleri karşılaştırmaya yardımcı olabilir."]
+],[
+["«Bilimsel yöntem» تعني…",["منهج علمي","رأي شخصي","خطة تسويقية"],"منهج علمي","Bilimsel تعني علمي وyöntem منهج."],
+["«Hipotez kurmak» تعني…",["يضع فرضية","يكتب تقريراً","يعرض نتيجة"],"يضع فرضية","Hipotez فرضية وkurmak وضع أو صياغة."],
+["كيف تقول «يجمع بيانات»؟",["Veri toplamak","Deney yapmak","Çözüm önermek"],"Veri toplamak","Veri بيانات وtoplamak جمع."],
+["«Kanıta dayanmak» تعني…",["يستند إلى دليل","يتجاهل النتائج","يغير السؤال"],"يستند إلى دليل","Kanıt دليل وdayanmak يستند."]
+]),
+L(88,"Duyguları ifade etmek ve empati — التعبير عن المشاعر والتعاطف",[
+["duygularını ifade etmek","يعبر عن مشاعره"],["empati kurmak","يتعاطف"],["anlayış göstermek","يبدي تفهماً"],["endişe duymak","يشعر بالقلق"],["hayal kırıklığı","خيبة أمل"],["destek olmak","يدعم"],["kendini sakinleştirmek","يهدئ نفسه"],["açık iletişim","تواصل صريح"]
+],[
+["حاول التعبير عن مشاعرك بهدوء.","Duygularını sakin bir şekilde ifade etmeye çalış."],
+["يساعد التعاطف على فهم تجربة الآخرين.","Empati kurmak başkalarının deneyimlerini anlamaya yardımcı olur."],
+["أبدى المدير تفهماً لظروف الموظف.","Yönetici çalışanın koşullarına anlayış gösterdi."],
+["يمكن للتواصل الصريح أن يقلل سوء الفهم.","Açık iletişim yanlış anlamaları azaltabilir."]
+],[
+["«Empati kurmak» تعني…",["يتعاطف","يتنافس","يعترض"],"يتعاطف","Empati تعني التعاطف وkurmak إقامة أو بناء."],
+["«Hayal kırıklığı» تعني…",["خيبة أمل","فرحة كبيرة","قرار مفاجئ"],"خيبة أمل","تعبير تركي شائع عن خيبة الأمل."],
+["كيف تقول «يبدي تفهماً»؟",["Anlayış göstermek","Endişe duymak","Destek olmak"],"Anlayış göstermek","Anlayış تعني تفهم وgöstermek إظهار."],
+["«Açık iletişim» تعني…",["تواصل صريح","رسالة مجهولة","نقاش سري"],"تواصل صريح","Açık تعني واضح أو صريح وiletişim تواصل."]
+]),
+L(89,"Gelecek planları ve olasılıklar — خطط المستقبل والاحتمالات",[
+["gelecek planı","خطة مستقبلية"],["olasılık belirtmek","يعبر عن احتمال"],["hedefe ulaşmak","يحقق الهدف"],["ön koşul","شرط مسبق"],["risk almak","يخاطر"],["planı gözden geçirmek","يراجع الخطة"],["uzun vadeli","طويل الأمد"],["kısa vadeli","قصير الأمد"]
+],[
+["قد تتغير خطط المستقبل مع اكتساب خبرة جديدة.","Yeni deneyimler kazandıkça gelecek planları değişebilir."],
+["راجع خطتك إذا تغيرت الظروف.","Koşullar değişirse planını gözden geçir."],
+["يتطلب تحقيق الهدف وقتاً وجهداً.","Hedefe ulaşmak zaman ve çaba gerektirir."],
+["فكر في المخاطر قبل اتخاذ قرار طويل الأمد.","Uzun vadeli bir karar vermeden önce riskleri düşün."]
+],[
+["«Uzun vadeli» تعني…",["طويل الأمد","قصير الأمد","غير مؤكد"],"طويل الأمد","Uzun طويل وvade مدة."],
+["«Hedefe ulaşmak» تعني…",["يحقق الهدف","يغير المكان","يؤجل القرار"],"يحقق الهدف","Hedef هدف وulaşmak الوصول."],
+["كيف تقول «شرط مسبق»؟",["Ön koşul","Risk almak","Gelecek planı"],"Ön koşul","Ön تعني سابق وkoşul شرط."],
+["«Planı gözden geçirmek» تعني…",["يراجع الخطة","ينسى الخطة","ينفذ الخطة فوراً"],"يراجع الخطة","Gözden geçirmek تعبير يعني المراجعة وإعادة النظر."]
+]),
+L(90,"B1 değerlendirme görevi: tartışma ve çözüm önerisi — مهمة تقييم B1: نقاش واقتراح حل",[
+["durumu özetlemek","يلخص الموقف"],["sorunu analiz etmek","يحلل المشكلة"],["farklı seçenekler","خيارات مختلفة"],["gerekçe sunmak","يقدم مبرراً"],["öncelik belirlemek","يحدد الأولوية"],["uzlaşmaya varmak","يتوصل إلى توافق"],["uygulanabilir öneri","اقتراح قابل للتطبيق"],["sonuçları değerlendirmek","يقيّم النتائج"]
+],[
+["لخص الموقف قبل مناقشة الحلول.","Çözümleri tartışmadan önce durumu özetle."],
+["حلل المشكلة وحدد أسبابها المحتملة.","Sorunu analiz et ve olası nedenlerini belirle."],
+["قدم اقتراحاً قابلاً للتطبيق مع تبرير واضح.","Açık bir gerekçeyle uygulanabilir bir öneri sun."],
+["بعد التنفيذ، قيّم النتائج وحدد ما يمكن تحسينه.","Uygulamadan sonra sonuçları değerlendir ve nelerin geliştirilebileceğini belirle."]
+],[
+["«Durumu özetlemek» تعني…",["يلخص الموقف","يغير الموضوع","يؤجل النقاش"],"يلخص الموقف","Durum موقف وözetlemek تلخيص."],
+["«Öncelik belirlemek» تعني…",["يحدد الأولوية","يقدم اعتذاراً","يختار عنواناً"],"يحدد الأولوية","Öncelik أولوية وbelirlemek تحديد."],
+["كيف تقول «اقتراح قابل للتطبيق»؟",["Uygulanabilir öneri","Farklı seçenekler","Gerekçe sunmak"],"Uygulanabilir öneri","Uygulanabilir تعني قابل للتطبيق وöneri اقتراح."],
+["ما الخطوة المنطقية بعد تنفيذ الحل؟",["تقييم النتائج","تجاهل الأثر","إعادة تعريف المشكلة دون مراجعة"],"تقييم النتائج","تقييم النتائج يوضح أثر الحل وما يحتاج إلى تحسين."]
 ])
 );
 })();
