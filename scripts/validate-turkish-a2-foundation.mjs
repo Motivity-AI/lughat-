@@ -7,7 +7,7 @@ const sandbox={window:{}};
 vm.runInNewContext(source,sandbox,{timeout:3000});
 const lessons=sandbox.window.LESSONS_A2;
 assert.ok(Array.isArray(lessons),'Turkish A2 must register LESSONS_A2');
-assert.equal(lessons.length,90,'A2 foundation batch must contain 90 lessons');
+assert.equal(lessons.length,100,'A2 foundation batch must contain 100 lessons');
 const ids=new Set();
 for(const [i,lesson] of lessons.entries()){
  assert.equal(lesson.id,'tr-a2-'+String(i+1).padStart(3,'0'));
