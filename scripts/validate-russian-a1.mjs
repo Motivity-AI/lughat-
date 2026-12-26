@@ -7,7 +7,7 @@ const sandbox={window:{}};
 vm.runInNewContext(source,sandbox,{timeout:3000});
 const lessons=sandbox.window.LESSONS_A1;
 assert.ok(Array.isArray(lessons),'Russian A1 must register LESSONS_A1');
-assert.equal(lessons.length,20,'Russian A1 starter batch must contain 20 lessons');
+assert.equal(lessons.length,30,'Russian A1 starter batch must contain 30 lessons');
 const ids=new Set();
 for(const [i,lesson] of lessons.entries()){
  assert.equal(lesson.id,'ru-a1-'+String(i+1).padStart(3,'0'));
@@ -20,5 +20,5 @@ for(const [i,lesson] of lessons.entries()){
  for(const pair of lesson.s)assert.ok(/[\u0600-\u06FF]/.test(pair[0])&&/[\u0400-\u04FF]/.test(pair[1]),lesson.id+': examples must be Arabic-first and Russian-second');
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
-console.log('PASS — Russian A1 starter: 20 lessons, 160 vocabulary items, 80 bilingual examples, 80 explained questions.');
+console.log('PASS — Russian A1 starter: 30 lessons, 240 vocabulary items, 120 bilingual examples, 120 explained questions.');
 console.log('DRAFT — expand to 100 lessons and complete native-speaker review before publication.');
