@@ -933,6 +933,136 @@ L(90,"B1 değerlendirme görevi: tartışma ve çözüm önerisi — مهمة ت
 ["«Öncelik belirlemek» تعني…",["يحدد الأولوية","يقدم اعتذاراً","يختار عنواناً"],"يحدد الأولوية","Öncelik أولوية وbelirlemek تحديد."],
 ["كيف تقول «اقتراح قابل للتطبيق»؟",["Uygulanabilir öneri","Farklı seçenekler","Gerekçe sunmak"],"Uygulanabilir öneri","Uygulanabilir تعني قابل للتطبيق وöneri اقتراح."],
 ["ما الخطوة المنطقية بعد تنفيذ الحل؟",["تقييم النتائج","تجاهل الأثر","إعادة تعريف المشكلة دون مراجعة"],"تقييم النتائج","تقييم النتائج يوضح أثر الحل وما يحتاج إلى تحسين."]
+]),
+L(91,"Çevre koruma ve atık yönetimi — حماية البيئة وإدارة النفايات",[
+["atık yönetimi","إدارة النفايات"],["geri dönüşüm","إعادة التدوير"],["doğal kaynak","مورد طبيعي"],["su tasarrufu","ترشيد المياه"],["enerji tüketimi","استهلاك الطاقة"],["çevre kirliliği","التلوث البيئي"],["yeniden kullanmak","يعيد الاستخدام"],["sürdürülebilir yaşam","حياة مستدامة"]
+],[
+["يساعد فرز النفايات على تسهيل إعادة التدوير.","Atıkları ayırmak geri dönüşümü kolaylaştırır."],
+["ينبغي استخدام المياه بطريقة مسؤولة.","Su kaynakları sorumlu bir şekilde kullanılmalıdır."],
+["يمكن إعادة استخدام بعض المواد بدلاً من رميها.","Bazı malzemeler atılmak yerine yeniden kullanılabilir."],
+["تؤثر عاداتنا اليومية في البيئة.","Günlük alışkanlıklarımız çevreyi etkiler."]
+],[
+["«Atık yönetimi» تعني…",["إدارة النفايات","إنتاج الطاقة","حماية التراث"],"إدارة النفايات","Atık نفايات وyönetim إدارة."],
+["«Su tasarrufu» تعني…",["ترشيد المياه","تلوث المياه","شبكة الصرف"],"ترشيد المياه","Tasarruf تعني توفير أو ترشيد."],
+["كيف تقول «مورد طبيعي»؟",["Doğal kaynak","Enerji tüketimi","Çevre kirliliği"],"Doğal kaynak","Doğal طبيعي وkaynak مورد."],
+["«Yeniden kullanmak» تعني…",["يعيد الاستخدام","يستهلك الطاقة","يفرز النفايات"],"يعيد الاستخدام","Yeniden مرة أخرى وkullanmak استخدام."]
+]),
+L(92,"Medya okuryazarlığı ve dijital güvenlik — الثقافة الإعلامية والأمان الرقمي",[
+["medya okuryazarlığı","الثقافة الإعلامية"],["güvenilir kaynak","مصدر موثوق"],["yanlış bilgi","معلومات مضللة"],["kişisel veri","بيانات شخصية"],["gizlilik ayarı","إعدادات الخصوصية"],["şifre oluşturmak","ينشئ كلمة مرور"],["kaynağı doğrulamak","يتحقق من المصدر"],["dijital iz","أثر رقمي"]
+],[
+["تحقق من المصدر قبل مشاركة الخبر.","Haberi paylaşmadan önce kaynağı doğrula."],
+["لا تنشر بياناتك الشخصية في مواقع غير موثوقة.","Kişisel verilerini güvenilir olmayan sitelerde paylaşma."],
+["تساعد كلمة المرور القوية على حماية الحساب.","Güçlü bir şifre hesabı korumaya yardımcı olur."],
+["قد يبقى الأثر الرقمي لفترة طويلة.","Dijital iz uzun süre kalabilir."]
+],[
+["«Güvenilir kaynak» تعني…",["مصدر موثوق","خبر عاجل","إعلان تجاري"],"مصدر موثوق","Güvenilir موثوق وkaynak مصدر."],
+["«Kişisel veri» تعني…",["بيانات شخصية","معلومات عامة","كلمة مرور مؤقتة"],"بيانات شخصية","Kişisel شخصية وveri بيانات."],
+["كيف تقول «يتحقق من المصدر»؟",["Kaynağı doğrulamak","Şifre oluşturmak","Dijital iz"],"Kaynağı doğrulamak","Kaynak مصدر وdoğrulamak التحقق."],
+["«Gizlilik ayarı» تعني…",["إعدادات الخصوصية","سجل البحث","سرعة الإنترنت"],"إعدادات الخصوصية","Gizlilik خصوصية وayar إعداد."]
+]),
+L(93,"Toplantı yönetimi ve ekip çalışması — إدارة الاجتماعات والعمل الجماعي",[
+["gündem hazırlamak","يعد جدول الأعمال"],["toplantıyı yönetmek","يدير الاجتماع"],["söz almak","يأخذ الكلمة"],["fikir alışverişi","تبادل الأفكار"],["görev dağılımı","توزيع المهام"],["karar vermek","يتخذ قراراً"],["toplantı tutanağı","محضر الاجتماع"],["iş birliği yapmak","يتعاون"]
+],[
+["أرسل جدول الأعمال قبل الاجتماع.","Toplantıdan önce gündemi gönder."],
+["ينبغي أن يحصل كل مشارك على فرصة للتحدث.","Her katılımcı konuşma fırsatı bulmalıdır."],
+["يساعد توزيع المهام الواضح على تجنب الالتباس.","Açık görev dağılımı karışıklığı önlemeye yardımcı olur."],
+["اكتب القرارات المهمة في محضر الاجتماع.","Önemli kararları toplantı tutanağına yaz."]
+],[
+["«Gündem hazırlamak» تعني…",["يعد جدول الأعمال","يلغي الاجتماع","يكتب تقريراً مالياً"],"يعد جدول الأعمال","Gündem جدول أعمال وhazırlamak إعداد."],
+["«Söz almak» تعني…",["يأخذ الكلمة","يعتذر عن الحضور","يؤجل القرار"],"يأخذ الكلمة","Söz كلمة وalmak أخذ."],
+["كيف تقول «توزيع المهام»؟",["Görev dağılımı","Fikir alışverişi","Toplantı tutanağı"],"Görev dağılımı","Görev مهمة وdağılım توزيع."],
+["«İş birliği yapmak» تعني…",["يتعاون","ينافس","ينسحب"],"يتعاون","İş عمل وbirlik تعاون."]
+]),
+L(94,"Konut, kira ve komşuluk ilişkileri — السكن والإيجار وعلاقات الجوار",[
+["kira sözleşmesi","عقد إيجار"],["depozito ödemek","يدفع تأميناً"],["aidat ücreti","رسوم الخدمات المشتركة"],["ev sahibi","مالك العقار"],["kiracı","مستأجر"],["bakım masrafı","تكلفة الصيانة"],["komşuluk ilişkisi","علاقة الجوار"],["taşınma süreci","إجراءات الانتقال"]
+],[
+["اقرأ عقد الإيجار بعناية قبل توقيعه.","Kira sözleşmesini imzalamadan önce dikkatlice oku."],
+["اتفق مع المالك على مسؤوليات الصيانة.","Bakım sorumlulukları konusunda ev sahibiyle anlaş."],
+["تساعد العلاقات الجيدة بين الجيران على حل الخلافات.","İyi komşuluk ilişkileri anlaşmazlıkları çözmeye yardımcı olur."],
+["خطط لإجراءات الانتقال قبل الموعد بوقت كافٍ.","Taşınma sürecini tarihten yeterince önce planla."]
+],[
+["«Kira sözleşmesi» تعني…",["عقد إيجار","فاتورة كهرباء","سند ملكية"],"عقد إيجار","Kira إيجار وsözleşme عقد."],
+["«Kiracı» تعني…",["مستأجر","مالك","وسيط عقاري"],"مستأجر","Kiracı هو الشخص الذي يستأجر العقار."],
+["كيف تقول «تكلفة الصيانة»؟",["Bakım masrafı","Depozito ödemek","Aidat ücreti"],"Bakım masrafı","Bakım صيانة وmasraf تكلفة."],
+["«Komşuluk ilişkisi» تعني…",["علاقة الجوار","إجراءات الانتقال","قواعد البناء"],"علاقة الجوار","Komşuluk تعني الجوار وilişki علاقة."]
+]),
+L(95,"Kültürler arası iletişim ve farklılıklar — التواصل بين الثقافات والاختلافات",[
+["kültürel farklılık","اختلاف ثقافي"],["iletişim tarzı","أسلوب التواصل"],["ön yargı","حكم مسبق"],["saygı göstermek","يبدي احتراماً"],["yanlış anlaşılma","سوء فهم"],["ortak değer","قيمة مشتركة"],["bakış açısı","وجهة نظر"],["uyum sağlamak","يتكيف"]
+],[
+["قد تختلف أساليب التواصل من ثقافة إلى أخرى.","İletişim tarzları bir kültürden diğerine farklılık gösterebilir."],
+["حاول فهم وجهة نظر الشخص الآخر.","Diğer kişinin bakış açısını anlamaya çalış."],
+["يساعد الاحترام المتبادل على تجنب سوء الفهم.","Karşılıklı saygı yanlış anlaşılmaları önlemeye yardımcı olur."],
+["لا تصدر حكماً مسبقاً قبل معرفة الظروف.","Koşulları öğrenmeden ön yargıda bulunma."]
+],[
+["«Kültürel farklılık» تعني…",["اختلاف ثقافي","قيمة اقتصادية","لغة رسمية"],"اختلاف ثقافي","Kültürel ثقافي وfarklılık اختلاف."],
+["«Ön yargı» تعني…",["حكم مسبق","رأي خبير","تجربة عملية"],"حكم مسبق","Ön سابق وyargı حكم."],
+["كيف تقول «وجهة نظر»؟",["Bakış açısı","İletişim tarzı","Ortak değer"],"Bakış açısı","Bakış نظرة وaçı زاوية."],
+["«Uyum sağlamak» تعني…",["يتكيف","يعترض","ينسحب"],"يتكيف","Uyum توافق وsağlamak تحقيق."]
+]),
+L(96,"Proje planlama ve zaman yönetimi — تخطيط المشاريع وإدارة الوقت",[
+["proje aşaması","مرحلة المشروع"],["zaman çizelgesi","جدول زمني"],["kaynak ayırmak","يخصص موارد"],["son teslim tarihi","موعد التسليم النهائي"],["ilerleme raporu","تقرير التقدم"],["öncelik sırası","ترتيب الأولويات"],["görevi tamamlamak","ينجز المهمة"],["beklenmedik durum","ظرف غير متوقع"]
+],[
+["قسم المشروع إلى مراحل واضحة.","Projeyi açık aşamalara ayır."],
+["ضع جدولاً زمنياً واقعياً لكل مهمة.","Her görev için gerçekçi bir zaman çizelgesi hazırla."],
+["راجع التقدم بانتظام وعدل الخطة عند الحاجة.","İlerlemeyi düzenli olarak gözden geçir ve gerektiğinde planı değiştir."],
+["اترك وقتاً احتياطياً للظروف غير المتوقعة.","Beklenmedik durumlar için yedek zaman bırak."]
+],[
+["«Zaman çizelgesi» تعني…",["جدول زمني","قائمة مشتريات","تقرير مالي"],"جدول زمني","Zaman وقت وçizelge جدول."],
+["«Kaynak ayırmak» تعني…",["يخصص موارد","يؤجل المشروع","يلغي المهمة"],"يخصص موارد","Kaynak مورد وayırmak تخصيص."],
+["كيف تقول «موعد التسليم النهائي»؟",["Son teslim tarihi","Proje aşaması","İlerleme raporu"],"Son teslim tarihi","Teslim تسليم وtarih تاريخ."],
+["«Beklenmedik durum» تعني…",["ظرف غير متوقع","خطة أسبوعية","نتيجة مؤكدة"],"ظرف غير متوقع","Beklenmedik غير متوقع وdurum حالة."]
+]),
+L(97,"Ekonomi, bütçe ve tasarruf — الاقتصاد والميزانية والادخار",[
+["aylık bütçe","ميزانية شهرية"],["gelir kaynağı","مصدر دخل"],["giderleri azaltmak","يقلل المصروفات"],["birikim yapmak","يدخر"],["faiz oranı","معدل الفائدة"],["satın alma gücü","القوة الشرائية"],["fiyat artışı","ارتفاع الأسعار"],["mali hedef","هدف مالي"]
+],[
+["سجل دخلك ومصروفاتك كل شهر.","Gelirini ve giderlerini her ay kaydet."],
+["يساعد إعداد الميزانية على التحكم في النفقات.","Bütçe hazırlamak harcamaları kontrol etmeye yardımcı olur."],
+["قد يؤثر ارتفاع الأسعار في القوة الشرائية.","Fiyat artışı satın alma gücünü etkileyebilir."],
+["حدد هدفاً للادخار يناسب دخلك.","Gelirine uygun bir birikim hedefi belirle."]
+],[
+["«Aylık bütçe» تعني…",["ميزانية شهرية","دخل سنوي","فاتورة ضريبية"],"ميزانية شهرية","Aylık شهري وbütçe ميزانية."],
+["«Birikim yapmak» تعني…",["يدخر","يقترض","ينفق"],"يدخر","Birikim تعني مدخرات وyapmak القيام."],
+["كيف تقول «القوة الشرائية»؟",["Satın alma gücü","Faiz oranı","Gelir kaynağı"],"Satın alma gücü","Satın alma شراء وgüç قوة."],
+["«Giderleri azaltmak» تعني…",["يقلل المصروفات","يزيد الدخل","يغير العملة"],"يقلل المصروفات","Gider مصروف وazaltmak تقليل."]
+]),
+L(98,"Sağlıklı yaşam alışkanlıkları — عادات الحياة الصحية",[
+["dengeli beslenme","تغذية متوازنة"],["düzenli hareket","حركة منتظمة"],["uyku düzeni","نظام النوم"],["stres yönetimi","إدارة التوتر"],["günlük rutin","روتين يومي"],["dinlenmeye zaman ayırmak","يخصص وقتاً للراحة"],["alışkanlık kazanmak","يكتسب عادة"],["yaşam kalitesi","جودة الحياة"]
+],[
+["تساعد العادات المنتظمة على تنظيم اليوم.","Düzenli alışkanlıklar günü planlamaya yardımcı olur."],
+["خصص وقتاً كافياً للنوم والراحة.","Uyku ve dinlenme için yeterli zaman ayır."],
+["يمكن أن تحسن الحركة المنتظمة جودة الحياة.","Düzenli hareket yaşam kalitesini artırabilir."],
+["اختر أهدافاً واقعية لتغيير عاداتك تدريجياً.","Alışkanlıklarını değiştirmek için gerçekçi hedefler seç."]
+],[
+["«Dengeli beslenme» تعني…",["تغذية متوازنة","وجبة سريعة","نظام صارم"],"تغذية متوازنة","Dengeli متوازن وbeslenme تغذية."],
+["«Uyku düzeni» تعني…",["نظام النوم","وقت العمل","خطة السفر"],"نظام النوم","Uyku نوم وdüzen نظام."],
+["كيف تقول «إدارة التوتر»؟",["Stres yönetimi","Günlük rutin","Yaşam kalitesi"],"Stres yönetimi","Yönetim تعني إدارة."],
+["«Dinlenmeye zaman ayırmak» تعني…",["يخصص وقتاً للراحة","يؤجل موعداً","يبدأ عملاً إضافياً"],"يخصص وقتاً للراحة","Dinlenmek راحة وzaman وقت وayırmak تخصيص."]
+]),
+L(99,"Görüş bildirme, tartışma ve ikna — إبداء الرأي والنقاش والإقناع",[
+["görüş bildirmek","يبدي رأياً"],["kanıt sunmak","يقدم دليلاً"],["karşı görüş","رأي مخالف"],["ikna etmek","يقنع"],["örnek vermek","يعطي مثالاً"],["konuyu açıklığa kavuşturmak","يوضح الموضوع"],["ortak noktada buluşmak","يتفق على نقطة مشتركة"],["saygılı tartışma","نقاش محترم"]
+],[
+["اشرح رأيك مع تقديم مثال واضح.","Görüşünü açık bir örnek vererek açıkla."],
+["استمع إلى الرأي المخالف قبل الرد.","Yanıt vermeden önce karşı görüşü dinle."],
+["تساعد الأدلة على جعل الحجة أكثر إقناعاً.","Kanıtlar bir görüşü daha ikna edici hâle getirir."],
+["يمكن للمتحاورين الوصول إلى نقطة مشتركة.","Tartışan kişiler ortak bir noktada buluşabilir."]
+],[
+["«Görüş bildirmek» تعني…",["يبدي رأياً","يغير موعداً","ينهي مشروعاً"],"يبدي رأياً","Görüş رأي وbildirmek إبداء أو إعلان."],
+["«Karşı görüş» تعني…",["رأي مخالف","قرار نهائي","معلومة مؤكدة"],"رأي مخالف","Karşı مقابل أو مخالف وgörüş رأي."],
+["كيف تقول «يقدم دليلاً»؟",["Kanıt sunmak","Örnek vermek","İkna etmek"],"Kanıt sunmak","Kanıt دليل وsunmak تقديم."],
+["«Ortak noktada buluşmak» تعني…",["يتفق على نقطة مشتركة","يرفض الحوار","يؤجل النقاش"],"يتفق على نقطة مشتركة","Ortak مشترك وnokta نقطة وbuluşmak الالتقاء."]
+]),
+L(100,"B1 bütünleşik görev: okuma, yazma ve konuşma — المهمة الختامية المتكاملة B1: القراءة والكتابة والتحدث",[
+["ana fikri belirlemek","يحدد الفكرة الرئيسية"],["ayrıntıyı anlamak","يفهم التفاصيل"],["metni özetlemek","يلخص النص"],["kişisel görüş","رأي شخصي"],["neden-sonuç ilişkisi","علاقة السبب والنتيجة"],["tutarlı paragraf","فقرة مترابطة"],["sözlü sunum","عرض شفهي"],["kendini değerlendirmek","يقيّم نفسه"]
+],[
+["اقرأ النص وحدد فكرته الرئيسية.","Metni oku ve ana fikrini belirle."],
+["لخص التفاصيل المهمة بكلماتك.","Önemli ayrıntıları kendi sözlerinle özetle."],
+["اكتب فقرة مترابطة تدعم رأيك بالأسباب والأمثلة.","Görüşünü nedenler ve örneklerle destekleyen tutarlı bir paragraf yaz."],
+["في العرض الشفهي، تحدث بوضوح ونظم أفكارك.","Sözlü sunumda açık konuş ve fikirlerini düzenle."]
+],[
+["«Ana fikri belirlemek» تعني…",["يحدد الفكرة الرئيسية","يترجم كل كلمة","يحذف عنوان النص"],"يحدد الفكرة الرئيسية","Ana رئيسي وfikir فكرة وbelirlemek تحديد."],
+["«Metni özetlemek» تعني…",["يلخص النص","يكتب رسالة","يغير الموضوع"],"يلخص النص","Metin نص وözetlemek تلخيص."],
+["كيف تقول «عرض شفهي»؟",["Sözlü sunum","Tutarlı paragraf","Kişisel görüş"],"Sözlü sunum","Sözlü شفهي وsunum عرض."],
+["ما الذي يجعل الفقرة مترابطة؟",["ترتيب الأفكار وربطها","تكرار كلمات بلا علاقة","حذف الأمثلة دائماً"],"ترتيب الأفكار وربطها","الفقرة المتماسكة تربط الأفكار بأدوات مناسبة وتسلسل منطقي."]
 ])
 );
 })();
