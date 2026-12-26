@@ -7,7 +7,7 @@ const sandbox={window:{}};
 vm.runInNewContext(source,sandbox,{timeout:3000});
 const lessons=sandbox.window.LESSONS_A2;
 assert.ok(Array.isArray(lessons),'Russian A2 must register LESSONS_A2');
-assert.equal(lessons.length,80,'Russian A2 starter batch must contain 80 lessons');
+assert.equal(lessons.length,90,'Russian A2 starter batch must contain 90 lessons');
 const ids=new Set();
 for(const [i,lesson] of lessons.entries()){
  assert.equal(lesson.id,'ru-a2-'+String(i+1).padStart(3,'0'));assert.ok(!ids.has(lesson.id));ids.add(lesson.id);
@@ -16,5 +16,5 @@ for(const [i,lesson] of lessons.entries()){
  for(const pair of lesson.s)assert.ok(/[\u0600-\u06FF]/.test(pair[0])&&/[\u0400-\u04FF]/.test(pair[1]));
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
-console.log('PASS — Russian A2 foundation: 80 lessons, 640 vocabulary items, 320 bilingual examples, 320 explained questions.');
+console.log('PASS — Russian A2 foundation: 90 lessons, 720 vocabulary items, 360 bilingual examples, 360 explained questions.');
 console.log('DRAFT — expand to 100 lessons and complete native-speaker review before publication.');
