@@ -26,4 +26,4 @@ for(const [i,lesson] of lessons.entries()){
  }
 }
 console.log('PASS — Turkish A2 foundation batch: 100 lessons; '+lessons.reduce((n,x)=>n+x.w.length,0)+' vocabulary items; '+lessons.reduce((n,x)=>n+x.c.length,0)+' explained practice questions.');
-console.log('STRUCTURAL PASS — native-speaker editorial review is still recommended.ns structurally validated; level coverage and native-speaker review remain required before publication.');
+console.log('STRUCTURAL PASS — native-speaker editorial review is still recommended.');
