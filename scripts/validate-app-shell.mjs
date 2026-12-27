@@ -75,6 +75,9 @@ assert.match(issuerWorkflow, /github.ref == 'refs\/heads\/main'/, 'Issuer workfl
 assert.match(issuerWorkflow, /CERTIFICATE_ID:/, 'Issuer workflow must pass the certificate identifier');
 assert.match(issuerWorkflow, /git push origin HEAD:main/, 'Issuer registry changes must be committed to the public main branch');
 
+assert.match(html, /if\(scoped\)\{[\s\S]*?write\('en',migrated\)/, 'Migrated certificate IDs must be persisted to the language learner store');
+assert.match(html, /localStorage\.setItem\(KEY,JSON\.stringify\(migrated\)\)/, 'Migrated certificate IDs must persist in local storage too');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
