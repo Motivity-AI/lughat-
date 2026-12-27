@@ -6,7 +6,7 @@ new vm.Script(source,{filename:'ru-b2.js'});
 const sandbox={window:{}};vm.runInNewContext(source,sandbox,{timeout:3000});
 const lessons=sandbox.window.LESSONS_B2;
 assert.ok(Array.isArray(lessons),'Russian B2 must register LESSONS_B2');
-assert.equal(lessons.length,90,'Russian B2 draft batch must contain exactly 90 lessons');
+assert.equal(lessons.length,100,'Russian B2 draft batch must contain exactly 100 lessons');
 const ids=new Set();
 for(const [i,lesson] of lessons.entries()){
  assert.equal(lesson.id,'ru-b2-'+String(i+1).padStart(3,'0'));assert.ok(!ids.has(lesson.id));ids.add(lesson.id);
@@ -15,5 +15,5 @@ for(const [i,lesson] of lessons.entries()){
  for(const pair of lesson.s)assert.ok(/[؀-ۿ]/.test(pair[0])&&/[Ѐ-ӿ]/.test(pair[1]),'Examples must be Arabic-first and Russian-second');
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
-console.log('PASS — Russian B2 draft: 90 lessons, 720 vocabulary items, 360 bilingual examples, 360 explained questions.');
-console.log('DRAFT — Expand to 100 lessons; native-speaker review and runtime integration remain required.');
+console.log('PASS — Russian B2 draft: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
+console.log('DRAFT — Native-speaker review and runtime integration remain required.');
