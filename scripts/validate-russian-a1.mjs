@@ -22,3 +22,8 @@ for(const [i,lesson] of lessons.entries()){
 }
 console.log('PASS — Russian A1 foundation: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
 console.log('DRAFT — A1 has 100 lessons; native-speaker review and A2–C1 development remain required before publication.');
+
+// The letter Ё is a stressed vowel letter; its realization depends on position.
+const alphabetLesson = lessons.find(lesson => lesson.id === 'ru-a1-002');
+assert.ok(alphabetLesson.s.some(pair => pair[1] === "Буква Ё обозначает ударный гласный звук: обычно [йо] в начале слова, после гласной, ь или ъ; после согласной — [о] с её смягчением."), 'A1 must explain the position-dependent pronunciation and stress of Ё');
+assert.ok(alphabetLesson.c.some(question => question[0] === 'ما الوصف الأدق لحرف Ё؟' && question[1].includes(question[2]) && question[3].includes('[йо]') && question[3].includes('[о]')), 'A1 quiz must reinforce the correct pronunciation of Ё');
