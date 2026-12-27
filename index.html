@@ -1997,6 +1997,7 @@ const A={
   async print(){
     if(window.Capacitor?.isNativePlatform?.()){
       try{
+        await (window.LUGHAT_NATIVE_SPEECH_READY||Promise.resolve());
         const printer=window.LUGHAT_NATIVE_PRINTER;
         if(!printer)throw new Error('native-printer-unavailable');
         await printer.printWebView();
