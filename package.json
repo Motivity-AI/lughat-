@@ -9,12 +9,12 @@
   "scripts": {
     "mobile:prepare": "node scripts/prepare-mobile.mjs",
     "mobile:validate": "npm run mobile:prepare && node scripts/validate-mobile-package.mjs",
-    "mobile:add:android": "npm run mobile:prepare && cap add android && capawesome-assets generate --android",
-    "mobile:add:ios": "npm run mobile:prepare && cap add ios && node scripts/patch-ios-permissions.mjs && capawesome-assets generate --ios",
-    "mobile:sync": "npm run mobile:prepare && cap sync && node scripts/patch-ios-permissions.mjs && capawesome-assets generate",
+    "mobile:add:android": "npm run mobile:prepare && cap add android && capacitor-assets generate --android",
+    "mobile:add:ios": "npm run mobile:prepare && cap add ios && node scripts/patch-ios-permissions.mjs && capacitor-assets generate --ios",
+    "mobile:sync": "npm run mobile:prepare && cap sync && node scripts/patch-ios-permissions.mjs && capacitor-assets generate",
     "mobile:open:android": "cap open android",
     "mobile:open:ios": "cap open ios",
-    "mobile:assets": "capawesome-assets generate"
+    "mobile:assets": "capacitor-assets generate"
   },
   "dependencies": {
     "@capacitor/android": "9.0.0",
