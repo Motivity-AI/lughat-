@@ -77,7 +77,7 @@ The current app source inspected for this draft indicates:
 
 - Learner progress is stored in browser/WebView local storage, separated by language.
 - The learner may enter a display name; it is part of the learner state stored locally.
-- The app provides an explicit backup export/import flow. A backup file can contain progress from multiple languages; the learner chooses where to save or share it.
+- The app provides an explicit backup export/import flow. A backup file can contain progress from multiple languages; the learner chooses where to save or share it. The app currently limits imported JSON backup files to 10 MB.
 - The native speech-recognition bridge is invoked only when the learner starts a pronunciation exercise. The app requests speech-recognition permission at that point.
 - The inspected app entry point, learner store, course registry, and native speech bridge did not show an analytics SDK or an account sign-in service. This is a scoped source inspection, not a complete legal or dependency audit.
 - Speech recognition may be processed by the operating system's speech service. Confirm the current Apple/Google platform disclosures and the behaviour of supported devices before completing store privacy forms.
