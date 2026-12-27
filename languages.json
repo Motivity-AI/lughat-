@@ -139,15 +139,6 @@
       "editorialNote": "Structural and runtime validation completed; native-speaker editorial review remains recommended."
     },
     {
-      "code": "ar",
-      "name": "Arabic",
-      "nativeName": "العربية",
-      "speechLocale": "ar-SA",
-      "direction": "rtl",
-      "status": "planned",
-      "levels": []
-    },
-    {
       "code": "ru",
       "name": "Russian",
       "nativeName": "Русский",

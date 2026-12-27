@@ -36,6 +36,11 @@ for (const [label, pattern] of [
   ['selected language and progress summary', /journey-meta[^]*?درس مكتمل[^]*?يوم متواصل/]
 ]) assert.match(html, pattern, `Missing ${label}`);
 
+
+assert.ok(!catalogue.languages.some(item => item.code === 'ar' || item.name === 'Arabic'), 'Arabic must not be offered as a learning course');
+assert.match(html, /function languagePicker\(\)[\s\S]*?filter\(item=>item\.code!=='ar'\)/, 'Arabic learning must be excluded from the language picker');
+assert.match(html, /language-explorer-head[\s\S]*?language-levels[\s\S]*?language-card-cta/, 'Creative language cards must show identity, CEFR levels, and a clear action');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
