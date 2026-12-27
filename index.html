@@ -1275,7 +1275,7 @@ function showWelcome(){
   if(view!=='home')return;
   let seen=false;
   try{seen=localStorage.getItem(WELCOME_KEY)==='1'}catch(e){}
-  if(!welcomeOpen&&!seen)return;
+  if(seen&&!welcomeOpen)return;
   if(document.getElementById('lughat-welcome'))return;
   const layer=document.createElement('div');
   layer.id='lughat-welcome';layer.className='welcome-layer';
