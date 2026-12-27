@@ -146,6 +146,15 @@
       "direction": "rtl",
       "status": "planned",
       "levels": []
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "speechLocale": "ru-RU",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": []
     }
   ],
   "courseContract": {

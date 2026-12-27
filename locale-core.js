@@ -8,6 +8,7 @@
     de: Object.freeze({ speech: 'de-DE', direction: 'ltr' }),
     fr: Object.freeze({ speech: 'fr-FR', direction: 'ltr' }),
     tr: Object.freeze({ speech: 'tr-TR', direction: 'ltr' }),
+    ru: Object.freeze({ speech: 'ru-RU', direction: 'ltr' }),
     ar: Object.freeze({ speech: 'ar-SA', direction: 'rtl' })
   });
 
