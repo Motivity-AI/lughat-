@@ -4,9 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       release_version:
-        description: 'Release label for this QA/store candidate (for example 1.0.0)'
+        description: 'App marketing version (for example 1.0.0)'
         required: true
         type: string
+      build_number:
+        description: 'Next unused App Store build number'
+        required: true
+        type: number
 
 permissions:
   contents: read
@@ -21,6 +25,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Validate release version inputs
+        env:
+          RELEASE_VERSION: ${{ inputs.release_version }}
+          BUILD_NUMBER: ${{ inputs.build_number }}
+        run: |
+          [[ "$RELEASE_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+([+-][A-Za-z0-9.-]+)?$ ]]
+          [[ "$BUILD_NUMBER" =~ ^[1-9][0-9]*$ ]]
       - name: Verify Apple signing secrets are configured
         env:
           IOS_DISTRIBUTION_CERTIFICATE_P12_BASE64: ${{ secrets.IOS_DISTRIBUTION_CERTIFICATE_P12_BASE64 }}
@@ -68,7 +79,7 @@ jobs:
         env:
           IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
         run: |
-          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/LUGHAT-GLOBAL.xcarchive" CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM="$IOS_TEAM_ID" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_UUID" CODE_SIGN_IDENTITY="Apple Distribution" archive
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/LUGHAT-GLOBAL.xcarchive" CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM="$IOS_TEAM_ID" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_UUID" CODE_SIGN_IDENTITY="Apple Distribution" MARKETING_VERSION="${{ inputs.release_version }}" CURRENT_PROJECT_VERSION="${{ inputs.build_number }}" archive
       - name: Export App Store IPA
         env:
           IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
