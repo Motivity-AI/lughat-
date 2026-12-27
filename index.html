@@ -2241,12 +2241,9 @@ document.addEventListener('submit',e=>{
    ============================================================ */
 if(S.theme==='dark'||S.theme==='light')document.documentElement.dataset.theme=S.theme;
 if('speechSynthesis' in window){
+  // refreshSpeechVoices is the single voiceschanged handler registered above.
+  // Do not overwrite its onvoiceschanged fallback on older WebViews.
   pickVoice();
-  speechSynthesis.onvoiceschanged=()=>{
-    pickVoice();
-    const a=document.activeElement;
-    if(view==='home'&&!rec&&!(a&&a.tagName==='INPUT'))render();
-  };
 }
 window.addEventListener('beforeinstallprompt',e=>{
   e.preventDefault();installPrompt=e;
