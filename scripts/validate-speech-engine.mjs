@@ -102,3 +102,12 @@ for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], 
 assert.equal(localeCore.createRecognition(null, 'it'), null);
 
 console.log('Speech engine passed browser facade, Spanish, Italian, French, German, Turkish and Russian locales, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
+
+const fallbackWindow = {
+  speechSynthesis: { getVoices: () => voices },
+  SpeechSynthesisUtterance: MockUtterance
+};
+vm.runInNewContext(source, { window: fallbackWindow }, { timeout: 3000 });
+assert.equal(fallbackWindow.LUGHAT_SPEECH_ENGINE.locale('ru'), 'ru-RU', 'Russian browser fallback must not default to English');
+const fallbackRussian = fallbackWindow.LUGHAT_SPEECH_ENGINE.createUtterance('Добро пожаловать!', 'ru', null, 0.9);
+assert.equal(fallbackRussian.lang, 'ru-RU', 'Russian utterance locale must remain correct without locale-core');
