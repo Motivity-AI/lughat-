@@ -895,6 +895,29 @@ function pickVoice(){
   if(!('speechSynthesis' in window)||!window.LUGHAT_SPEECH_ENGINE){VOICE=null;return;}
   VOICE=window.LUGHAT_SPEECH_ENGINE.selectVoice(ACTIVE_LANGUAGE,S.voice);
 }
+// Voice lists are asynchronous on several browsers and mobile WebViews.
+// Refresh the selected voice and the learner's selector when the OS finishes loading them.
+function refreshSpeechVoices(){
+  if(!('speechSynthesis' in window)||!window.LUGHAT_SPEECH_ENGINE)return;
+  const previous=VOICE&&VOICE.name;
+  pickVoice();
+  const selector=document.getElementById('vs');
+  if(selector){
+    const voices=languageVoices();
+    if(voices.length<2){selector.remove();return;}
+    selector.innerHTML=voices.map(voice=>`<option value="${esc(voice.name)}" ${VOICE&&VOICE.name===voice.name?'selected':''}>${esc(voice.name)} — ${esc(voice.lang||'')}</option>`).join('');
+  }else if(view==='home'&&(!previous||(VOICE&&previous!==VOICE.name))){
+    render();
+  }
+}
+if('speechSynthesis' in window){
+  try{
+    if(typeof speechSynthesis.addEventListener==='function')speechSynthesis.addEventListener('voiceschanged',refreshSpeechVoices);
+    else speechSynthesis.onvoiceschanged=refreshSpeechVoices;
+    // Some engines populate getVoices() only after the first explicit request.
+    speechSynthesis.getVoices();
+  }catch(error){console.warn('Speech voice discovery deferred:',error)}
+}
 function voiceSel(){
   if(!('speechSynthesis' in window))return '';
   const v=languageVoices();
