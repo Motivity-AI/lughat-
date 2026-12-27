@@ -68,6 +68,8 @@ assert.match(html, /class="fb" role="status" aria-live="polite"/, 'lesson feedba
 assert.match(html, /متابعة الدرس ←|إنهاء الدرس 🎓/, 'lesson continuation action must be explicit');
 
 assert.match(html, /function activeLanguageName\(\)/, 'lesson translation prompts must resolve the active course native name');
+assert.match(html, /ru:'Здравствуйте! Как дела\? Я изучаю русский язык\.'/ , 'Russian speech settings must preview a real Russian phrase instead of the English fallback');
+
 assert.match(html, /prompt:'اكتب الترجمة باللغة '\+activeLanguageName\(\)/, 'lesson writing prompt must name the selected target language rather than assume English');
 assert.match(html, /id="ty" dir="\$\{s\.arTarget\?'rtl':'ltr'\}" aria-label=/, 'typed answers must expose the correct writing direction and accessible language label');
 
