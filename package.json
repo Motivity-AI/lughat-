@@ -1,0 +1,23 @@
+{
+  "name": "lughat-global",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LUGHAT GLOBAL multilingual learning app",
+  "scripts": {
+    "mobile:prepare": "node scripts/prepare-mobile.mjs",
+    "mobile:validate": "node scripts/validate-mobile-bundle.mjs",
+    "mobile:android": "cap add android",
+    "mobile:ios": "cap add ios",
+    "mobile:sync": "npm run mobile:prepare && cap sync",
+    "mobile:open:android": "cap open android",
+    "mobile:open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}
