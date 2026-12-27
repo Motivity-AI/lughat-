@@ -198,7 +198,8 @@ h1{font-size:21px;margin:0 0 16px}
 .cert-line{font-size:13px;color:#5B6B85;margin:10px 0}
 .cert-name{font-size:26px;font-weight:800;color:#16233B;border-bottom:2px dashed #1F5FBF;display:inline-block;padding:2px 18px;margin:4px 0;min-width:55%;max-width:100%;line-height:1.6}
 .cert-level{font-size:20px;font-weight:800;color:#1F5FBF;background:#E4EEFC;display:inline-block;padding:6px 22px;border-radius:999px;margin:6px 0}
-.cert-foot{display:flex;justify-content:space-between;margin-top:18px;font-size:11px;color:#5B6B85;border-top:1px solid #e6d8b0;padding-top:10px;font-weight:700}
+ .cert-foot{display:flex;justify-content:space-between;gap:10px;overflow-wrap:anywhere;margin-top:18px;font-size:11px;color:#5B6B85;border-top:1px solid #e6d8b0;padding-top:10px;font-weight:700}
+.cert-verify-note{font-size:12px;color:var(--mute);line-height:1.8;margin:10px 0 0;overflow-wrap:anywhere}
 @media print{
   @page{size:A4 portrait;margin:10mm}
   html,body{margin:0!important;padding:0!important;background:#fff!important;color-scheme:light!important}
@@ -616,6 +617,12 @@ function load(){
     return def();
   }catch(e){return def()}
 }
+function newCertificateId(){
+  const bytes=new Uint8Array(8);
+  if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(bytes);
+  else for(let i=0;i<bytes.length;i++)bytes[i]=Math.floor(Math.random()*256);
+  return 'LGT-'+new Date().getUTCFullYear()+'-'+Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();
+}
 function sanitize(o){
   const d=def(), s={...d,...o,v:VER};
   s.xp=Math.max(0,+s.xp||0);
@@ -627,7 +634,11 @@ function sanitize(o){
   s.xpHistory=s.xpHistory&&typeof s.xpHistory==='object'?s.xpHistory:{};
   s._paid=s._paid&&typeof s._paid==='object'?s._paid:{};
   s.sound=s.sound!==false;
-  Object.keys(s.certs).forEach(k=>{if(!ORD.includes(k))delete s.certs[k]});
+  Object.keys(s.certs).forEach(k=>{
+    if(!ORD.includes(k)){delete s.certs[k];return;}
+    if(!s.certs[k]||typeof s.certs[k]!=='object')s.certs[k]={};
+    if(typeof s.certs[k].id!=='string'||!/^LGT-\\d{4}-[A-F0-9]{16}$/.test(s.certs[k].id))s.certs[k].id=newCertificateId();
+  });
   s.name=typeof s.name==='string'?s.name.slice(0,40):'';
   s.chat=Array.isArray(s.chat)?s.chat.slice(-20):d.chat;
   if(!ORD.includes(s.activeLv))s.activeLv='A1';
@@ -975,7 +986,7 @@ function next(){
   if(!rev&&lesson.lv){
     const lvLessons=ALL.filter(l=>l.lv===lesson.lv);
     if(lvLessons.length&&lvLessons.every(l=>S.done.includes(l.id))&&!S.certs[lesson.lv]){
-      S.certs[lesson.lv]={date:new Date().toISOString(),score:S.xp,lessons:lvLessons.length};
+      S.certs[lesson.lv]={id:newCertificateId(),date:new Date().toISOString(),score:S.xp,lessons:lvLessons.length};
       certJustEarned=lesson.lv;addXP(100);
     }
   }
@@ -1364,6 +1375,7 @@ function vCert(){
   if(!c)return vHome();
   const d=new Date(c.date);
   const dateStr=d.toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'});
+  const verifyUrl=new URL('verify.html',location.href);verifyUrl.searchParams.set('id',c.id);
   return `
   <div class="lt no-print"><button class="x" data-a="home" aria-label="خروج">✕</button>
     <h1 style="flex:1;margin:0;font-size:18px">شهادة إتمام ${esc(LV[lv])}</h1></div>
@@ -1380,16 +1392,19 @@ function vCert(){
         <p class="cert-line">قد أكمل بنجاح جميع دروس المستوى</p>
         <div class="cert-level">${esc(LV[lv])}</div>
         <p class="cert-line">برصيد ${esc(c.score)} نقطة خبرة · ${esc(c.lessons||'')} دروس</p>
-        <div class="cert-foot"><span>${esc(dateStr)}</span><span>lughat.app</span></div>
+        <div class="cert-foot"><span>${esc(dateStr)}</span><span>${esc(c.id)}</span></div>
       </div>
     </div>
   </div>
   <div class="no-print" style="margin-top:6px">
     <input class="ti" id="nm" value="${esc(S.name)}" placeholder="اكتب اسمك على الشهادة" maxlength="40" autocomplete="off">
-    <div style="display:flex;gap:8px;margin-top:10px">
+    <p class="cert-verify-note">رقم الشهادة: <b dir="ltr">${esc(c.id)}</b></p>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
       <button class="go" data-a="print" style="flex:1">🖨️ طباعة / حفظ PDF</button>
+      <button class="mini" data-a="copycert" data-v="${esc(c.id)}">نسخ رابط التحقق</button>
       <button class="mini" data-a="home">رجوع</button>
     </div>
+    <p class="cert-verify-note">يمكن مشاركة رابط التحقق. لا تُعد الشهادة موثّقة من جهة الإصدار إلا بعد تسجيلها في السجل العام.</p>
   </div>`;
 }
 
@@ -1572,6 +1587,13 @@ const A={
   check,next,home,
   sample(v){S.pron=PRON[+v];pr=null;save();render()},
   viewcert(v){certLv=v;view='cert';render()},
+  async copycert(v){
+    const c=S.certs[certLv];if(!c||c.id!==v)return;
+    const url=new URL('verify.html',location.href);url.searchParams.set('id',c.id);
+    try{await navigator.clipboard.writeText(url.href);msg='تم نسخ رابط التحقق.';}
+    catch(e){msg='تعذر النسخ تلقائياً. انسخ الرابط من شريط العنوان: '+url.href;}
+    render();
+  },
   print(){if(typeof window.print!=='function'){alert('الطباعة غير مدعومة.');return}setTimeout(()=>{try{window.print()}catch(e){alert('تعذر فتح نافذة الطباعة. جرّب Ctrl+P.')}},80)},
   export(){
     const backup={
