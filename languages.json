@@ -161,6 +161,17 @@
       },
       "releaseStage": "beta",
       "editorialNote": "All five CEFR levels have 100-lesson structural validation and runtime catalogue integration; native-speaker editorial and pronunciation review remain required before a full release."
+    },
+    {
+      "code": "sw",
+      "name": "Swahili",
+      "nativeName": "Kiswahili",
+      "speechLocale": "sw-KE",
+      "direction": "ltr",
+      "status": "planned",
+      "levels": [],
+      "releaseStage": "planned",
+      "editorialNote": "Course development is in progress. A1–C1 lessons, placement integration, speech/device checks and qualified Kiswahili editorial review are required before publication."
     }
   ],
   "courseContract": {
