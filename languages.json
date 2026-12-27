@@ -153,8 +153,21 @@
       "nativeName": "Русский",
       "speechLocale": "ru-RU",
       "direction": "ltr",
-      "status": "planned",
-      "levels": []
+      "status": "available",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "courseFiles": {
+        "A1": "ru-a1.js",
+        "A2": "ru-a2.js",
+        "B1": "ru-b1.js",
+        "B2": "ru-b2.js",
+        "C1": "ru-c1.js"
+      }
     }
   ],
   "courseContract": {

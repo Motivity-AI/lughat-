@@ -472,4 +472,88 @@ assert.equal(placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(
   germanPlacement, germanFiveMistakes
 ).correct, 45);
 
-console.log('Multilingual runtime integration passed: Italian, French and German A1–C1 course loading, isolated progress, transactional activation, speech locales and calibrated 50-question placement.');
+
+/* Russian A1–C1 release acceptance: verify all five merged course files,
+   isolated learner progress, speech locale, runtime activation and placement. */
+const russianFiles = { A1: 'ru-a1.js', A2: 'ru-a2.js', B1: 'ru-b1.js', B2: 'ru-b2.js', C1: 'ru-c1.js' };
+const russianCourses = {};
+for (const level of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+  const file = russianFiles[level];
+  const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+  new vm.Script(source, { filename: file });
+  const courseWindow = {};
+  vm.runInNewContext(source, { window: courseWindow }, { timeout: 5000 });
+  const lessons = courseWindow['LESSONS_' + level];
+  assert.ok(Array.isArray(lessons), 'Russian ' + level + ' payload must load');
+  assert.equal(lessons.length, 100, 'Russian ' + level + ' must contain exactly one hundred lessons');
+  assert.equal(lessons[0].id, 'ru-' + level.toLowerCase() + '-001');
+  assert.equal(lessons[99].id, 'ru-' + level.toLowerCase() + '-100');
+  russianCourses[level] = lessons;
+}
+const publishedRussian = courseRegistry.language(catalogue, 'ru');
+assert.equal(publishedRussian.status, 'available');
+assert.deepEqual(publishedRussian.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+for (const level of publishedRussian.levels) {
+  assert.equal(courseRegistry.resolve(catalogue, 'ru', level), 'ru-' + level.toLowerCase() + '.js');
+}
+assert.equal(localeCore.get('ru').speech, 'ru-RU');
+assert.equal(localeCore.get('ru').direction, 'ltr');
+assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'ru-RU' }, { lang: 'en-US' }] }, 'ru').length, 1);
+
+const russianLanguage = {
+  code: 'ru', name: 'Russian', nativeName: 'Русский', direction: 'ltr',
+  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+};
+const russianRegistry = {
+  language: (_catalogue, code) => code === 'ru' ? russianLanguage : null,
+  loadCourse: async (code, level) => {
+    assert.equal(code, 'ru');
+    if (!russianCourses[level]) throw new Error('Unexpected Russian level: ' + level);
+    return russianCourses[level];
+  }
+};
+const russianSessionAdapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
+  registry: russianRegistry, store: isolatedStore, locale: localeCore
+});
+const preparedRussian = await russianSessionAdapter.prepare('ru', { languages: [russianLanguage] });
+assert.equal(preparedRussian.code, 'ru');
+assert.deepEqual(preparedRussian.levels, ['A1', 'A2', 'B1', 'B2', 'C1']);
+assert.equal(preparedRussian.speech, 'ru-RU');
+for (const level of preparedRussian.levels) assert.equal(preparedRussian.courses[level].length, 100);
+isolatedStore.write('ru', { xp: 310, activeLv: 'B2', completed: ['ru-b2-100'] });
+assert.equal(isolatedStore.read('ru').xp, 310);
+assert.equal(isolatedStore.read('it').xp, 321);
+const resumedRussian = await russianSessionAdapter.prepare('ru', { languages: [russianLanguage] });
+assert.equal(resumedRussian.progress.activeLv, 'B2');
+
+let appliedRussian = null;
+const russianRuntime = runtimeWindow.LUGHAT_LANGUAGE_RUNTIME.create({
+  session: russianSessionAdapter,
+  catalogue: async () => ({ languages: [russianLanguage] }),
+  apply: prepared => { appliedRussian = prepared; }
+});
+const russianActivation = await russianRuntime.switchTo('ru');
+assert.equal(russianActivation.status, 'active');
+assert.equal(russianRuntime.current().code, 'ru');
+assert.equal(appliedRussian.courses.C1[99].id, 'ru-c1-100');
+
+const russianPlacement = placementWindow.LUGHAT_PLACEMENT_ENGINE.create({
+  A1: preparedRussian.courses.A1,
+  A2: preparedRussian.courses.A2,
+  B1: preparedRussian.courses.B1,
+  B2: preparedRussian.courses.B2,
+  C1: preparedRussian.courses.C1
+}, { perLevel: 10, seed: 20261227 });
+assert.equal(russianPlacement.length, 50);
+assert.ok(russianPlacement.every(item => /^ru-(a1|a2|b1|b2|c1)-/.test(item.lessonId)));
+assert.equal(placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(
+  russianPlacement, russianPlacement.map(item => item.answer)
+).recommendation, 'C1');
+const russianFiveMistakes = russianPlacement.map((item, index) =>
+  index % 10 === 0 ? '__intentionally_wrong__' : item.answer
+);
+assert.equal(placementWindow.LUGHAT_PLACEMENT_ENGINE.grade(
+  russianPlacement, russianFiveMistakes
+).correct, 45);
+
+console.log('Multilingual runtime integration passed: Italian, French, German and Russian A1–C1 course loading, isolated progress, transactional activation, speech locales and calibrated 50-question placement.');
