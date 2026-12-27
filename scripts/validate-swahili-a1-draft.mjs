@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js'];
+const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js','sw-a1-draft-021-030.js'];
 const ids = new Set();
 let total = 0, vocab = 0, examples = 0, checks = 0;
 for (const file of files) {
@@ -14,7 +14,7 @@ for (const file of files) {
   assert.equal(lessons.length, 10, file + ': expected ten lessons');
   for (const lesson of lessons) {
     assert.ok(!ids.has(lesson.id), 'duplicate lesson id ' + lesson.id); ids.add(lesson.id);
-    assert.match(lesson.id, /^sw-a1-\d{3}$/);
+    assert.match(lesson.id, /^sw-a1-\\d{3}$/);
     assert.ok(lesson.t && lesson.t.trim());
     assert.equal(lesson.w.length,8); assert.equal(lesson.s.length,4); assert.equal(lesson.c.length,4);
     assert.equal(new Set(lesson.w.map(x=>x[0].trim().toLocaleLowerCase('sw'))).size,8,lesson.id+': duplicate vocabulary');
@@ -22,7 +22,7 @@ for (const file of files) {
       assert.ok(Array.isArray(pair) && pair.length===2 && pair.every(x=>typeof x==='string'&&x.trim()),lesson.id+': malformed pair');
     }
     for (const pair of lesson.s) {
-      assert.match(pair[0],/[\u0600-\u06FF]/,lesson.id+': Arabic prompt missing');
+      assert.match(pair[0],/[\\u0600-\\u06FF]/,lesson.id+': Arabic prompt missing');
       assert.match(pair[1],/[A-Za-z]/,lesson.id+': Kiswahili example missing');
     }
     for (const q of lesson.c) {
@@ -34,6 +34,6 @@ for (const file of files) {
     total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
   }
 }
-assert.equal(total,20); assert.equal(vocab,160); assert.equal(examples,80); assert.equal(checks,80);
-console.log('PASS — Kiswahili A1 draft batches: 20 lessons, 160 vocabulary entries, 80 bilingual examples, 80 explained checks.');
-console.log('DRAFT ONLY — 80 more A1 lessons, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
+assert.equal(total,30); assert.equal(vocab,240); assert.equal(examples,120); assert.equal(checks,120);
+console.log('PASS — Kiswahili A1 draft batches: 30 lessons, 240 vocabulary entries, 120 bilingual examples, 120 explained checks.');
+console.log('DRAFT ONLY — 70 more A1 lessons, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
