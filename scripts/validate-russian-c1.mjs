@@ -6,7 +6,7 @@ new vm.Script(source,{filename:'ru-c1.js'});
 const sandbox={window:{}};vm.runInNewContext(source,sandbox,{timeout:3000});
 const lessons=sandbox.window.LESSONS_C1;
 assert.ok(Array.isArray(lessons),'Russian C1 must register LESSONS_C1');
-assert.equal(lessons.length,100,'Russian C1 draft batch must contain exactly 90 lessons');
+assert.equal(lessons.length,100,'Russian C1 draft batch must contain exactly 100 lessons');
 for(const [i,lesson] of lessons.entries()){
  assert.equal(lesson.id,'ru-c1-'+String(i+1).padStart(3,'0'));assert.ok(lesson.t&&lesson.t.trim());assert.equal(lesson.w.length,8);assert.equal(lesson.s.length,4);assert.equal(lesson.c.length,4);
  assert.equal(new Set(lesson.w.map(x=>x[0].normalize('NFKC').toLocaleLowerCase('ru-RU'))).size,8);
