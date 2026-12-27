@@ -149,3 +149,8 @@ A signed Play Store App Bundle can be built manually from Actions after adding t
 إصدار AAB الموقّع يُبنى يدوياً ولا يُنشر تلقائياً. يلزم إضافة أسرار GitHub Actions التالية: `ANDROID_KEYSTORE_BASE64` و`ANDROID_KEYSTORE_PASSWORD` و`ANDROID_KEY_ALIAS` و`ANDROID_KEY_PASSWORD`. أنشئ مفتاح الرفع مرة واحدة، واحتفظ بنسخة آمنة خارج GitHub، ولا ترفع ملف `.jks` إلى المستودع.
 
 شغّل سير **Build signed LUGHAT Android App Bundle** يدوياً، وأدخل رقم الإصدار ورقم `versionCode` التالي غير المستخدم في Google Play Console. ينتج السير ملف AAB موقّعاً للمراجعة فقط؛ يتطلب النشر اختباراً على جهاز فعلي ورفعاً يدوياً إلى Play Console. لا ترسل كلمات مرور المفتاح أو ملفه في المحادثات.
+
+
+## اختبارات الأجهزة الفعلية قبل النشر
+
+راجع [قائمة اختبار Android وiPhone ونقل تقدم المتعلم](MOBILE_DEVICE_QA.md) قبل أي إصدار عام. نجاح CI أو وجود APK/محاكي لا يُعد بديلاً عن اختبار الجهاز الحقيقي واستعادة النسخة الاحتياطية متعددة اللغات.
