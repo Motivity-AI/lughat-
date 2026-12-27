@@ -34,6 +34,29 @@ for (const [id, expected] of reviewedExamples) {
  assert.ok(lesson.s.some(pair => pair[1] === expected), id + ': natural Russian example must remain in the curriculum');
 }
 assert.ok(!lessons.some(lesson => lesson.s.some(pair => /Мне нужно (?:чрезвычайная ситуация|приоритет|наследие|обучение|переработка|собеседование|резюме|краткое изложение|вероятность)/i.test(pair[1]))), 'B1 must not regress to the reviewed gender-agreement errors');
+const forbiddenPhrases = [
+ "Мне нужно чрезвычайная ситуация, чтобы выполнить эту задачу.",
+ "Мне нужно приоритет, чтобы выполнить эту задачу.",
+ "Мне нужно наследие, чтобы выполнить эту задачу.",
+ "Мне нужно обучение, чтобы выполнить эту задачу.",
+ "Мне нужно переработка, чтобы выполнить эту задачу.",
+ "Мне нужно собеседование, чтобы выполнить эту задачу.",
+ "Мне нужно резюме, чтобы выполнить эту задачу.",
+ "Мне нужно краткое изложение, чтобы выполнить эту задачу.",
+ "Мне нужно вероятность, чтобы выполнить эту задачу.",
+ "Мне нужно сопоставлять, чтобы выполнить эту задачу."
+];
+for (const lesson of lessons) {
+ const quizText = lesson.c.flat().filter(value => typeof value === "string").join(" ");
+ for (const phrase of forbiddenPhrases) {
+  assert.ok(!quizText.includes(phrase), lesson.id + ': incorrect Russian phrase must not appear in quiz content');
+ }
+}
+for (const [id, expected] of reviewedExamples) {
+ const lesson = lessons.find(item => item.id === id);
+ assert.ok(lesson.c.some(question => question[1].includes(expected) && question[2] === expected), id + ': corrected Russian example must also be the valid quiz answer');
+}
+
 
 console.log('PASS — Russian B1 batch: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
 console.log('DRAFT — This is a 100/100 lesson foundation batch; native-speaker review and runtime integration remain required.');
