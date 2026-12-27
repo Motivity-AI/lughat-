@@ -237,10 +237,12 @@ if (!fs.existsSync(registryPath)) {
         registry.resolve(catalogue, "tr", "C1") !== "tr-c1.js") {
       fail("Course registry does not resolve the published Turkish A1–C1 curriculum");
     }
-    for (const code of ["ar", "ru"]) {
-      if (registry.resolve(catalogue, code, "A1") !== null) {
-        fail("Course registry exposed a planned language: " + code);
-      }
+    if (registry.resolve(catalogue, "ar", "A1") !== null) {
+      fail("Course registry exposed the planned Arabic language");
+    }
+    if (registry.resolve(catalogue, "ru", "A1") !== "ru-a1.js" ||
+        registry.resolve(catalogue, "ru", "C1") !== "ru-c1.js") {
+      fail("Course registry does not resolve the published Russian A1–C1 curriculum");
     }
     for (const level of ["A1", "A2", "B1", "B2", "C1"]) {
       if (registry.resolve(catalogue, "es", level) !== "es-" + level.toLowerCase() + ".js") {
@@ -248,11 +250,12 @@ if (!fs.existsSync(registryPath)) {
       }
     }
     const availableLanguages = registry.available(catalogue).map(item => item.code);
-    if (availableLanguages.length !== 6 ||
+    if (availableLanguages.length !== 7 ||
         !availableLanguages.includes("en") || !availableLanguages.includes("it") ||
         !availableLanguages.includes("es") || !availableLanguages.includes("fr") ||
-        !availableLanguages.includes("de") || !availableLanguages.includes("tr")) {
-      fail("Course registry available-language list must contain English, Italian, Spanish, French, German and Turkish");
+        !availableLanguages.includes("de") || !availableLanguages.includes("tr") ||
+        !availableLanguages.includes("ru")) {
+      fail("Course registry available-language list must contain English, Italian, Spanish, French, German, Turkish and Russian");
     }
     if (registry.resolve(catalogue, "it", "A1") !== "it-a1.js" ||
         registry.resolve(catalogue, "it", "C1") !== "it-c1.js") {
@@ -271,9 +274,13 @@ if (!fs.existsSync(registryPath)) {
     if (loadedEnglish !== sandbox.window.LESSONS_A1 || loadedEnglish[0].id !== "en-a1-test") {
       fail("Course registry did not reuse the existing English lesson payload");
     }
+    const loadedRussian = await registry.loadCourse("ru", "A1");
+    if (!Array.isArray(loadedRussian) || loadedRussian.length !== 100 || loadedRussian[0].id !== "ru-a1-001") {
+      fail("Course registry did not load the published Russian A1 curriculum");
+    }
     let plannedRejected = false;
-    try { await registry.loadCourse("ru", "A1"); } catch (error) { plannedRejected = true; }
-    if (!plannedRejected) fail("Course registry allowed loading the planned Russian language");
+    try { await registry.loadCourse("ar", "A1"); } catch (error) { plannedRejected = true; }
+    if (!plannedRejected) fail("Course registry allowed loading the planned Arabic language");
     let malformedRejected = false;
     try {
       registry.available({ languages: [{ code: "en", status: "available", levels: ["A1"] }], baseLanguage: "en" });
