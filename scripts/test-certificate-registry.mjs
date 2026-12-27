@@ -30,4 +30,4 @@ assert.throws(() => applyCertificateAction(base(), {
 assert.throws(() => applyCertificateAction(base(), {
   action: 'revoke', id
 }, 'issuer'), /not found/);
-process.stdout.write('Certificate registry tests passed.\\n');
+process.stdout.write('Certificate registry tests passed.\n');
