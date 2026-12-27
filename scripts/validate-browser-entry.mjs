@@ -96,3 +96,12 @@ assert.match(html, /srsStart\(\)/, 'due review must have a dedicated start actio
 assert.match(html, /Number\(a\[1\]\.due\)-Number\(b\[1\]\.due\)\|\|Number\(a\[1\]\.box\|\|0\)-Number\(b\[1\]\.box\|\|0\)/, 'spaced repetition must prioritize earliest due and least mastered words');
 
 assert.ok(html.includes('data-a="srs">🧠 مركز المراجعة (${due})</button>'), 'review center must remain accessible even when no words are due today');
+
+assert.match(html, /const responseMs=Math\.max\(0,Math\.min\(120000,Date\.now\(\)-stepStartedAt\)\)/, 'answer response time must be measured safely');
+assert.match(html, /stats\.recentMs=recent\.slice\(-5\)/, 'adaptive review must use a bounded recent response-time window');
+assert.match(html, /stats\.correct=Math\.max\(0,Number\(stats\.correct\)\|\|0\)\+\(right\?1:0\)/, 'adaptive review must track correct answers');
+assert.match(html, /stats\.wrong=Math\.max\(0,Number\(stats\.wrong\)\|\|0\)\+\(right\?0:1\)/, 'adaptive review must track mistakes');
+assert.match(html, /confidenceFactor=right&&stats\.attempts>=3&&accuracy>=\.85&&averageMs<=6000\?1\.25/, 'fast consistent recall may modestly extend review interval');
+assert.ok(html.includes('averageMs>=18000)?0.75:1'), 'slow recall gently shortens the interval without marking a correct answer wrong');
+assert.match(html, /const accuracyOf=r=>/, 'review center must calculate learner accuracy per word');
+assert.match(html, /استدعاء سريع/, 'review center must communicate recall-speed insight');
