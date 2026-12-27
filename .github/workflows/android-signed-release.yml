@@ -47,8 +47,7 @@ jobs:
         run: npm run mobile:validate
       - name: Generate Android project and branded assets
         run: |
-          npx cap add android
-          npx @capawesome/capacitor-assets generate --android
+          npm run mobile:add:android
           npx cap sync android
       - name: Configure signing without exposing credentials
         env:
@@ -65,6 +64,9 @@ jobs:
       - name: Build signed Android App Bundle
         working-directory: android
         run: ./gradlew bundleRelease
+      - name: Remove temporary upload keystore
+        if: always()
+        run: rm -f android/app/lughat-upload-key.jks
       - name: Upload signed AAB
         uses: actions/upload-artifact@v4
         with:
