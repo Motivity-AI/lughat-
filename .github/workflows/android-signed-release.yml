@@ -49,6 +49,8 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Check release signing script syntax
         run: node --check scripts/configure-android-signing.mjs
+      - name: Test release signing configuration without secrets
+        run: node scripts/test-android-signing-config.mjs
       - name: Validate the full mobile bundle
         run: npm run mobile:validate
       - name: Generate Android project and branded assets
