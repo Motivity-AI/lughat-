@@ -31,7 +31,7 @@
   const browserEngine = create({
     localeFor: code => root.LUGHAT_LOCALE_CORE
       ? root.LUGHAT_LOCALE_CORE.get(code).speech
-      : ({ en: 'en-US', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ru: 'ru-RU', ar: 'ar-SA' }[String(code || 'en').toLowerCase()] || 'en-US'),
+      : ({ en: 'en-US', es: 'es-ES', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ru: 'ru-RU', sw: 'sw-KE', ar: 'ar-SA' }[String(code || 'en').toLowerCase()] || 'en-US'),
     voicesFor: () => root.speechSynthesis && typeof root.speechSynthesis.getVoices === 'function'
       ? root.speechSynthesis.getVoices()
       : [],
