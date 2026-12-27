@@ -11,13 +11,21 @@ for (const [label, pattern] of [
   ['Arabic document language and direction', /<html lang="ar" dir="rtl">/],
   ['descriptive page title', /<title>[^<]*LUGHAT GLOBAL/],
   ['search description', /<meta name="description" content="[^"]{40,}">/],
-  ['canonical URL', /<link rel="canonical" href="https:\/\/motivity-ai\.github\.io\/lughat-\/">/],
+  ['canonical URL', /<link rel="canonical" href="https:\/\/motivity-ai\.github\.io\/languages-\/">/],
   ['Open Graph title and description', /<meta property="og:title"/],
   ['social preview URL', /<meta property="og:url"/],
   ['font preconnect', /<link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin>/],
   ['accessible skip link', /<a class="skip-link" href="#app">/],
   ['main landmark', /<main id="app" tabindex="-1" aria-label=/],
   ['no-script fallback', /<noscript>[\s\S]*?JavaScript[\s\S]*?<\/noscript>/]
+]) assert.match(html, pattern, `Missing ${label}`);
+
+for (const [label, pattern] of [
+  ['first-visit welcome dialog', /setAttribute\('role','dialog'\)[\s\S]*?welcomeTitle/],
+  ['iPhone installation instructions', /إضافة إلى الشاشة الرئيسية/],
+  ['Android installation instructions', /Android/],
+  ['reopenable welcome guide', /data-a="welcome"/],
+  ['first-visit completion persistence', /WELCOME_KEY='lughat_welcome_seen_v1'/]
 ]) assert.match(html, pattern, `Missing ${label}`);
 
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];

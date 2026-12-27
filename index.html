@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#1F5FBF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1726" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
-<link rel="canonical" href="https://motivity-ai.github.io/lughat-/">
+<link rel="canonical" href="https://motivity-ai.github.io/languages-/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LUGHAT GLOBAL">
 <meta property="og:title" content="LUGHAT GLOBAL — تعلّم اللغات">
@@ -281,6 +281,28 @@ body{background:radial-gradient(ellipse at 8% 0%,rgba(49,95,214,.09),transparent
  .node{width:135px}.node .c{width:62px;height:62px}
 }
 @media(prefers-reduced-motion:reduce){.card,.act,.language-option,.node{transition:none!important}}
+
+/* ===== FIRST VISIT WELCOME & INSTALL GUIDE ===== */
+.welcome-layer{position:fixed;inset:0;z-index:10020;display:grid;place-items:center;padding:18px;isolation:isolate}
+.welcome-backdrop{position:absolute;inset:0;width:100%;height:100%;border:0;background:rgba(5,12,28,.76);backdrop-filter:blur(9px);cursor:pointer}
+.welcome-panel{position:relative;width:min(100%,620px);max-height:min(90dvh,850px);overflow:auto;background:var(--s);color:var(--ink);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,5vw,34px);box-shadow:0 28px 90px rgba(0,0,0,.35);animation:welcomeIn .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes welcomeIn{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:none}}
+.welcome-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.welcome-brand .logo-mark{width:54px;height:54px}
+.welcome-kicker{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--pri);direction:ltr}
+.welcome-title{font-size:clamp(25px,5vw,36px);line-height:1.35;margin:8px 0}
+.welcome-lead{font-size:15px;line-height:1.9;color:var(--mute);margin:0 0 18px}
+.welcome-journey{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}
+.welcome-step{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:13px 10px;text-align:center}
+.welcome-step b{display:block;font-size:13px;margin:5px 0 2px}.welcome-step span{font-size:24px}.welcome-step small{display:block;color:var(--mute);font-size:11px;line-height:1.6}
+.welcome-install{border:1px solid var(--line);background:var(--bg);border-radius:18px;padding:15px;margin:16px 0}
+.welcome-install h3{margin:0 0 8px;font-size:16px}.welcome-install p{margin:6px 0;color:var(--mute);font-size:13px;line-height:1.8}
+.welcome-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.welcome-actions .go{flex:1;min-width:180px}
+.welcome-secondary{border:1px solid var(--line);background:var(--bg);border-radius:13px;padding:12px 16px;font-weight:800}
+.welcome-foot{text-align:center;color:var(--mute);font-size:11px;margin:14px 0 0}
+@media(max-width:430px){.welcome-journey{gap:6px}.welcome-step{padding:10px 6px}.welcome-step small{font-size:10px}.welcome-panel{border-radius:22px}}
+@media(prefers-reduced-motion:reduce){.welcome-panel{animation:none}}
+
 </style>
 </head>
 <body>
@@ -732,6 +754,8 @@ const AUDIO_CTX={
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
+let welcomeOpen=false;
+const WELCOME_KEY='lughat_welcome_seen_v1';
 
 const stepKey=s=>s.word||s.expected||s.en||s.q;
 
@@ -1018,6 +1042,7 @@ function vHome(){
     <div class="row"><span>${esc(LV[S.activeLv])}</span><span>${lvDone}/${lvl.length}</span></div>
     <div class="mbar"><i style="width:${lp}%"></i></div>
     <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <button class="mini" data-a="welcome">✨ دليل البداية</button>
       <button class="mini" data-a="export">💾 حفظ</button>
       <label class="mini" style="cursor:pointer">📥 استيراد<input type="file" id="imp" accept=".json,application/json" hidden></label>
       ${S.certs[S.activeLv]?`<button class="mini sun" data-a="viewcert" data-v="${esc(S.activeLv)}">🎓 شهادة ${esc(LV[S.activeLv])}</button>`:''}
@@ -1240,8 +1265,54 @@ function render(){
    afterRender — تحريكات وحركات خاصة بكل واجهة
    ============================================================ */
 let _prevXP=null;
+
+function closeWelcome(){
+  welcomeOpen=false;
+  try{localStorage.setItem(WELCOME_KEY,'1')}catch(e){}
+  document.getElementById('lughat-welcome')?.remove();
+}
+function showWelcome(){
+  if(view!=='home')return;
+  let seen=false;
+  try{seen=localStorage.getItem(WELCOME_KEY)==='1'}catch(e){}
+  if(seen&&!welcomeOpen)return;
+  if(document.getElementById('lughat-welcome'))return;
+  const layer=document.createElement('div');
+  layer.id='lughat-welcome';layer.className='welcome-layer';
+  layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');
+  layer.setAttribute('aria-labelledby','welcomeTitle');
+  layer.innerHTML=`
+    <button class="welcome-backdrop" data-a="dismissWelcome" aria-label="إغلاق نافذة الترحيب"></button>
+    <section class="welcome-panel" dir="rtl">
+      <div class="welcome-brand"><span class="logo-mark">${LOGO_SVG}</span><div><div class="welcome-kicker">LUGHAT GLOBAL</div><strong style="font-size:18px">العالم يبدأ بكلمة</strong></div></div>
+      <div class="welcome-kicker">أهلاً بك في رحلتك الجديدة</div>
+      <h2 class="welcome-title" id="welcomeTitle">لغة جديدة…<br><span style="color:var(--pri)">وعالم كامل ينتظرك.</span></h2>
+      <p class="welcome-lead">لغات منصة تفاعلية تساعدك على تعلّم لغات العالم خطوةً خطوة، من أول كلمة إلى مستوى متقدم. تعلّم بوقتك، تابع تقدمك، واحتفل بكل إنجاز تحققه.</p>
+      <div class="welcome-journey">
+        <div class="welcome-step"><span>🌍</span><b>اختر لغتك</b><small>انتقِ المنهج المتاح والمرحلة المناسبة.</small></div>
+        <div class="welcome-step"><span>🎯</span><b>اكتشف مستواك</b><small>ابدأ باختبار تحديد المستوى أو من A1.</small></div>
+        <div class="welcome-step"><span>🚀</span><b>تعلّم وتقدّم</b><small>دروس ونطق ومراجعة وإنجازات.</small></div>
+      </div>
+      <div class="welcome-install">
+        <h3>📲 اجعل «لغات» على شاشتك الرئيسية</h3>
+        <p><b>على iPhone / iPad:</b> افتح الرابط في Safari، اضغط زر المشاركة، اختر «إضافة إلى الشاشة الرئيسية»، ثم اضغط «إضافة».</p>
+        <p><b>على Android:</b> افتح الموقع في Chrome، اضغط قائمة ⋮ ثم «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p>
+        <p><b>على الكمبيوتر:</b> استخدم رمز التثبيت في شريط العنوان إن ظهر. بعد التثبيت ستفتح المنصة كتطبيق مستقل، ويمكن استخدام الملفات المخزنة دون اتصال بعد تحميلها أول مرة.</p>
+        ${installPrompt?'<button class="mini pri" style="margin-top:8px" data-a="installWelcome">⬇️ تثبيت الآن</button>':''}
+      </div>
+      <div class="welcome-actions">
+        <button class="go" data-a="dismissWelcome">✨ ابدأ رحلتي</button>
+        <button class="welcome-secondary" data-a="dismissWelcome">استكشف بنفسي</button>
+      </div>
+      <p class="welcome-foot">تقدّمك محفوظ على هذا الجهاز. احتفظ بنسخة احتياطية من زر «حفظ» عند الحاجة.</p>
+    </section>`;
+  document.body.appendChild(layer);
+  layer.querySelector('[data-a="dismissWelcome"]')?.focus();
+}
+
 function afterRender(){
   if(view==='home'){
+    showWelcome();
     const xpEl=document.querySelector('[data-xp] span');
     if(xpEl&&_prevXP!==null&&_prevXP!==S.xp) animateNum(xpEl,_prevXP,S.xp,700);
     _prevXP=S.xp;
@@ -1384,6 +1455,9 @@ const A={
     try{localStorage.removeItem(KEY);localStorage.removeItem(SESSION_KEY)}catch(e){}
     S=def();save();render();
   },
+  welcome(){welcomeOpen=true;showWelcome()},
+  dismissWelcome(){closeWelcome()},
+  installWelcome(){if(installPrompt){closeWelcome();A.install()}},
   install(){
     if(!installPrompt)return;
     installPrompt.prompt();
