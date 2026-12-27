@@ -40,7 +40,7 @@ code{direction:ltr;unicode-bidi:embed;font-size:13px}a{color:var(--blue)}.fine{f
 (async()=>{
  const status=document.getElementById('status'),details=document.getElementById('details');
  const id=new URLSearchParams(location.search).get('id')||'';
- const safeId=/^LGT-\\d{4}-[A-F0-9]{16}$/.test(id);
+ const safeId=/^LGT-\d{4}-[A-F0-9]{16}$/.test(id);
  if(!safeId){status.className='status missing';status.textContent='رقم الشهادة غير صالح أو غير موجود في الرابط.';return;}
  document.getElementById('certId').textContent=id;
  try{
