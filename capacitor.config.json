@@ -1,0 +1,7 @@
+{
+  "appId":"com.motivity.lughatglobal",
+  "appName":"LUGHAT GLOBAL",
+  "webDir":"www",
+  "bundledWebRuntime":false,
+  "server":{"androidScheme":"https"}
+}
