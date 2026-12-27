@@ -21,7 +21,7 @@ for (const [label, pattern] of [
 ]) assert.match(html, pattern, `Missing ${label}`);
 
 for (const [label, pattern] of [
-  ['first-visit welcome dialog', /role="dialog"\s*;?[^]*?welcomeTitle/],
+  ['first-visit welcome dialog', /setAttribute\('role','dialog'\)[\s\S]*?welcomeTitle/],
   ['iPhone installation instructions', /إضافة إلى الشاشة الرئيسية/],
   ['Android installation instructions', /Android/],
   ['reopenable welcome guide', /data-a="welcome"/],
