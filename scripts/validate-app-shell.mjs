@@ -11,7 +11,7 @@ for (const [label, pattern] of [
   ['Arabic document language and direction', /<html lang="ar" dir="rtl">/],
   ['descriptive page title', /<title>[^<]*LUGHAT GLOBAL/],
   ['search description', /<meta name="description" content="[^"]{40,}">/],
-  ['canonical URL', /<link rel="canonical" href="https:\/\/motivity-ai\.github\.io\/lughat-\/">/],
+  ['canonical URL', /<link rel="canonical" href="https:\/\/motivity-ai\.github\.io\/languages-\/">/],
   ['Open Graph title and description', /<meta property="og:title"/],
   ['social preview URL', /<meta property="og:url"/],
   ['font preconnect', /<link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin>/],
