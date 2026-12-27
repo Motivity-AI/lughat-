@@ -2,9 +2,9 @@ name: Build LUGHAT Android preview
 on:
   push:
     branches: [main]
-    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
+    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
   pull_request:
-    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
+    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
   workflow_dispatch:
 concurrency:
   group: lughat-android-${{ github.ref }}
@@ -37,6 +37,8 @@ jobs:
         run: npm run mobile:validate
       - name: Generate Android project
         run: npx cap add android
+      - name: Generate branded Android launcher and splash assets
+        run: npx @capawesome/capacitor-assets generate --android
       - name: Sync native Android project
         run: npx cap sync android
       - name: Build installable Android debug APK

@@ -14,6 +14,8 @@ assert.equal(pkg.dependencies['@capacitor/ios'],'9.0.0');
 assert.equal(pkg.dependencies['@capacitor-community/speech-recognition'],'9.0.0');
 assert.equal(pkg.dependencies['@capgo/capacitor-printer'],'9.0.2');
 assert.ok(pkg.devDependencies.esbuild,'Mobile speech bridge bundler must be installed.');
+assert.equal(pkg.devDependencies['@capawesome/capacitor-assets'],'5.0.1');
+assert.ok((await stat('assets/logo.svg')).isFile(),'Branded native icon source must be present.');
 assert.equal(pkg.devDependencies['@capacitor/cli'],'9.0.0');
 assert.ok(html.includes('async export(){'),'Learner backup export must remain available.');
 assert.ok(html.includes('const states={}'),'Full multi-language backup must be generated.');
