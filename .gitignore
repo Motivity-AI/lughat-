@@ -9,3 +9,8 @@ coverage/
 .env.*
 !.env.example
 *.log
+
+# Native mobile build outputs
+android/
+ios/
+www/
