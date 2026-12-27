@@ -957,6 +957,7 @@ const AUDIO_CTX={
 /* ============================================================
    محرك الدروس
    ============================================================ */
+let stepStartedAt=Date.now();
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
@@ -1041,7 +1042,7 @@ function begin(L,st){
   resetStep();speakStep();save();saveSession();render();
 }
 function speakStep(){const s=steps[idx];if(s&&!(s.type==='type'&&s.displayAr)&&!s.dictate)speak(s.word||s.en||s.expected)}
-function resetStep(){sel=null;checked=false;right=false;fb='';chips=[];typed='';pr=null}
+function resetStep(){sel=null;checked=false;right=false;fb='';chips=[];typed='';pr=null;stepStartedAt=Date.now()}
 function canCheck(){
   const s=steps[idx];if(!s||checked)return false;
   if(s.type==='build') return chips.length>0;
@@ -1050,6 +1051,7 @@ function canCheck(){
 }
 function check(){
   const s=steps[idx];if(!canCheck())return;
+  const responseMs=Math.max(0,Math.min(120000,Date.now()-stepStartedAt));
   checked=true;
   if(s.type==='build'){
     right=normEn(chips.map(c=>c.w).join(' '))===normEn(s.en);
@@ -1064,9 +1066,23 @@ function check(){
   }
   if(s.type==='vocab'){
     const r=S.srs[s.word]||{ar:s.ar,box:0};
-    r.box=right?Math.min(5,r.box+1):0;
-    r.due=today()+[0,1,2,4,8,16][r.box];
-    r.ar=s.ar;S.srs[s.word]=r;
+    const stats=r.stats&&typeof r.stats==='object'?r.stats:{};
+    const recent=Array.isArray(stats.recentMs)?stats.recentMs.filter(n=>Number.isFinite(Number(n))).slice(-4):[];
+    recent.push(responseMs);
+    stats.attempts=Math.max(0,Number(stats.attempts)||0)+1;
+    stats.correct=Math.max(0,Number(stats.correct)||0)+(right?1:0);
+    stats.wrong=Math.max(0,Number(stats.wrong)||0)+(right?0:1);
+    stats.recentMs=recent.slice(-5);
+    const accuracy=stats.attempts?stats.correct/stats.attempts:0;
+    const averageMs=stats.recentMs.reduce((sum,n)=>sum+n,0)/stats.recentMs.length;
+    r.box=right?Math.min(5,Math.max(0,Number(r.box)||0)+1):0;
+    const base=[0,1,2,4,8,16][r.box];
+    // Speed is a soft confidence signal, never a requirement for a correct answer.
+    const confidenceFactor=right&&stats.attempts>=3&&accuracy>=.85&&averageMs<=6000?1.25:
+      (right&&stats.attempts>=3&&(accuracy<.6||averageMs>=18000)?0.75:1);
+    r.due=today()+Math.max(0,Math.round(base*confidenceFactor));
+    r.ar=s.ar;r.stats=stats;r.lastMs=responseMs;r.lastResult=right?'correct':'wrong';
+    S.srs[s.word]=r;
   }
   if(right){
     addXP(10);
@@ -1506,7 +1522,8 @@ function vPlace(){
 function vSrs(){
   const entries=Object.entries(S.srs||{}).filter(([word,r])=>word&&r&&Number.isFinite(Number(r.due)));
   const due=entries.filter(([,r])=>Number(r.due)<=today());
-  const mastered=entries.filter(([,r])=>Number(r.box)>=5).length;
+  const accuracyOf=r=>{const st=r.stats||{};return Number(st.attempts)>0?Number(st.correct||0)/Number(st.attempts):null};
+  const mastered=entries.filter(([,r])=>Number(r.box)>=5&&(accuracyOf(r)===null||accuracyOf(r)>=.8)).length;
   const learning=entries.filter(([,r])=>Number(r.box)>0&&Number(r.box)<5).length;
   const pct=entries.length?Math.round(mastered/entries.length*100):0;
   const ordered=entries.slice().sort((a,b)=>Number(a[1].due)-Number(b[1].due)||Number(a[1].box||0)-Number(b[1].box||0)||a[0].localeCompare(b[0]));
@@ -1514,8 +1531,12 @@ function vSrs(){
   const list=visible.map(([word,r])=>{
     const isDue=Number(r.due)<=today();
     const when=isDue?'مستحقة الآن':'موعدها '+new Date(Number(r.due)*864e5).toLocaleDateString('ar',{day:'numeric',month:'short'});
-    const level=Number(r.box)>=5?'متقنة':Number(r.box)>=3?'تترسخ':Number(r.box)>0?'قيد التعلّم':'تحتاج تثبيت';
-    return '<li class="srs-word"><div class="srs-word-main"><b class="ltr" dir="auto">'+esc(word)+'</b><span>'+esc(r.ar||'')+' · '+level+'</span></div><span class="srs-due">'+when+'</span></li>';
+    const accuracy=accuracyOf(r),stats=r.stats||{};
+    const averageMs=Array.isArray(stats.recentMs)&&stats.recentMs.length?stats.recentMs.reduce((sum,n)=>sum+(Number(n)||0),0)/stats.recentMs.length:null;
+    const level=Number(r.box)>=5&&(accuracy===null||accuracy>=.8)?'متقنة':Number(r.box)>=3?'تترسخ':Number(r.box)>0?'قيد التعلّم':'تحتاج تثبيت';
+    const insight=accuracy===null?'لم تُقَس الدقة بعد':Math.round(accuracy*100)+'٪ دقة';
+    const pace=averageMs===null?'':' · '+(averageMs<=6000?'استدعاء سريع':averageMs>=18000?'يحتاج وقتاً':'وتيرة مستقرة');
+    return '<li class="srs-word"><div class="srs-word-main"><b class="ltr" dir="auto">'+esc(word)+'</b><span>'+esc(r.ar||'')+' · '+level+' · '+insight+pace+'</span></div><span class="srs-due">'+when+'</span></li>';
   }).join('');
   return '<div class="srs-center"><div class="lt"><button class="x" data-a="home" aria-label="العودة للرئيسية">←</button><span>مركز المراجعة الذكية</span></div><section class="srs-hero"><div class="language-kicker">SMART REVIEW · '+esc(activeLanguageName())+'</div><h1>ذاكرتك تنمو… كلمةً بعد كلمة.</h1><p>نرتّب المفردات حسب موعد مراجعتها ومدى رسوخها، حتى تراجع الأهم أولاً دون تكرار عشوائي.</p><div class="srs-track" role="progressbar" aria-label="نسبة المفردات المتقنة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'"><i style="width:'+pct+'%"></i></div><p style="margin-top:7px">'+pct+'٪ من المفردات المتابعة وصلت إلى مستوى الإتقان.</p></section><div class="srs-stats"><div class="srs-stat"><b>'+due.length+'</b><span>مستحقة اليوم</span></div><div class="srs-stat"><b>'+learning+'</b><span>قيد التعلّم</span></div><div class="srs-stat"><b>'+mastered+'</b><span>متقنة</span></div></div><section class="card"><div class="journey-section-title"><h3>📅 قائمة المراجعة</h3><small>'+entries.length+' مفردة متتبعة</small></div>'+(list?'<ul class="srs-list">'+list+'</ul>':'<div class="srs-empty">🌱 لم تبدأ مراجعة المفردات بعد. أكمل الدروس لتظهر كلماتك هنا.</div>')+(entries.length>visible.length?'<p class="language-footnote">نعرض أول '+visible.length+' مفردة حسب الأولوية. ستظهر بقية المفردات في مراجعاتها القادمة.</p>':'')+'</section><div class="srs-actions"><button class="go" '+(due.length?'data-a="srsStart"':'disabled')+'>ابدأ مراجعة اليوم · '+Math.min(due.length,10)+' كلمات</button><button class="mini" data-a="home">العودة إلى التعلّم</button></div></div>';
 }
