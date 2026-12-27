@@ -136,6 +136,10 @@ npx cap open ios
 
 لا يُعلن الإصدار جاهزاً حتى يجتاز اختباراً على أجهزة فعلية يشمل كل اللغات والمستويات، حفظ واستعادة التقدم، العمل دون اتصال، الصوت والنطق، الميكروفون، اختيار الملفات، الشهادات والطباعة/مشاركة PDF، وتحديث التطبيق دون فقد البيانات. APK التجريبي الآلي وحده لا يثبت اجتياز هذه الاختبارات ولا يمثل إصدار متجر موقّعاً.
 
+### Signed iOS release
+
+A signed App Store IPA can be built manually from Actions after adding these repository secrets: `IOS_DISTRIBUTION_CERTIFICATE_P12_BASE64`, `IOS_DISTRIBUTION_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, and `IOS_TEAM_ID`. The workflow imports signing material into a temporary runner keychain, exports an IPA artifact, and removes temporary signing files afterward. It does not automatically upload to App Store Connect; device QA and a deliberate TestFlight submission remain required.
+
 ### Signed Android release
 
 A signed Play Store App Bundle can be built manually from Actions after adding these repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`. The workflow never stores the upload key or passwords in Git. It uploads the signed AAB as a short-lived build artifact; Play Console submission remains a deliberate release action after device QA.
