@@ -12,7 +12,8 @@ assert.equal(pkg.dependencies['@capacitor/core'],'9.0.0');
 assert.equal(pkg.dependencies['@capacitor/android'],'9.0.0');
 assert.equal(pkg.devDependencies['@capacitor/cli'],'9.0.0');
 assert.ok(html.includes('export(){'),'Learner backup export must remain available.');
-assert.ok(html.includes('import('),'Learner backup import must remain available.');
+assert.ok(html.includes("e.target.id==='imp'"),'Learner backup import control must remain available.');
+assert.ok(html.includes('readAsText(f)'),'Learner backup JSON file reader must remain available.');
 assert.ok(html.includes('LUGHAT_LEARNER_STORE'),'Per-language learner storage must remain available.');
 let count=0;
 for(const language of catalogue.languages)for(const file of Object.values(language.courseFiles||{})){
