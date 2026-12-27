@@ -47,6 +47,14 @@ assert.match(html, /aria-valuenow="'\+percent\+'"/, 'Language cards must expose 
 assert.match(html, /count>=100\?'level-done'/, 'Completed CEFR levels must be visibly distinguished');
 assert.match(html, /التقدم محفوظ بصورة مستقلة لكل لغة/, 'Learners must be told that progress is stored independently per language');
 
+
+assert.match(html, /const WEEKLY_GOAL=300/, 'Weekly XP goal must be defined');
+assert.match(html, /function weeklyXP\(\)[\s\S]*?function badgeUnlocked/, 'Weekly XP must be calculated from the learner XP history');
+assert.match(html, /s:7[\s\S]*?w:300/, 'Seven-day streak and weekly XP milestones must exist');
+assert.match(html, /aria-valuenow="\$\{Math\.min\(WEEKLY_GOAL,weekTotal\)\}"/, 'Weekly goal progress must be accessible and capped');
+assert.match(html, /const earnedCerts=ORD\.filter\(level=>S\.certs\[level\]\)/, 'Certificate shelf must only show certificates actually earned');
+assert.match(html, /data-a="viewcert" data-v="'\+level\+'"/, 'Earned certificates must link to their level certificate');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
