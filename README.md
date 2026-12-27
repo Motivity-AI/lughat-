@@ -135,3 +135,7 @@ npx cap open ios
 ### بوابة ما قبل النشر
 
 لا يُعلن الإصدار جاهزاً حتى يجتاز اختباراً على أجهزة فعلية يشمل كل اللغات والمستويات، حفظ واستعادة التقدم، العمل دون اتصال، الصوت والنطق، الميكروفون، اختيار الملفات، الشهادات والطباعة/مشاركة PDF، وتحديث التطبيق دون فقد البيانات. APK التجريبي الآلي وحده لا يثبت اجتياز هذه الاختبارات ولا يمثل إصدار متجر موقّعاً.
+
+### Signed iOS release
+
+A signed App Store IPA can be built manually from Actions after adding these repository secrets: `IOS_DISTRIBUTION_CERTIFICATE_P12_BASE64`, `IOS_DISTRIBUTION_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, and `IOS_TEAM_ID`. The workflow imports signing material into a temporary runner keychain, exports an IPA artifact, and removes temporary signing files afterward. It does not automatically upload to App Store Connect; device QA and a deliberate TestFlight submission remain required.
