@@ -18,7 +18,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Validate Turkish A1 course
+      - name: Validate Kiswahili A1 draft batches\n        run: node scripts/validate-swahili-a1-draft.mjs\n      - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
         run: node scripts/validate-turkish-a2.mjs
