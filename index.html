@@ -489,6 +489,9 @@ button:active:not(:disabled){transform:scale(.985)}
 @media(max-width:560px){.cefr-roadmap{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.cefr-step{padding:10px 7px;border-radius:12px;gap:7px}.cefr-step[aria-pressed="true"]{padding:9px 6px}.cefr-step-code{font-size:15px}.cefr-step-state{font-size:8px}.cefr-step-foot{font-size:8px;flex-direction:column;gap:1px}}
 @media(max-width:350px){.cefr-step-code{font-size:13px}.cefr-step{padding:8px 5px}}
 
+
+/* Smart spaced-repetition center */
+.srs-center{display:grid;gap:14px}.srs-hero{padding:20px;border-radius:20px;background:linear-gradient(135deg,var(--prit),var(--card));border:1px solid var(--line)}.srs-hero h1{margin:4px 0 6px;font-size:clamp(23px,5vw,30px)}.srs-hero p{margin:0;color:var(--mute);font-size:13px}.srs-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.srs-stat{padding:14px 9px;border:1px solid var(--line);border-radius:15px;background:var(--card);text-align:center}.srs-stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.srs-stat span{font-size:11px;color:var(--mute)}.srs-track{height:9px;border-radius:99px;background:var(--s);overflow:hidden;margin-top:10px}.srs-track i{display:block;height:100%;background:var(--ok);border-radius:99px}.srs-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}.srs-word{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.srs-word-main{min-width:0;display:grid;gap:3px}.srs-word-main b{font-size:16px;overflow-wrap:anywhere}.srs-word-main span{font-size:12px;color:var(--mute)}.srs-due{flex:none;font-size:10px;padding:5px 8px;border-radius:99px;background:var(--prit);color:var(--pri)}.srs-actions{display:flex;gap:9px;flex-wrap:wrap}.srs-actions>*{flex:1;min-width:150px}.srs-empty{padding:24px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:16px}@media(max-width:420px){.srs-stats{gap:6px}.srs-stat{padding:11px 5px}.srs-stat b{font-size:21px}.srs-word{padding:10px}}
 </style>
 </head>
 <body>
@@ -1500,6 +1503,23 @@ function vPlace(){
     <div class="foot"><div class="in"><button class="go" ${sel===null?'disabled':''} data-a="pnext">${place.i+1<total?'التالي':'عرض النتيجة'}</button></div></div>`;
 }
 
+function vSrs(){
+  const entries=Object.entries(S.srs||{}).filter(([word,r])=>word&&r&&Number.isFinite(Number(r.due)));
+  const due=entries.filter(([,r])=>Number(r.due)<=today());
+  const mastered=entries.filter(([,r])=>Number(r.box)>=5).length;
+  const learning=entries.filter(([,r])=>Number(r.box)>0&&Number(r.box)<5).length;
+  const pct=entries.length?Math.round(mastered/entries.length*100):0;
+  const ordered=entries.slice().sort((a,b)=>Number(a[1].due)-Number(b[1].due)||Number(a[1].box||0)-Number(b[1].box||0)||a[0].localeCompare(b[0]));
+  const visible=ordered.slice(0,16);
+  const list=visible.map(([word,r])=>{
+    const isDue=Number(r.due)<=today();
+    const when=isDue?'مستحقة الآن':'موعدها '+new Date(Number(r.due)*864e5).toLocaleDateString('ar',{day:'numeric',month:'short'});
+    const level=Number(r.box)>=5?'متقنة':Number(r.box)>=3?'تترسخ':Number(r.box)>0?'قيد التعلّم':'تحتاج تثبيت';
+    return '<li class="srs-word"><div class="srs-word-main"><b class="ltr" dir="auto">'+esc(word)+'</b><span>'+esc(r.ar||'')+' · '+level+'</span></div><span class="srs-due">'+when+'</span></li>';
+  }).join('');
+  return '<div class="srs-center"><div class="lt"><button class="x" data-a="home" aria-label="العودة للرئيسية">←</button><span>مركز المراجعة الذكية</span></div><section class="srs-hero"><div class="language-kicker">SMART REVIEW · '+esc(activeLanguageName())+'</div><h1>ذاكرتك تنمو… كلمةً بعد كلمة.</h1><p>نرتّب المفردات حسب موعد مراجعتها ومدى رسوخها، حتى تراجع الأهم أولاً دون تكرار عشوائي.</p><div class="srs-track" role="progressbar" aria-label="نسبة المفردات المتقنة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'"><i style="width:'+pct+'%"></i></div><p style="margin-top:7px">'+pct+'٪ من المفردات المتابعة وصلت إلى مستوى الإتقان.</p></section><div class="srs-stats"><div class="srs-stat"><b>'+due.length+'</b><span>مستحقة اليوم</span></div><div class="srs-stat"><b>'+learning+'</b><span>قيد التعلّم</span></div><div class="srs-stat"><b>'+mastered+'</b><span>متقنة</span></div></div><section class="card"><div class="journey-section-title"><h3>📅 قائمة المراجعة</h3><small>'+entries.length+' مفردة متتبعة</small></div>'+(list?'<ul class="srs-list">'+list+'</ul>':'<div class="srs-empty">🌱 لم تبدأ مراجعة المفردات بعد. أكمل الدروس لتظهر كلماتك هنا.</div>')+(entries.length>visible.length?'<p class="language-footnote">نعرض أول '+visible.length+' مفردة حسب الأولوية. ستظهر بقية المفردات في مراجعاتها القادمة.</p>':'')+'</section><div class="srs-actions"><button class="go" '+(due.length?'data-a="srsStart"':'disabled')+'>ابدأ مراجعة اليوم · '+Math.min(due.length,10)+' كلمات</button><button class="mini" data-a="home">العودة إلى التعلّم</button></div></div>';
+}
+
 function vResult(){
   const lessonMisses=steps.filter((s,i)=>S.mistakes.some(m=>stepKey(m)===stepKey(s))&&steps.findIndex(x=>stepKey(x)===stepKey(s))===i);
   const dueMissed=lessonMisses.filter(s=>s.type==='vocab'&&S.srs[s.word]&&S.srs[s.word].due<=today());
@@ -1579,6 +1599,7 @@ function render(){
     view==='place'?vPlace():
     view==='lesson'?vLesson():
     view==='result'?vResult():
+    view==='srs'?vSrs():
     view==='fail'?vFail():
     view==='cert'?vCert():
     vHome();
@@ -1707,8 +1728,10 @@ const A={
     begin({id:'review-lesson-'+(lesson?.id||'current'),t:'مراجعة أخطاء الدرس'},
       missed.map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)})));
   },
-  srs(){
-    const d=Object.entries(S.srs).filter(([,r])=>r.due<=today()).slice(0,10);
+  srs(){view='srs';render()},
+  srsStart(){
+    const d=Object.entries(S.srs||{}).filter(([,r])=>r&&Number(r.due)<=today()).sort((a,b)=>Number(a[1].due)-Number(b[1].due)||Number(a[1].box||0)-Number(b[1].box||0)).slice(0,10);
+    if(!d.length){view='srs';return render()}
     begin({id:'review-s',t:'مراجعة المفردات'},d.map(([en,r])=>vocabStep(en,r.ar)));
   },
   lucky(){
