@@ -41,6 +41,12 @@ assert.ok(!catalogue.languages.some(item => item.code === 'ar' || item.name === 
 assert.match(html, /function languagePicker\(\)[\s\S]*?filter\(item=>item\.code!=='ar'\)/, 'Arabic learning must be excluded from the language picker');
 assert.match(html, /language-explorer-head[\s\S]*?language-levels[\s\S]*?language-card-cta/, 'Creative language cards must show identity, CEFR levels, and a clear action');
 
+
+assert.match(html, /LUGHAT_LEARNER_STORE\.read\(item\.code\)/, 'Language cards must read independent saved progress for each language');
+assert.match(html, /aria-valuenow="'\+percent\+'"/, 'Language cards must expose an accessible real progress value');
+assert.match(html, /count>=100\?'level-done'/, 'Completed CEFR levels must be visibly distinguished');
+assert.match(html, /التقدم محفوظ بصورة مستقلة لكل لغة/, 'Learners must be told that progress is stored independently per language');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
