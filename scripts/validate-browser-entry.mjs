@@ -24,8 +24,8 @@ assert.match(html, /id="profileName"[^>]*maxlength="40"/, 'learner name must be 
 assert.match(html, /data-a="saveProfileName"/, 'learner profile must expose an explicit save action');
 assert.match(html, /saveProfileName\(\)[\s\S]*?S\.name=name;save\(\)/, 'learner name must persist through the existing progress store');
 assert.match(html, /اسم اختياري يُحفظ مع تقدمك الحالي/, 'learner identity must explain local-only optional storage');
-assert.match(html, /<details class="learner-settings" \\$\{S\.name\?'':'open'\}/, 'profile editor must stay compact for returning learners and open for unnamed learners');
-assert.match(html, /<summary><span>✏️ تخصيص اسمك<\\/span><small>اختياري · يظهر على شهاداتك<\\/small><\\/summary>/, 'profile editor must have an accessible disclosure summary');
+assert.ok(html.includes("<details class=\"learner-settings\" ${S.name?'':'open'}>"), 'profile editor must stay compact for returning learners and open for unnamed learners');
+assert.ok(html.includes('<summary><span>✏️ تخصيص اسمك</span><small>اختياري · يظهر على شهاداتك</small></summary>'), 'profile editor must have an accessible disclosure summary');
 assert.match(html, /\.learner-settings>summary:focus-visible/, 'profile disclosure must expose a visible keyboard focus state');
 assert.match(html, /\.learner-profile:after/, 'learner identity card must use the refined visual treatment');
 
