@@ -102,7 +102,7 @@ python3 -m http.server 8000
 
 - Node.js 24 أو أحدث.
 - Android: Android Studio وAndroid SDK.
-- iOS لاحقاً: جهاز Mac مع Xcode 27 أو أحدث متوافق مع Capacitor 9، وحساب Apple Developer للنشر.
+- iOS لاحقاً: جهاز Mac مع Xcode 27 أو أحدث متوافق مع Capacitor 9، وحساب Apple Developer للنشر. تم تجهيز محرك تعرّف صوتي أصلي مشترك لأندرويد وiOS، مع إضافة أوصاف أذونات الكلام والميكروفون المطلوبة في Info.plist.
 
 ### تجهيز Android
 
