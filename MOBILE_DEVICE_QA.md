@@ -6,7 +6,7 @@ This checklist is the release gate for the Android and iOS native apps. CI succe
 
 - [ ] Open the currently used LUGHAT website/PWA and confirm the learner profile and progress are present.
 - [ ] In the app, use the **Save** action to export a backup JSON file. Keep the file in a safe location outside the app.
-- [ ] Confirm that the backup filename begins with `lughat-global-backup-` and ends in `.json`.
+- [ ] Confirm that the backup filename begins with `lughat-global-backup-` and ends in `.json`. The native importer accepts backup files up to 10 MB.
 - [ ] Do not uninstall the website/PWA, clear browser data, or reset the learner state.
 - [ ] Record a small baseline for each language: learner name, XP, completed lesson count, mistakes/review items, certificates, and current level.
 

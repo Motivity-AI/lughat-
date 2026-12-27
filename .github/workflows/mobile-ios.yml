@@ -41,7 +41,9 @@ permissions:
 
 jobs:
   ios-simulator:
-    runs-on: macos-latest
+    # Pin a stable Xcode runner image instead of following the moving macos-latest alias.
+    runs-on: macos-15
+    timeout-minutes: 45
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
