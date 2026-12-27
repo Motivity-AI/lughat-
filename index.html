@@ -593,12 +593,18 @@ const LEGACY_STATE_KEYS=['lughat_state_v8','lughat_state_v7','lughat_state_v6'];
 function load(){
   try{
     const scoped=window.LUGHAT_LEARNER_STORE?.read('en');
-    if(scoped)return sanitize(scoped);
+    if(scoped){
+      const migrated=sanitize(scoped);
+      try{window.LUGHAT_LEARNER_STORE?.write('en',migrated)}catch(e){}
+      try{localStorage.setItem(KEY,JSON.stringify(migrated))}catch(e){}
+      return migrated;
+    }
     const current=localStorage.getItem(KEY);
     if(current){
       const parsed=JSON.parse(current);
       if(parsed&&typeof parsed==='object'){
         const migrated=sanitize(parsed);
+        try{localStorage.setItem(KEY,JSON.stringify(migrated))}catch(e){}
         try{window.LUGHAT_LEARNER_STORE?.write('en',migrated)}catch(e){}
         return migrated;
       }

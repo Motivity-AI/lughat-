@@ -1,0 +1,70 @@
+name: Register LUGHAT certificate
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: Register a newly issued certificate or revoke an existing one
+        type: choice
+        options: [register, revoke]
+        required: true
+      certificate_id:
+        description: Exact LUGHAT certificate ID (LGT-YYYY-16 hex characters)
+        type: string
+        required: true
+      level:
+        description: CEFR level (required for register)
+        type: choice
+        options: [A1, A2, B1, B2, C1]
+        required: false
+      issue_date:
+        description: Original issue date YYYY-MM-DD (required for register)
+        type: string
+        required: false
+      lessons:
+        description: Number of completed lessons (required for register)
+        type: string
+        required: false
+      learner_name:
+        description: Optional learner display name; leave blank to protect privacy
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lughat-certificate-registry
+  cancel-in-progress: false
+
+jobs:
+  update-registry:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the official main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate and update issuer registry
+        env:
+          CERT_ACTION: ${{ inputs.action }}
+          CERTIFICATE_ID: ${{ inputs.certificate_id }}
+          CERTIFICATE_LEVEL: ${{ inputs.level }}
+          CERTIFICATE_DATE: ${{ inputs.issue_date }}
+          CERTIFICATE_LESSONS: ${{ inputs.lessons }}
+          CERTIFICATE_NAME: ${{ inputs.learner_name }}
+          GITHUB_ACTOR: ${{ github.actor }}
+        run: node scripts/register-certificate.mjs
+      - name: Commit and publish registry update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificates/registry.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Register or revoke LUGHAT certificate"
+          git pull --rebase origin main
+          git push origin HEAD:main
