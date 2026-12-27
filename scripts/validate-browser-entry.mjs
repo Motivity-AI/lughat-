@@ -19,6 +19,8 @@ assert.match(html, /data-language-stage=/, 'language cards must expose release s
 assert.match(html, /id="languageNoResults"/, 'language explorer must provide an empty-search state');
 assert.match(html, /document\.addEventListener\(['"]input['"],e=>\{[\s\S]*?e\.target\.id==='languageSearch'/, 'language search must respond to input without reloading the page');
 assert.match(html, /نسخة تجريبية/, 'beta language courses must be visibly identified');
+assert.match(html, /arabicNames=\{[^}]*ru:'الروسية'/, 'language search must include Arabic language-name aliases');
+assert.match(html, /property="og:url" content="https:\/\/motivity-ai\.github\.io\/languages-\/"/, 'social share URL must match the canonical Pages URL');
 assert.match(html, /addEventListener\(['"]error['"],function\(e\)\{[\s\S]*?target\.tagName===['"]SCRIPT['"][\s\S]*?\},true\)/, 'startup diagnostics must capture non-bubbling script resource errors');
 assert.match(html, /<\/body>\s*<\/html>\s*$/i, 'index.html must close body and html explicitly');
 assert.match(html, /<link\s+rel="manifest"\s+href="\.\/manifest\.webmanifest"/i, 'PWA manifest link is required');
