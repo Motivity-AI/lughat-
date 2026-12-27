@@ -29,6 +29,18 @@ assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap p
 assert.match(html, /data-a="lv" data-v="\$\{level\}"/, 'CEFR roadmap must reuse the existing level navigation action');
 
 
+// First-run onboarding: explain the product, installation, and next steps without
+// overwriting learner progress or interrupting returning learners.
+assert.match(html, /const WELCOME_KEY='lughat_welcome_seen_v1'/, 'welcome dismissal must have a stable first-run key');
+assert.match(html, /function showWelcome\(\)[\s\S]*?hasLearnerHistory[\s\S]*?S\.xp[\s\S]*?S\.done[\s\S]*?localStorage\.setItem\(WELCOME_KEY,'1'\)/, 'returning learners with saved progress must not be interrupted by first-run onboarding');
+assert.match(html, /لغات منصة تفاعلية تساعدك على تعلّم لغات العالم/, 'welcome must explain what LUGHAT is');
+assert.match(html, /على iPhone \/ iPad:[\s\S]*?Safari[\s\S]*?إضافة إلى الشاشة الرئيسية/, 'welcome must explain iOS home-screen installation');
+assert.match(html, /على Android:[\s\S]*?Chrome[\s\S]*?إضافة إلى الشاشة الرئيسية/, 'welcome must explain Android installation');
+assert.match(html, /على الكمبيوتر:[\s\S]*?Chrome أو Edge[\s\S]*?تثبيت LUGHAT/, 'welcome must explain desktop installation');
+assert.match(html, /data-a="dismissWelcome">✨ ابدأ رحلتي/, 'welcome must provide a clear start action');
+assert.match(html, /data-a="installWelcome"/, 'welcome must expose native installation when the browser offers it');
+assert.match(html, /welcome-actions \[data-a="dismissWelcome"\]/, 'welcome must move keyboard focus to the primary action');
+
 assert.match(html, /function vResult\(\)[\s\S]*?const lessonMisses=steps\.filter/, 'lesson results must derive unresolved mistakes from the current lesson');
 assert.match(html, /lesson-review-list[\s\S]*?راجع أخطاء هذا الدرس/, 'lesson results must show a focused list and a targeted retry action');
 assert.match(html, /reviewLesson\(\)[\s\S]*?id:'review-lesson-'/, 'learners must be able to retry only mistakes from the completed lesson');
