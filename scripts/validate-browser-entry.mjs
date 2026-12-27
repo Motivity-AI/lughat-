@@ -16,6 +16,15 @@ assert.match(html, /id="languageSearch" type="search"/, 'home language explorer 
 assert.match(html, /data-a="languageFilter"/, 'home language explorer must expose functional filter controls');
 assert.match(html, /function applyLanguageFilters\(\)/, 'language explorer must implement client-side filtering');
 assert.match(html, /data-language-stage=/, 'language cards must expose release stage for filtering');
+assert.match(html, /const stable=languages\.filter\(item=>item\.status==='available'&&item\.releaseStage!=='beta'\)\.length/, 'language explorer must count stable courses separately from beta courses');
+assert.match(html, /const beta=languages\.filter\(item=>item\.status==='available'&&item\.releaseStage==='beta'\)\.length/, 'language explorer must disclose beta course count separately');
+assert.match(html, /مناهج معتمدة/, 'language explorer must label stable course count as approved');
+assert.match(html, /مسارات تجريبية/, 'language explorer must label beta course count separately');
+assert.match(html, /تجريبية · مراجعة مستمرة/, 'beta language cards must be clearly marked as under review');
+assert.match(html, /معتمدة · ابدأ الآن/, 'stable language cards must be clearly marked as approved');
+assert.match(html, /المناهج المعتمدة اجتازت فحوصات النشر الأساسية/, 'language explorer must explain the difference between release stages');
+assert.match(html, /\['stable','معتمدة'\]/, 'stable filter must use an accurate approved label');
+
 assert.match(html, /id="languageNoResults"/, 'language explorer must provide an empty-search state');
 assert.match(html, /class="cefr-roadmap"/, 'learner dashboard must show the five-level CEFR roadmap');
 assert.match(html, /function vHome\(\)[\s\S]*?const levelRoadmap=ORD\.map/, 'CEFR roadmap must derive each level from the active course data');
