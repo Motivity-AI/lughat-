@@ -1,0 +1,28 @@
+name: Validate Android release signing helper
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/configure-android-signing.mjs'
+      - 'scripts/test-android-signing-config.mjs'
+      - '.github/workflows/android-signed-release.yml'
+      - '.github/workflows/validate-android-signing.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signing-helper:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check signing helper syntax
+        run: node --check scripts/configure-android-signing.mjs
+      - name: Test signing configuration with dummy values
+        run: node scripts/test-android-signing-config.mjs
