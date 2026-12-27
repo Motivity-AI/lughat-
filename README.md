@@ -56,7 +56,7 @@ node scripts/validate-courses.mjs
 
 يتحقق سير GitHub Actions من صياغة الملفات، وبنية الدروس، ومعرّفاتها، والمفردات والأمثلة والأسئلة والإجابات، وسجل اللغات، وعزل تقدم المتعلم، ومعايرة اختبار تحديد المستوى، وتكامل الصوت واختيار locale، ومناهج اللغات المعلنة. كما توجد فحوص تكرار للمحتوى.
 
-آخر تشغيل ناجح بعد دمج الألمانية: [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/51776988998)، وشمل فحص 500 درس ألماني وتكامل المناهج والصوت وتحديد المستوى. كما نجح نشر GitHub Pages في [Pages build and deployment](https://github.com/Motivity-AI/lughat-/actions/runs/51776987225). نجاح الاختبارات الآلية لا يغني عن اختبار الاستخدام الفعلي على أجهزة ومتصفحات متعددة.
+آخر تشغيل ناجح للفرع الرئيسي: [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52148417496)، كما نجح نشر GitHub Pages على نفس النسخة في [Pages build and deployment](https://github.com/Motivity-AI/lughat-/actions/runs/52148416198). بُني أيضاً APK تجريبي لأندرويد في [Android preview](https://github.com/Motivity-AI/lughat-/actions/runs/52147649075)، وتطبيق iOS للمحاكي في [iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52147649161). هذه ملفات اختبار وليست إصدارات متجر موقّعة، ونجاح الاختبارات الآلية لا يغني عن اختبار الاستخدام الفعلي على أجهزة ومتصفحات متعددة.
 
 ## التشغيل المحلي
 
@@ -128,7 +128,7 @@ npx cap sync ios
 npx cap open ios
 ```
 
-يُبنى ويُوقّع إصدار iOS من Xcode على macOS، ثم يُختبر عبر TestFlight قبل App Store.
+تم التحقق آلياً من بناء تطبيق iOS للمحاكي بنجاح؛ ملف المحاكي ليس IPA ولا يعمل كتطبيق إنتاج على iPhone. يُبنى ويُوقّع إصدار iOS الفعلي من Xcode على macOS، ثم يُختبر عبر TestFlight قبل App Store.
 
 ### الحفاظ على بيانات المتعلم
 
