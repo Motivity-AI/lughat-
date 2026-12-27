@@ -116,3 +116,8 @@ assert.match(html, /14 يوماً متتالياً[\s\S]*?600 XP أسبوعيا�
 assert.match(html, /class="next-achievement"/, 'home dashboard must highlight the next achievement');
 assert.match(html, /aria-label="التقدم نحو الإنجاز التالي"/, 'next achievement progress must be accessible');
 assert.match(html, /أتممت جميع الإنجازات المتاحة/, 'achievement roadmap must provide a completion state');
+
+assert.match(html, /class="home-insights"/, "home dashboard must show quick progress insights");
+assert.match(html, /aria-label="ملخص تقدمك السريع"/, "quick insights must have an accessible section label");
+assert.match(html, /مراجعات مستحقة/, "quick insights must surface due spaced-repetition reviews");
+assert.match(html, /insight-action[^]*data-a="srs"/, "due review insight must open the review center");
