@@ -2095,7 +2095,7 @@ document.addEventListener('change',e=>{
   if(e.target.id==='imp'){
     const f=e.target.files&&e.target.files[0];
     if(!f)return;
-    if(f.size>1e6){msg='حجم النسخة الاحتياطية أكبر من الحد المسموح (1 ميغابايت).';render();e.target.value='';return}
+    if(f.size>10*1024*1024){msg='حجم النسخة الاحتياطية أكبر من الحد المسموح (10 ميغابايت).';render();e.target.value='';return}
     const r=new FileReader();
     r.onload=async()=>{
       try{
