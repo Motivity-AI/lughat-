@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14213b">
+<title>التحقق من الشهادات | LUGHAT GLOBAL</title>
+<meta name="description" content="تحقق من حالة شهادة إتمام المستوى الصادرة عن LUGHAT GLOBAL.">
+<link rel="canonical" href="https://motivity-ai.github.io/languages-/verify.html">
+<style>
+:root{color-scheme:light dark;--bg:#f3f6fb;--card:#fff;--ink:#16233b;--muted:#63718a;--line:#dce3ef;--blue:#245bb7;--green:#168455;--red:#bf3545;--amber:#a36b13}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1524;--card:#17243a;--ink:#edf3ff;--muted:#a5b4cc;--line:#30415f;--blue:#8ab0ff;--green:#55d39b;--red:#ff8490;--amber:#f4c36c}}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,rgba(49,95,214,.14),transparent 55%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;display:grid;place-items:center;padding:22px}
+main{width:min(100%,620px);background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 60px #15233d12}
+.brand{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--blue)}h1{font-size:clamp(24px,5vw,34px);margin:10px 0}p{color:var(--muted);line-height:1.9}
+.status{margin:22px 0;padding:16px;border-radius:15px;background:var(--bg);border:1px solid var(--line);font-weight:800;line-height:1.8}
+.status.valid{color:var(--green);border-color:var(--green)}.status.missing{color:var(--red);border-color:var(--red)}.status.pending{color:var(--amber);border-color:var(--amber)}
+dl{display:grid;grid-template-columns:1fr 2fr;gap:12px;margin:22px 0}dt{color:var(--muted)}dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+code{direction:ltr;unicode-bidi:embed;font-size:13px}a{color:var(--blue)}.fine{font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">LUGHAT GLOBAL · CERTIFICATE SERVICES</div>
+  <h1>التحقق من الشهادة</h1>
+  <p>تُراجع هذه الصفحة سجل الشهادات العام المنشور للمنصة. لا نعرض أي شهادة على أنها موثّقة ما لم يطابق رقمها سجلاً منشوراً.</p>
+  <div id="status" class="status pending" role="status" aria-live="polite">جارٍ فحص رقم الشهادة…</div>
+  <dl id="details" hidden>
+    <dt>رقم الشهادة</dt><dd><code id="certId"></code></dd>
+    <dt>المستوى</dt><dd id="level"></dd>
+    <dt>تاريخ الإصدار</dt><dd id="date"></dd>
+    <dt>اسم المتعلم</dt><dd id="name"></dd>
+    <dt>عدد الدروس</dt><dd id="lessons"></dd>
+    <dt>الجهة</dt><dd>LUGHAT GLOBAL</dd>
+  </dl>
+  <p class="fine">ملاحظة: رقم الشهادة الفريد ورابط الفحص لا يثبتان وحدهما صحة الإصدار. يلزم إدراج الشهادة في سجل الجهة المنشور حتى تظهر بحالة «موثّقة». لا تُنشر أسماء المتعلمين أو بياناتهم تلقائياً.</p>
+  <p><a href="./">العودة إلى LUGHAT GLOBAL</a></p>
+</main>
+<script>
+(async()=>{
+ const status=document.getElementById('status'),details=document.getElementById('details');
+ const id=new URLSearchParams(location.search).get('id')||'';
+ const safeId=/^LGT-\\d{4}-[A-F0-9]{16}$/.test(id);
+ if(!safeId){status.className='status missing';status.textContent='رقم الشهادة غير صالح أو غير موجود في الرابط.';return;}
+ document.getElementById('certId').textContent=id;
+ try{
+  const response=await fetch('./certificates/registry.json',{cache:'no-store'});
+  if(!response.ok)throw new Error('registry unavailable');
+  const registry=await response.json();
+  const record=(Array.isArray(registry.certificates)?registry.certificates:[]).find(item=>item&&item.id===id&&item.status==='valid');
+  if(!record){status.className='status missing';status.textContent='لم يتم العثور على شهادة مسجلة بهذا الرقم. لا يمكن تأكيد صحتها حالياً.';return;}
+  for(const [key,value] of Object.entries({level:record.level,date:record.date,name:record.name||'غير معلن',lessons:record.lessons})){
+    document.getElementById(key).textContent=String(value??'—');
+  }
+  details.hidden=false;status.className='status valid';status.textContent='✓ شهادة مسجلة في السجل العام للمنصة.';
+ }catch(error){status.className='status pending';status.textContent='تعذر الوصول إلى سجل الشهادات. أعد المحاولة لاحقاً.';}
+})();
+</script>
+</body>
+</html>
