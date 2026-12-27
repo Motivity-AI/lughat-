@@ -448,6 +448,23 @@ button:active:not(:disabled){transform:scale(.985)}
 @media(max-width:380px){.stats .pill{padding:4px 6px}.language-filter{padding:7px 8px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){.language-option,.language-filter,.act,.journey-actions button{transition:none!important}}
 
+
+/* ===== CEFR PROGRESS ROADMAP ===== */
+.cefr-roadmap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:0 0 16px}
+.cefr-step{min-width:0;display:flex;flex-direction:column;gap:8px;padding:13px 11px;border:1px solid var(--line);border-radius:16px;background:var(--s);text-align:start;box-shadow:0 5px 16px rgba(20,40,80,.045);transition:transform .18s,border-color .18s,background .18s}
+.cefr-step:hover{transform:translateY(-2px);border-color:var(--pri)}
+.cefr-step[aria-pressed="true"]{border:2px solid var(--pri);padding:12px 10px;background:var(--prit);box-shadow:0 8px 20px rgba(49,95,214,.1)}
+.cefr-step-top{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.cefr-step-code{font-size:18px;font-weight:900;letter-spacing:-.5px;color:var(--ink)}
+.cefr-step-state{font-size:10px;font-weight:900;color:var(--mute)}
+.cefr-step[aria-pressed="true"] .cefr-step-state{color:var(--pri)}
+.cefr-step-track{height:7px;border-radius:99px;background:var(--line);overflow:hidden}
+.cefr-step-track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pri),var(--ok))}
+.cefr-step-foot{display:flex;justify-content:space-between;gap:4px;color:var(--mute);font-size:10px;font-weight:800}
+.cefr-step-foot b{color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:560px){.cefr-roadmap{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.cefr-step{padding:10px 7px;border-radius:12px;gap:7px}.cefr-step[aria-pressed="true"]{padding:9px 6px}.cefr-step-code{font-size:15px}.cefr-step-state{font-size:8px}.cefr-step-foot{font-size:8px;flex-direction:column;gap:1px}}
+@media(max-width:350px){.cefr-step-code{font-size:13px}.cefr-step{padding:8px 5px}}
+
 </style>
 </head>
 <body>
@@ -1208,6 +1225,17 @@ function vHome(){
     return `<div><span class="bv">${v||''}</span><div class="bar-v ${isT?'today':''}" style="height:${h}px"></div><span class="bl ${isT?'today':''}">${dayLabels[dow]}</span></div>`;
   }).join('');
 
+  const levelRoadmap=ORD.map(level=>{
+    const lessons=ALL.filter(item=>item.lv===level);
+    const completed=lessons.filter(item=>S.done.includes(item.id)).length;
+    const percent=lessons.length?Math.round(completed/lessons.length*100):0;
+    const state=percent===100?'مكتمل':level===S.activeLv?'مستواك':'';
+    return `<button class="cefr-step" data-a="lv" data-v="${level}" aria-pressed="${level===S.activeLv}" aria-label="${LV[level]}: ${completed} من ${lessons.length} درساً">
+      <span class="cefr-step-top"><b class="cefr-step-code">${level}</b><span class="cefr-step-state">${state||'مسار'}</span></span>
+      <span class="cefr-step-track" role="progressbar" aria-label="تقدم ${LV[level]}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><i style="width:${percent}%"></i></span>
+      <span class="cefr-step-foot"><b>${completed}/${lessons.length}</b><span>${percent}%</span></span>
+    </button>`;
+  }).join('');
   const wotd=wordOfDay();
 
   return `
@@ -1253,6 +1281,10 @@ function vHome(){
     <button class="act lucky" data-a="lucky">🎲 جرّب حظك</button>
     ${resumeBtn?`<button class="act pri" data-a="resume">▶ استئناف</button>`:`<button class="act" data-a="wotdsay">🔊 كلمة اليوم</button>`}
   </div>
+  <section class="card" aria-labelledby="cefrRoadmapTitle" style="margin-bottom:16px">
+    <div class="journey-section-title"><h3 id="cefrRoadmapTitle">🧭 خريطة رحلتك · CEFR</h3><small>اختر أي مستوى للانتقال إليه</small></div>
+    <div class="cefr-roadmap">${levelRoadmap}</div>
+  </section>
   <div class="banner">
     <svg class="ring" viewBox="0 0 44 44" aria-hidden="true">
       <circle cx="22" cy="22" r="18" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="5"/>
