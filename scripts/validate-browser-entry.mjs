@@ -110,3 +110,9 @@ assert.match(html, /confidenceFactor=right&&stats\.attempts>=3&&accuracy>=\.85&&
 assert.ok(html.includes('averageMs>=18000)?0.75:1'), 'slow recall gently shortens the interval without marking a correct answer wrong');
 assert.match(html, /const accuracyOf=r=>/, 'review center must calculate learner accuracy per word');
 assert.match(html, /استدعاء سريع/, 'review center must communicate recall-speed insight');
+
+assert.match(html, /function nextBadgeProgress\(\)/, 'achievement roadmap must calculate the next unearned milestone');
+assert.match(html, /14 يوماً متتالياً[\s\S]*?600 XP أسبوعياً/, 'achievement catalogue must include longer-term milestones');
+assert.match(html, /class="next-achievement"/, 'home dashboard must highlight the next achievement');
+assert.match(html, /aria-label="التقدم نحو الإنجاز التالي"/, 'next achievement progress must be accessible');
+assert.match(html, /أتممت جميع الإنجازات المتاحة/, 'achievement roadmap must provide a completion state');
