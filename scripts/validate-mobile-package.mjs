@@ -12,6 +12,7 @@ assert.equal(pkg.dependencies['@capacitor/core'],'9.0.0');
 assert.equal(pkg.dependencies['@capacitor/android'],'9.0.0');
 assert.equal(pkg.dependencies['@capacitor/ios'],'9.0.0');
 assert.equal(pkg.dependencies['@capacitor-community/speech-recognition'],'9.0.0');
+assert.equal(pkg.dependencies['@capgo/capacitor-printer'],'9.0.2');
 assert.ok(pkg.devDependencies.esbuild,'Mobile speech bridge bundler must be installed.');
 assert.equal(pkg.devDependencies['@capacitor/cli'],'9.0.0');
 assert.ok(html.includes('async export(){'),'Learner backup export must remain available.');
@@ -20,6 +21,8 @@ assert.ok(html.includes('payload.states[ACTIVE_LANGUAGE]'),'Full multi-language 
 assert.ok(html.includes('navigator.share'),'Native backup sharing must be available when supported.');
 assert.ok(html.includes('LUGHAT_NATIVE_SPEECH_READY'),'Native speech bridge must be loaded for mobile.');
 assert.ok(html.includes('async function nativeMic'),'Native speech recognition fallback must remain integrated.');
+assert.ok(html.includes('LUGHAT_NATIVE_PRINTER'),'Native print integration must remain available.');
+assert.ok(html.includes('printer.printWebView()'),'Certificate printing must use the native print dialog.');
 assert.ok((await stat('www/native-speech.js')).isFile(),'Native speech plugin bundle must be included.');
 assert.ok(html.includes("e.target.id==='imp'"),'Learner backup import control must remain available.');
 assert.ok(html.includes('readAsText(f)'),'Learner backup JSON file reader must remain available.');
