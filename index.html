@@ -1225,17 +1225,56 @@ function home(){
 /* ============================================================
    النطق
    ============================================================ */
+let nativeSpeechToken=0;
+async function nativeMic(scope,target){
+  const api=await (window.LUGHAT_NATIVE_SPEECH_READY||Promise.resolve(window.LUGHAT_NATIVE_SPEECH||null));
+  if(!api){pr={scope,err:'تعذّر تحميل محرك النطق الأصلي. أغلق التطبيق وافتحه ثم أعد المحاولة.'};return render()}
+  if(rec){
+    nativeSpeechToken++;
+    try{await api.stop()}catch(e){}
+    rec=null;pr=null;return render();
+  }
+  const token=++nativeSpeechToken;
+  rec={stop:()=>{nativeSpeechToken++;return api.stop()}};
+  pr={scope,wait:true};render();
+  try{
+    let permission=await api.checkPermissions();
+    if(permission.speechRecognition!=='granted')permission=await api.requestPermissions();
+    if(permission.speechRecognition!=='granted')throw new Error('permission-denied');
+    const capability=await api.available();
+    if(!capability.available)throw new Error('recognition-unavailable');
+    if(token!==nativeSpeechToken)return;
+    const locale=LANGUAGE_CATALOGUE?.languages?.find(item=>item.code===ACTIVE_LANGUAGE)?.speechLocale||
+      ({en:'en-US',es:'es-ES',it:'it-IT',fr:'fr-FR',de:'de-DE',tr:'tr-TR',ru:'ru-RU',ar:'ar-SA'})[ACTIVE_LANGUAGE]||'en-US';
+    const result=await api.start({language:locale,maxResults:1,partialResults:false,popup:false});
+    if(token!==nativeSpeechToken)return;
+    const transcript=result&&Array.isArray(result.matches)?result.matches[0]:'';
+    if(!transcript)throw new Error('empty-result');
+    const comparison=compare(target,transcript);
+    const key=scope+'|'+target;
+    pr={scope,target,...comparison};
+    if(comparison.ok&&!S._paid[key]){S._paid[key]=1;addXP(5);save()}
+    rec=null;render();
+  }catch(error){
+    if(token!==nativeSpeechToken)return;
+    const message=error&&error.message==='permission-denied'?'اسمح باستخدام الميكروفون والتعرّف على الكلام من إعدادات الجهاز.':
+      error&&error.message==='recognition-unavailable'?'خدمة التعرّف على الكلام غير متاحة على هذا الجهاز أو لهذه اللغة.':
+      error&&error.message==='empty-result'?'لم يُلتقط كلام واضح. أعد المحاولة بهدوء.':'تعذّر تشغيل التعرّف على الكلام. تحقق من الأذونات واتصال الجهاز ثم أعد المحاولة.';
+    pr={scope,err:message};rec=null;render();
+  }
+}
 function mic(scope,target){
+  if(window.Capacitor?.isNativePlatform?.())return nativeMic(scope,target);
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(!SR){pr={scope,err:'المتصفح لا يدعم التعرف على الصوت. جرّب Chrome أو Edge.'};return render()}
   if(rec){try{rec.stop()}catch(e){}rec=null;pr=null;return render()}
   const r=window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.createRecognition(SR,ACTIVE_LANGUAGE):new SR();rec=r;if(!window.LUGHAT_LOCALE_CORE){r.lang=({en:'en-US',es:'es-ES',it:'it-IT',fr:'fr-FR',de:'de-DE',tr:'tr-TR',ar:'ar-SA'})[ACTIVE_LANGUAGE]||'en-US';r.interimResults=false;}
   pr={scope,wait:true};
   r.onresult=e=>{
-    const c=compare(target,e.results[0][0].transcript);
+    const comparison=compare(target,e.results[0][0].transcript);
     const key=scope+'|'+target;
-    pr={scope,target,...c};
-    if(c.ok&&!S._paid[key]){S._paid[key]=1;addXP(5);save()}
+    pr={scope,target,...comparison};
+    if(comparison.ok&&!S._paid[key]){S._paid[key]=1;addXP(5);save()}
     rec=null;render();
   };
   r.onerror=e=>{
