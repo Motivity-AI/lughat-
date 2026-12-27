@@ -1994,7 +1994,18 @@ const A={
     catch(e){msg='تعذر النسخ تلقائياً. انسخ الرابط من شريط العنوان: '+url.href;}
     render();
   },
-  print(){if(typeof window.print!=='function'){alert('الطباعة غير مدعومة.');return}setTimeout(()=>{try{window.print()}catch(e){alert('تعذر فتح نافذة الطباعة. جرّب Ctrl+P.')}},80)},
+  async print(){
+    if(window.Capacitor?.isNativePlatform?.()){
+      try{
+        const printer=window.LUGHAT_NATIVE_PRINTER;
+        if(!printer)throw new Error('native-printer-unavailable');
+        await printer.printWebView();
+      }catch(error){alert('تعذرت الطباعة من التطبيق. تحقق من توفر خدمة الطباعة على الجهاز ثم أعد المحاولة.')}
+      return;
+    }
+    if(typeof window.print!=='function'){alert('الطباعة غير مدعومة.');return}
+    setTimeout(()=>{try{window.print()}catch(e){alert('تعذر فتح نافذة الطباعة. جرّب Ctrl+P.')}},80);
+  },
   async export(){
     const states={};
     try{
