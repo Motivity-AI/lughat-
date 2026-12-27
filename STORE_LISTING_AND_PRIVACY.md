@@ -1,0 +1,105 @@
+# LUGHAT GLOBAL — Store listing and privacy review
+
+This is a publication draft, not a declaration that the app has been approved by Google Play or Apple.
+
+## Product identity
+
+- App name: LUGHAT GLOBAL
+- Android application ID / iOS bundle ID: `com.motivity.lughatglobal`
+- Proposed release: `1.0.0`
+- Category: Education
+- Primary listing language: Arabic
+- Secondary listing language: English
+- Support website: **REQUIRED — insert the maintained support URL before submission**
+- Privacy policy: **REQUIRED — publish a public privacy policy URL before submission**
+
+## Google Play listing — Arabic
+
+### Short description
+
+تعلّم اللغات خطوة بخطوة، وتابع تقدمك وإنجازاتك في مكان واحد.
+
+### Full description
+
+افتح عالماً جديداً من اللغات مع LUGHAT GLOBAL — تجربة تعلّم تجمع الدروس والتدريب والمراجعة في تطبيق واحد.
+
+**تعلّم بطريقتك**
+- اختر اللغة التي تريد تعلمها من اللغات المتاحة.
+- انتقل عبر مستويات CEFR من A1 إلى C1 بحسب المنهج المتاح لكل لغة.
+- تدرب على المفردات والجمل والاستيعاب والأسئلة التفاعلية.
+- راجع أخطاءك وعد إلى الكلمات والمهارات التي تحتاج إلى تدريب إضافي.
+
+**تابع رحلتك**
+- احتفظ بتقدمك وإنجازاتك لكل لغة بصورة مستقلة على جهازك.
+- تابع نقاط الخبرة وسلسلة التعلم ومراجعاتك.
+- أنشئ نسخة احتياطية من تقدمك واستعدها عند تغيير الجهاز.
+
+**تدرب على النطق**
+- استخدم ميزات النطق والتعرف على الكلام عندما تكون مدعومة على جهازك ولغتك.
+- لاستخدام الميكروفون، ابدأ تمرين النطق بنفسك وامنح الإذن عند الطلب.
+
+تتضمن النسخة الحالية مناهج الإنجليزية والإسبانية والإيطالية والألمانية والفرنسية، إضافة إلى التركية والروسية بصفة تجريبية مع استمرار المراجعة والتحسين.
+
+ابدأ بخطوتك الأولى، واجعل كل درس تقدماً جديداً.
+
+## Apple App Store listing — Arabic
+
+- Subtitle: تعلّم اللغات بطريقتك
+- Promotional text: لغات متعددة، دروس تفاعلية، ومتابعة لتقدمك في مكان واحد.
+- Description: استخدم وصف Google Play أعلاه بعد مراجعته ليتوافق مع حدود الحقول ومتطلبات App Store Connect.
+- Keywords (draft): لغات,تعلم,إنجليزية,إسبانية,إيطالية,فرنسية,ألمانية,روسية,تركية,مفردات,نطق
+
+## English listing draft
+
+### Short description
+
+Learn languages step by step with interactive lessons, practice, and progress tracking.
+
+### Full description
+
+LUGHAT GLOBAL brings language lessons, interactive practice, review, and learning progress together in one app.
+
+- Explore the languages currently available in the course catalogue.
+- Follow CEFR learning paths from A1 to C1 where a course level is available.
+- Practice vocabulary, sentences, comprehension, and interactive questions.
+- Review mistakes and revisit material that needs more practice.
+- Track progress independently for each language on your device.
+- Export and restore a learner backup when moving to another device.
+- Use speech practice on supported devices and languages.
+
+Current course catalogue: English, Spanish, Italian, German, and French, with Turkish and Russian marked as beta courses while editorial review continues.
+
+LUGHAT GLOBAL is designed to help learners build a consistent study habit, one lesson at a time.
+
+## Privacy and data handling — implementation review required before declaration
+
+The current app source inspected for this draft indicates:
+
+- Learner progress is stored in browser/WebView local storage, separated by language.
+- The learner may enter a display name; it is part of the learner state stored locally.
+- The app provides an explicit backup export/import flow. A backup file can contain progress from multiple languages; the learner chooses where to save or share it.
+- The native speech-recognition bridge is invoked only when the learner starts a pronunciation exercise. The app requests speech-recognition permission at that point.
+- The inspected app entry point, learner store, course registry, and native speech bridge did not show an analytics SDK or an account sign-in service. This is a scoped source inspection, not a complete legal or dependency audit.
+- Speech recognition may be processed by the operating system's speech service. Confirm the current Apple/Google platform disclosures and the behaviour of supported devices before completing store privacy forms.
+
+### Do not submit privacy declarations until these are verified
+
+1. Review every dependency and native plugin, including its data collection and third-party processing disclosures.
+2. Test Android and iOS permission prompts and confirm microphone access is never requested on app launch.
+3. Verify backup export/import on both platforms and document that files are controlled by the learner.
+4. Publish a privacy policy that explains local storage, optional display name, speech recognition, backups, deletion/reset, and support contact.
+5. Complete Google Play Data safety and Apple App Privacy disclosures based on the final release binary and SDK behaviour — do not infer answers from the absence of analytics code alone.
+
+## Store assets still required
+
+- Real Android phone screenshots at supported store dimensions.
+- Real iPhone screenshots for the required display classes.
+- Google Play feature graphic (1024 × 500).
+- Final app icon exports generated from the approved brand artwork.
+- Support URL and public privacy policy URL.
+- Store age/content rating and target audience declarations.
+- Final review of all Arabic and English store text.
+
+## Release gate
+
+A debug APK and an iOS Simulator build are engineering QA artifacts only. Public store release requires signed production builds, real-device QA, store metadata, privacy declarations, and a deliberate submission/review process. Do not claim the app is live in either store until the store listing is approved and publicly available.
