@@ -55,6 +55,18 @@ assert.match(html, /aria-valuenow="\$\{Math\.min\(WEEKLY_GOAL,weekTotal\)\}"/, '
 assert.match(html, /const earnedCerts=ORD\.filter\(level=>S\.certs\[level\]\)/, 'Certificate shelf must only show certificates actually earned');
 assert.match(html, /data-a="viewcert" data-v="'\+level\+'"/, 'Earned certificates must link to their level certificate');
 
+assert.match(html, /function newCertificateId\(\)/, 'New certificates must receive unique identifiers');
+assert.match(html, /id:newCertificateId\(\)/, 'Newly issued certificates must persist their identifier');
+assert.match(html, /copycert\(v\)/, 'Learners must be able to copy a public verification link');
+assert.match(html, /السجل العام/, 'Certificate UI must clearly disclose that public issuer registration is required');
+assert.match(sw, /'\.\/verify\.html'/, 'Offline shell must include the public certificate verifier');
+assert.match(sw, /'\.\/certificates\/registry\.json'/, 'Offline shell must include the certificate registry');
+const verifier = read('verify.html');
+assert.match(verifier, /certificates\/registry\.json/, 'Public verifier must consult the published certificate registry');
+assert.match(verifier, /لم يتم العثور على شهادة مسجلة بهذا الرقم/, 'Unknown certificate IDs must never be marked as verified');
+const registry = JSON.parse(read('certificates/registry.json'));
+assert.ok(Array.isArray(registry.certificates), 'Public certificate registry must expose a certificates array');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
