@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js','sw-a1-draft-021-030.js','sw-a1-draft-031-040.js'];
+const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js','sw-a1-draft-021-030.js','sw-a1-draft-031-040.js','sw-a1-draft-041-050.js'];
 const ids = new Set();
 let total = 0, vocab = 0, examples = 0, checks = 0;
 for (const file of files) {
@@ -34,6 +34,6 @@ for (const file of files) {
     total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
   }
 }
-assert.equal(total,40); assert.equal(vocab,320); assert.equal(examples,160); assert.equal(checks,160);
-console.log('PASS — Kiswahili A1 draft batches: 40 lessons, 320 vocabulary entries, 160 bilingual examples, 160 explained checks.');
-console.log('DRAFT ONLY — 60 more A1 lessons, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
+assert.equal(total,50); assert.equal(vocab,400); assert.equal(examples,200); assert.equal(checks,200);
+console.log('PASS — Kiswahili A1 draft batches: 50 lessons, 400 vocabulary entries, 200 bilingual examples, 200 explained checks.');
+console.log('DRAFT ONLY — 50 more A1 lessons, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
