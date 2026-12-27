@@ -17,6 +17,12 @@ assert.match(html, /data-a="languageFilter"/, 'home language explorer must expos
 assert.match(html, /function applyLanguageFilters\(\)/, 'language explorer must implement client-side filtering');
 assert.match(html, /data-language-stage=/, 'language cards must expose release stage for filtering');
 assert.match(html, /id="languageNoResults"/, 'language explorer must provide an empty-search state');
+assert.match(html, /class="cefr-roadmap"/, 'learner dashboard must show the five-level CEFR roadmap');
+assert.match(html, /function vHome\(\)[\s\S]*?const levelRoadmap=ORD\.map/, 'CEFR roadmap must derive each level from the active course data');
+assert.match(html, /class="cefr-step"[\s\S]*?aria-pressed=/, 'CEFR roadmap level controls must expose their selected state');
+assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap progress must be accessible to assistive technology');
+assert.match(html, /data-a="lv" data-v="\$\{level\}"/, 'CEFR roadmap must reuse the existing level navigation action');
+
 assert.match(html, /document\.addEventListener\(['"]input['"],e=>\{[\s\S]*?e\.target\.id==='languageSearch'/, 'language search must respond to input without reloading the page');
 assert.match(html, /نسخة تجريبية/, 'beta language courses must be visibly identified');
 assert.match(html, /arabicNames=\{[^}]*ru:'الروسية'/, 'language search must include Arabic language-name aliases');
