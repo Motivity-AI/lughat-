@@ -1,0 +1,15 @@
+{
+  "name":"lughat-global-mobile","version":"1.0.0","private":true,
+  "description":"Native Android and iOS packaging for LUGHAT GLOBAL",
+  "engines":{"node":">=24"},
+  "scripts":{
+    "mobile:prepare":"node scripts/prepare-mobile.mjs",
+    "mobile:validate":"npm run mobile:prepare && node scripts/validate-mobile-package.mjs",
+    "mobile:add:android":"npm run mobile:prepare && cap add android",
+    "mobile:add:ios":"npm run mobile:prepare && cap add ios",
+    "mobile:sync":"npm run mobile:prepare && cap sync",
+    "mobile:open:android":"cap open android","mobile:open:ios":"cap open ios"
+  },
+  "dependencies":{"@capacitor/android":"9.0.0","@capacitor/core":"9.0.0"},
+  "devDependencies":{"@capacitor/cli":"9.0.0"}
+}
