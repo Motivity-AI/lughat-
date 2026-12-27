@@ -14,7 +14,7 @@ for (const file of files) {
   assert.equal(lessons.length, 10, file + ': expected ten lessons');
   for (const lesson of lessons) {
     assert.ok(!ids.has(lesson.id), 'duplicate lesson id ' + lesson.id); ids.add(lesson.id);
-    assert.match(lesson.id, /^sw-a1-\\d{3}$/);
+    assert.match(lesson.id, /^sw-a1-\d{3}$/);
     assert.ok(lesson.t && lesson.t.trim());
     assert.equal(lesson.w.length,8); assert.equal(lesson.s.length,4); assert.equal(lesson.c.length,4);
     assert.equal(new Set(lesson.w.map(x=>x[0].trim().toLocaleLowerCase('sw'))).size,8,lesson.id+': duplicate vocabulary');
@@ -22,7 +22,7 @@ for (const file of files) {
       assert.ok(Array.isArray(pair) && pair.length===2 && pair.every(x=>typeof x==='string'&&x.trim()),lesson.id+': malformed pair');
     }
     for (const pair of lesson.s) {
-      assert.match(pair[0],/[\\u0600-\\u06FF]/,lesson.id+': Arabic prompt missing');
+      assert.match(pair[0],/[\u0600-\u06FF]/,lesson.id+': Arabic prompt missing');
       assert.match(pair[1],/[A-Za-z]/,lesson.id+': Kiswahili example missing');
     }
     for (const q of lesson.c) {
