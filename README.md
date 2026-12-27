@@ -139,3 +139,24 @@ npx cap open ios
 ### Signed iOS release
 
 A signed App Store IPA can be built manually from Actions after adding these repository secrets: `IOS_DISTRIBUTION_CERTIFICATE_P12_BASE64`, `IOS_DISTRIBUTION_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, and `IOS_TEAM_ID`. The workflow imports signing material into a temporary runner keychain, exports an IPA artifact, and removes temporary signing files afterward. It does not automatically upload to App Store Connect; device QA and a deliberate TestFlight submission remain required.
+
+## إصدار Android الموقّع للنشر في Google Play
+
+يوجد سير يدوي لإنتاج ملف AAB موقّع بعد اجتياز اختبارات الهاتف الفعلية. لا ينشر السير التطبيق تلقائياً إلى المتجر.
+
+يلزم إعداد أسرار المستودع التالية في GitHub Actions Secrets:
+
+- `ANDROID_KEYSTORE_BASE64`
+- `ANDROID_KEYSTORE_PASSWORD`
+- `ANDROID_KEY_ALIAS`
+- `ANDROID_KEY_PASSWORD`
+
+أنشئ مفتاح الرفع مرة واحدة واحفظ نسخة آمنة منه خارج GitHub، ولا ترفع ملف `.jks` إلى المستودع. مثال إنشاء المفتاح:
+
+```bash
+keytool -genkeypair -v -keystore lughat-upload-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias lughat-upload
+```
+
+بعد تحويل ملف المفتاح إلى Base64، أضف قيمه والأسرار الأربعة إلى إعدادات المستودع. ثم شغّل **Build signed LUGHAT Android App Bundle** يدوياً وأدخل رقم الإصدار ورقم `versionCode` التالي غير المستخدم في Google Play Console. ينتج السير ملف AAB موقّعاً كأثر قابل للمراجعة؛ ولا يرفعه إلى المتجر.
+
+لا تشارك كلمة مرور المفتاح أو ملفه في المحادثات أو ملفات المصدر. اختبر ملف الإصدار على جهاز Android فعلي قبل رفعه إلى Google Play.
