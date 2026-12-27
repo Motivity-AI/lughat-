@@ -637,7 +637,7 @@ function sanitize(o){
   Object.keys(s.certs).forEach(k=>{
     if(!ORD.includes(k)){delete s.certs[k];return;}
     if(!s.certs[k]||typeof s.certs[k]!=='object')s.certs[k]={};
-    if(typeof s.certs[k].id!=='string'||!/^LGT-\\d{4}-[A-F0-9]{16}$/.test(s.certs[k].id))s.certs[k].id=newCertificateId();
+    if(typeof s.certs[k].id!=='string'||!/^LGT-\d{4}-[A-F0-9]{16}$/.test(s.certs[k].id))s.certs[k].id=newCertificateId();
   });
   s.name=typeof s.name==='string'?s.name.slice(0,40):'';
   s.chat=Array.isArray(s.chat)?s.chat.slice(-20):d.chat;
@@ -1375,7 +1375,6 @@ function vCert(){
   if(!c)return vHome();
   const d=new Date(c.date);
   const dateStr=d.toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'});
-  const verifyUrl=new URL('verify.html',location.href);verifyUrl.searchParams.set('id',c.id);
   return `
   <div class="lt no-print"><button class="x" data-a="home" aria-label="خروج">✕</button>
     <h1 style="flex:1;margin:0;font-size:18px">شهادة إتمام ${esc(LV[lv])}</h1></div>
