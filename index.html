@@ -101,6 +101,14 @@ button:disabled{cursor:not-allowed}
 /* ===== EXISTING STYLES ===== */
 #app{max-width:540px;margin:0 auto;padding:16px 16px 150px}
 .top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;gap:10px}
+/* ===== PERSONAL LEARNER IDENTITY ===== */
+.learner-profile{display:flex;align-items:center;gap:12px;padding:13px 14px;margin:0 0 16px;border:1px solid color-mix(in srgb,var(--pri) 24%,var(--line));border-radius:17px;background:linear-gradient(115deg,var(--prit),var(--s) 72%);box-shadow:0 5px 18px rgba(31,95,191,.07)}
+.learner-avatar{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(145deg,var(--pri),#7c65d8);color:#fff;font-size:21px;font-weight:900;box-shadow:0 4px 12px rgba(31,95,191,.2)}
+.learner-copy{flex:1;min-width:0}.learner-copy small{display:block;color:var(--mute);font-size:10px;font-weight:800;letter-spacing:.7px}.learner-copy strong{display:block;font-size:16px;line-height:1.5;overflow-wrap:anywhere}.learner-copy p{margin:1px 0 0;color:var(--mute);font-size:11px}
+.learner-edit{display:flex;gap:7px;align-items:center;margin-top:10px}.learner-edit .ti{min-width:0;flex:1;padding:8px 10px;font-size:14px}.learner-save{flex:0 0 auto;border:0;border-radius:11px;padding:9px 12px;background:var(--pri);color:var(--on);font-weight:800;font-size:12px}
+.learner-edit-hint{font-size:10px;color:var(--mute);margin:6px 2px 0}
+@media(max-width:360px){.learner-profile{gap:9px;padding:10px}.learner-avatar{width:42px;height:42px;flex-basis:42px}.learner-edit{gap:5px}.learner-save{padding:8px}}
+
 .stats{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
 .pill{background:var(--s);border:2px solid var(--line);border-radius:999px;padding:3px 11px;font-weight:800;font-size:14px}
 .pill.heart{border-color:var(--bad);color:var(--bad);background:var(--badt)}
@@ -1299,6 +1307,19 @@ function vHome(){
       <button class="pill" data-a="theme" aria-label="تبديل المظهر">🌓</button>
     </div>
   </div>
+  <section class="learner-profile" aria-label="ملف المتعلم">
+    <div class="learner-avatar" aria-hidden="true">${esc(Array.from((S.name||'').trim())[0]||'✦')}</div>
+    <div class="learner-copy">
+      <small>YOUR LEARNING SPACE · مساحتك التعليمية</small>
+      <strong>${S.name?'أهلاً بك، '+esc(S.name)+' 👋':'مرحباً بك في رحلتك! 🌍'}</strong>
+      <p>${S.name?'هذا عالمك، وكل إنجاز هنا يُضاف إلى رحلتك.':'اكتب اسمك ليظهر هنا وعلى شهادات إنجازك.'}</p>
+    </div>
+  </section>
+  <div class="learner-edit" aria-label="تخصيص اسم المتعلم">
+    <input class="ti" id="profileName" value="${esc(S.name||'')}" placeholder="كيف نُناديك؟ اكتب اسمك هنا" maxlength="40" autocomplete="nickname" aria-label="اسم المتعلم">
+    <button class="learner-save" data-a="saveProfileName">حفظ الاسم ✨</button>
+  </div>
+  <p class="learner-edit-hint">اسم اختياري يُحفظ على هذا الجهاز فقط، ويمكن تغييره متى شئت.</p>
   ${msg?`<div class="note">${esc(msg)}</div>`:''}
   <section class="journey-hero" aria-labelledby="journeyTitle" dir="rtl">
     <div class="hero-constellation" aria-hidden="true"><span>あ</span><span>Я</span><span>ñ</span><span>文</span><i></i></div>
@@ -1737,6 +1758,11 @@ const A={
       save();msg='تم تفعيل منهج '+(item.nativeName||item.name)+' بنجاح.';view='home';render();
     }catch(error){console.error('Language switch failed:',error);msg='تعذر تحميل المنهج. بقيت بياناتك ولغتك السابقة كما هي.';render();}
   },
+  saveProfileName(){
+    const input=document.getElementById('profileName');
+    const name=String(input?.value||'').trim().replace(/\\s+/g,' ').slice(0,40);
+    S.name=name;save();msg=name?'أهلاً بك يا '+name+'! أصبحت مساحتك جاهزة.':'يمكنك إضافة اسمك في أي وقت.';render();
+  },
   lv(v){S.activeLv=v;save();render()},
   start(v){const L=ALL.find(l=>l.id===v);if(L)begin(L,buildSteps(L))},
   review(){
@@ -1892,6 +1918,10 @@ document.addEventListener('change',e=>{
   }
 });
 document.addEventListener('input',e=>{
+  if(e.target.id==='profileName'){
+    const avatar=document.querySelector('.learner-avatar');
+    if(avatar)avatar.textContent=Array.from(e.target.value.trim())[0]||'✦';
+  }
   if(e.target.id==='languageSearch'){
     languageQuery=e.target.value.slice(0,80);
     applyLanguageFilters();
