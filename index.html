@@ -1025,6 +1025,21 @@ function vHome(){
     </div>
   </div>
   ${msg?`<div class="note">${esc(msg)}</div>`:''}
+  <section class="journey-hero" aria-labelledby="journeyTitle" dir="rtl">
+    <div class="journey-eyebrow">LUGHAT GLOBAL · YOUR NEXT CHAPTER</div>
+    <h1 id="journeyTitle">${session?'مرحباً بعودتك، رحلتك مستمرة!':'كل لغة تفتح لك باباً جديداً.'}</h1>
+    <p>${session?'احتفظت المنصة بمكانك. تابع من حيث توقفت، وكل خطوة تقرّبك من الطلاقة.':'اختر لغة تحبها، اكتشف مستواك، وابدأ ببناء مهارة جديدة درساً بعد درس.'}</p>
+    <div class="journey-actions">
+      ${session?`<button class="journey-primary" data-a="resume">▶ واصل رحلتك الآن</button>`:firstLesson?`<button class="journey-primary" data-a="start" data-v="${esc(firstLesson.id)}">🚀 ابدأ أول درس</button>`:`<button class="journey-primary" data-a="place">🎯 اكتشف مستواك</button>`}
+      <button class="journey-secondary" data-a="place">🎯 ${session?'راجع مستواك':'اختبر مستواك أولاً'}</button>
+    </div>
+    <div class="journey-meta">
+      <span>🌍 ${esc(LANGUAGE_CATALOGUE?.languages?.find(x=>x.code===ACTIVE_LANGUAGE)?.nativeName||'لغتك المختارة')}</span>
+      <span>📚 ${done} درس مكتمل</span>
+      <span>🔥 ${streakNow()} يوم متواصل</span>
+    </div>
+  </section>
+  <div class="journey-section-title"><h3>🌐 اختر اللغة التي تريد إتقانها</h3><small>مناهج متاحة ومتدرجة</small></div>
   ${languagePicker()}
   <div class="toolbar">
     <button class="act pri" data-a="place">🎯 تحديد المستوى</button>
