@@ -158,7 +158,9 @@
         "B1": "ru-b1.js",
         "B2": "ru-b2.js",
         "C1": "ru-c1.js"
-      }
+      },
+      "releaseStage": "beta",
+      "editorialNote": "All five CEFR levels have 100-lesson structural validation and runtime catalogue integration; native-speaker editorial and pronunciation review remain required before a full release."
     }
   ],
   "courseContract": {
