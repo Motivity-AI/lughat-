@@ -1303,7 +1303,7 @@ function vHome(){
   ${languagePicker()}
   <div class="toolbar">
     <button class="act pri" data-a="place">🎯 تحديد المستوى</button>
-    <button class="act ${due?'pri':''}" ${due?'data-a="srs"':'disabled'}>🧠 مراجعة (${due})</button>
+    <button class="act ${due?'pri':''}" data-a="srs">🧠 مركز المراجعة (${due})</button>
     <button class="act ${S.mistakes.length?'warn':''}" ${S.mistakes.length?'data-a="review"':'disabled'}>🔁 أخطاء (${S.mistakes.length})</button>
   </div>
   <div class="toolbar" style="grid-template-columns:repeat(2,1fr)">
