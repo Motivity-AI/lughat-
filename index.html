@@ -363,6 +363,31 @@ body{background:radial-gradient(ellipse at 8% 0%,rgba(49,95,214,.09),transparent
 .language-option{min-height:218px}
 @media(max-width:420px){.language-option{min-height:224px}}
 
+
+/* Achievements, weekly challenge and certificate shelf */
+.achievement-panel{padding:16px;background:linear-gradient(150deg,var(--s),color-mix(in srgb,var(--prit) 35%,var(--s)))}
+.achievement-head,.weekly-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.achievement-head h3{margin:2px 0 0}
+.achievement-count{font-size:12px;font-weight:900;color:var(--pri);background:var(--prit);padding:5px 10px;border-radius:99px}
+.achievement-panel .badges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;overflow:visible;margin:14px 0}
+.achievement-panel .bd{min-width:0;padding:8px 4px;font-size:10px;border-radius:12px}
+.achievement-panel .bd i{font-size:23px;margin-bottom:2px}
+.achievement-panel .bd.earned{border-color:var(--sun);background:color-mix(in srgb,var(--sun) 10%,var(--s));opacity:1;filter:none}
+.weekly-goal{padding:13px;border:1px solid var(--line);border-radius:15px;background:var(--s)}
+.weekly-top{font-size:12px;font-weight:900}
+.weekly-top b{color:var(--pri);font-variant-numeric:tabular-nums}
+.weekly-track{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 6px}
+.weekly-track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pri),var(--ok));transition:width .35s}
+.weekly-goal p,.cert-empty{font-size:10px;color:var(--mute);margin:0;line-height:1.8}
+.weekly-days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:11px}
+.weekly-days span{height:26px;border-radius:8px;display:grid;place-items:center;background:var(--bg);color:var(--mute);font-size:10px;font-weight:900}
+.weekly-days span.active{background:var(--okt);color:var(--ok)}
+.certificate-shelf{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.certificate-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.certificate-list .mini{font-size:10px}
+.cert-empty{margin-top:7px}
+@media(max-width:360px){.achievement-panel .badges{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
 </style>
 </head>
 <body>
@@ -481,7 +506,8 @@ const PLACEMENT=[
 const PRON=['I would like a cup of tea.','Where is the nearest station?','We should prioritise clear communication.'];
 const ORD=['A1','A2','B1','B2','C1'];
 const LV={A1:'مبتدئ A1',A2:'أساسي A2',B1:'متوسط B1',B2:'فوق المتوسط B2',C1:'متقدم C1'};
-const BADGES=[{em:'🌱',t:'البداية',n:1},{em:'🔥',t:'5 دروس',n:5},{em:'⚡',t:'10 دروس',n:10},{em:'💎',t:'200 XP',x:200},{em:'👑',t:'20 درساً',n:20},{em:'🎓',t:'شهادة',c:1}];
+const WEEKLY_GOAL=300;
+const BADGES=[{em:'🌱',t:'البداية',n:1},{em:'🔥',t:'5 دروس',n:5},{em:'⚡',t:'10 دروس',n:10},{em:'💎',t:'200 XP',x:200},{em:'👑',t:'20 درساً',n:20},{em:'🎓',t:'شهادة',c:1},{em:'🗓️',t:'أسبوع مثابر',s:7},{em:'🚀',t:'300 XP أسبوعياً',w:300}];
 
 /* ============================================================
    ADAPTER
@@ -871,11 +897,17 @@ function saveSession(){
 }
 function loadSession(){try{return JSON.parse(localStorage.getItem(SESSION_KEY)||'null')}catch(e){return null}}
 
-function snapshotBadges(){return {done:S.done.length,xp:S.xp,certs:certCount()}}
+function weeklyXP(){
+  return Array.from({length:7},(_,i)=>today()-6+i).reduce((sum,day)=>sum+Math.max(0,+((S.xpHistory||{})[day])||0),0);
+}
+function badgeUnlocked(b){
+  return !!((b.n&&S.done.length>=b.n)||(b.x&&S.xp>=b.x)||(b.c&&certCount()>=b.c)||(b.s&&streakNow()>=b.s)||(b.w&&weeklyXP()>=b.w));
+}
+function snapshotBadges(){return {done:S.done.length,xp:S.xp,certs:certCount(),streak:streakNow(),week:weeklyXP()}}
 function checkNewBadges(before){
   BADGES.forEach(b=>{
-    const nowOn=(b.n&&S.done.length>=b.n)||(b.x&&S.xp>=b.x)||(b.c&&certCount()>=b.c);
-    const wasOn=(b.n&&before.done>=b.n)||(b.x&&before.xp>=b.x)||(b.c&&before.certs>=b.c);
+    const nowOn=badgeUnlocked(b);
+    const wasOn=!!((b.n&&before.done>=b.n)||(b.x&&before.xp>=b.x)||(b.c&&before.certs>=b.c)||(b.s&&before.streak>=b.s)||(b.w&&before.week>=b.w));
     if(nowOn&&!wasOn) setTimeout(()=>achievementToast(b.em,b.t),500);
   });
 }
@@ -1066,6 +1098,10 @@ function vHome(){
 
   const hist=S.xpHistory||{};
   const days=Array.from({length:7},(_,i)=>today()-6+i);
+  const weekTotal=weeklyXP(),weekPct=Math.min(100,Math.round(weekTotal/WEEKLY_GOAL*100));
+  const weekRemaining=Math.max(0,WEEKLY_GOAL-weekTotal);
+  const earnedCerts=ORD.filter(level=>S.certs[level]);
+  const certShelf=earnedCerts.length?earnedCerts.map(level=>'<button class="mini sun" data-a="viewcert" data-v="'+level+'">🏅 '+esc(LV[level])+'</button>').join(''):'<p class="cert-empty">ستظهر شهاداتك هنا بعد إكمال جميع دروس المستوى واجتياز مساره.</p>';
   const maxXP=Math.max(10,...days.map(d=>hist[d]||0));
   const dayLabels=['أحد','اثن','ثلا','أرب','خمي','جمع','سبت'];
   const chart=days.map(d=>{
@@ -1139,7 +1175,17 @@ function vHome(){
     </div>
     ${spk(wotd[0])}
   </div>
-  <div class="badges">${BADGES.map(b=>`<div class="bd ${(b.n&&done>=b.n)||(b.x&&S.xp>=b.x)||(b.c&&certCount()>=b.c)?'':'off'}"><i>${b.em}</i>${b.t}</div>`).join('')}</div>
+  <section class="card achievement-panel" aria-labelledby="achievementTitle">
+    <div class="achievement-head"><div><span class="language-kicker">YOUR MILESTONES</span><h3 id="achievementTitle">🏆 إنجازاتك</h3></div><span class="achievement-count">${BADGES.filter(badgeUnlocked).length}/${BADGES.length}</span></div>
+    <div class="badges">${BADGES.map(b=>`<div class="bd ${badgeUnlocked(b)?'earned':'off'}" aria-label="${esc(b.t)} — ${badgeUnlocked(b)?'مكتسب':'لم يكتسب بعد'}"><i>${b.em}</i>${b.t}</div>`).join('')}</div>
+    <div class="weekly-goal">
+      <div class="weekly-top"><span>🎯 هدف الأسبوع</span><b>${weekTotal} / ${WEEKLY_GOAL} XP</b></div>
+      <div class="weekly-track" role="progressbar" aria-label="التقدم نحو هدف الأسبوع" aria-valuemin="0" aria-valuemax="${WEEKLY_GOAL}" aria-valuenow="${Math.min(WEEKLY_GOAL,weekTotal)}"><i style="width:${weekPct}%"></i></div>
+      <p>${weekRemaining?'بقي '+weekRemaining+' XP للوصول إلى هدفك الأسبوعي.':'رائع! حققت هدف الأسبوع. استمر في التقدم! 🎉'}</p>
+      <div class="weekly-days">${days.map((day)=>`<span class="${(hist[day]||0)>0?'active':''}" title="${dayLabels[new Date(day*864e5).getDay()]}: ${hist[day]||0} XP">${['أ','ن','ث','ر','خ','ج','س'][new Date(day*864e5).getDay()]}</span>`).join('')}</div>
+    </div>
+    <div class="certificate-shelf"><div class="weekly-top"><span>🎓 شهاداتي</span><b>${earnedCerts.length} / ${ORD.length}</b></div><div class="certificate-list">${certShelf}</div></div>
+  </section>
   <div class="card">
     <div class="row"><span>${esc(LV[S.activeLv])}</span><span>${lvDone}/${lvl.length}</span></div>
     <div class="mbar"><i style="width:${lp}%"></i></div>
