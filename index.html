@@ -351,6 +351,18 @@ body{background:radial-gradient(ellipse at 8% 0%,rgba(49,95,214,.09),transparent
 .language-footnote{margin:13px 2px 0;color:var(--mute);font-size:10px;line-height:1.7}
 @media(max-width:420px){.language-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.language-option{min-height:166px;padding:11px}.language-names b{font-size:16px}.language-explorer-head{align-items:flex-start}.language-count{width:56px;height:56px;border-radius:16px}}
 
+
+/* Per-language learner journey */
+.language-progress-copy{display:flex;flex-direction:column;gap:2px;min-height:34px}
+.language-progress-copy b{font-size:10px;color:var(--ink)}
+.language-progress-copy small{font-size:9px;color:var(--mute);font-weight:700}
+.language-progress{display:block;height:7px;width:100%;overflow:hidden;border-radius:99px;background:var(--line)}
+.language-progress i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--pri),var(--ok));transition:width .35s ease}
+.language-levels i.level-current{background:var(--pri);color:var(--on)}
+.language-levels i.level-done{background:var(--okt);color:var(--ok)}
+.language-option{min-height:218px}
+@media(max-width:420px){.language-option{min-height:224px}}
+
 </style>
 </head>
 <body>
@@ -1002,18 +1014,32 @@ function languagePicker(){
   const symbols={en:'🇬🇧',es:'🇪🇸',it:'🇮🇹',de:'🇩🇪',fr:'🇫🇷',tr:'🇹🇷',ru:'🇷🇺',sw:'🌍',zh:'🇨🇳',ja:'🇯🇵'};
   const available=languages.filter(item=>item.status==='available').length;
   return '<section class="card language-explorer" aria-labelledby="languageHeading">'+
-    '<div class="language-explorer-head"><div><span class="language-kicker">YOUR NEXT CHAPTER</span><h3 id="languageHeading">🌐 اختر وجهتك اللغوية</h3><p>كل لغة عالم جديد. اختر واحدة وابدأ ببناء مهارتك خطوةً خطوة.</p></div><div class="language-count"><b>'+available+'</b><small>مسارات جاهزة</small></div></div>'+
+    '<div class="language-explorer-head"><div><span class="language-kicker">YOUR NEXT CHAPTER</span><h3 id="languageHeading">🌐 اختر وجهتك اللغوية</h3><p>كل لغة عالم جديد. اختر واحدة وواصل رحلتك من حيث توقفت.</p></div><div class="language-count"><b>'+available+'</b><small>مسارات جاهزة</small></div></div>'+
     '<div class="language-grid">'+languages.map(item=>{
       const ready=item.status==='available',selected=ready&&item.code===ACTIVE_LANGUAGE;
       const levels=Array.isArray(item.levels)?item.levels:[];
-      const levelMarkup=levels.length?levels.map(level=>'<i>'+esc(level)+'</i>').join(''):'<i class="level-soon">قيد البناء</i>';
+      const saved=ready&&window.LUGHAT_LEARNER_STORE?window.LUGHAT_LEARNER_STORE.read(item.code):null;
+      const done=Array.isArray(saved&&saved.done)?saved.done:[];
+      const prefixes=levels.map(level=>item.code==='en'?level.toLowerCase()+'-':item.code+'-'+level.toLowerCase()+'-');
+      const completed=done.filter(id=>typeof id==='string'&&prefixes.some(prefix=>id.startsWith(prefix))).length;
+      const total=levels.length*100;
+      const percent=total?Math.min(100,Math.round(completed/total*100)):0;
+      const activeLevel=levels.includes(saved&&saved.activeLv)?saved.activeLv:(levels.find(level=>done.filter(id=>typeof id==='string'&&id.startsWith(item.code==='en'?level.toLowerCase()+'-':item.code+'-'+level.toLowerCase()+'-')).length<100)||levels[0]||'');
+      const levelMarkup=levels.length?levels.map(level=>{
+        const prefix=item.code==='en'?level.toLowerCase()+'-':item.code+'-'+level.toLowerCase()+'-';
+        const count=done.filter(id=>typeof id==='string'&&id.startsWith(prefix)).length;
+        return '<i class="'+(count>=100?'level-done':level===activeLevel?'level-current':'')+'">'+esc(level)+(count>=100?' ✓':'')+'</i>';
+      }).join(''):'<i class="level-soon">قيد البناء</i>';
+      const journeyText=!ready?'قريباً':completed?'أنجزت '+completed+' من '+total+' درساً':'رحلتك تبدأ من هنا';
+      const nextText=!ready?'نعمل على تجهيزها':completed>=total&&total?'أكملت المنهج كاملاً 🎉':'المستوى الحالي: '+activeLevel;
       return '<button class="language-option '+(selected?'active':'')+'" '+(ready?'data-a="language" data-v="'+esc(item.code)+'"':'disabled')+(selected?' aria-current="true"':'')+'>'+
         '<span class="language-card-top"><span class="language-symbol">'+(symbols[item.code]||'🌍')+'</span><span class="language-status '+(ready?'ready':'')+'">'+(selected?'✓ لغتك الحالية':ready?'ابدأ الآن':'قريباً')+'</span></span>'+
         '<span class="language-names"><b>'+esc(item.nativeName||item.name)+'</b><small>'+esc(item.name)+'</small></span>'+
         '<span class="language-levels">'+levelMarkup+'</span>'+
-        '<span class="language-card-cta">'+(ready?'اكتشف المنهج <span aria-hidden="true">←</span>':'نعمل على تجهيزها')+'</span>'+
+        (ready?'<span class="language-progress-copy"><b>'+esc(journeyText)+'</b><small>'+esc(nextText)+'</small></span><span class="language-progress" role="progressbar" aria-label="تقدم '+esc(item.name)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+percent+'"><i style="width:'+percent+'%"></i></span>':'')+
+        '<span class="language-card-cta">'+(ready?(completed?'واصل التعلم':'ابدأ رحلتك')+' <span aria-hidden="true">←</span>':'نعمل على تجهيزها')+'</span>'+
       '</button>';
-    }).join('')+'</div><p class="language-footnote">المناهج الجاهزة تعرض مستوياتها الفعلية؛ وستظهر اللغات الجديدة هنا بعد اكتمال محتواها.</p></section>';
+    }).join('')+'</div><p class="language-footnote">التقدم محفوظ بصورة مستقلة لكل لغة على هذا الجهاز. تظهر الإنجازات من الدروس المكتملة فعلياً فقط.</p></section>';
 }
 function vHome(){
   regen();
