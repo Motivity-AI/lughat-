@@ -23,6 +23,13 @@ assert.match(html, /class="cefr-step"[\s\S]*?aria-pressed=/, 'CEFR roadmap level
 assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap progress must be accessible to assistive technology');
 assert.match(html, /data-a="lv" data-v="\$\{level\}"/, 'CEFR roadmap must reuse the existing level navigation action');
 
+
+assert.match(html, /function vResult\(\)[\s\S]*?const lessonMisses=steps\.filter/, 'lesson results must derive unresolved mistakes from the current lesson');
+assert.match(html, /lesson-review-list[\s\S]*?راجع أخطاء هذا الدرس/, 'lesson results must show a focused list and a targeted retry action');
+assert.match(html, /reviewLesson\(\)[\s\S]*?id:'review-lesson-'/, 'learners must be able to retry only mistakes from the completed lesson');
+assert.match(html, /dueMissed[\s\S]*?المراجعة المتباعدة/, 'missed vocabulary must be visibly connected to spaced repetition');
+assert.match(html, /S\.srs\[s\.word\]\.due<=today\(\)/, 'missed vocabulary due dates must be respected');
+
 assert.match(html, /const stepNames=\{vocab:'المفردات',mcq:'اختر الإجابة',read:'فهم المقروء',listen:'الاستماع',type:'التدريب الكتابي',build:'تركيب الجملة'\}/, 'lesson screen must identify the current exercise type');
 assert.ok(html.includes('const progressLabel=`السؤال ${idx+1} من ${steps.length}`;'), 'lesson screen must show the current question count');
 assert.match(html, /role="progressbar" aria-label="تقدم الدرس" aria-valuemin="0" aria-valuemax="100" aria-valuenow=/, 'lesson progress must expose accessible progressbar semantics');

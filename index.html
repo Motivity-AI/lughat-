@@ -171,6 +171,20 @@ h1{font-size:21px;margin:0 0 16px}
 .go{width:100%;border:0;border-radius:14px;padding:14px;font-size:18px;font-weight:800;background:var(--pri);color:var(--on);box-shadow:0 4px 0 var(--prid)}
 .go:disabled{background:var(--line);color:var(--mute);box-shadow:none}
 .foot.bad .go{background:var(--bad);box-shadow:0 4px 0 color-mix(in srgb,var(--bad) 65%,#000)}
+.lesson-review-card{text-align:start;margin:16px 0;border-color:var(--pri)}
+.lesson-review-heading{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.lesson-review-heading>span{font-size:27px}
+.lesson-review-heading>div{flex:1;min-width:0}
+.lesson-review-heading h3{margin:0 0 3px;font-size:16px}
+.lesson-review-heading p,.lesson-review-note{margin:0;color:var(--mute);font-size:12px}
+.lesson-review-heading>b{display:grid;place-items:center;min-width:32px;height:32px;border-radius:50%;background:var(--prit);color:var(--pri)}
+.lesson-review-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.lesson-review-list li{display:flex;justify-content:space-between;gap:12px;padding:9px 11px;border-radius:10px;background:var(--s);font-size:13px}
+.lesson-review-list li b{overflow-wrap:anywhere}
+.lesson-review-list li span{color:var(--mute);text-align:end}
+.lesson-review-note{margin-top:10px;line-height:1.6}
+.lesson-review-clear{margin:16px 0;color:var(--ok);font-weight:800;text-align:center}
+@media(max-width:380px){.lesson-review-list li{font-size:12px;gap:7px}}
 .res{text-align:center;padding-top:24px}.res .em{font-size:64px}
 .rs{display:flex;gap:10px;justify-content:center;margin:18px 0;flex-wrap:wrap}
 .rs div{background:var(--s);border:2px solid var(--line);border-radius:14px;padding:10px 16px;font-size:13px;color:var(--mute)}
@@ -1487,6 +1501,15 @@ function vPlace(){
 }
 
 function vResult(){
+  const lessonMisses=steps.filter((s,i)=>S.mistakes.some(m=>stepKey(m)===stepKey(s))&&steps.findIndex(x=>stepKey(x)===stepKey(s))===i);
+  const dueMissed=lessonMisses.filter(s=>s.type==='vocab'&&S.srs[s.word]&&S.srs[s.word].due<=today());
+  const lessonReview=lessonMisses.length?`
+    <section class="card lesson-review-card" aria-labelledby="lessonReviewTitle">
+      <div class="lesson-review-heading"><span aria-hidden="true">🧠</span><div><h3 id="lessonReviewTitle">محطة تثبيت التعلّم</h3><p>هذه النقاط تستحق جولة قصيرة أخرى.</p></div><b>${lessonMisses.length}</b></div>
+      <ul class="lesson-review-list">${lessonMisses.slice(0,5).map(s=>`<li><b class="ltr" dir="auto">${esc(s.word||s.en||s.expected||s.q||'')}</b><span>${esc(s.ar||s.displayAr||s.explain||'راجع الإجابة الصحيحة')}</span></li>`).join('')}</ul>
+      <button class="go" data-a="reviewLesson">🔁 راجع أخطاء هذا الدرس</button>
+      ${dueMissed.length?`<p class="lesson-review-note">📅 ${dueMissed.length} من هذه المفردات أُضيفت أيضاً إلى المراجعة المتباعدة.</p>`:''}
+    </section>`:`<div class="card lesson-review-clear" role="status">✨ رائع! لا توجد أخطاء معلّقة من هذا الدرس. واصل بهذا الإيقاع.</div>`;
   const certCard=certJustEarned?`
     <div class="card" style="text-align:center;border-color:var(--sun)">
       <div style="font-size:56px;line-height:1">🎓</div>
@@ -1503,6 +1526,7 @@ function vResult(){
       <div><b>${S.mistakes.length}</b>أخطاء متبقية</div>
     </div>
     ${certCard}
+    ${lessonReview}
     <button class="go" data-a="home">العودة إلى المسار</button>
   </div>`;
 }
@@ -1676,6 +1700,12 @@ const A={
   review(){
     begin({id:'review-m',t:'مراجعة الأخطاء'},
       S.mistakes.slice(-10).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)})));
+  },
+  reviewLesson(){
+    const missed=steps.filter((s,i)=>S.mistakes.some(m=>stepKey(m)===stepKey(s))&&steps.findIndex(x=>stepKey(x)===stepKey(s))===i);
+    if(!missed.length){msg='أحسنت! لا توجد أخطاء معلّقة من هذا الدرس.';return render()}
+    begin({id:'review-lesson-'+(lesson?.id||'current'),t:'مراجعة أخطاء الدرس'},
+      missed.map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)})));
   },
   srs(){
     const d=Object.entries(S.srs).filter(([,r])=>r.due<=today()).slice(0,10);
