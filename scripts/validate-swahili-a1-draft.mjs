@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js','sw-a1-draft-021-030.js','sw-a1-draft-031-040.js','sw-a1-draft-041-050.js','sw-a1-draft-051-060.js'];
+const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js','sw-a1-draft-021-030.js','sw-a1-draft-031-040.js','sw-a1-draft-041-050.js','sw-a1-draft-051-060.js','sw-a1-draft-061-070.js'];
 const ids = new Set();
 let total = 0, vocab = 0, examples = 0, checks = 0;
 for (const file of files) {
@@ -34,6 +34,6 @@ for (const file of files) {
     total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
   }
 }
-assert.equal(total,60); assert.equal(vocab,480); assert.equal(examples,240); assert.equal(checks,240);
-console.log('PASS — Kiswahili A1 draft batches: 60 lessons, 480 vocabulary entries, 240 bilingual examples, 240 explained checks.');
-console.log('DRAFT ONLY — 40 more A1 lessons, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
+assert.equal(total,70); assert.equal(vocab,560); assert.equal(examples,280); assert.equal(checks,280);
+console.log('PASS — Kiswahili A1 draft batches: 70 lessons, 560 vocabulary entries, 280 bilingual examples, 280 explained checks.');
+console.log('DRAFT ONLY — 30 more A1 lessons, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
