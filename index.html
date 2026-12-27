@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="LUGHAT GLOBAL">
 <meta property="og:title" content="LUGHAT GLOBAL — تعلّم اللغات">
 <meta property="og:description" content="تعلّم اللغات خطوة بخطوة عبر مناهج CEFR، وتمارين تفاعلية، ونطق صوتي، وتتبع لتقدمك.">
-<meta property="og:url" content="https://motivity-ai.github.io/lughat-/">
+<meta property="og:url" content="https://motivity-ai.github.io/languages-/">
 <meta property="og:locale" content="ar_AR">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="LUGHAT GLOBAL — تعلّم اللغات">
@@ -1138,15 +1138,16 @@ function languagePicker(){
   if(!LANGUAGE_CATALOGUE)return '<section class="card language-explorer"><h3>🌐 اختر وجهتك اللغوية</h3><p>نجهّز لك مسارات تعلّم متكاملة…</p></section>';
   const languages=LANGUAGE_CATALOGUE.languages.filter(item=>item.code!=='ar');
   const symbols={en:'🇬🇧',es:'🇪🇸',it:'🇮🇹',de:'🇩🇪',fr:'🇫🇷',tr:'🇹🇷',ru:'🇷🇺',sw:'🌍',zh:'🇨🇳',ja:'🇯🇵'};
+  const arabicNames={en:'الإنجليزية',es:'الإسبانية',it:'الإيطالية',de:'الألمانية',fr:'الفرنسية',tr:'التركية',ru:'الروسية',sw:'السواحلية',zh:'الصينية',ja:'اليابانية'};
   const available=languages.filter(item=>item.status==='available').length;
   const filters=[['all','الكل'],['stable','متاحة'],['beta','تجريبية'],['soon','قريباً']];
   return '<section class="card language-explorer" aria-labelledby="languageHeading">'+
     '<div class="language-explorer-head"><div><span class="language-kicker">YOUR NEXT CHAPTER</span><h3 id="languageHeading">🌐 اختر وجهتك اللغوية</h3><p>كل لغة عالم جديد. اختر واحدة وواصل رحلتك من حيث توقفت.</p></div><div class="language-count"><b>'+available+'</b><small>مسارات جاهزة</small></div></div>'+
-    '<div class="language-explorer-tools"><label class="language-search"><span aria-hidden="true">⌕</span><input id="languageSearch" type="search" value="'+esc(languageQuery)+'" placeholder="ابحث عن لغة… مثل Russian أو Русский" aria-label="ابحث عن لغة"></label><div class="language-filters" role="group" aria-label="تصفية اللغات">'+filters.map(([value,label])=>'<button type="button" class="language-filter '+(languageFilter===value?'active':'')+'" data-a="languageFilter" data-v="'+value+'" aria-pressed="'+(languageFilter===value)+'">'+label+'</button>').join('')+'</div><span class="language-result-count" id="languageResultCount">'+languages.length+' من '+languages.length+' لغات</span></div>'+
+    '<div class="language-explorer-tools"><label class="language-search"><span aria-hidden="true">⌕</span><input id="languageSearch" type="search" value="'+esc(languageQuery)+'" placeholder="ابحث عن لغة… مثل Russian أو Русский" aria-label="ابحث عن لغة"></label><div class="language-filters" role="group" aria-label="تصفية اللغات">'+filters.map(([value,label])=>'<button type="button" class="language-filter '+(languageFilter===value?'active':'')+'" data-a="languageFilter" data-v="'+value+'" aria-pressed="'+(languageFilter===value)+'">'+label+'</button>').join('')+'</div><span class="language-result-count" id="languageResultCount" aria-live="polite" role="status">'+languages.length+' من '+languages.length+' لغات</span></div>'+
     '<div class="language-grid">'+languages.map(item=>{
       const ready=item.status==='available',selected=ready&&item.code===ACTIVE_LANGUAGE;
       const stage=ready?(item.releaseStage==='beta'?'beta':'stable'):'soon';
-      const searchText=[item.name,item.nativeName,item.code].filter(Boolean).join(' ');
+      const searchText=[item.name,item.nativeName,item.code,arabicNames[item.code]].filter(Boolean).join(' ');
       const levels=Array.isArray(item.levels)?item.levels:[];
       const saved=ready&&window.LUGHAT_LEARNER_STORE?window.LUGHAT_LEARNER_STORE.read(item.code):null;
       const done=Array.isArray(saved&&saved.done)?saved.done:[];
