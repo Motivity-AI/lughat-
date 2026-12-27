@@ -20,6 +20,14 @@ for (const [label, pattern] of [
   ['no-script fallback', /<noscript>[\s\S]*?JavaScript[\s\S]*?<\/noscript>/]
 ]) assert.match(html, pattern, `Missing ${label}`);
 
+for (const [label, pattern] of [
+  ['first-visit welcome dialog', /role="dialog"\s*;?[^]*?welcomeTitle/],
+  ['iPhone installation instructions', /إضافة إلى الشاشة الرئيسية/],
+  ['Android installation instructions', /Android/],
+  ['reopenable welcome guide', /data-a="welcome"/],
+  ['first-visit completion persistence', /WELCOME_KEY='lughat_welcome_seen_v1'/]
+]) assert.match(html, pattern, `Missing ${label}`);
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
