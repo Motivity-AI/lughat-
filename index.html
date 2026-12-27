@@ -130,6 +130,16 @@ button:disabled{cursor:not-allowed}
 .node.lock .c{background:var(--line);box-shadow:0 6px 0 color-mix(in srgb,var(--line) 70%,#000);color:var(--mute)}
 .node b{font-size:14px;text-align:center;line-height:1.4}
 .node small{font-size:11px;color:var(--mute);font-weight:700}
+.lt{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.lesson-progress{margin-bottom:18px}
+.lesson-progress-main{flex:1;min-width:0}
+.lesson-progress-meta{display:flex;justify-content:space-between;gap:8px;margin:0 1px 7px;color:var(--mute);font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
+.lesson-progress .bar{height:10px}
+.lesson-hearts{color:var(--bad);white-space:nowrap;font-size:14px}
+.lesson-step-kind{display:inline-flex;align-items:center;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--s);color:var(--mute);font-size:12px;font-weight:800}
+.fb-title{display:block;font-size:18px;font-weight:900;margin-bottom:4px}
+.foot.ok .fb-title{color:var(--ok)}.foot.bad .fb-title{color:var(--bad)}
+@media(max-width:380px){.lesson-progress-meta{font-size:11px}.lesson-hearts{font-size:12px}.lesson-progress{margin-bottom:14px}.big{padding:14px;font-size:24px}}
 .lt{display:flex;align-items:center;gap:12px;margin-bottom:22px}
 .x{background:none;border:0;font-size:26px;color:var(--mute);padding:4px 8px}
 h1{font-size:21px;margin:0 0 16px}
@@ -1360,6 +1370,9 @@ function vHome(){
 function vLesson(){
   const s=steps[idx];
   const pct=Math.round((idx+(checked?1:0))/steps.length*100);
+  const stepNames={vocab:'المفردات',mcq:'اختر الإجابة',read:'فهم المقروء',listen:'الاستماع',type:'التدريب الكتابي',build:'تركيب الجملة'};
+  const stepName=stepNames[s.type]||'تدريب';
+  const progressLabel=`السؤال ${idx+1} من ${steps.length}`;
   const dots=steps.length<=15?`<div class="dots">${steps.map((_,i)=>`<i class="${i<idx?'done':i===idx?'now':''}"></i>`).join('')}</div>`:'';
   let b='';
   if(s.type==='vocab'){
@@ -1404,13 +1417,19 @@ function vLesson(){
       <div class="bank">${s.tokens.map((t,i)=>`<button class="chip ${used.has(i)?'gone':''}" data-a="chip" data-v="${i}">${esc(t)}</button>`).join('')}</div>`;
   }
   const foot=checked
-    ? `<div class="fb">${right?'إجابة صحيحة! ✓':'إجابة غير دقيقة ✗'}<span>${esc(fb)}</span></div>
-       <button class="go" data-a="next">${idx+1<steps.length?'التالي':'إنهاء الدرس'}</button>`
-    : `<button class="go" ${canCheck()?'':'disabled'} data-a="check">تحقق</button>`;
-  return `<div class="lt">
-      <button class="x" data-a="home" aria-label="خروج">✕</button>
-      <div class="bar"><i style="width:${pct}%"></i></div>
-      <b style="color:var(--bad)">❤️ ${S.hearts}</b>
+    ? `<div class="fb" role="status" aria-live="polite"><span class="fb-title">${right?'✓ أحسنت! إجابة صحيحة':'↻ لنراجع هذه الإجابة'}</span><span>${esc(fb)}</span></div>
+       <button class="go" data-a="next">${idx+1<steps.length?'متابعة الدرس ←':'إنهاء الدرس 🎓'}</button>`
+    : `<button class="go" ${canCheck()?'':'disabled'} data-a="check">تحقق من إجابتي</button>`;
+  return `<div class="lesson-progress">
+      <div class="lt">
+        <button class="x" data-a="home" aria-label="الخروج من الدرس">✕</button>
+        <div class="lesson-progress-main">
+          <div class="lesson-progress-meta"><span>${esc(progressLabel)}</span><span>${pct}%</span></div>
+          <div class="bar" role="progressbar" aria-label="تقدم الدرس" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
+        </div>
+        <b class="lesson-hearts" aria-label="${S.hearts} قلوب متبقية">❤️ ${S.hearts}</b>
+      </div>
+      <div class="lesson-step-kind">${esc(stepName)}</div>
     </div>${dots}${b}
     <div class="foot ${checked?(right?'ok':'bad'):''}"><div class="in">${foot}</div></div>`;
 }
