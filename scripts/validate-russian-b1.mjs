@@ -33,7 +33,7 @@ for (const [id, expected] of reviewedExamples) {
  assert.ok(lesson, id + ': reviewed lesson must exist');
  assert.ok(lesson.s.some(pair => pair[1] === expected), id + ': natural Russian example must remain in the curriculum');
 }
-assert.ok(!lessons.some(lesson => lesson.s.some(pair => /Мне нужно (?:чрезвычайная ситуация|приоритет|наследие|обучение|переработка|собеседование|резюме|краткое изложение|вероятность)\\b/i.test(pair[1]))), 'B1 must not regress to the reviewed gender-agreement errors');
+assert.ok(!lessons.some(lesson => lesson.s.some(pair => /Мне нужно (?:чрезвычайная ситуация|приоритет|наследие|обучение|переработка|собеседование|резюме|краткое изложение|вероятность)/i.test(pair[1]))), 'B1 must not regress to the reviewed gender-agreement errors');
 
 console.log('PASS — Russian B1 batch: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
 console.log('DRAFT — This is a 100/100 lesson foundation batch; native-speaker review and runtime integration remain required.');
