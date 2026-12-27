@@ -19,6 +19,11 @@ assert.match(html, /data-language-stage=/, 'language cards must expose release s
 assert.match(html, /id="languageNoResults"/, 'language explorer must provide an empty-search state');
 assert.match(html, /class="cefr-roadmap"/, 'learner dashboard must show the five-level CEFR roadmap');
 assert.match(html, /function vHome\(\)[\s\S]*?const levelRoadmap=ORD\.map/, 'CEFR roadmap must derive each level from the active course data');
+assert.match(html, /class="learner-profile" aria-label="ملف المتعلم"/, 'home dashboard must show the personal learner identity');
+assert.match(html, /id="profileName"[^>]*maxlength="40"/, 'learner name must be editable with a safe length limit');
+assert.match(html, /data-a="saveProfileName"/, 'learner profile must expose an explicit save action');
+assert.match(html, /saveProfileName\(\)[\s\S]*?S\.name=name;save\(\)/, 'learner name must persist through the existing progress store');
+assert.match(html, /اسم اختياري يُحفظ مع تقدمك الحالي/, 'learner identity must explain local-only optional storage');
 assert.match(html, /class="cefr-step"[\s\S]*?aria-pressed=/, 'CEFR roadmap level controls must expose their selected state');
 assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap progress must be accessible to assistive technology');
 assert.match(html, /data-a="lv" data-v="\$\{level\}"/, 'CEFR roadmap must reuse the existing level navigation action');
