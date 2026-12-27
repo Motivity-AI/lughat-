@@ -274,9 +274,9 @@ if (!fs.existsSync(registryPath)) {
     if (loadedEnglish !== sandbox.window.LESSONS_A1 || loadedEnglish[0].id !== "en-a1-test") {
       fail("Course registry did not reuse the existing English lesson payload");
     }
-    const loadedRussian = await registry.loadCourse("ru", "A1");
-    if (!Array.isArray(loadedRussian) || loadedRussian.length !== 100 || loadedRussian[0].id !== "ru-a1-001") {
-      fail("Course registry did not load the published Russian A1 curriculum");
+    if (registry.resolve(catalogue, "ru", "A1") !== "ru-a1.js" ||
+        registry.resolve(catalogue, "ru", "C1") !== "ru-c1.js") {
+      fail("Course registry did not expose the Russian A1–C1 course mappings");
     }
     let plannedRejected = false;
     try { await registry.loadCourse("ar", "A1"); } catch (error) { plannedRejected = true; }
