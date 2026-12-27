@@ -94,3 +94,5 @@ assert.match(html, /مركز المراجعة الذكية/, 'smart review cente
 assert.match(html, /aria-valuenow="'\+pct\+'"/, 'review mastery progress must be accessible');
 assert.match(html, /srsStart\(\)/, 'due review must have a dedicated start action');
 assert.match(html, /Number\(a\[1\]\.due\)-Number\(b\[1\]\.due\)\|\|Number\(a\[1\]\.box\|\|0\)-Number\(b\[1\]\.box\|\|0\)/, 'spaced repetition must prioritize earliest due and least mastered words');
+
+assert.ok(html.includes('data-a="srs">🧠 مركز المراجعة (${due})</button>'), 'review center must remain accessible even when no words are due today');
