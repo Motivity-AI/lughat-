@@ -381,6 +381,20 @@ body{background:radial-gradient(ellipse at 8% 0%,rgba(49,95,214,.09),transparent
 .language-explorer-head p{font-size:12px;line-height:1.8;color:var(--mute);margin:0;max-width:520px}
 .language-count{flex:none;width:66px;height:66px;border-radius:20px;display:grid;align-content:center;justify-items:center;background:var(--pri);color:#fff;box-shadow:0 7px 0 var(--prid);transform:rotate(3deg)}
 .language-count b{font-size:23px;line-height:1.1}.language-count small{font-size:9px;font-weight:800}
+.language-count-wrap{display:grid;justify-items:center;gap:5px;flex:none}
+.language-count-note{font-size:9px;color:var(--mute);font-weight:800;white-space:nowrap}
+.language-release-legend{display:flex;flex-wrap:wrap;gap:7px;margin:-4px 0 14px}
+.language-release-legend span{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border-radius:9px;background:var(--bg);border:1px solid var(--line);font-size:10px;color:var(--mute);font-weight:800}
+.language-release-legend i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.language-release-legend .beta-dot{background:#d99527}
+.language-option[data-language-stage="beta"] .language-progress-copy small{color:#9a6a22}
+.language-option .language-status{display:inline-flex;align-items:center;gap:4px}
+.language-option .language-status.ready:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.language-option[data-language-stage="beta"] .language-status:before{background:#d99527}
+.language-option[data-language-stage="stable"] .language-status:before{background:var(--ok)}
+.language-option .language-card-cta{gap:8px}
+.language-option .language-card-cta span{font-size:16px;transition:transform .18s}
+.language-option:hover:not(:disabled) .language-card-cta span{transform:translateX(-3px)}
 .language-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:11px}
 .language-option{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:11px;min-height:174px;padding:14px;text-align:start;border:1px solid var(--line);border-radius:18px;background:var(--s);box-shadow:0 5px 14px rgba(20,40,80,.045);overflow:hidden}
 .language-option:after{content:"";position:absolute;width:86px;height:86px;border-radius:50%;inset:auto -35px -43px auto;background:var(--prit);opacity:.8;pointer-events:none}
@@ -1267,10 +1281,11 @@ function languagePicker(){
   const languages=LANGUAGE_CATALOGUE.languages.filter(item=>item.code!=='ar');
   const symbols={en:'🇬🇧',es:'🇪🇸',it:'🇮🇹',de:'🇩🇪',fr:'🇫🇷',tr:'🇹🇷',ru:'🇷🇺',sw:'🌍',zh:'🇨🇳',ja:'🇯🇵'};
   const arabicNames={en:'الإنجليزية',es:'الإسبانية',it:'الإيطالية',de:'الألمانية',fr:'الفرنسية',tr:'التركية',ru:'الروسية',sw:'السواحلية',zh:'الصينية',ja:'اليابانية'};
-  const available=languages.filter(item=>item.status==='available').length;
-  const filters=[['all','الكل'],['stable','متاحة'],['beta','تجريبية'],['soon','قريباً']];
+  const stable=languages.filter(item=>item.status==='available'&&item.releaseStage!=='beta').length;
+  const beta=languages.filter(item=>item.status==='available'&&item.releaseStage==='beta').length;
+  const filters=[['all','كل اللغات'],['stable','معتمدة'],['beta','تجريبية'],['soon','قريباً']];
   return '<section class="card language-explorer" aria-labelledby="languageHeading">'+
-    '<div class="language-explorer-head"><div><span class="language-kicker">YOUR NEXT CHAPTER</span><h3 id="languageHeading">🌐 اختر وجهتك اللغوية</h3><p>كل لغة عالم جديد. اختر واحدة وواصل رحلتك من حيث توقفت.</p></div><div class="language-count"><b>'+available+'</b><small>مسارات جاهزة</small></div></div>'+
+    '<div class="language-explorer-head"><div><span class="language-kicker">YOUR NEXT CHAPTER</span><h3 id="languageHeading">🌐 اختر وجهتك اللغوية</h3><p>اختر لغة، تابع مستوياتك، وواصل من آخر نقطة وصلت إليها. تقدم كل لغة مستقل ومحفوظ.</p></div><div class="language-count-wrap"><div class="language-count"><b>'+stable+'</b><small>مناهج معتمدة</small></div><span class="language-count-note">'+beta+' مسارات تجريبية</span></div></div><div class="language-release-legend" aria-label="حالة المناهج"><span><i></i> معتمد: جاهز للتعلم</span><span><i class="beta-dot"></i> تجريبي: قيد المراجعة</span></div>'+
     '<div class="language-explorer-tools"><label class="language-search"><span aria-hidden="true">⌕</span><input id="languageSearch" type="search" value="'+esc(languageQuery)+'" placeholder="ابحث عن لغة… مثل Russian أو Русский" aria-label="ابحث عن لغة"></label><div class="language-filters" role="group" aria-label="تصفية اللغات">'+filters.map(([value,label])=>'<button type="button" class="language-filter '+(languageFilter===value?'active':'')+'" data-a="languageFilter" data-v="'+value+'" aria-pressed="'+(languageFilter===value)+'">'+label+'</button>').join('')+'</div><span class="language-result-count" id="languageResultCount" aria-live="polite" role="status">'+languages.length+' من '+languages.length+' لغات</span></div>'+
     '<div class="language-grid">'+languages.map(item=>{
       const ready=item.status==='available',selected=ready&&item.code===ACTIVE_LANGUAGE;
@@ -1290,15 +1305,15 @@ function languagePicker(){
         return '<i class="'+(count>=100?'level-done':level===activeLevel?'level-current':'')+'">'+esc(level)+(count>=100?' ✓':'')+'</i>';
       }).join(''):'<i class="level-soon">قيد البناء</i>';
       const journeyText=!ready?'قريباً':completed?'أنجزت '+completed+' من '+total+' درساً':'رحلتك تبدأ من هنا';
-      const nextText=!ready?'نعمل على تجهيزها':completed>=total&&total?'أكملت المنهج كاملاً 🎉':'المستوى الحالي: '+activeLevel;
+      const nextText=!ready?'نعمل على تجهيزها':stage==='beta'?'المستوى الحالي: '+activeLevel+' · نسخة تجريبية':completed>=total&&total?'أكملت المنهج كاملاً 🎉':'المستوى الحالي: '+activeLevel;
       return '<button class="language-option '+(selected?'active':'')+'" data-language-stage="'+stage+'" data-language-search="'+esc(searchText)+'" '+(ready?'data-a="language" data-v="'+esc(item.code)+'"':'disabled')+(selected?' aria-current="true"':'')+'>'+
-        '<span class="language-card-top"><span class="language-symbol">'+(symbols[item.code]||'🌍')+'</span><span class="language-status '+(ready?'ready':'')+'">'+(selected?'✓ لغتك الحالية':stage==='beta'?'نسخة تجريبية':ready?'ابدأ الآن':'قريباً')+'</span></span>'+
+        '<span class="language-card-top"><span class="language-symbol">'+(symbols[item.code]||'🌍')+'</span><span class="language-status '+(ready?'ready':'')+'">'+(selected?'✓ لغتك الحالية':stage==='beta'?'تجريبية · مراجعة مستمرة':ready?'معتمدة · ابدأ الآن':'قريباً')+'</span></span>'+
         '<span class="language-names"><b>'+esc(item.nativeName||item.name)+'</b><small>'+esc(item.name)+'</small></span>'+
         '<span class="language-levels">'+levelMarkup+'</span>'+
         (ready?'<span class="language-progress-copy"><b>'+esc(journeyText)+'</b><small>'+esc(nextText)+'</small></span><span class="language-progress" role="progressbar" aria-label="تقدم '+esc(item.name)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+percent+'"><i style="width:'+percent+'%"></i></span>':'')+
         '<span class="language-card-cta">'+(ready?(completed?'واصل التعلم':'ابدأ رحلتك')+' <span aria-hidden="true">←</span>':'نعمل على تجهيزها')+'</span>'+
       '</button>';
-    }).join('')+'</div><p class="language-no-results" id="languageNoResults" hidden>لم نعثر على لغة تطابق بحثك. جرّب اسماً آخر أو غيّر التصفية.</p><p class="language-footnote">التقدم محفوظ بصورة مستقلة لكل لغة على هذا الجهاز. اللغات التجريبية قد تحتاج إلى مراجعة لغوية إضافية قبل اعتمادها نهائياً.</p></section>';
+    }).join('')+'</div><p class="language-no-results" id="languageNoResults" hidden>لم نعثر على لغة تطابق بحثك. جرّب اسماً آخر أو غيّر التصفية.</p><p class="language-footnote">المناهج المعتمدة اجتازت فحوصات النشر الأساسية. المناهج التجريبية متاحة للتعلم مع توضيح حالتها، وتخضع لمراجعة لغوية ونطقية إضافية. لا تنتقل بياناتك بين اللغات؛ لكل لغة تقدمها المستقل.</p></section>';
 }
 function vHome(){
   regen();
