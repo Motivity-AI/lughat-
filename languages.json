@@ -177,11 +177,14 @@
       "A2",
       "B1",
       "B2",
-      "C1",
-      "C2"
+      "C1"
     ],
     "minimumLessonsPerLevel": 100,
     "translationPolicy": "Use native, context-aware translations; do not machine-translate examples without editorial review.",
-    "statusPolicy": "Only mark a language available after its course files, speech locale, placement test, and regression checks are complete."
+    "statusPolicy": "Only mark a language available after its course files, speech locale, placement test, and regression checks are complete.",
+    "maximumSupportedLevel": "C1",
+    "futureLevels": [
+      "C2"
+    ]
   }
 }
