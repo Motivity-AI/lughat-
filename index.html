@@ -107,6 +107,15 @@ button:disabled{cursor:not-allowed}
 .learner-copy{flex:1;min-width:0}.learner-copy small{display:block;color:var(--mute);font-size:10px;font-weight:800;letter-spacing:.7px}.learner-copy strong{display:block;font-size:16px;line-height:1.5;overflow-wrap:anywhere}.learner-copy p{margin:1px 0 0;color:var(--mute);font-size:11px}
 .learner-edit{display:flex;gap:7px;align-items:center;margin-top:10px}.learner-edit .ti{min-width:0;flex:1;padding:8px 10px;font-size:14px}.learner-save{flex:0 0 auto;border:0;border-radius:11px;padding:9px 12px;background:var(--pri);color:var(--on);font-weight:800;font-size:12px}
 .learner-edit-hint{font-size:10px;color:var(--mute);margin:6px 2px 0}
+.learner-settings{margin:-7px 0 14px;border:1px solid var(--line);border-radius:14px;background:var(--s);overflow:hidden}
+.learner-settings>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 13px;color:var(--pri);font-size:12px;font-weight:900;cursor:pointer;list-style:none}
+.learner-settings>summary::-webkit-details-marker{display:none}
+.learner-settings>summary:after{content:"＋";font-size:16px;color:var(--mute);transition:transform .2s}
+.learner-settings[open]>summary:after{content:"−"}
+.learner-settings>summary small{margin-inline-start:auto;color:var(--mute);font-size:10px;font-weight:700}
+.learner-settings[open] .learner-edit{padding:0 12px 8px;margin-top:0}
+.learner-settings[open] .learner-edit-hint{padding:0 12px 10px;margin:0}
+
 @media(max-width:360px){.learner-profile{gap:9px;padding:10px}.learner-avatar{width:42px;height:42px;flex-basis:42px}.learner-edit{gap:5px}.learner-save{padding:8px}}
 
 .stats{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
@@ -432,6 +441,35 @@ body{background:radial-gradient(ellipse at 8% 0%,rgba(49,95,214,.09),transparent
 .cert-empty{margin-top:7px}
 @media(max-width:360px){.achievement-panel .badges{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
+
+/* ===== LUGHAT GLOBAL · HOME EXPERIENCE POLISH ===== */
+.learner-profile{position:relative;overflow:hidden;border-radius:20px;padding:15px 17px;background:linear-gradient(112deg,color-mix(in srgb,var(--pri) 13%,var(--s)),var(--s) 76%);box-shadow:0 9px 25px rgba(31,95,191,.055)}
+.learner-profile:after{content:"";position:absolute;inset:auto -24px -46px auto;width:118px;height:118px;border:1px solid color-mix(in srgb,var(--pri) 16%,transparent);border-radius:50%;box-shadow:0 0 0 15px color-mix(in srgb,var(--pri) 3%,transparent),0 0 0 31px color-mix(in srgb,var(--pri) 2%,transparent);pointer-events:none}
+.learner-avatar{position:relative;z-index:1;border-radius:17px}
+.learner-copy{position:relative;z-index:1;min-width:0}
+.learner-copy small{letter-spacing:1px;font-size:9px}
+.learner-copy strong{font-size:16px;line-height:1.55}
+.learner-copy p{font-size:11px;line-height:1.7}
+.learner-settings{box-shadow:0 3px 10px rgba(20,40,80,.025)}
+.learner-settings>summary{min-height:42px}
+.learner-settings>summary:focus-visible{outline:3px solid var(--sun);outline-offset:-3px}
+.journey-hero{margin-top:10px}
+.journey-meta span{backdrop-filter:blur(8px)}
+.home-insights{align-items:stretch}
+.insight-card{min-height:94px;align-items:center}
+.language-explorer{border:1px solid color-mix(in srgb,var(--pri) 20%,var(--line))}
+@media(max-width:640px){
+ .learner-profile{padding:12px;border-radius:17px}
+ .learner-copy strong{font-size:14px}
+ .learner-copy p{font-size:10px}
+ .insight-card{min-height:86px}
+ .journey-hero{margin-top:8px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .learner-settings>summary:after{transition:transform .18s ease}
+ .learner-profile{animation:profileReveal .38s ease-out both}
+ @keyframes profileReveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
 
 /* ===== LUGHAT GLOBAL · 2026 INTERFACE REFINEMENT ===== */
 :root{--shadow-soft:0 12px 34px rgba(20,42,82,.075);--shadow-lift:0 18px 42px rgba(20,42,82,.14)}
@@ -1336,11 +1374,14 @@ function vHome(){
       <p>${S.name?'هذا عالمك، وكل إنجاز هنا يُضاف إلى رحلتك.':'اكتب اسمك ليظهر هنا وعلى شهادات إنجازك.'}</p>
     </div>
   </section>
-  <div class="learner-edit" aria-label="تخصيص اسم المتعلم">
-    <input class="ti" id="profileName" value="${esc(S.name||'')}" placeholder="كيف نُناديك؟ اكتب اسمك هنا" maxlength="40" autocomplete="nickname" aria-label="اسم المتعلم">
-    <button class="learner-save" data-a="saveProfileName">حفظ الاسم ✨</button>
-  </div>
-  <p class="learner-edit-hint">اسم اختياري يُحفظ مع تقدمك الحالي، دون الحاجة إلى بريد إلكتروني أو رقم هاتف.</p>
+  <details class="learner-settings" ${S.name?'':'open'}>
+    <summary><span>✏️ تخصيص اسمك</span><small>اختياري · يظهر على شهاداتك</small></summary>
+    <div class="learner-edit" aria-label="تخصيص اسم المتعلم">
+      <input class="ti" id="profileName" value="${esc(S.name||'')}" placeholder="كيف نُناديك؟ اكتب اسمك هنا" maxlength="40" autocomplete="nickname" aria-label="اسم المتعلم">
+      <button class="learner-save" data-a="saveProfileName">حفظ الاسم ✨</button>
+    </div>
+    <p class="learner-edit-hint">اسم اختياري يُحفظ مع تقدمك الحالي، دون الحاجة إلى بريد إلكتروني أو رقم هاتف.</p>
+  </details>
   ${msg?`<div class="note">${esc(msg)}</div>`:''}
   <section class="journey-hero" aria-labelledby="journeyTitle" dir="rtl">
     <div class="hero-constellation" aria-hidden="true"><span>あ</span><span>Я</span><span>ñ</span><span>文</span><i></i></div>
