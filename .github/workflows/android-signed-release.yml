@@ -7,6 +7,10 @@ on:
         description: 'Release label for this QA/store candidate (for example 1.0.0)'
         required: true
         type: string
+      release_code:
+        description: 'Next unused positive versionCode in Google Play Console'
+        required: true
+        type: number
 
 permissions:
   contents: read
@@ -43,6 +47,8 @@ jobs:
           test -n "$ANDROID_KEY_PASSWORD" || (echo "::error::Missing ANDROID_KEY_PASSWORD repository secret"; exit 1)
       - name: Install dependencies
         run: npm install --no-audit --no-fund
+      - name: Check release signing script syntax
+        run: node --check scripts/configure-android-signing.mjs
       - name: Validate the full mobile bundle
         run: npm run mobile:validate
       - name: Generate Android project and branded assets
@@ -57,7 +63,7 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_VERSION_NAME: ${{ inputs.release_version }}
-          ANDROID_VERSION_CODE: ${{ github.run_number }}
+          ANDROID_VERSION_CODE: ${{ inputs.release_code }}
         run: |
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_PATH"
           node scripts/configure-android-signing.mjs
