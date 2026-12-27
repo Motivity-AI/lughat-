@@ -605,6 +605,18 @@ button:active:not(:disabled){transform:scale(.985)}
 <script src="course-session.js"></script>
 <script src="language-runtime.js"></script>
 <script src="placement-engine.js"></script>
+<script>
+window.LUGHAT_NATIVE_SPEECH_READY=(()=>{
+  if(!window.Capacitor?.isNativePlatform?.())return Promise.resolve(null);
+  return new Promise(resolve=>{
+    const script=document.createElement('script');
+    script.src='./native-speech.js';
+    script.onload=()=>resolve(window.LUGHAT_NATIVE_SPEECH||null);
+    script.onerror=()=>resolve(null);
+    document.head.appendChild(script);
+  });
+})();
+</script>
 
 <script>
 /* ============================================================
