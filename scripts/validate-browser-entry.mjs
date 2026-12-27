@@ -88,3 +88,9 @@ for (const match of html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/gi)) {
   assert.ok(cached.has(file), 'service worker does not precache runtime script: ' + file);
 }
 console.log('Browser entry validated: ' + externalCount + ' external scripts, ' + inlineCount + ' inline scripts, ' + cached.size + ' offline assets.');
+
+assert.match(html, /function vSrs\(\)/, 'smart review center must be present');
+assert.match(html, /مركز المراجعة الذكية/, 'smart review center must have a clear title');
+assert.match(html, /aria-valuenow="'\+pct\+'"/, 'review mastery progress must be accessible');
+assert.match(html, /srsStart\(\)/, 'due review must have a dedicated start action');
+assert.match(html, /Number\(a\[1\]\.due\)-Number\(b\[1\]\.due\)\|\|Number\(a\[1\]\.box\|\|0\)-Number\(b\[1\]\.box\|\|0\)/, 'spaced repetition must prioritize earliest due and least mastered words');
