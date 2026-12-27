@@ -139,3 +139,7 @@ npx cap open ios
 ### Signed iOS release
 
 A signed App Store IPA can be built manually from Actions after adding these repository secrets: `IOS_DISTRIBUTION_CERTIFICATE_P12_BASE64`, `IOS_DISTRIBUTION_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, and `IOS_TEAM_ID`. The workflow imports signing material into a temporary runner keychain, exports an IPA artifact, and removes temporary signing files afterward. It does not automatically upload to App Store Connect; device QA and a deliberate TestFlight submission remain required.
+
+### Signed Android release
+
+A signed Play Store App Bundle can be built manually from Actions after adding these repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`. The workflow also asks for the next unused Play Console `versionCode` and a release version. It never stores the upload key or passwords in Git. The signed AAB is uploaded as a short-lived build artifact; Play Console submission remains a deliberate release action after device QA.
