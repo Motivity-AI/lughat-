@@ -406,6 +406,9 @@ body{background:radial-gradient(ellipse at 8% 0%,rgba(49,95,214,.09),transparent
 .achievement-panel .bd{min-width:0;padding:8px 4px;font-size:10px;border-radius:12px}
 .achievement-panel .bd i{font-size:23px;margin-bottom:2px}
 .achievement-panel .bd.earned{border-color:var(--sun);background:color-mix(in srgb,var(--sun) 10%,var(--s));opacity:1;filter:none}
+.next-achievement{margin:-2px 0 13px;padding:11px 12px;border:1px solid color-mix(in srgb,var(--pri) 25%,var(--line));border-radius:13px;background:var(--s)}
+.next-achievement-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;font-weight:900}.next-achievement-top span{color:var(--mute)}.next-achievement-top b{color:var(--pri);text-align:end}
+.next-achievement-track{height:8px;margin:9px 0 5px;border-radius:99px;overflow:hidden;background:var(--line)}.next-achievement-track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--sun),var(--pri));transition:width .35s}.next-achievement small{display:block;color:var(--mute);font-size:10px;font-weight:700}.all-achievements{margin:0 0 13px;text-align:center;color:var(--ok);font-weight:800;font-size:12px}
 .weekly-goal{padding:13px;border:1px solid var(--line);border-radius:15px;background:var(--s)}
 .weekly-top{font-size:12px;font-weight:900}
 .weekly-top b{color:var(--pri);font-variant-numeric:tabular-nums}
@@ -619,7 +622,7 @@ const PRON=['I would like a cup of tea.','Where is the nearest station?','We sho
 const ORD=['A1','A2','B1','B2','C1'];
 const LV={A1:'مبتدئ A1',A2:'أساسي A2',B1:'متوسط B1',B2:'فوق المتوسط B2',C1:'متقدم C1'};
 const WEEKLY_GOAL=300;
-const BADGES=[{em:'🌱',t:'البداية',n:1},{em:'🔥',t:'5 دروس',n:5},{em:'⚡',t:'10 دروس',n:10},{em:'💎',t:'200 XP',x:200},{em:'👑',t:'20 درساً',n:20},{em:'🎓',t:'شهادة',c:1},{em:'🗓️',t:'أسبوع مثابر',s:7},{em:'🚀',t:'300 XP أسبوعياً',w:300}];
+const BADGES=[{em:'🌱',t:'البداية',n:1},{em:'🔥',t:'5 دروس',n:5},{em:'⚡',t:'10 دروس',n:10},{em:'💎',t:'200 XP',x:200},{em:'👑',t:'20 درساً',n:20},{em:'🎓',t:'شهادة',c:1},{em:'🗓️',t:'أسبوع مثابر',s:7},{em:'🚀',t:'300 XP أسبوعياً',w:300},{em:'🧭',t:'50 درساً',n:50},{em:'🌟',t:'1000 XP',x:1000},{em:'🏅',t:'5 شهادات',c:5},{em:'🔥',t:'14 يوماً متتالياً',s:14},{em:'🌍',t:'600 XP أسبوعياً',w:600}];
 
 /* ============================================================
    ADAPTER
@@ -1035,6 +1038,15 @@ function badgeUnlocked(b){
   return !!((b.n&&S.done.length>=b.n)||(b.x&&S.xp>=b.x)||(b.c&&certCount()>=b.c)||(b.s&&streakNow()>=b.s)||(b.w&&weeklyXP()>=b.w));
 }
 function snapshotBadges(){return {done:S.done.length,xp:S.xp,certs:certCount(),streak:streakNow(),week:weeklyXP()}}
+function nextBadgeProgress(){
+  const badge=BADGES.find(item=>!badgeUnlocked(item));
+  if(!badge)return null;
+  const key=['n','x','c','s','w'].find(k=>badge[k]);
+  const current={n:S.done.length,x:S.xp,c:certCount(),s:streakNow(),w:weeklyXP()}[key]||0;
+  const target=badge[key];
+  const unit={n:'درس',x:'XP',c:'شهادة',s:'يوم',w:'XP هذا الأسبوع'}[key];
+  return {badge,current,target,unit,pct:Math.min(100,Math.round(current/target*100))};
+}
 function checkNewBadges(before){
   BADGES.forEach(b=>{
     const nowOn=badgeUnlocked(b);
@@ -1289,6 +1301,7 @@ function vHome(){
       <span class="cefr-step-foot"><b>${completed}/${lessons.length}</b><span>${percent}%</span></span>
     </button>`;
   }).join('');
+  const nextBadge=nextBadgeProgress();
   const wotd=wordOfDay();
 
   return `
@@ -1376,6 +1389,11 @@ function vHome(){
   <section class="card achievement-panel" aria-labelledby="achievementTitle">
     <div class="achievement-head"><div><span class="language-kicker">YOUR MILESTONES</span><h3 id="achievementTitle">🏆 إنجازاتك</h3></div><span class="achievement-count">${BADGES.filter(badgeUnlocked).length}/${BADGES.length}</span></div>
     <div class="badges">${BADGES.map(b=>`<div class="bd ${badgeUnlocked(b)?'earned':'off'}" aria-label="${esc(b.t)} — ${badgeUnlocked(b)?'مكتسب':'لم يكتسب بعد'}"><i>${b.em}</i>${b.t}</div>`).join('')}</div>
+    ${nextBadge?`    <div class="next-achievement">
+      <div class="next-achievement-top"><span>🎯 الإنجاز التالي</span><b>${nextBadge.badge.em} ${esc(nextBadge.badge.t)}</b></div>
+      <div class="next-achievement-track" role="progressbar" aria-label="التقدم نحو الإنجاز التالي" aria-valuemin="0" aria-valuemax="${nextBadge.target}" aria-valuenow="${Math.min(nextBadge.target,nextBadge.current)}"><i style="width:${nextBadge.pct}%"></i></div>
+      <small>${nextBadge.current} من ${nextBadge.target} ${nextBadge.unit} · ${nextBadge.pct}%</small>
+    </div>`: '<p class="all-achievements">🏆 أتممت جميع الإنجازات المتاحة! أنت بطل LUGHAT.</p>'}
     <div class="weekly-goal">
       <div class="weekly-top"><span>🎯 هدف الأسبوع</span><b>${weekTotal} / ${WEEKLY_GOAL} XP</b></div>
       <div class="weekly-track" role="progressbar" aria-label="التقدم نحو هدف الأسبوع" aria-valuemin="0" aria-valuemax="${WEEKLY_GOAL}" aria-valuenow="${Math.min(WEEKLY_GOAL,weekTotal)}"><i style="width:${weekPct}%"></i></div>
