@@ -15,5 +15,25 @@ for(const [i,lesson] of lessons.entries()){
  for(const pair of lesson.s)assert.ok(/[؀-ۿ]/.test(pair[0])&&/[Ѐ-ӿ]/.test(pair[1]),'Examples must be Arabic-first and Russian-second');
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
+
+const reviewedExamples = [
+  ["ru-b1-042", "В чрезвычайной ситуации мне нужно действовать быстро."],
+  ["ru-b1-044", "Мне нужно расставить приоритеты, чтобы выполнить эту задачу."],
+  ["ru-b1-046", "Мне нужно защищать культурное наследие."],
+  ["ru-b1-048", "Мне нужно продолжать учиться и развивать свои навыки."],
+  ["ru-b1-050", "Мне нужно перерабатывать отходы, чтобы помогать защищать окружающую среду."],
+  ["ru-b1-052", "Мне нужно подготовиться к собеседованию."],
+  ["ru-b1-054", "Мне нужно обновить своё резюме перед подачей заявки на вакансию."],
+  ["ru-b1-056", "Мне нужно кратко изложить этот текст."],
+  ["ru-b1-058", "Мне нужно оценить вероятность того, что это произойдёт."],
+  ["ru-b1-060", "Мне нужно сопоставить варианты, прежде чем принять решение."]
+];
+for (const [id, expected] of reviewedExamples) {
+ const lesson = lessons.find(item => item.id === id);
+ assert.ok(lesson, id + ': reviewed lesson must exist');
+ assert.ok(lesson.s.some(pair => pair[1] === expected), id + ': natural Russian example must remain in the curriculum');
+}
+assert.ok(!lessons.some(lesson => lesson.s.some(pair => /Мне нужно (?:чрезвычайная ситуация|приоритет|наследие|обучение|переработка|собеседование|резюме|краткое изложение|вероятность)/i.test(pair[1]))), 'B1 must not regress to the reviewed gender-agreement errors');
+
 console.log('PASS — Russian B1 batch: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
 console.log('DRAFT — This is a 100/100 lesson foundation batch; native-speaker review and runtime integration remain required.');
