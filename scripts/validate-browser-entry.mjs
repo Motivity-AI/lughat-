@@ -24,7 +24,7 @@ assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap p
 assert.match(html, /data-a="lv" data-v="\$\{level\}"/, 'CEFR roadmap must reuse the existing level navigation action');
 
 assert.match(html, /const stepNames=\{vocab:'المفردات',mcq:'اختر الإجابة',read:'فهم المقروء',listen:'الاستماع',type:'التدريب الكتابي',build:'تركيب الجملة'\}/, 'lesson screen must identify the current exercise type');
-assert.match(html, /class="lesson-progress-meta"[\s\S]*?السؤال \\?\$\{idx\+1\} من \\?\$\{steps\.length\}/, 'lesson screen must show the current question count');
+assert.match(html, /const progressLabel=`السؤال \\$\{idx\+1\} من \\$\{steps\.length\}`;/, 'lesson screen must show the current question count');
 assert.match(html, /role="progressbar" aria-label="تقدم الدرس" aria-valuemin="0" aria-valuemax="100" aria-valuenow=/, 'lesson progress must expose accessible progressbar semantics');
 assert.match(html, /class="fb" role="status" aria-live="polite"/, 'lesson feedback must be announced to assistive technology');
 assert.match(html, /متابعة الدرس ←|إنهاء الدرس 🎓/, 'lesson continuation action must be explicit');
