@@ -67,6 +67,14 @@ assert.match(verifier, /لم يتم العثور على شهادة مسجلة ب
 const registry = JSON.parse(read('certificates/registry.json'));
 assert.ok(Array.isArray(registry.certificates), 'Public certificate registry must expose a certificates array');
 
+assert.match(verifier, /item.status==='valid'/, 'Revoked certificates must not be presented as valid');
+const issuerWorkflow = read('.github/workflows/register-certificate.yml');
+assert.match(issuerWorkflow, /workflow_dispatch:/, 'Certificate registration must be manually triggered by an authorized issuer');
+assert.match(issuerWorkflow, /permissions:\\s+contents: write/, 'Issuer workflow must have only the repository content write permission');
+assert.match(issuerWorkflow, /github.ref == 'refs\\/heads\\/main'/, 'Issuer workflow must only update the official main branch');
+assert.match(issuerWorkflow, /CERTIFICATE_ID:/, 'Issuer workflow must pass the certificate identifier');
+assert.match(issuerWorkflow, /git push origin HEAD:main/, 'Issuer registry changes must be committed to the public main branch');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
