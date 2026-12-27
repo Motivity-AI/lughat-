@@ -22,6 +22,10 @@ assert.match(html, /function vHome\(\)[\s\S]*?const levelRoadmap=ORD\.map/, 'CEF
 assert.match(html, /class="cefr-step"[\s\S]*?aria-pressed=/, 'CEFR roadmap level controls must expose their selected state');
 assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap progress must be accessible to assistive technology');
 assert.match(html, /data-a="lv" data-v="\$\{level\}"/, 'CEFR roadmap must reuse the existing level navigation action');
+assert.match(html, /function activeLanguageName\(\)/, 'lesson translation prompts must resolve the active course native name');
+assert.match(html, /prompt:'اكتب الترجمة باللغة '\+activeLanguageName\(\)/, 'lesson writing prompt must name the selected target language rather than assume English');
+assert.match(html, /id="ty" dir="\$\{s\.arTarget\?'rtl':'ltr'\}" aria-label=/, 'typed answers must expose the correct writing direction and accessible language label');
+
 
 assert.match(html, /document\.addEventListener\(['"]input['"],e=>\{[\s\S]*?e\.target\.id==='languageSearch'/, 'language search must respond to input without reloading the page');
 assert.match(html, /نسخة تجريبية/, 'beta language courses must be visibly identified');

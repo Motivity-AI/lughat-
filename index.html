@@ -944,6 +944,8 @@ function vocabStep(en,ar){
     opts:shuffle([ar,...shuffle(pool).slice(0,3)]),answer:ar,explain:`${en} = ${ar}`};
 }
 
+function activeLanguageName(){try{const item=LANGUAGE_CATALOGUE&&LUGHAT_COURSE_REGISTRY.language(LANGUAGE_CATALOGUE,ACTIVE_LANGUAGE);return item&&(item.nativeName||item.name)||ACTIVE_LANGUAGE.toUpperCase()}catch(error){return ACTIVE_LANGUAGE.toUpperCase()}}
+
 function buildSteps(L){
   const o=[];
   (L.w||[]).forEach(([en,ar])=>o.push(vocabStep(en,ar)));
@@ -954,7 +956,7 @@ function buildSteps(L){
   });
   (L.s||[]).forEach(([ar,en])=>o.push({type:'build',prompt:'رتّب الكلمات لتكوين الجملة',ar,en,tokens:shuffle(en.split(/\s+/)),explain:en}));
   (L.s||[]).slice(0,1).forEach(([ar,en])=>{
-    o.push({type:'type',prompt:'اكتب الترجمة بالإنجليزية',displayAr:ar,expected:en,explain:en});
+    o.push({type:'type',prompt:'اكتب الترجمة باللغة '+activeLanguageName(),displayAr:ar,expected:en,explain:en});
     o.push({type:'type',prompt:'اكتب ما تسمعه (إملاء)',expected:en,dictate:true,explain:en});
   });
   (L.c||[]).forEach(([q,opts,ans,exp])=>o.push({type:'mcq',prompt:'أكمل الفراغ',q,opts:shuffle(opts),answer:ans,explain:exp||ans}));
@@ -1390,7 +1392,7 @@ function vLesson(){
     else if(s.displayEn) big=`<div class="big sm ltr">${esc(s.displayEn)}${spk(s.displayEn)}</div>`;
     const hint=s.hint?`<p class="hint">💡 ${esc(s.hint)}</p>`:'';
     b=`<h1>${s.prompt}</h1>${big}${hint}
-      <input class="ti ltr" id="ty" autocomplete="off" autocapitalize="off" spellcheck="false"
+      <input class="ti ${s.arTarget?'rtl':'ltr'}" id="ty" dir="${s.arTarget?'rtl':'ltr'}" aria-label="${s.arTarget?'الإجابة باللغة العربية':'الإجابة باللغة المستهدفة'}" autocomplete="off" autocapitalize="off" spellcheck="false"
         value="${esc(typed)}" ${checked?'disabled':''} placeholder="اكتب هنا...">`;
   }
   if(s.type==='build'){
