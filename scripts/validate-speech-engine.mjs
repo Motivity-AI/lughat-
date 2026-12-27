@@ -76,6 +76,8 @@ assert.equal(safeFallback.rate, 1.15);
 
 currentVoices = [voices[0], voices[3]];
 assert.equal(engine.listVoices('es').length, 0, 'no cross-language voice fallback is allowed');
+currentVoices = voices;
+assert.deepEqual(Array.from(engine.listVoices('es'), v => v.lang), ['es-ES', 'es-MX'], 'voices become available after the platform finishes loading them');
 const noVoice = engine.createUtterance('Hola', 'es', null, 0.95);
 assert.equal(noVoice.lang, 'es-ES', 'the utterance locale remains Spanish when no Spanish voice is installed');
 assert.equal(noVoice.voice, null);
