@@ -1,0 +1,56 @@
+name: Build LUGHAT iOS Simulator QA App
+
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'verify.html'
+      - '*.js'
+      - '*.json'
+      - '*.svg'
+      - '*.webmanifest'
+      - 'certificates/**'
+      - 'mobile/**'
+      - 'scripts/prepare-mobile.mjs'
+      - 'scripts/patch-ios-permissions.mjs'
+      - 'scripts/validate-mobile-package.mjs'
+      - 'package.json'
+      - 'capacitor.config.json'
+      - '.github/workflows/mobile-ios.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios-simulator:
+    runs-on: macos-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check Xcode toolchain
+        run: xcodebuild -version
+      - name: Install mobile dependencies
+        run: npm install --no-audit --no-fund
+      - name: Validate complete mobile bundle and data migration safeguards
+        run: npm run mobile:validate
+      - name: Generate iOS project and apply privacy permission descriptions
+        run: npm run mobile:add:ios
+      - name: Sync native iOS plugins
+        run: |
+          npx cap sync ios
+          node scripts/patch-ios-permissions.mjs
+      - name: Build unsigned iOS Simulator app
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath ios/build CODE_SIGNING_ALLOWED=NO build
+      - name: Upload iOS Simulator app
+        uses: actions/upload-artifact@v4
+        with:
+          name: lughat-global-ios-simulator
+          path: ios/build/Build/Products/Debug-iphonesimulator/App.app
+          if-no-files-found: error
+          retention-days: 14
