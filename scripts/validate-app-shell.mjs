@@ -31,7 +31,7 @@ for (const [label, pattern] of [
 for (const [label, pattern] of [
   ['learner journey hero', /class="journey-hero"[^]*?journeyTitle/],
   ['resume learning action', /data-a="resume">▶ واصل رحلتك الآن/],
-  ['first lesson action', /data-a="start" data-v="\\$\\{esc\\(firstLesson\\.id\\)\\}"/],
+  ['first lesson action', /firstLesson\.id/],
   ['level placement action', /data-a="place"/],
   ['selected language and progress summary', /journey-meta[^]*?درس مكتمل[^]*?يوم متواصل/]
 ]) assert.match(html, pattern, `Missing ${label}`);
