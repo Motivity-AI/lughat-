@@ -2,9 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ID_PATTERN = /^LGT-\\d{4}-[A-F0-9]{16}$/;
+const ID_PATTERN = /^LGT-\d{4}-[A-F0-9]{16}$/;
 const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1']);
-const ROOT = new URL('../', import.meta.url);
 const REGISTRY_PATH = fileURLToPath(new URL('../certificates/registry.json', import.meta.url));
 
 export function applyCertificateAction(registry, input, actor, now = new Date().toISOString()) {
@@ -21,13 +20,14 @@ export function applyCertificateAction(registry, input, actor, now = new Date().
     const level = String(input.level || '').toUpperCase();
     if (!LEVELS.has(level)) throw new Error('A valid CEFR level (A1–C1) is required.');
     const date = String(input.date || '');
-    if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(date) || new Date(date).toISOString().slice(0, 10) !== date) {
+    const parsedDate = new Date(date);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== date) {
       throw new Error('Issue date must be a real calendar date in YYYY-MM-DD format.');
     }
     const lessons = Number(input.lessons);
     if (!Number.isInteger(lessons) || lessons < 1 || lessons > 200) throw new Error('Lesson count must be an integer from 1 to 200.');
     const name = String(input.name || '').trim();
-    if (name.length > 80 || /[\\u0000-\\u001f\\u007f]/.test(name)) throw new Error('Learner name is too long or contains control characters.');
+    if (name.length > 80 || /[\u0000-\u001f\u007f]/.test(name)) throw new Error('Learner name is too long or contains control characters.');
     registry.certificates.push({
       id, status: 'valid', level, date, lessons,
       ...(name ? { name } : {}),
@@ -59,11 +59,11 @@ function main() {
   };
   const next = applyCertificateAction(registry, input, process.env.GITHUB_ACTOR);
   const temporary = path.join(path.dirname(REGISTRY_PATH), '.registry.next.json');
-  fs.writeFileSync(temporary, JSON.stringify(next, null, 2) + '\\n', { flag: 'w' });
+  fs.writeFileSync(temporary, JSON.stringify(next, null, 2) + '\n', { flag: 'w' });
   fs.renameSync(temporary, REGISTRY_PATH);
   process.stdout.write(input.action === 'register'
-    ? 'Certificate registered in the public issuer registry.\\n'
-    : 'Certificate marked as revoked in the public issuer registry.\\n');
+    ? 'Certificate registered in the public issuer registry.\n'
+    : 'Certificate marked as revoked in the public issuer registry.\n');
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
