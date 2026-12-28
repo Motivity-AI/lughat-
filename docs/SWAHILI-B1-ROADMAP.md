@@ -1,5 +1,13 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Fourth batch progress — 28 December 2026
+
+The fourth batch, `sw-b1-draft-031-040.js`, adds lessons on weather and climate, energy use, contracts, product quality, confidential information, education challenges, sustainable tourism, business growth, relocation, and evidence-based decisions.
+
+Across batches 001–040, the draft now contains 40 lessons, 320 vocabulary items, 160 bilingual examples, and 160 explained checks. A direct combined inspection of all four batches checked lesson counts, unique vocabulary within each lesson, Arabic-first/Kiswahili-second example order, quiz structure and answer membership, and exact repeated Kiswahili example sentences. No structural issues, within-lesson repeated vocabulary, or exact repeated example sentences were found in that inspection.
+
+A fourth batch-specific validator has been added to the repository validation workflow. This is a direct source inspection, not yet a fresh GitHub Actions pass on the latest branch head. The level remains incomplete, hidden from learners, and pending qualified Kiswahili editorial review.
+
 ## Third batch progress — 28 December 2026
 
 The third batch, `sw-b1-draft-021-030.js`, adds ten lessons on household budgeting, public transport, workplace disagreement, cultural events, public services, nutrition vocabulary, emergency communication, job interviews, volunteering, and evaluating progress.
