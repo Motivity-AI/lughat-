@@ -77,7 +77,7 @@ L(77,'Mahali na majengo — الأماكن والمباني',[
 L(78,'Safari: maandalizi — الاستعداد للسفر',[
 ['pasipoti','جواز سفر'],['begi','حقيبة'],['nguo','ملابس'],['hifadhi','احفظ / خزّن'],['sahau','انسَ'],['kumbuka','تذكّر'],['safiri','سافر'],['tayari','جاهز']
 ],[
-['جواز سفري في الحقيبة.','Pasipoti yangu iko kwenye begi.'],['هل أنت جاهز للسفر؟','Uko tayari kusafiri?'],['لا تنسَ التذكرة.','Usisahau tiketi.'],['تذكّر أن تحضر ملابسك.','Kumbuka kuleta nguo zako.']
+['وضعت جواز سفري في مكان آمن.','Nimeweka pasipoti yangu mahali salama.'],['هل أنت جاهز للسفر؟','Uko tayari kusafiri?'],['لا تنسَ التذكرة.','Usisahau tiketi.'],['تذكّر أن تحضر ملابسك.','Kumbuka kuleta nguo zako.']
 ],[
 ['«Pasipoti» تعني…',['جواز سفر','حقيبة','تذكرة'],'جواز سفر','Pasipoti تعني جواز السفر.'],
 ['«Begi» تعني…',['حقيبة','ملابس','جواز'],'حقيبة','Begi تعني حقيبة.'],
