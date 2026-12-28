@@ -1,6 +1,6 @@
 # Kiswahili B2 — Draft Roadmap
 
-**Status:** draft authoring; not registered as an available learner level.  
+**Status:** draft authoring; 80 of 100 lessons drafted; not registered as an available learner level.  
 **Branch:** `feat/swahili-b2-draft-001-010`
 
 ## Lesson contract
@@ -119,9 +119,23 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 70 lessons, 560 vocabulary pairs, 280 bilingual examples, 280 explained checks.
 
+### Batch 071–080 — 80% drafted
+
+71. Language, identity and multilingual communities.
+72. Cultural change, intergenerational interpretation and exchange.
+73. Ethics in public communication, privacy and correction.
+74. Ethical conflicts, stakeholder analysis and defensible decisions.
+75. Comparing perspectives and maintaining respectful debate.
+76. Recognising discrimination, stereotypes and structural barriers.
+77. Culture, identity and information in digital environments.
+78. Cultural heritage, community rights and informed consent.
+79. Decision-making and trust across cultural contexts.
+80. Formulating an evidence-based ethical position and reviewing outcomes.
+
+**Cumulative structural inventory:** 80 lessons, 640 vocabulary pairs, 320 bilingual examples, 320 explained checks.
+
 ## Remaining batches
 
-- 071–080: cultural discourse, identity and ethical dilemmas.
 - 081–090: negotiation strategy, mediation and international cooperation.
 - 091–100: synthesis, presentations, proposals and independent B2 performance.
 
@@ -159,3 +173,8 @@ The direct source audit across batches 001–060 now covers 60 lessons, 480 voca
 ## Seven-batch exact-repetition audit — 28 December 2026
 
 The seventh batch adds 10 lessons, 80 vocabulary pairs, 40 contextual examples and 40 explained checks. The cross-batch validator now covers lessons 001–070 and rejects exact repeated Kiswahili vocabulary strings and example sentences across all seven batches. This exact-match control does not assess semantic overlap, grammar, idiomatic usage or CEFR alignment; native-speaker editorial review remains required.
+
+
+## Eight-batch source audit — 28 December 2026
+
+Batch 071–080 adds 10 lessons, 80 vocabulary pairs, 40 contextual examples and 40 explained checks on cultural discourse, identity and ethical decision-making. A new batch validator checks lesson structure, answer-option integrity, Arabic explanations and within-batch exact repetitions. The cross-batch progression validator and CI workflow now include batches 001–080. The complete cross-batch run is pending; exact-match checks do not replace native-speaker review or CEFR assessment.
