@@ -58,3 +58,7 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 ## Release gates
 
 B2 remains a draft. It must pass structural and runtime validation, cross-level progression review, qualified Kiswahili editorial review, and app integration checks. It must not be added to the learner catalogue until the complete A1–C1 Kiswahili pathway is reviewed and explicitly approved.
+
+## Batch 011–020 quality note
+
+A source audit found one repeated exact vocabulary item within the second batch. The item in lesson 015 was replaced with `vipengele vya wasilisho` (presentation elements). The batch now contains 80 vocabulary pairs, 40 bilingual examples and 40 explained checks, with no exact repeated vocabulary items or example sentences within the batch. The two B2 batch validators now also reject exact vocabulary recycling between lessons in the same batch.
