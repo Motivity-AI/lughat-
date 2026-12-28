@@ -12,6 +12,7 @@ assert.ok(Array.isArray(lessons), 'LESSONS_B2 registry missing');
 assert.equal(lessons.length, 10, 'B2 first batch must contain exactly ten lessons');
 const ids = new Set();
 const examples = new Set();
+const batchVocabulary = new Set();
 for (const lesson of lessons) {
   assert.match(lesson.id, /^sw-b2-\d{3}$/);
   assert.ok(!ids.has(lesson.id), 'duplicate lesson ID: ' + lesson.id);
@@ -21,6 +22,11 @@ for (const lesson of lessons) {
   assert.equal(lesson.s.length, 4, lesson.id + ': expected four bilingual examples');
   assert.equal(lesson.c.length, 4, lesson.id + ': expected four explained checks');
   assert.equal(new Set(lesson.w.map(x => x[0].trim().replace(/\s+/g,' ').toLocaleLowerCase('sw'))).size, 8, lesson.id + ': repeated vocabulary');
+  for (const [swahili] of lesson.w) {
+    const key = swahili.trim().replace(/\s+/g,' ').toLocaleLowerCase('sw');
+    assert.ok(!batchVocabulary.has(key), lesson.id + ': vocabulary repeated elsewhere in this batch: ' + swahili);
+    batchVocabulary.add(key);
+  }
   for (const [swahili, arabic] of lesson.w) {
     assert.ok(typeof swahili === 'string' && /[A-Za-z]/.test(swahili), lesson.id + ': Kiswahili vocabulary missing');
     assert.ok(typeof arabic === 'string' && /[\u0600-\u06FF]/.test(arabic), lesson.id + ': Arabic gloss missing');
