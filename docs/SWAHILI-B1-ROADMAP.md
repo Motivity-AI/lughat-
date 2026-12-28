@@ -1,5 +1,9 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## CI-discovered source syntax repair — 28 December 2026
+
+The first GitHub Actions run from the stacked B2 draft PR executed the A1/A2 checks and B1 batches 001–040 successfully, then found a JavaScript syntax error in `sw-b1-draft-041-050.js`: the outer `LESSONS_B1.push(...)` call was missing its final closing `);`. The source file has been repaired, the combined B1 bundle rebuilt, and the hidden runtime B1 bundle refreshed. The full workflow has not yet completed successfully after this repair; the remaining B1 batch checks, combined bundle validation, progression audit and B2 batch check must still run.
+
 ## Final batch structural repair and A1–B1 progression audit — 28 December 2026
 
 The latest cross-level audit exposed a malformed array boundary in the final B1 source batch. Lessons 091–100 have been rebuilt as clean lesson objects, each with 8 Kiswahili–Arabic vocabulary pairs, 4 Arabic–Kiswahili examples, and 4 explained checks. The combined `sw-b1-draft.js` bundle was regenerated from all ten batches. Validators for B1 batches 041–090 had an incorrectly escaped whitespace-normalization pattern; this has been corrected, and the final-batch validator's stale partial-draft message was replaced.
