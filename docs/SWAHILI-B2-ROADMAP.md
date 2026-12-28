@@ -1,6 +1,6 @@
 # Kiswahili B2 — Draft Roadmap
 
-**Status:** draft authoring; 90 of 100 lessons drafted; not registered as an available learner level.  
+**Status:** draft authoring; 100 of 100 lessons drafted; not registered as an available learner level.  
 **Branch:** `feat/swahili-b2-draft-001-010`
 
 ## Lesson contract
@@ -149,9 +149,22 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 90 lessons, 720 vocabulary pairs, 360 bilingual examples, 360 explained checks.
 
-## Remaining batch
+### Batch 091–100 — 100% drafted
 
-- 091–100: synthesis, presentations, proposals and independent B2 performance.
+91. Integrating evidence, reconciling conflicting findings and defensible conclusions.
+92. Structuring analytical reports, executive summaries and final quality review.
+93. Preparing evidence-based proposals, cost-benefit reasoning and risk mitigation.
+94. Delivering professional presentations adapted to specialist audiences.
+95. Responding to complex questions, objections and uncertainty transparently.
+96. Measuring outcomes, baselines, long-term effects and lessons learned.
+97. Independent learning, self-assessment and strategic development planning.
+98. Managing collaborative language and knowledge projects through controlled review.
+99. Building an evidence portfolio that demonstrates progress and achievement.
+100. Integrated B2 performance across comprehension, production and interaction.
+
+**Cumulative structural inventory:** 100 lessons, 800 vocabulary pairs, 400 bilingual examples, 400 explained checks.
+
+**Draft authoring target reached.** This does not mean the course is approved, activated or CEFR-certified.
 
 
 ## Cross-batch exact-repetition audit — 28 December 2026
@@ -197,3 +210,8 @@ Batch 071–080 adds 10 lessons, 80 vocabulary pairs, 40 contextual examples and
 ## Nine-batch source audit — 28 December 2026
 
 Batch 081–090 adds 10 lessons on strategic negotiation, agreement design, mediation, diplomacy, international cooperation, resource allocation, implementation monitoring and agreement drafting. A dedicated validator and the CI workflow now include the ninth batch. A direct exact-match audit across batches 001–090 found 90 lessons, 720 unique vocabulary pairs and 360 unique bilingual examples after removing repeated terms in lessons 075, 076, 078, 081, 084, 085 and 088. This does not replace linguistic review by a qualified Kiswahili editor or CEFR assessment. The full cross-batch CI rerun is pending.
+
+
+## Ten-batch source audit — 28 December 2026
+
+Batch 091–100 completes the 100-lesson B2 authoring target with synthesis, report writing, proposals, presentations, complex questions, outcome evaluation, independent learning and an integrated B2 assessment. A dedicated validator and the CI workflow now cover all ten batches. A direct exact-match source audit across all 100 lessons found 800 unique vocabulary pairs and 400 unique bilingual examples after repeated terms in the final batch were corrected. The full CI run must still pass; this structural audit does not establish native-speaker quality, idiomatic usage or CEFR certification. B2 remains hidden until qualified editorial review and runtime integration are complete.
