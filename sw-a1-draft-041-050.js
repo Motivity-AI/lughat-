@@ -27,7 +27,7 @@ L(42,'Mimea na mazingira — النباتات والبيئة',[
 L(43,'Nyumba na vyumba — المنزل والغرف',[
 ['nyumba','منزل'],['chumba','غرفة'],['sebule','غرفة جلوس'],['jikoni','مطبخ / في المطبخ'],['bafuni','في الحمام'],['mlango','باب'],['dirisha','نافذة'],['paa','سقف']
 ],[
-['منزلي كبير.','Nyumba yangu ni kubwa.'],['الغرفة نظيفة.','Chumba ni safi.'],['افتح الباب.','Fungua mlango.'],['النافذة مفتوحة.','Dirisha liko wazi.']
+['منزلي كبير.','Nyumba yangu ni kubwa.'],['المنزل مرتب اليوم.','Nyumba imepangwa vizuri leo.'],['افتح الباب.','Fungua mlango.'],['افتح النافذة لتجديد الهواء.','Fungua dirisha ili kupata hewa safi.']
 ],[
 ['«Nyumba» تعني…',['منزل','غرفة','نافذة'],'منزل','Nyumba تعني بيتاً أو منزلاً.'],
 ['«Mlango» تعني…',['باب','سقف','سرير'],'باب','Mlango هو الباب.'],
@@ -67,7 +67,7 @@ L(46,'Mwili na mavazi — الجسم والملابس في الاستخدام',[
 L(47,'Shughuli za burudani — أنشطة وقت الفراغ',[
 ['mchezo','لعبة / مباراة'],['muziki','موسيقى'],['kusoma','القراءة'],['kuimba','الغناء'],['kucheza','اللعب / الرقص'],['kutembea','المشي'],['kuogelea','السباحة'],['kupumzika','الراحة']
 ],[
-['أحب الموسيقى.','Ninapenda muziki.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['أحب الغناء.','Ninapenda kuimba.'],['أريد أن أرتاح.','Nataka kupumzika.']
+['ألعب مع أصدقائي.','Ninacheza na marafiki zangu.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['أحب الغناء.','Ninapenda kuimba.'],['أريد أن أرتاح.','Nataka kupumzika.']
 ],[
 ['«Kuimba» تعني…',['الغناء','القراءة','المشي'],'الغناء','Kuimba هو فعل الغناء.'],
 ['«Kutembea» تعني…',['المشي','السباحة','النوم'],'المشي','Kutembea تعني المشي أو التنزه.'],
