@@ -1,4 +1,5 @@
 name: Validate LUGHAT GLOBAL
+# Re-run the complete curriculum and runtime validation for the corrected Kiswahili C1 batch.
 on:
   push:
     branches: ["main", "lughat-global-2.0", "lughat-global-2.2-language-progress-store"]
