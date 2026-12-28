@@ -773,7 +773,7 @@ function installCourseSession(session){
    ============================================================ */
 const KEY='lughat_state_v9', VER=9, HEART_MS=20*60*1000, GOAL=50, SESSION_KEY='lughat_session';
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
-const def=()=>({v:VER,xp:0,hearts:5,heartsAt:Date.now(),streak:0,lastDay:null,xpDay:{d:today(),v:0},xpHistory:{},done:[],mistakes:[],srs:{},_paid:{},activeLv:'A1',recLv:null,theme:'auto',voice:'',pron:PRON[0],sound:true,certs:{},name:'',chat:[{r:'bot',t:'اكتب جملة إنجليزية وسأراجع بنيتها.'}]});
+const def=()=>({v:VER,xp:0,hearts:5,heartsAt:Date.now(),luckySpinDay:null,luckyResult:null,streak:0,lastDay:null,xpDay:{d:today(),v:0},xpHistory:{},done:[],mistakes:[],srs:{},_paid:{},activeLv:'A1',recLv:null,theme:'auto',voice:'',pron:PRON[0],sound:true,certs:{},name:'',chat:[{r:'bot',t:'اكتب جملة إنجليزية وسأراجع بنيتها.'}]});
 // Restore older local progress keys without deleting or overwriting the source backup.
 const LEGACY_STATE_KEYS=['lughat_state_v8','lughat_state_v7','lughat_state_v6'];
 function load(){
@@ -818,6 +818,8 @@ function newCertificateId(){
 function sanitize(o){
   const d=def(), s={...d,...o,v:VER};
   s.xp=Math.max(0,+s.xp||0);
+  s.luckySpinDay=Number.isInteger(s.luckySpinDay)?s.luckySpinDay:null;
+  s.luckyResult=typeof s.luckyResult==='string'?s.luckyResult.slice(0,160):null;
   s.hearts=Math.min(5,Math.max(0,+s.hearts||0));
   s.done=(Array.isArray(s.done)?s.done:[]).filter(id=>seen.has(id));
   s.mistakes=Array.isArray(s.mistakes)?s.mistakes.slice(-50):[];
@@ -1505,8 +1507,9 @@ function vHome(){
     <button class="act ${due?'pri':''}" data-a="srs">🧠 مركز المراجعة (${due})</button>
     <button class="act ${S.mistakes.length?'warn':''}" ${S.mistakes.length?'data-a="review"':'disabled'}>🔁 أخطاء (${S.mistakes.length})</button>
   </div>
-  <div class="toolbar" style="grid-template-columns:repeat(2,1fr)">
-    <button class="act lucky" data-a="lucky">🎲 جرّب حظك</button>
+  <div class="toolbar" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <button class="act lucky" data-a="lucky">🎲 استعادة قلب</button>
+    <button class="act" data-a="randomLesson">🎯 درس عشوائي</button>
     ${resumeBtn?`<button class="act pri" data-a="resume">▶ استئناف</button>`:`<button class="act" data-a="wotdsay">🔊 كلمة اليوم</button>`}
   </div>
   <section class="card" aria-labelledby="cefrRoadmapTitle" style="margin-bottom:16px">
@@ -1762,9 +1765,20 @@ function vResult(){
 
 const vFail=()=>`<div class="res"><div class="em">💔</div>
   <h1>نفدت القلوب</h1>
-  <p style="color:var(--mute)">يعود قلب جديد كل 20 دقيقة. راجع أخطاءك أو عد لاحقاً.</p>
-  <button class="go" data-a="home">العودة</button></div>`;
+  <p style="color:var(--mute)">يعود قلب جديد كل 20 دقيقة، أو جرّب حظك لاستعادة قلب إضافي مرة واحدة يومياً.</p>
+  <button class="go" data-a="lucky">🎲 جرّب حظك لاستعادة قلب</button>
+  <button class="mini" data-a="home" style="margin-top:10px">العودة للرئيسية</button></div>`;
 
+function vLucky(){
+  const used=S.luckySpinDay===today();
+  const result=S.luckyResult?'<div class="note" role="status" style="margin:14px 0;font-weight:800">'+esc(S.luckyResult)+'</div>':'';
+  return '<div class="lt"><button class="x" data-a="home" aria-label="عودة">‹</button><h1 style="flex:1;margin:0">🎲 جرب حظك</h1><span class="pill heart">'+S.hearts+' / 5 ❤️</span></div>'+
+    '<section class="card" style="text-align:center;padding:24px 16px"><div style="font-size:64px;line-height:1.4" aria-hidden="true">🎡</div>'+
+    '<h2 style="margin:4px 0 8px">فرصة جديدة لاستعادة قلبك</h2><p style="color:var(--mute);margin:0">لديك محاولة مجانية واحدة كل يوم. قد تربح قلباً إضافياً أو نقاط خبرة تساعدك على التقدم.</p>'+
+    '<div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:16px 0"><span class="pill">❤️ قلب إضافي</span><span class="pill">⭐ 10 XP</span><span class="pill">🌟 20 XP</span></div>'+result+
+    '<button class="go" data-a="spinLucky" '+(used?'disabled':'')+'>'+(used?'✓ انتهت محاولة اليوم':'🎲 أدر عجلة الحظ')+'</button>'+
+    '<p style="font-size:12px;color:var(--mute);margin:12px 0 0">لا تُخصم أي قلوب عند عدم الفوز بالقلب. تُحفظ المكافأة في تقدم لغتك الحالية.</p></section><button class="mini" data-a="home">العودة إلى التعلم</button>';
+}
 function vCert(){
   const lv=certLv,c=S.certs[lv];
   if(!c)return vHome();
@@ -1810,6 +1824,7 @@ function render(){
     view==='result'?vResult():
     view==='srs'?vSrs():
     view==='fail'?vFail():
+    view==='lucky'?vLucky():
     view==='cert'?vCert():
     vHome();
   afterRender();
@@ -1965,12 +1980,27 @@ const A={
     begin({id:'review-s',t:'مراجعة المفردات'},d.map(([en,r])=>vocabStep(en,r.ar)));
   },
   lucky(){
+    regen();view='lucky';render();
+  },
+  randomLesson(){
     const und=ALL.filter(l=>!S.done.includes(l.id));
     const pool=und.length?und:ALL;
     if(!pool.length){msg='لا توجد دروس متاحة';return render()}
     const L=pool[Math.floor(Math.random()*pool.length)];
     begin(L,buildSteps(L));
   },
+  spinLucky(){
+    const day=today();
+    if(S.luckySpinDay===day){msg='لقد استخدمت محاولة اليوم. عد غداً لتجربة جديدة.';view='lucky';return render()}
+    S.luckySpinDay=day;
+    const roll=Math.random();
+    if(roll<0.45&&S.hearts<5){S.hearts=Math.min(5,S.hearts+1);if(S.hearts===1)S.heartsAt=Date.now();S.luckyResult='🎉 مبروك! ربحت قلباً إضافياً. يمكنك مواصلة التعلّم الآن.';}
+    else if(roll<0.45){addXP(15);S.luckyResult='❤️ قلوبك مكتملة! تحولت الجائزة إلى 15 نقطة خبرة.';}
+    else if(roll<0.80){addXP(10);S.luckyResult='⭐ ربحت 10 نقاط خبرة! استمر في التقدم.';}
+    else{addXP(20);S.luckyResult='🌟 جائزة مميزة! ربحت 20 نقطة خبرة.';}
+    msg='';save();view='lucky';render();
+  },
+
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
     let questions=[];
