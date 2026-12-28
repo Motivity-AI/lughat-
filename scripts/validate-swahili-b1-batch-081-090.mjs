@@ -43,4 +43,4 @@ for (const lesson of lessons) {
 }
 assert.deepEqual([...ids].sort(), Array.from({ length: 10 }, (_, i) => 'sw-b1-' + String(i + 81).padStart(3, '0')));
 console.log('PASS — Kiswahili B1 batch 081–090: 10 lessons, 80 vocabulary items, 40 bilingual examples, 40 explained checks.');
-console.log('PARTIAL DRAFT — this is the eighth of ten B1 batches; the level remains incomplete, hidden, and pending qualified editorial review.');
+console.log('PARTIAL DRAFT — this is the ninth of ten B1 batches; the level remains incomplete, hidden, and pending qualified editorial review.');
