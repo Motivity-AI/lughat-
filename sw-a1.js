@@ -1,4 +1,8 @@
-(function () {
+/* Kiswahili A1 — combined draft bundle. Hidden pending editorial approval. */
+window.LESSONS_A1 = window.LESSONS_A1 || [];
+
+/* Batch 1: sw-a1-draft-001-010.js */
+(()=>{
 (function () {
 'use strict';
 
@@ -118,7 +122,8 @@ L(10, 'Shughuli za kila siku — الأنشطة اليومية', [
 })();
 })();
 
-(function () {
+/* Batch 2: sw-a1-draft-011-020.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 011–020. Not yet published. */
@@ -229,7 +234,8 @@ L(20,'Upatanisho wa nomino — التوافق بين الاسم والصفة و�
 })();
 })();
 
-(function () {
+/* Batch 3: sw-a1-draft-021-030.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 021–030. Not yet published. */
@@ -340,7 +346,8 @@ L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 })();
 })();
 
-(function () {
+/* Batch 4: sw-a1-draft-031-040.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 031–040. Not yet published. */
@@ -451,7 +458,8 @@ L(40,'Mazungumzo ya kila siku — محادثات الحياة اليومية',[
 })();
 })();
 
-(function () {
+/* Batch 5: sw-a1-draft-041-050.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 041–050. Not yet published. */
@@ -562,7 +570,8 @@ L(50,'Marudio ya A1 — مراجعة المستوى التأسيسي',[
 })();
 })();
 
-(function () {
+/* Batch 6: sw-a1-draft-051-060.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 051–060. Not yet published. */
@@ -673,7 +682,8 @@ L(60,'Mazungumzo na marudio — محادثة ومراجعة',[
 })();
 })();
 
-(function () {
+/* Batch 7: sw-a1-draft-061-070.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 061–070. Not yet published. */
@@ -784,7 +794,8 @@ L(70,'Mazungumzo ya kila siku — حوار يومي ومراجعة',[
 })();
 })();
 
-(function () {
+/* Batch 8: sw-a1-draft-071-080.js */
+(()=>{
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 071–080. Not yet published. */
@@ -895,7 +906,8 @@ L(80,'Marudio: maisha ya kila siku — مراجعة الحياة اليومية'
 })();
 })();
 
-(function () {
+/* Batch 9: sw-a1-draft-081-090.js */
+(()=>{
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
@@ -993,7 +1005,8 @@ window.LESSONS_A1.push(
 
 })();
 
-(function () {
+/* Batch 10: sw-a1-draft-091-100.js */
+(()=>{
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
