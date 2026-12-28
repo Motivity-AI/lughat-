@@ -1,5 +1,13 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Tenth batch progress — 28 December 2026
+
+The tenth and final authored batch, `sw-b1-draft-091-100.js`, adds lessons on regional cooperation, emergency planning, public-service quality, communication during organizational change, energy use, information management, intercultural communication, policy evaluation, accountable leadership, and consolidating learning into next steps.
+
+Across batches 001–100, the B1 draft now contains 100 lessons, 800 vocabulary items, 400 bilingual examples, and 400 explained checks. A dedicated validator for lessons 091–100 has been added and wired into `.github/workflows/validate.yml`.
+
+Completion of the 100 lesson drafts is not a release approval. The level remains hidden from learners and requires full linguistic, pedagogical, cultural, and runtime review. No successful CI run has yet been confirmed for the latest branch head.
+
 ## Ninth batch progress — 28 December 2026
 
 The ninth batch, `sw-b1-draft-081-090.js`, adds lessons on workers' rights, financial services, time management, public transport, heritage preservation, road safety, accessible services for people with disabilities, research methods and evidence, digital commerce, and community development evaluation.
