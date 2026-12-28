@@ -1,5 +1,13 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Seventh batch progress — 28 December 2026
+
+The seventh batch, `sw-b1-draft-061-070.js`, adds lessons on education quality, job interviews, small entrepreneurship, sustainable agriculture, water conservation, urban planning, waste management, responsible tourism, workplace conflict resolution, and evidence-based decisions.
+
+Across batches 001–070, the draft now contains 70 lessons, 560 vocabulary items, 280 bilingual examples, and 280 explained checks. A dedicated validator for lessons 061–070 has been added and wired into `.github/workflows/validate.yml`. It checks syntax, lesson IDs, per-lesson counts, bilingual pair shape and language order, within-lesson vocabulary duplicates, exact repeated examples within the batch, and quiz answer consistency.
+
+No GitHub Actions run has yet been confirmed for the latest branch head. This batch is recorded as authored and validator-wired, not CI-passed. The complete B1 level remains partial, hidden from learners, and pending qualified Kiswahili editorial review.
+
 ## Sixth batch progress — 28 December 2026
 
 The sixth batch, `sw-b1-draft-051-060.js`, adds lessons on community health services, road safety, financial services, consumer rights, customer service quality, time management, everyday technology, healthy workplaces, public transport, and project evaluation.
