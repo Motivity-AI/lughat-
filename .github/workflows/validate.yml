@@ -38,6 +38,8 @@ jobs:
         run: node scripts/validate-russian-b2.mjs
       - name: Validate Russian C1 course
         run: node scripts/validate-russian-c1.mjs
+      - name: Audit Russian vocabulary recycling and cross-level examples
+        run: node scripts/audit-russian-cross-level.mjs
       - name: Test authorized certificate registry operations
         run: node scripts/test-certificate-registry.mjs
       - name: Validate lesson data, JSON and offline assets
