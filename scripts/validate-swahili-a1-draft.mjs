@@ -25,6 +25,9 @@ for (const file of files) {
     for (const pair of lesson.s) {
       assert.match(pair[0],/[\u0600-\u06FF]/,lesson.id+': Arabic prompt missing');
       assert.match(pair[1],/[A-Za-z]/,lesson.id+': Kiswahili example missing');
+      const sentence = pair[1].trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
+      if (!exampleSentences.has(sentence)) exampleSentences.set(sentence, []);
+      exampleSentences.get(sentence).push(lesson.id);
     }
     for (const q of lesson.c) {
       assert.equal(q.length,4); assert.ok(q[0].trim()); assert.equal(q[1].length,3);
