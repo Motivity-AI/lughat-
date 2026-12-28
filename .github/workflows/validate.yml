@@ -67,6 +67,7 @@ jobs:
       - name: Validate ninth Kiswahili B2 draft batch
         run: node scripts/validate-swahili-b2-batch-081-090.mjs
       # Final Kiswahili B2 draft batch; keep the full progression audit immediately after it.
+      # Progress audit verifies unique lesson IDs, vocabulary, examples and answer integrity across all 100 lessons.
       - name: Validate tenth Kiswahili B2 draft batch
         run: node scripts/validate-swahili-b2-batch-091-100.mjs
       - name: Audit complete Kiswahili B2 progression across all ten batches
