@@ -42,7 +42,7 @@ L(95,"Kujibu pingamizi na maswali changamano — الرد على الاعترا�
 ["كيف تتعامل مع نقص الأدلة؟",["kufuatilia ushahidi zaidi","kuficha pengo","kutangaza hitimisho la mwisho"],"kufuatilia ushahidi zaidi","يمكن تحديد ما يلزم جمعه ومن سيتابعه وموعد تقديم نتيجة موثقة."]
 ]),
 L(96,"Kupima matokeo na athari — قياس النتائج والآثار",[
-["kipimo cha mafanikio","مؤشر النتائج"],["hali ya mwanzo","خط الأساس"],["lengo linalopimika","هدف قابل للقياس"],["athari zisizotarajiwa","آثار غير متوقعة"],["takwimu za ufuatiliaji","بيانات المتابعة"],["tathmini huru","تقييم مستقل"],["mabadiliko ya muda mrefu","تغير طويل الأمد"],["mafunzo yaliyopatikana","الدروس المستفادة"]
+["kipimo cha ufanisi","مؤشر النتائج"],["hali ya mwanzo","خط الأساس"],["lengo linalopimika","هدف قابل للقياس"],["athari zisizotarajiwa","آثار غير متوقعة"],["takwimu za ufuatiliaji","بيانات المتابعة"],["tathmini huru","تقييم مستقل"],["mabadiliko ya muda mrefu","تغير طويل الأمد"],["mafunzo yaliyopatikana","الدروس المستفادة"]
 ],[["خط الأساس يتيح مقارنة التغير عبر الزمن.","Hali ya mwanzo huwezesha kulinganisha mabadiliko kwa muda."],["المؤشر الجيد يرتبط بهدف محدد.","Kiashiria kizuri huhusishwa na lengo maalumu."],["التقييم المستقل يقلل تضارب المصالح.","Tathmini huru hupunguza mgongano wa maslahi."],["الآثار غير المتوقعة تستحق التوثيق والتحليل.","Athari zisizotarajiwa zinastahili kurekodiwa na kuchambuliwa."]],[
 ["ما فائدة خط الأساس؟",["kulinganisha mabadiliko kwa muda","kuondoa vipimo","kubadilisha lengo"],"kulinganisha mabadiliko kwa muda","وجود نقطة بداية واضحة يسمح بتقدير مقدار التغير بدلاً من وصف النتيجة دون مقارنة."],
 ["بماذا يرتبط المؤشر الجيد؟",["lengo maalumu","maoni ya jumla","idadi isiyohusika"],"lengo maalumu","المؤشر يصبح مفيداً عندما يقيس جانباً محدداً من الهدف المعلن."],
