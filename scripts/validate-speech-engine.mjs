@@ -13,14 +13,15 @@ const voices = [
   { name: 'French Voice', lang: 'fr-FR' },
   { name: 'German Voice', lang: 'de-DE' },
   { name: 'Turkish Voice', lang: 'tr-TR' },
-  { name: 'Russian Voice', lang: 'ru-RU' }
+  { name: 'Russian Voice', lang: 'ru-RU' },
+  { name: 'Swahili Kenya Voice', lang: 'sw-KE' }
 ];
 class MockUtterance {
   constructor(text) { this.text = text; this.lang = ''; this.rate = 1; this.voice = null; }
 }
 let currentVoices = voices;
 const engine = window.LUGHAT_SPEECH_ENGINE.create({
-  localeFor: code => ({ es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ru: 'ru-RU' })[code] || 'en-US',
+  localeFor: code => ({ es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ru: 'ru-RU', sw: 'sw-KE' })[code] || 'en-US',
   voicesFor: () => currentVoices,
   Utterance: MockUtterance
 });
@@ -69,6 +70,13 @@ assert.equal(russian.lang, 'ru-RU');
 assert.equal(russian.voice.lang, 'ru-RU');
 assert.equal(russian.rate, 0.82);
 
+assert.deepEqual(Array.from(engine.listVoices('sw'), v => v.lang), ['sw-KE']);
+assert.equal(engine.selectVoice('sw').lang, 'sw-KE');
+const swahili = engine.createUtterance('Habari! Unajisikiaje?', 'sw', engine.selectVoice('sw'), 0.84);
+assert.equal(swahili.lang, 'sw-KE');
+assert.equal(swahili.voice.lang, 'sw-KE');
+assert.equal(swahili.rate, 0.84);
+
 const safeFallback = engine.createUtterance('Hola', 'es', { name: 'Wrong', lang: 'en-US' }, 2);
 assert.equal(safeFallback.lang, 'es-ES', 'a mismatched voice must never override the requested language');
 assert.equal(safeFallback.voice, null);
@@ -96,14 +104,14 @@ const localeWindow = {};
 vm.runInNewContext(localeSource, { window: localeWindow }, { timeout: 3000 });
 const localeCore = localeWindow.LUGHAT_LOCALE_CORE;
 class MockRecognition { constructor() { this.lang = ''; this.interimResults = true; } }
-for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], ['fr','fr-FR'], ['de','de-DE'], ['tr','tr-TR'], ['ru','ru-RU']]) {
+for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], ['fr','fr-FR'], ['de','de-DE'], ['tr','tr-TR'], ['ru','ru-RU'], ['sw','sw-KE']]) {
   const recognition = localeCore.createRecognition(MockRecognition, code);
   assert.equal(recognition.lang, expected, code + ' microphone recognition locale');
   assert.equal(recognition.interimResults, false);
 }
 assert.equal(localeCore.createRecognition(null, 'it'), null);
 
-console.log('Speech engine passed browser facade, Spanish, Italian, French, German, Turkish and Russian locales, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
+console.log('Speech engine passed browser facade, Spanish, Italian, French, German, Turkish, Russian and Swahili locales, exact-region preference, saved-voice filtering, rate limits and no-cross-language fallback checks.');
 
 const fallbackWindow = {
   speechSynthesis: { getVoices: () => voices },
@@ -111,5 +119,6 @@ const fallbackWindow = {
 };
 vm.runInNewContext(source, { window: fallbackWindow }, { timeout: 3000 });
 assert.equal(fallbackWindow.LUGHAT_SPEECH_ENGINE.locale('ru'), 'ru-RU', 'Russian browser fallback must not default to English');
+assert.equal(fallbackWindow.LUGHAT_SPEECH_ENGINE.locale('sw'), 'sw-KE', 'Swahili browser fallback must not default to English');
 const fallbackRussian = fallbackWindow.LUGHAT_SPEECH_ENGINE.createUtterance('Добро пожаловать!', 'ru', null, 0.9);
 assert.equal(fallbackRussian.lang, 'ru-RU', 'Russian utterance locale must remain correct without locale-core');
