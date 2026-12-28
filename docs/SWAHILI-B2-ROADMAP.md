@@ -1,0 +1,41 @@
+# Kiswahili B2 — Draft Roadmap
+
+**Status:** draft authoring; not registered as an available learner level.  
+**Branch:** `feat/swahili-b2-draft-001-010`
+
+## Lesson contract
+
+Each B2 lesson contains 8 Kiswahili–Arabic vocabulary pairs, 4 Arabic–Kiswahili contextual examples, and 4 multiple-choice checks with a correct answer and explanation. The B2 course target is 100 lessons across ten ordered batches.
+
+## Progress
+
+### Batch 001–010 — 10% drafted
+
+1. Building defensible arguments and handling counterarguments.
+2. Critical analysis of information and media sources.
+3. Academic research methods and limitations.
+4. Negotiation, interests and workable agreements.
+5. Institutional ethics and accountability.
+6. Environmental policy and economic externalities.
+7. Inclusive policy and social equity.
+8. Technology, data and algorithmic ethics.
+9. Art criticism and cultural identity.
+10. Strategic decisions under uncertainty.
+
+**Current structural inventory:** 10 lessons, 80 vocabulary pairs, 40 bilingual examples, 40 explained checks.
+
+## Remaining batches
+
+- 011–020: advanced writing, register, rhetorical emphasis and cohesion.
+- 021–030: comparative analysis, causal reasoning and qualified conclusions.
+- 031–040: complex workplace communication and cross-functional leadership.
+- 041–050: public policy, governance and institutional reform.
+- 051–060: economics, sustainability and risk assessment.
+- 061–070: research interpretation, evidence quality and statistical caution.
+- 071–080: cultural discourse, identity and ethical dilemmas.
+- 081–090: negotiation strategy, mediation and international cooperation.
+- 091–100: synthesis, presentations, proposals and independent B2 performance.
+
+## Release gates
+
+B2 remains a draft. It must pass structural and runtime validation, cross-level progression review, qualified Kiswahili editorial review, and app integration checks. It must not be added to the learner catalogue until the complete A1–C1 Kiswahili pathway is reviewed and explicitly approved.
