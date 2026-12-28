@@ -48,6 +48,8 @@ jobs:
         run: node scripts/validate-swahili-b1-bundle.mjs
       - name: Audit Kiswahili progression across A1, A2 and B1
         run: node scripts/audit-swahili-level-progression.mjs
+      - name: Validate first Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-001-010.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
