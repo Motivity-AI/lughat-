@@ -1,0 +1,43 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const batches = [
+  { file: 'sw-b2-draft-001-010.js', first: 1 },
+  { file: 'sw-b2-draft-011-020.js', first: 11 },
+  { file: 'sw-b2-draft-021-030.js', first: 21 }
+];
+const all = [];
+for (const batch of batches) {
+  const source = fs.readFileSync(new URL('../' + batch.file, import.meta.url), 'utf8');
+  new vm.Script(source, { filename: batch.file });
+  const sandbox = { window: {} };
+  vm.runInNewContext(source, sandbox, { timeout: 5000 });
+  const lessons = sandbox.window.LESSONS_B2;
+  assert.ok(Array.isArray(lessons), batch.file + ': registry missing');
+  assert.equal(lessons.length, 10, batch.file + ': expected ten lessons');
+  assert.deepEqual([...lessons].map(x => x.id), Array.from({ length: 10 }, (_, i) => 'sw-b2-' + String(batch.first + i).padStart(3, '0')));
+  all.push(...lessons);
+}
+assert.equal(all.length, 30, 'first three B2 batches must contain 30 lessons');
+const ids = new Set();
+const vocabulary = new Set();
+const examples = new Set();
+for (const lesson of all) {
+  assert.ok(!ids.has(lesson.id), 'duplicate B2 lesson ID: ' + lesson.id);
+  ids.add(lesson.id);
+  for (const [swahili] of lesson.w) {
+    const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    assert.ok(!vocabulary.has(key), lesson.id + ': exact Kiswahili vocabulary repeated across B2 batches: ' + swahili);
+    vocabulary.add(key);
+  }
+  for (const [, swahili] of lesson.s) {
+    const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    assert.ok(!examples.has(key), lesson.id + ': exact Kiswahili example repeated across B2 batches: ' + swahili);
+    examples.add(key);
+  }
+}
+assert.equal(vocabulary.size, 240);
+assert.equal(examples.size, 120);
+console.log('PASS — Kiswahili B2 progression audit: 30 lessons, 240 unique vocabulary items, 120 unique bilingual examples across batches 001–030.');
+console.log('DRAFT ONLY — 70 B2 lessons remain; semantic repetition and linguistic quality require editorial review.');
