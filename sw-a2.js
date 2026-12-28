@@ -1,3 +1,4 @@
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -103,7 +104,9 @@ L(10,'Kusimulia siku yenye shughuli — سرد يوم مزدحم',[
 ])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -209,7 +212,9 @@ L(20,'Mapitio: mawasiliano ya kila siku — مراجعة التواصل اليو
 ])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -315,7 +320,9 @@ L(30,'Mapitio: kupanga na kutatua matatizo — مراجعة التخطيط وح�
 ])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -421,7 +428,9 @@ L(40,'Mapitio: mawasiliano na mipango — مراجعة التواصل والتخ
 ])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -457,7 +466,9 @@ L(50,'Mapitio ya A2: maisha, kazi na jamii — مراجعة A2: الحياة و�
 ],[['نرتب الأولويات لتحقيق الهدف.','Tunapanga vipaumbele ili kufikia lengo.'],['أبدِ رأيك باحترام.','Toa maoni yako kwa heshima.'],['يقيّم الفريق التقدم كل شهر.','Timu inatathmini maendeleo kila mwezi.'],['نتعلم من الأخطاء ونحسن النتائج.','Tunajifunza kutokana na makosa na kuboresha matokeo.']],[['ما معنى kufikia lengo؟',['يحقق هدفاً','يغير عنواناً','يؤجل اجتماعاً'],'يحقق هدفاً','kufikia lengo تعني تحقيق الهدف.'],['كيف نقول «يتخذ إجراءً»؟',['kuchukua hatua','kutoa maoni','kupanga vipaumbele'],'kuchukua hatua','kuchukua hatua تعني اتخاذ إجراء أو خطوة.'],['ما معنى kutathmini maendeleo؟',['يقيّم التقدم','يبدأ المشروع','يكتب رسالة'],'يقيّم التقدم','kutathmini maendeleo تعني تقييم التقدم.'],['ماذا نفعل بالأخطاء؟',['نتعلم منها','نكررها عمداً','نتجاهل النتائج'],'نتعلم منها','kujifunza kutokana na makosa تعني التعلم من الأخطاء.']])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -493,7 +504,9 @@ L(60,'Mapitio ya A2: huduma na maisha ya kila siku — مراجعة A2: الخد
 ],[['اتبع الإجراءات للحصول على الخدمة.','Fuata utaratibu ili kupata huduma.'],['قدم معلومات دقيقة في الاستمارة.','Toa taarifa sahihi kwenye fomu.'],['حفظ السجلات يساعد على المتابعة.','Kutunza kumbukumbu husaidia ufuatiliaji.'],['نقيس الجودة ثم نجري تحسينات.','Tunapima ubora kisha tunafanya maboresho.']],[['ما معنى kufuata utaratibu؟',['يتبع الإجراء','يغير الموعد','يترك المكان'],'يتبع الإجراء','kufuata utaratibu تعني اتباع الخطوات أو الإجراء.'],['كيف نقول «معلومات دقيقة»؟',['taarifa sahihi','taarifa potofu','maoni binafsi'],'taarifa sahihi','taarifa sahihi تعني معلومات صحيحة ودقيقة.'],['ما معنى kutunza kumbukumbu؟',['يحفظ السجلات','يحذف الملفات','يكتب إعلاناً'],'يحفظ السجلات','kutunza kumbukumbu تعني حفظ السجلات أو الملاحظات.'],['متى يجرون التحسينات؟',['بعد قياس الجودة','قبل جمع المعلومات','من دون تقييم'],'بعد قياس الجودة','الجملة الرابعة تقول إن قياس الجودة يسبق إجراء التحسينات.']])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -529,7 +542,9 @@ L(70,'Mapitio ya A2: mawasiliano na huduma — مراجعة A2: التواصل �
 ],[['اشرح الأمر بطريقة واضحة.','Fafanua jambo kwa njia iliyo wazi.'],['قدم الطلب قبل الموعد النهائي.','Wasilisha ombi kabla ya tarehe ya mwisho.'],['نتلقى ملاحظات العملاء لتحسين الخدمة.','Tunapokea mrejesho wa wateja ili kuboresha huduma.'],['حافظ على سرية المعلومات.','Tunza usiri wa taarifa.']],[['ما معنى kushughulikia malalamiko؟',['يعالج الشكاوى','يقدم هدية','يؤجل الطلب'],'يعالج الشكاوى','kushughulikia malalamiko تعني التعامل مع الشكاوى وحلها.'],['كيف نقول «يتلقى ملاحظات»؟',['kupokea mrejesho','kutoa maelekezo','kutunza usiri'],'kupokea mrejesho','kupokea mrejesho تعني تلقي الملاحظات أو التغذية الراجعة.'],['ما معنى kutunza usiri؟',['يحافظ على السرية','ينشر المعلومات','يغير الاتفاق'],'يحافظ على السرية','kutunza usiri تعني المحافظة على السرية.'],['لماذا نتلقى ملاحظات العملاء؟',['لتحسين الخدمة','لإيقاف التواصل','لزيادة الشكاوى'],'لتحسين الخدمة','الجملة الثالثة تذكر أن الملاحظات تساعد على تحسين الخدمة.']])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -565,7 +580,9 @@ L(80,'Mapitio ya A2: maendeleo na maisha ya jamii — مراجعة A2: التن�
 ],[['تنمية المجتمع تحتاج إلى تعاون.','Maendeleo ya jamii yanahitaji ushirikiano.'],['قيّم الاحتياجات قبل وضع الخطة.','Tathmini mahitaji kabla ya kuweka mpango.'],['المشاركة العامة تحسن الخدمات.','Ushiriki wa umma huboresha huduma.'],['نهدف إلى نتائج مستدامة.','Tunalenga matokeo endelevu.']],[['ما معنى maendeleo ya jamii؟',['تنمية المجتمع','النمو الشخصي','التجارة الدولية'],'تنمية المجتمع','maendeleo ya jamii تعني تنمية المجتمع وتقدمه.'],['كيف نقول «خطة طويلة الأجل»؟',['mpango wa muda mrefu','matokeo endelevu','ushiriki wa umma'],'mpango wa muda mrefu','mpango wa muda mrefu تعني خطة تمتد لفترة طويلة.'],['ما معنى kutathmini mahitaji؟',['تقييم الاحتياجات','توزيع الأرباح','إلغاء الخدمات'],'تقييم الاحتياجات','kutathmini mahitaji تعني دراسة الاحتياجات وتقييمها.'],['ما الهدف المذكور في المثال؟',['نتائج مستدامة','زيادة النفقات','تقليل المشاركة'],'نتائج مستدامة','الجملة الرابعة تذكر أن الهدف هو تحقيق نتائج مستدامة.']])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -601,7 +618,9 @@ L(90,'Mapitio ya A2: huduma, kazi na maendeleo — مراجعة A2: الخدما
 ],[['التواصل الفعال يقلل سوء الفهم.','Kuwasiliana kwa ufanisi hupunguza kutoelewana.'],['حل المشكلة معاً يعزز الثقة.','Kutatua tatizo kwa pamoja hujenga uaminifu.'],['تابع التقدم بانتظام.','Fuatilia maendeleo mara kwa mara.'],['احترام الوقت يساعد الفريق على تحقيق أهدافه.','Kuheshimu muda husaidia timu kufikia malengo yake.']],[['ما معنى kwa ufanisi؟',['بفاعلية','ببطء شديد','دون تخطيط'],'بفاعلية','kwa ufanisi تعني بطريقة فعالة.'],['كيف نقول «بناء الثقة»؟',['kujenga uaminifu','kutoa mrejesho','kuheshimu muda'],'kujenga uaminifu','kujenga uaminifu تعني بناء الثقة.'],['ما معنى kutoelewana؟',['سوء الفهم','التعاون','النجاح'],'سوء الفهم','kutoelewana تعني عدم التفاهم أو سوء الفهم.'],['ما الذي يساعد الفريق على تحقيق أهدافه؟',['احترام الوقت','تجاهل الخطة','تأخير التواصل'],'احترام الوقت','الجملة الرابعة تربط احترام الوقت بتحقيق أهداف الفريق.']])
 );
 
+})();
 
+(function () {
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -636,3 +655,5 @@ L(100,'Tathmini ya mwisho ya A2 — التقييم الختامي للمستوى
 ['uelewa wa kusikiliza','فهم المسموع'],['ufahamu wa kusoma','فهم المقروء'],['ujuzi wa kuzungumza','مهارة التحدث'],['ujuzi wa kuandika','مهارة الكتابة'],['msamiati wa kila siku','مفردات الحياة اليومية'],['sarufi ya msingi','القواعد الأساسية'],['kujipima mwenyewe','التقييم الذاتي'],['hatua inayofuata','الخطوة التالية']
 ],[['التقييم يشمل فهم المسموع والمقروء.','Tathmini inajumuisha uelewa wa kusikiliza na kusoma.'],['مارس التحدث والكتابة بانتظام.','Fanya mazoezi ya kuzungumza na kuandika mara kwa mara.'],['راجع مفردات الحياة اليومية.','Pitia msamiati wa kila siku.'],['اختر الخطوة التالية وفقاً لنتيجتك.','Chagua hatua inayofuata kulingana na matokeo yako.']],[['ما معنى uelewa wa kusikiliza؟',['فهم المسموع','مهارة الكتابة','القواعد الأساسية'],'فهم المسموع','uelewa wa kusikiliza تعني فهم ما تسمعه.'],['كيف نقول «التقييم الذاتي»؟',['kujipima mwenyewe','hatua inayofuata','msamiati wa kila siku'],'kujipima mwenyewe','kujipima mwenyewe تعني تقييم الشخص لمستواه بنفسه.'],['ما معنى mara kwa mara؟',['بانتظام أو مراراً','نادراً','مرة واحدة فقط'],'بانتظام أو مراراً','mara kwa mara تعني بصورة متكررة أو منتظمة.'],['كيف نختار الخطوة التالية؟',['وفقاً للنتيجة','عشوائياً','من دون مراجعة'],'وفقاً للنتيجة','الجملة الرابعة تقول إن الاختيار يعتمد على النتيجة.']])
 );
+
+})();
