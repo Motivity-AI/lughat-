@@ -28,6 +28,32 @@ jobs:
         run: node scripts/validate-swahili-b1-bundle.mjs
       - name: Audit Kiswahili A1–B1 level progression
         run: node scripts/audit-swahili-level-progression.mjs
+      - name: Validate Kiswahili B2 draft batch 001–010
+        run: node scripts/validate-swahili-b2-batch-001-010.mjs
+      - name: Validate Kiswahili B2 draft batch 011–020
+        run: node scripts/validate-swahili-b2-batch-011-020.mjs
+      - name: Validate Kiswahili B2 draft batch 021–030
+        run: node scripts/validate-swahili-b2-batch-021-030.mjs
+      - name: Validate Kiswahili B2 draft batch 031–040
+        run: node scripts/validate-swahili-b2-batch-031-040.mjs
+      - name: Validate Kiswahili B2 draft batch 041–050
+        run: node scripts/validate-swahili-b2-batch-041-050.mjs
+      - name: Validate Kiswahili B2 draft batch 051–060
+        run: node scripts/validate-swahili-b2-batch-051-060.mjs
+      - name: Validate Kiswahili B2 draft batch 061–070
+        run: node scripts/validate-swahili-b2-batch-061-070.mjs
+      - name: Validate Kiswahili B2 draft batch 071–080
+        run: node scripts/validate-swahili-b2-batch-071-080.mjs
+      - name: Validate Kiswahili B2 draft batch 081–090
+        run: node scripts/validate-swahili-b2-batch-081-090.mjs
+      - name: Validate Kiswahili B2 draft batch 091–100
+        run: node scripts/validate-swahili-b2-batch-091-100.mjs
+      - name: Build Kiswahili B2 draft bundle
+        run: node scripts/build-swahili-b2-draft.mjs
+      - name: Validate Kiswahili B2 draft bundle
+        run: node scripts/validate-swahili-b2-bundle.mjs
+      - name: Audit Kiswahili B2 draft progression
+        run: node scripts/validate-swahili-b2-progress.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
