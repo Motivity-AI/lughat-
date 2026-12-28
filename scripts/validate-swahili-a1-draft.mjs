@@ -15,7 +15,8 @@ for (const file of files) {
   for (const lesson of lessons) {
     assert.ok(!ids.has(lesson.id), 'duplicate lesson id ' + lesson.id); ids.add(lesson.id);
     assert.match(lesson.id, /^sw-a1-\d{3}$/);
-    assert.ok(lesson.t && lesson.t.trim());
+    assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': lesson title missing');
+    assert.ok(Array.isArray(lesson.w) && Array.isArray(lesson.s) && Array.isArray(lesson.c), lesson.id + ': lesson collections missing');
     assert.equal(lesson.w.length,8); assert.equal(lesson.s.length,4); assert.equal(lesson.c.length,4);
     assert.equal(new Set(lesson.w.map(x=>x[0].trim().toLocaleLowerCase('sw'))).size,8,lesson.id+': duplicate vocabulary');
     for (const pair of [...lesson.w,...lesson.s]) {
@@ -26,10 +27,12 @@ for (const file of files) {
       assert.match(pair[1],/[A-Za-z]/,lesson.id+': Kiswahili example missing');
     }
     for (const q of lesson.c) {
-      assert.equal(q.length,4); assert.ok(q[0].trim()); assert.equal(q[1].length,3);
-      assert.equal(new Set(q[1]).size,3,lesson.id+': duplicate options');
-      assert.ok(q[1].includes(q[2]),lesson.id+': correct answer absent');
-      assert.ok(q[3].trim(),lesson.id+': explanation missing');
+      assert.ok(Array.isArray(q) && q.length === 4, lesson.id + ': malformed check');
+      assert.ok(typeof q[0] === 'string' && q[0].trim(), lesson.id + ': question prompt missing');
+      assert.ok(Array.isArray(q[1]) && q[1].length === 3 && q[1].every(x => typeof x === 'string' && x.trim()), lesson.id + ': expected three non-empty text options');
+      assert.equal(new Set(q[1]).size, 3, lesson.id + ': duplicate options');
+      assert.ok(typeof q[2] === 'string' && q[1].includes(q[2]), lesson.id + ': correct answer absent or not text');
+      assert.ok(typeof q[3] === 'string' && q[3].trim(), lesson.id + ': explanation missing');
     }
     total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
   }
