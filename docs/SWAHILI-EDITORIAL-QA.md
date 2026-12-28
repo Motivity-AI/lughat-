@@ -64,6 +64,24 @@ The A2 scan identified these exact repeats:
 
 **Normalization note:** the sentence list above is a human-review sample, not a complete substitute for rerunning the audit. The source scan normalizes whitespace and case; editorial review must also check punctuation variants and near-duplicates.
 
+## First editorial correction pass — 28 December 2026
+
+Seven source batch files were edited to remove selected exact sentence repeats. These are draft editorial changes and have not been reviewed by a native speaker.
+
+| Original repeated example | Lesson changed | Replacement example |
+|---|---|---|
+| `Samahani, kituo kiko wapi?` | A1-040 | `Samahani, unaweza kunielekeza?` |
+| `Samahani, kituo kiko wapi?` | A1-095 | `Samahani kwa kuchelewa.` |
+| `Ninataka kununua mkate.` | A1-034 | `Ninataka kununua bidhaa hii.` |
+| `Watoto wanacheza.` | A1-047 | `Ninapenda kuimba.` |
+| `Watoto wanacheza.` | A1-089 | `Watu wanacheza pamoja.` |
+| `Kitabu kiko juu ya meza.` | A1-044 | `Saa iko karibu na kioo.` |
+| `Ninaishi Dubai.` | A1-060 | `Ninapenda kuzungumza Kiswahili.` |
+| `Tunaweza kutokubaliana kwa heshima.` | A2-057 | `Ni muhimu kuheshimu maoni tofauti.` |
+| `Tunahitaji nishati safi.` | A2-071 | `Matumizi ya nishati safi hupunguza uchafuzi.` |
+
+The inventory totals and overlap counts above describe the earlier baseline scan. They must be regenerated after this correction pass; do not treat the old counts as current post-edit counts. All replacement sentences remain subject to native-speaker review for idiomatic usage and level suitability.
+
 ## Cross-level vocabulary requiring a progression check
 
 The audit found 30 forms shared between A1 and A2, including `hali ya hewa`, `wageni`, `kuchelewa`, `ratiba`, `daktari`, `maumivu`, `kusafisha`, `wiki iliyopita`, `kujibu`, `mazoezi`, `kutuma`, `mtandao`, `baadaye`, `kufunga`, `huduma`, `msaada wa dharura`, `mapumziko`, `usalama`, `hatari`, `tahadhari`, `polepole`, `dawa`, `jirani`, `pasipoti`, `kumbuka`, `kwa sababu`, `miadi`, `sherehe`, and `suluhisho`.
