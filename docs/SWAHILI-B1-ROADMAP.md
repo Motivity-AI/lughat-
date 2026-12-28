@@ -1,5 +1,9 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Follow-up validator correction — 28 December 2026
+
+After the missing closing parenthesis was repaired, the next CI attempt reached B1 batch 041–050 and exposed an over-escaped lesson-ID regular expression in that batch's validator. The validator pattern has now been corrected to match IDs such as `sw-b1-041`. No full post-fix CI success is confirmed yet.
+
 ## CI-discovered source syntax repair — 28 December 2026
 
 The first GitHub Actions run from the stacked B2 draft PR executed the A1/A2 checks and B1 batches 001–040 successfully, then found a JavaScript syntax error in `sw-b1-draft-041-050.js`: the outer `LESSONS_B1.push(...)` call was missing its final closing `);`. The source file has been repaired, the combined B1 bundle rebuilt, and the hidden runtime B1 bundle refreshed. The full workflow has not yet completed successfully after this repair; the remaining B1 batch checks, combined bundle validation, progression audit and B2 batch check must still run.
