@@ -97,7 +97,7 @@ L(59,'Maelezo ya vitu — وصف الأشياء',[
 L(60,'Mazungumzo na marudio — محادثة ومراجعة',[
 ['jina','اسم'],['umri','عمر'],['mahali pa kazi','مكان العمل'],['lugha','لغة'],['nchi','بلد'],['kuishi','العيش'],['kutoka','من / الخروج'],['kupenda','الحب / التفضيل']
 ],[
-['ما اسمك؟','Jina lako ni nani?'],['أنا من السودان.','Mimi natoka Sudan.'],['أعيش في دبي.','Ninaishi Dubai.'],['أتحدث العربية وأتعلم السواحلية.','Ninazungumza Kiarabu na ninajifunza Kiswahili.']
+['ما اسمك؟','Jina lako ni nani?'],['أنا من السودان.','Mimi natoka Sudan.'],['أحب التحدث بالسواحلية.','Ninapenda kuzungumza Kiswahili.'],['أتحدث العربية وأتعلم السواحلية.','Ninazungumza Kiarabu na ninajifunza Kiswahili.']
 ],[
 ['«Lugha» تعني…',['لغة','بلد','اسم'],'لغة','Lugha تعني لغة.'],
 ['«Nchi» تعني…',['بلد','مدينة','أسرة'],'بلد','Nchi تعني دولة أو بلداً.'],
