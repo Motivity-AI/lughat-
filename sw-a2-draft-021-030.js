@@ -67,7 +67,7 @@ L(27,'Utamaduni na desturi — الثقافة والعادات',[
 ['تختلف العادات من منطقة إلى أخرى.','Desturi hutofautiana kutoka eneo moja hadi jingine.'],['الضيافة جزء مهم من ثقافتنا.','Ukarimu ni sehemu muhimu ya utamaduni wetu.'],['تحتفل العائلة مع الضيوف.','Familia inasherehekea pamoja na wageni.'],['ينقل الجيل الأكبر التقاليد إلى الأصغر.','Kizazi kikubwa hupitisha mila kwa kizazi kidogo.']
 ],[
 ['ما معنى utamaduni؟',['ثقافة','احتفال','جيل'],'ثقافة','utamaduni تعني الثقافة.'],
-['كيف نقول «ضيوف»؟',['wageni','mila','desturi'],'wageni تعني الضيوف.'],
+['كيف نقول «ضيوف»؟',['wageni','mila','desturi'],'wageni','wageni تعني الضيوف.'],
 ['ما معنى ukarimu؟',['كرم الضيافة','اختلاف','احتفال'],'كرم الضيافة','ukarimu تعني الكرم وحسن الضيافة.'],
 ['من ينقل التقاليد في المثال؟',['الجيل الأكبر','الضيوف','الأطفال فقط'],'الجيل الأكبر','kizazi kikubwa تعني الجيل الأكبر.']
 ]),
