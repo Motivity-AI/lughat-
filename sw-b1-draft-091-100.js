@@ -62,8 +62,8 @@ L(95,'Kujadili matumizi ya nishati — مناقشة استخدام الطاقة'
 ],[
 ['يمكن خفض تكاليف الطاقة باستخدام أجهزة أكثر كفاءة.','Gharama za nishati zinaweza kupunguzwa kwa kutumia vifaa vyenye ufanisi zaidi.'],
 ['يساعد إطفاء الأجهزة غير المستخدمة على تقليل استهلاك الكهرباء.','Kuzima vifaa visivyotumiwa husaidia kupunguza matumizi ya umeme.'],
-['ينبغي مراجعة استهلاك الطاقة بانتظام لاكتشاف الهدر.','Matumizi ya nishati yanapaswa kukaguliwa mara kwa mara ili kugundua upotevu.']
 ['ينبغي مراجعة استهلاك الطاقة بانتظام لاكتشاف الهدر.','Matumizi ya nishati yanapaswa kukaguliwa mara kwa mara ili kugundua upotevu.'],
+['يختلف توفر مصادر الطاقة المتجددة من منطقة إلى أخرى.','Upatikanaji wa vyanzo vya nishati jadidifu hutofautiana kutoka eneo moja hadi jingine.'],
 ['يعتمد اختيار مصدر الطاقة على التكلفة والتوفر والأثر البيئي.','Uchaguzi wa chanzo cha nishati hutegemea gharama, upatikanaji na athari kwa mazingira.']
 ],[
 ['ما معنى ufanisi wa nishati؟',['كفاءة الطاقة','انقطاع الكهرباء','سعر الوقود'],'كفاءة الطاقة','ufanisi تعني كفاءة وnishati تعني الطاقة.'],
