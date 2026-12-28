@@ -20,6 +20,14 @@ jobs:
           node-version: "20"
       - name: Validate Kiswahili A1 draft batches
         run: node scripts/validate-swahili-a1-draft.mjs
+      - name: Validate Kiswahili A2 draft batches
+        run: node scripts/validate-swahili-a2-draft.mjs
+      - name: Build Kiswahili B1 draft bundle
+        run: node scripts/build-swahili-b1-draft.mjs
+      - name: Validate Kiswahili B1 draft bundle
+        run: node scripts/validate-swahili-b1-bundle.mjs
+      - name: Audit Kiswahili A1–B1 level progression
+        run: node scripts/audit-swahili-level-progression.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
@@ -40,8 +48,6 @@ jobs:
         run: node scripts/validate-russian-b2.mjs
       - name: Validate Russian C1 course
         run: node scripts/validate-russian-c1.mjs
-      - name: Audit Russian vocabulary recycling and cross-level examples
-        run: node scripts/audit-russian-cross-level.mjs
       - name: Audit Russian vocabulary recycling and cross-level examples
         run: node scripts/audit-russian-cross-level.mjs
       - name: Test authorized certificate registry operations
