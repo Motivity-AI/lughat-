@@ -12,6 +12,10 @@ Status: review aid for draft content only. This document is not evidence of nati
 
 These are review flags, not automatic errors. Planned recycling may be pedagogically useful when the later lesson adds a new meaning, grammatical form, collocation, or communicative context. Identical examples repeated without a clear teaching purpose should normally be rewritten.
 
+## Regression safeguards added
+
+The A1 validator now fails if any exact Kiswahili example sentence is repeated within its 100-lesson draft, using case-insensitive comparison and whitespace normalization. The A2 validator's editorial scan whitespace normalization was corrected so repeated-space variants are compared consistently across A1 and A2. These checks catch exact-text regressions; they do not replace a human linguistic review.
+
 ## Native-speaker review required
 
 For every lesson, a qualified Kiswahili reviewer should verify:
