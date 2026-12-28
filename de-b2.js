@@ -589,18 +589,18 @@ L(37, 'Konnektoren: Zweck und Ergebnis', [
   ['« damit » wird gefolgt von:', ['Satz', 'Infinitiv', 'Nomen'], 'Satz', 'Damit + جملة.']
 ]),
 
-L(38, 'Inversion', [
+L(38, 'Inversion nach einschränkenden und negativen Ausdrücken', [
   ['nie', 'أبداً'], ['selten', 'نادراً'], ['kaum', 'بالكاد'], ['sobald', 'ما إن'],
-  ['nicht nur', 'ليس فقط'], ['unter keinen Umständen', 'تحت أي ظرف'], ['auf keinen Fall', 'لأي سبب'], ['niemals', 'أبداً']
+  ['nicht nur', 'ليس فقط'], ['unter keinen Umständen', 'تحت أي ظرف'], ['auf keinen Fall', 'بأي حال'], ['niemals', 'أبداً']
 ], [
-  ['لم أرَ شيئاً كهذا من قبل.', 'Nie habe ich so etwas gesehen.'],
-  ['نادراً ما أذهب إلى هناك.', 'Selten gehe ich dorthin.'],
-  ['ليس فقط هو ذكي، بل أيضاً مجتهد.', 'Nicht nur ist er intelligent, sondern auch fleißig.']
+  ['ما إن غادر القطار المحطة حتى بدأ المطر.', 'Kaum hatte der Zug den Bahnhof verlassen, begann es zu regnen.'],
+  ['تحت أي ظرف لا يجوز نشر البيانات السرية.', 'Unter keinen Umständen dürfen vertrauliche Daten weitergegeben werden.'],
+  ['ليس فقط أنها أنهت المشروع، بل إنها عرضت النتائج أيضاً.', 'Nicht nur hat sie das Projekt abgeschlossen, sondern sie hat auch die Ergebnisse vorgestellt.']
 ], [
-  ['Nie ___ ich so etwas gesehen.', ['habe', 'habe ich', 'ich habe'], 'habe', 'بعد Nie نقلب: Verb + Subjekt.'],
-  ['Selten ___ ich dorthin.', ['gehe', 'gehe ich', 'ich gehe'], 'gehe', 'بعد Selten نقلب.'],
-  ['Inversion bedeutet:', ['Verb vor Subjekt', 'Subjekt vor Verb', 'kein Subjekt'], 'Verb vor Subjekt', 'الفعل قبل الفاعل.'],
-  ['Nach « nie » am Satzanfang:', ['invertiere Verb/Subjekt', 'normale Wortstellung', 'keine Inversion'], 'invertiere Verb/Subjekt', 'نقلب.']
+  ['Kaum hatte der Zug den Bahnhof verlassen, ___ es zu regnen.', ['begann', 'beginnt', 'beginnen'], 'begann', 'في الجملة الرئيسية يأتي الفعل المصرف في المرتبة الثانية بعد الجملة المتقدمة.'],
+  ['Unter keinen Umständen ___ vertrauliche Daten weitergegeben werden.', ['dürfen', 'darf', 'durften'], 'dürfen', 'الفاعل الجمع Daten يتطلب dürfen.'],
+  ['Welche Wortstellung folgt auf « nicht nur » am Satzanfang?', ['Verb vor Subjekt', 'Subjekt vor Verb', 'Infinitiv am Satzanfang'], 'Verb vor Subjekt', 'عند تقديم nicht nur تأتي صيغة الفعل المصرف قبل الفاعل.'],
+  ['Welche Aussage beschreibt die Inversion?', ['Das finite Verb steht vor dem Subjekt.', 'Das Subjekt steht immer zuerst.', 'Das Verb steht immer am Satzende.'], 'Das finite Verb steht vor dem Subjekt.', 'في هذا التركيب يتقدم الفعل المصرف على الفاعل.']
 ]),
 
 L(39, 'Spaltsätze (Cleft sentences)', [
