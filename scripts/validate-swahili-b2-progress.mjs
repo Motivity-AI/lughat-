@@ -38,7 +38,7 @@ for (const lesson of all) {
     assert.equal(options.length, 3, lesson.id + ': each check must have three options');
     assert.equal(new Set(options).size, 3, lesson.id + ': repeated options');
     assert.ok(options.includes(answer), lesson.id + ': correct answer missing from options');
-    assert.ok(/[\\u0600-\\u06FF]/.test(explanation), lesson.id + ': explanation must include Arabic guidance');
+    assert.ok(/[\u0600-\u06FF]/.test(explanation), lesson.id + ': explanation must include Arabic guidance');
     assert.ok(!explanation.includes('المصطلح'), lesson.id + ': unrelated vocabulary-definition explanation pattern');
   }
   for (const [swahili] of lesson.w) {
