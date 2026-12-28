@@ -63,7 +63,7 @@ for (const level of ['a1', 'a2']) {
       wordOccurrences.get(key).push(level.toUpperCase() + ':' + lesson.id);
     }
     for (const [arabic, swahili] of lesson.s) {
-      const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+      const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
       if (!exampleOccurrences.has(key)) exampleOccurrences.set(key, []);
       exampleOccurrences.get(key).push({ lesson: level.toUpperCase() + ':' + lesson.id, arabic });
     }
