@@ -28,12 +28,12 @@ for (const lesson of all) {
   assert.ok(!ids.has(lesson.id), 'duplicate B2 lesson ID: ' + lesson.id);
   ids.add(lesson.id);
   for (const [swahili] of lesson.w) {
-    const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!vocabulary.has(key), lesson.id + ': exact Kiswahili vocabulary repeated across B2 batches: ' + swahili);
     vocabulary.add(key);
   }
   for (const [, swahili] of lesson.s) {
-    const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!examples.has(key), lesson.id + ': exact Kiswahili example repeated across B2 batches: ' + swahili);
     examples.add(key);
   }
