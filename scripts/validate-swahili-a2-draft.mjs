@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const files = ['sw-a2-draft-001-010.js','sw-a2-draft-011-020.js','sw-a2-draft-021-030.js','sw-a2-draft-031-040.js','sw-a2-draft-041-050.js','sw-a2-draft-051-060.js','sw-a2-draft-061-070.js'];
+const files = ['sw-a2-draft-001-010.js','sw-a2-draft-011-020.js','sw-a2-draft-021-030.js','sw-a2-draft-031-040.js','sw-a2-draft-041-050.js','sw-a2-draft-051-060.js','sw-a2-draft-061-070.js','sw-a2-draft-071-080.js'];
 const ids = new Set();
 let vocab=0, examples=0, checks=0, total=0;
 for (const file of files) {
@@ -34,6 +34,6 @@ for (const file of files) {
     total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
   }
 }
-assert.equal(total,70); assert.equal(vocab,560); assert.equal(examples,280); assert.equal(checks,280);
-console.log('PASS — Kiswahili A2 draft foundation: 70 lessons, 560 vocabulary entries, 280 bilingual examples, 280 explained checks.');
+assert.equal(total,80); assert.equal(vocab,640); assert.equal(examples,320); assert.equal(checks,320);
+console.log('PASS — Kiswahili A2 draft foundation: 80 lessons, 640 vocabulary entries, 320 bilingual examples, 320 explained checks.');
 console.log('DRAFT ONLY — not registered or exposed to learners; native-speaker review and remaining A2 lessons required.');
