@@ -54,7 +54,7 @@ window.LESSONS_A1.push(
     ['pole','آسف/سلامتك'],['hongera','تهانينا'],['naomba','أرجو/أطلب'],['radhi','عفو/مسامحة']
   ],[
     ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['شكراً على المساعدة.','Asante kwa msaada.'],
-    ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
+    ['عذراً على التأخر.','Samahani kwa kuchelewa.'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
   ],[
     ['ما معنى tafadhali؟',['من فضلك','شكراً','عذراً'],'من فضلك','tafadhali تستخدم للطلب بأدب.'],
     ['كيف نقول «تهانينا»؟',['hongera','pole','radhi'],'hongera','hongera تعني تهانينا.'],
