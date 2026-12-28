@@ -9,12 +9,12 @@ const sandbox = { window: {} };
 vm.runInNewContext(source, sandbox, { timeout: 5000 });
 const lessons = sandbox.window.LESSONS_B1;
 assert.ok(Array.isArray(lessons), 'LESSONS_B1 registry missing');
-assert.equal(lessons.length, 10, 'seventh B1 batch must contain exactly ten lessons');
+assert.equal(lessons.length, 10, 'ninth B1 batch must contain exactly ten lessons');
 
 const ids = new Set();
 const examples = new Set();
 for (const lesson of lessons) {
-  assert.match(lesson.id, /^sw-b1-\\d{3}$/);
+  assert.match(lesson.id, /^sw-b1-\d{3}$/);
   assert.ok(!ids.has(lesson.id), 'duplicate lesson ID: ' + lesson.id);
   ids.add(lesson.id);
   assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': title missing');
@@ -26,7 +26,7 @@ for (const lesson of lessons) {
     assert.ok(Array.isArray(pair) && pair.length === 2 && pair.every(x => typeof x === 'string' && x.trim()), lesson.id + ': malformed bilingual pair');
   }
   for (const [arabic, swahili] of lesson.s) {
-    assert.match(arabic, /[\\u0900-\\u06FF]/, lesson.id + ': Arabic example missing');
+    assert.match(arabic, /[\u0900-\u06FF]/, lesson.id + ': Arabic example missing');
     assert.match(swahili, /[A-Za-z]/, lesson.id + ': Kiswahili example missing');
     const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!examples.has(key), lesson.id + ': repeated exact Kiswahili example');
@@ -41,6 +41,6 @@ for (const lesson of lessons) {
     assert.ok(typeof q[3] === 'string' && q[3].trim(), lesson.id + ': explanation missing');
   }
 }
-assert.deepEqual([...ids].sort(), Array.from({ length: 10 }, (_, i) => 'sw-b1-' + String(i + 41).padStart(3, '0')));
+assert.deepEqual([...ids].sort(), Array.from({ length: 10 }, (_, i) => 'sw-b1-' + String(i + 81).padStart(3, '0')));
 console.log('PASS — Kiswahili B1 batch 081–090: 10 lessons, 80 vocabulary items, 40 bilingual examples, 40 explained checks.');
-console.log('PARTIAL DRAFT — this is the seventh of ten B1 batches; the level remains incomplete, hidden, and pending qualified editorial review.');
+console.log('PARTIAL DRAFT — this is the ninth of ten B1 batches; the level remains incomplete, hidden, and pending qualified editorial review.');
