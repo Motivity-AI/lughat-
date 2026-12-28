@@ -7,6 +7,10 @@
 
 Each B2 lesson contains 8 Kiswahili–Arabic vocabulary pairs, 4 Arabic–Kiswahili contextual examples, and 4 multiple-choice checks with a correct answer and explanation. The B2 course target is 100 lessons across ten ordered batches.
 
+## Inherited A1–B1 validation note — 28 December 2026
+
+The first CI run on the stacked B2 pull request successfully validated A1, A2 and B1 batches 001–040, then exposed a missing closing parenthesis in the inherited B1 batch 041–050 source file. That syntax error has been repaired on the A1–B1 base branch and the combined B1 bundles have been rebuilt. A new workflow run is required to confirm the repair and continue through the remaining B1 checks and this B2 batch validator.
+
 ## Progress
 
 ### Batch 001–010 — 10% drafted
