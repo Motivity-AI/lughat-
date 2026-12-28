@@ -84,6 +84,7 @@ assert.equal(session.code, 'sw');
 assert.equal(session.speech, 'sw-KE');
 assert.deepEqual(session.levels, levels);
 for (const level of levels) assert.equal(session.courses[level].length, 100);
+vm.runInNewContext(read('language-runtime.js'), { window, console }, { timeout: 5000 });
 const runtime = window.LUGHAT_LANGUAGE_RUNTIME;
 assert.ok(runtime, 'language runtime missing');
 let applied = null;
