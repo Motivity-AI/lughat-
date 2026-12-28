@@ -64,6 +64,18 @@ The A2 scan identified these exact repeats:
 
 **Normalization note:** the sentence list above is a human-review sample, not a complete substitute for rerunning the audit. The source scan normalizes whitespace and case; editorial review must also check punctuation variants and near-duplicates.
 
+## Post-correction exact-sentence scan
+
+A fresh normalized scan after the first correction pass found:
+
+- A2 lessons 001–100: no exact repeated example sentences across the full level.
+- A1 lessons 001–050: 9 repeated sentence pairs remain within this half.
+- A1 lessons 051–100: 7 repeated sentence pairs remain within this half.
+- The A1 halves have not yet been cross-compared against one another in this scan, so these are partial within-half counts, not a final A1 total.
+- These counts concern exact sentence matches after case and whitespace normalization; they do not detect near-duplicates or assess linguistic quality.
+
+Next editorial pass should address the remaining A1 pairs, then run one combined 100-lesson audit before updating final totals.
+
 ## First editorial correction pass — 28 December 2026
 
 Seven source batch files were edited to remove selected exact sentence repeats. These are draft editorial changes and have not been reviewed by a native speaker.
@@ -84,6 +96,6 @@ The inventory totals and overlap counts above describe the earlier baseline scan
 
 ## Cross-level vocabulary requiring a progression check
 
-The audit found 30 forms shared between A1 and A2, including `hali ya hewa`, `wageni`, `kuchelewa`, `ratiba`, `daktari`, `maumivu`, `kusafisha`, `wiki iliyopita`, `kujibu`, `mazoezi`, `kutuma`, `mtandao`, `baadaye`, `kufunga`, `huduma`, `msaada wa dharura`, `mapumziko`, `usalama`, `hatari`, `tahadhari`, `polepole`, `dawa`, `jirani`, `pasipoti`, `kumbuka`, `kwa sababu`, `miadi`, `sherehe`, and `suluhisho`.
+The audit found 30 forms shared between A1 and A2, for example: `hali ya hewa`, `wageni`, `kuchelewa`, `ratiba`, `daktari`, `maumivu`, `kusafisha`, `wiki iliyopita`, `kujibu`, `mazoezi`, `kutuma`, `mtandao`, `baadaye`, `kufunga`, `huduma`, `msaada wa dharura`, `mapumziko`, `usalama`, `hatari`, `tahadhari`, `polepole`, `dawa`, `jirani`, `pasipoti`, `kumbuka`, `kwa sababu`, `miadi`, `sherehe`, and `suluhisho`.
 
 For each shared form, confirm that A2 adds a more demanding use, collocation, grammatical pattern, or communicative context. Do not remove useful high-frequency recycling solely to make the overlap count zero.
