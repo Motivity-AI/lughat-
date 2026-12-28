@@ -56,6 +56,8 @@ jobs:
         run: node scripts/validate-swahili-b2-batch-021-030.mjs
       - name: Validate fourth Kiswahili B2 draft batch
         run: node scripts/validate-swahili-b2-batch-031-040.mjs
+      - name: Validate fifth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-041-050.mjs
       - name: Audit Kiswahili B2 progression across first four batches
         run: node scripts/validate-swahili-b2-progress.mjs
       - name: Validate Turkish A1 course
