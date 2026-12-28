@@ -4,7 +4,7 @@ window.LESSONS_B1.push(
 L(1,'Kutoa maoni na kuyahalalisha — إبداء الرأي وتبريره',[
 ['kwa maoni yangu','في رأيي'],['sababu','سبب'],['hoja','حجة/نقطة'],['ushahidi','دليل'],['ingawa','رغم أن'],['hata hivyo','مع ذلك'],['kwa hiyo','لذلك'],['mtazamo','وجهة نظر']
 ],[
-['في رأيي، العمل الجماعي أفضل لأنه يجمع خبرات مختلفة.','Kwa maoni yangu, kufanya kazi pamoja ni bora kwa sababu kunaleta pamoja watu wenye uzoefu tofauti.'],
+['في رأيي، العمل الجماعي أفضل لأنه يجمع خبرات مختلفة.','Kwa maoni yangu, kufanya kazi pamoja ni bora kwa sababu huwakutanisha watu wenye uzoefu tofauti.'],
 ['رغم أن الفكرة جيدة، فإنها تحتاج إلى دليل واضح.','Ingawa wazo ni zuri, linahitaji ushahidi wa wazi.'],
 ['أفهم وجهة نظرك، ومع ذلك لدي رأي مختلف.','Ninaelewa mtazamo wako; hata hivyo, nina maoni tofauti.'],
 ['لذلك أرى أن علينا مناقشة هذه النقطة أولاً.','Kwa hiyo, ninaona kwamba tunapaswa kujadili hoja hii kwanza.']
@@ -97,7 +97,7 @@ L(8,'Kushiriki katika mkutano — المشاركة في اجتماع',[
 ],[
 ['أود إضافة نقطة إلى جدول الأعمال.','Ningependa kuongeza hoja kwenye ajenda.'],
 ['هل يمكنني تقديم اقتراح قبل التصويت؟','Naweza kuwasilisha pendekezo kabla ya kupiga kura?'],
-['نحن نختلف في الرأي، لكن يمكننا مناقشة الأدلة بهدوء.','Hatutakubaliana kwa maoni, lakini tunaweza kujadili ushahidi kwa utulivu.'],
+['نحن نختلف في الرأي، لكن يمكننا مناقشة الأدلة بهدوء.','Hatukubaliani, lakini tunaweza kujadili ushahidi kwa utulivu.'],
 ['في نهاية الاجتماع، اتفق الأعضاء على ثلاث قرارات.','Mwisho wa mkutano, wajumbe walikubaliana kuhusu maazimio matatu.']
 ],[
 ['ما معنى ajenda؟',['جدول الأعمال','محضر الغياب','استراحة'],'جدول الأعمال','ajenda تعني جدول الأعمال في الاجتماع.'],
