@@ -2,7 +2,7 @@ window.LESSONS_B2 = window.LESSONS_B2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-b2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_B2.push(
 L(91,"Kuunganisha ushahidi na hoja — دمج الأدلة والحجج",[
-["muunganiko wa ushahidi","تركيب الأدلة"],["mnyororo wa hoja","تسلسل الحجة"],["msingi wa hitimisho","أساس الاستنتاج"],["ushahidi unaokinzana","أدلة متعارضة"],["uzito wa chanzo","قوة المصدر"],["pengo la maarifa","فجوة معرفية"],["tafsiri yenye tahadhari","تفسير متحفظ"],["msimamo unaoweza kutetewa","موقف يمكن الدفاع عنه"]
+["muunganiko wa ushahidi","تركيب الأدلة"],["mnyororo wa hoja","تسلسل الحجة"],["msingi wa hitimisho","أساس الاستنتاج"],["ushahidi unaotofautiana","أدلة متعارضة"],["uzito wa chanzo","قوة المصدر"],["pengo la maarifa","فجوة معرفية"],["tafsiri yenye tahadhari","تفسير متحفظ"],["msimamo wenye utetezi thabiti","موقف يمكن الدفاع عنه"]
 ],[["ينبغي ربط كل استنتاج بدليل واضح.","Kila hitimisho linapaswa kuhusishwa na ushahidi wazi."],["الأدلة المتعارضة تستدعي تفسيراً لا إخفاءً.","Ushahidi unaokinzana unahitaji tafsiri badala ya kufichwa."],["قوة المصدر تؤثر في وزن الحجة.","Uzito wa chanzo huathiri nguvu ya hoja."],["يمكن الاعتراف بفجوة معرفية دون إضعاف النزاهة.","Pengo la maarifa linaweza kukubaliwa bila kudhoofisha uadilifu."]],[
 ["بماذا يرتبط كل استنتاج؟",["ushahidi wazi","hisia pekee","mada isiyohusika"],"ushahidi wazi","ربط النتيجة بدليل قابل للفحص يوضح كيف تم الوصول إليها."],
 ["كيف نتعامل مع الأدلة المتعارضة؟",["kwa kuzitafsiri","kwa kuzificha","kwa kuzifuta"],"kwa kuzitafsiri","عرض التعارض وتحليل أسبابه أكثر نزاهة من تجاهل البيانات التي لا توافق التوقع."],
@@ -18,7 +18,7 @@ L(92,"Kuandika ripoti ya uchambuzi — كتابة تقرير تحليلي",[
 ["ماذا تتحقق منه المراجعة النهائية؟",["uthabiti na usahihi","idadi ya kurasa pekee","rangi ya jalada"],"uthabiti na usahihi","المراجعة تكشف التناقضات والأخطاء وتتحقق من تطابق الأرقام والإحالات مع النص."]
 ]),
 L(93,"Kuandaa na kutetea pendekezo — إعداد مقترح والدفاع عنه",[
-["pendekezo lenye mantiki","مقترح منطقي"],["tatizo linalolengwa","المشكلة المستهدفة"],["walengwa wa mpango","الفئات المستهدفة"],["gharama za utekelezaji","تكاليف التنفيذ"],["faida inayotarajiwa","المنفعة المتوقعة"],["hatari kuu","المخاطر الرئيسية"],["mpango wa kupunguza hatari","خطة تخفيف المخاطر"],["ombi la uamuzi","طلب اتخاذ قرار"]
+["pendekezo lenye mantiki","مقترح منطقي"],["tatizo linalolengwa","المشكلة المستهدفة"],["walengwa wa mpango","الفئات المستهدفة"],["gharama za utekelezaji","تكاليف التنفيذ"],["faida inayotarajiwa","المنفعة المتوقعة"],["vihatarishi vya msingi","المخاطر الرئيسية"],["mpango wa kupunguza hatari","خطة تخفيف المخاطر"],["ombi la uamuzi","طلب اتخاذ قرار"]
 ],[["المقترح الجيد يحدد المشكلة والحل المتوقع.","Pendekezo zuri hufafanua tatizo na suluhisho linalotarajiwa."],["التكلفة ينبغي أن تقارن بالمنفعة المتوقعة.","Gharama inapaswa kulinganishwa na faida inayotarajiwa."],["المخاطر تحتاج إلى تدابير تخفيف قابلة للتنفيذ.","Hatari zinahitaji hatua za kupunguza zinazotekelezeka."],["طلب القرار يوضح ما المطلوب من الجهة المعنية.","Ombi la uamuzi hufafanua kinachohitajika kutoka kwa taasisi husika."]],[
 ["ما الذي يحدده المقترح الجيد؟",["tatizo na suluhisho","jina la mwandishi pekee","matokeo bila sababu"],"tatizo na suluhisho","المقترح المقنع يشرح المشكلة التي يعالجها ويبين كيف يمكن للحل المقترح أن يستجيب لها."],
 ["بماذا تقارن التكلفة؟",["faida inayotarajiwa","idadi ya vichwa","maoni ya mtu mmoja"],"faida inayotarajiwa","المقارنة تساعد على تقدير القيمة والجدوى بدلاً من النظر إلى التكلفة منفصلة عن النتائج."],
@@ -26,7 +26,7 @@ L(93,"Kuandaa na kutetea pendekezo — إعداد مقترح والدفاع عن
 ["ماذا يوضح طلب القرار؟",["kinachohitajika kutoka kwa taasisi","historia yote ya mradi","maoni yasiyohusiana"],"kinachohitajika kutoka kwa taasisi","الطلب المحدد يبين القرار أو الموافقة أو الموارد التي يحتاجها المقترح."]
 ]),
 L(94,"Kuwasilisha hoja kwa hadhira ya kitaalamu — عرض الحجج أمام جمهور متخصص",[
-["muundo wa wasilisho","بنية العرض"],["hoja kuu","الفكرة الرئيسية"],["ushahidi wa kuona","دليل بصري"],["mwendo wa uwasilishaji","إيقاع العرض"],["swali la hadhira","سؤال الجمهور"],["muda uliopangwa","الوقت المحدد"],["jibu lililopimwa","إجابة مدروسة"],["hitimisho lenye nguvu","خاتمة قوية"]
+["muundo wa wasilisho","بنية العرض"],["dai kuu","الفكرة الرئيسية"],["ushahidi wa kuona","دليل بصري"],["mwendo wa uwasilishaji","إيقاع العرض"],["swali la hadhira","سؤال الجمهور"],["muda uliopangwa","الوقت المحدد"],["jibu lililopimwa","إجابة مدروسة"],["tamati yenye msisitizo","خاتمة قوية"]
 ],[["ينبغي أن يتناسب العرض مع معرفة الجمهور.","Wasilisho linapaswa kuendana na maarifa ya hadhira."],["الدليل البصري يدعم الفكرة ولا يحل محلها.","Ushahidi wa kuona huunga mkono hoja lakini hauichukui nafasi yake."],["إدارة الوقت تترك مساحة للأسئلة.","Kusimamia muda huacha nafasi ya maswali."],["الإجابة المدروسة تميز بين الحقيقة والتقدير.","Jibu lililopimwa hutofautisha ukweli na makadirio."]],[
 ["بماذا ينبغي أن يتناسب العرض؟",["maarifa ya hadhira","idadi ya slaidi pekee","ladha ya mwasilishaji"],"maarifa ya hadhira","تكييف مستوى الشرح والمصطلحات يجعل العرض مفهوماً وملائماً للحاضرين."],
 ["ما دور الدليل البصري؟",["kuunga mkono hoja","kuficha data","kubadilisha hitimisho"],"kuunga mkono hoja","الرسوم والجداول توضح الفكرة لكنها لا تعوض غياب الحجة أو جودة البيانات."],
@@ -42,7 +42,7 @@ L(95,"Kujibu pingamizi na maswali changamano — الرد على الاعترا�
 ["كيف تتعامل مع نقص الأدلة؟",["kufuatilia ushahidi zaidi","kuficha pengo","kutangaza hitimisho la mwisho"],"kufuatilia ushahidi zaidi","يمكن تحديد ما يلزم جمعه ومن سيتابعه وموعد تقديم نتيجة موثقة."]
 ]),
 L(96,"Kupima matokeo na athari — قياس النتائج والآثار",[
-["kiashiria cha matokeo","مؤشر النتائج"],["hali ya mwanzo","خط الأساس"],["lengo linalopimika","هدف قابل للقياس"],["athari zisizotarajiwa","آثار غير متوقعة"],["takwimu za ufuatiliaji","بيانات المتابعة"],["tathmini huru","تقييم مستقل"],["mabadiliko ya muda mrefu","تغير طويل الأمد"],["mafunzo yaliyopatikana","الدروس المستفادة"]
+["kipimo cha mafanikio","مؤشر النتائج"],["hali ya mwanzo","خط الأساس"],["lengo linalopimika","هدف قابل للقياس"],["athari zisizotarajiwa","آثار غير متوقعة"],["takwimu za ufuatiliaji","بيانات المتابعة"],["tathmini huru","تقييم مستقل"],["mabadiliko ya muda mrefu","تغير طويل الأمد"],["mafunzo yaliyopatikana","الدروس المستفادة"]
 ],[["خط الأساس يتيح مقارنة التغير عبر الزمن.","Hali ya mwanzo huwezesha kulinganisha mabadiliko kwa muda."],["المؤشر الجيد يرتبط بهدف محدد.","Kiashiria kizuri huhusishwa na lengo maalumu."],["التقييم المستقل يقلل تضارب المصالح.","Tathmini huru hupunguza mgongano wa maslahi."],["الآثار غير المتوقعة تستحق التوثيق والتحليل.","Athari zisizotarajiwa zinastahili kurekodiwa na kuchambuliwa."]],[
 ["ما فائدة خط الأساس؟",["kulinganisha mabadiliko kwa muda","kuondoa vipimo","kubadilisha lengo"],"kulinganisha mabadiliko kwa muda","وجود نقطة بداية واضحة يسمح بتقدير مقدار التغير بدلاً من وصف النتيجة دون مقارنة."],
 ["بماذا يرتبط المؤشر الجيد؟",["lengo maalumu","maoni ya jumla","idadi isiyohusika"],"lengo maalumu","المؤشر يصبح مفيداً عندما يقيس جانباً محدداً من الهدف المعلن."],
