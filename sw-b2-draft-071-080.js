@@ -42,7 +42,7 @@ L(75,"Kulinganisha mitazamo katika mijadala — مقارنة وجهات النظ
 ["ماذا يحقق تلخيص موقف الآخر؟",["kuonyesha uelewa","kuzuia majibu","kubadili ushahidi"],"kuonyesha uelewa","إعادة عرض موقف الطرف الآخر بدقة تؤكد فهمه وتمهد لرد منصف."]
 ]),
 L(76,"Kutambua ubaguzi na lugha ya upendeleo — تمييز التمييز واللغة المتحيزة",[
-["ubaguzi wa moja kwa moja","تمييز مباشر"],["ubaguzi usio wa moja kwa moja","تمييز غير مباشر"],["dhana potofu","صورة نمطية"],["lugha yenye upendeleo","لغة متحيزة"],["usawa wa fursa","تكافؤ الفرص"],["uwakilishi wa makundi","تمثيل الفئات"],["kizuizi cha kimfumo","عائق بنيوي"],["sera jumuishi","سياسة دامجة"]
+["ubaguzi wa moja kwa moja","تمييز مباشر"],["ubaguzi usio wa moja kwa moja","تمييز غير مباشر"],["dhana potofu","صورة نمطية"],["lugha yenye upendeleo","لغة متحيزة"],["usawa wa fursa","تكافؤ الفرص"],["uwakilishi jumuishi","تمثيل الفئات"],["kizuizi cha kimfumo","عائق بنيوي"],["sera jumuishi","سياسة دامجة"]
 ],[["قد تنشأ آثار تمييزية حتى دون نية معلنة.","Athari za kibaguzi zinaweza kutokea hata bila nia iliyotangazwa."],["الصور النمطية تختزل الأفراد في افتراضات عامة.","Dhana potofu hupunguza watu kuwa mawazo ya jumla."],["تكافؤ الفرص يتطلب فحص العوائق العملية.","Usawa wa fursa unahitaji kuchunguza vikwazo vya kiutendaji."],["السياسات الدامجة تراعي اختلاف ظروف الناس.","Sera jumuishi huzingatia tofauti za hali za watu."]],[
 ["هل يمكن أن يقع أثر تمييزي دون نية معلنة؟",["ndiyo","hapana","haiwezekani"],"ndiyo","قد تنتج القواعد أو الممارسات آثاراً غير متكافئة حتى إن لم يقصد واضعوها التمييز."],
 ["ماذا تفعل الصور النمطية؟",["hupunguza watu kuwa mawazo ya jumla","hueleza kila mtu kwa usahihi","huondoa tofauti"],"hupunguza watu kuwa mawazo ya jumla","الصورة النمطية تنسب صفات عامة إلى أفراد متنوعين وتتجاهل اختلاف تجاربهم."],
