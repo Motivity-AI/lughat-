@@ -62,3 +62,7 @@ B2 remains a draft. It must pass structural and runtime validation, cross-level 
 ## Batch 011–020 quality note
 
 A source audit found one repeated exact vocabulary item within the second batch. The item in lesson 015 was replaced with `vipengele vya wasilisho` (presentation elements). The batch now contains 80 vocabulary pairs, 40 bilingual examples and 40 explained checks, with no exact repeated vocabulary items or example sentences within the batch. The two B2 batch validators now also reject exact vocabulary recycling between lessons in the same batch.
+
+## Latest inherited CI correction
+
+The next validation attempt confirmed that the B1 source syntax repair worked and passed batches 001–040, but then found an over-escaped lesson-ID regular expression in the 041–050 validator. That validator has now been corrected. A fresh workflow run is needed to confirm this correction and continue through the remaining checks.
