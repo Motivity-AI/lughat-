@@ -1,5 +1,13 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Whole-level example audit — 28 December 2026
+
+A source-level audit across all ten B1 batches found one repeated Kiswahili sentence between the community-health and public-health lessons. The wording in the later batch was revised. The audit also found that the final batch's example arrays had inconsistent counts and repeated entries. Lessons 091–100 were normalized to exactly four Arabic–Kiswahili examples each, and the combined bundle was rebuilt.
+
+After correction, the audit reports exactly 400 bilingual examples across 100 lessons, exactly four per lesson, and zero exact repeated Kiswahili example sentences across the level. The whole-level validator now treats an exact duplicate as a validation failure rather than a warning.
+
+This audit checks exact textual repetition and array structure only. It does not detect paraphrased repetition, incorrect grammar, unnatural phrasing, translation nuance, CEFR suitability, or cultural issues. Qualified Kiswahili editorial review remains a release gate.
+
 ## Combined draft bundle and whole-level checks — 28 December 2026
 
 All ten B1 lesson batches (001–100) have now been assembled into `sw-b1-draft.js`. The assembly is reproducible through `scripts/build-swahili-b1-draft.mjs`, which wraps each batch in an isolated scope to avoid top-level declaration collisions. `scripts/validate-swahili-b1-bundle.mjs` checks JavaScript syntax, all 100 sequential lesson IDs, 8 vocabulary pairs, 4 bilingual examples, and 4 explained checks per lesson, plus the whole-level totals (800 vocabulary items, 400 examples, 400 checks). Exact repeated Kiswahili examples across batches are reported for editorial review.
