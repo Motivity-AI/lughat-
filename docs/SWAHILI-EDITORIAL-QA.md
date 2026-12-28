@@ -66,15 +66,19 @@ The A2 scan identified these exact repeats:
 
 ## Post-correction exact-sentence scan
 
-A fresh normalized scan after the first correction pass found:
+After the subsequent A1 correction pass, fresh normalized scans found:
 
+- A1 lessons 001–050: no exact repeated example sentences within this half.
+- A1 lessons 051–100: no exact repeated example sentences within this half.
 - A2 lessons 001–100: no exact repeated example sentences across the full level.
-- A1 lessons 001–050: 9 repeated sentence pairs remain within this half.
-- A1 lessons 051–100: 7 repeated sentence pairs remain within this half.
-- The A1 halves have not yet been cross-compared against one another in this scan, so these are partial within-half counts, not a final A1 total.
-- These counts concern exact sentence matches after case and whitespace normalization; they do not detect near-duplicates or assess linguistic quality.
+- A combined cross-check between A1 lessons 001–050 and 051–100 remains outstanding; therefore do not report the entire A1 level as globally duplicate-free yet.
+- These scans normalize case and whitespace. They do not detect near-duplicates, punctuation variants, or linguistic/semantic repetition.
 
-Next editorial pass should address the remaining A1 pairs, then run one combined 100-lesson audit before updating final totals.
+The earlier sentence-overlap tables above describe the pre-correction baseline and are retained as historical examples of issues found; they are not a current list of unresolved duplicates.
+
+## Second editorial correction pass — 28 December 2026
+
+Further edits were made across eight A1 batch files (lessons 021–100) to remove the remaining exact repeats found within each 50-lesson half. Both halves now pass separate exact-sentence scans with no within-half duplicate examples. A2's full 100-lesson scan also remains clear of exact duplicate examples. The cross-half A1 comparison and all near-duplicate/linguistic reviews are still pending.
 
 ## First editorial correction pass — 28 December 2026
 
