@@ -35,5 +35,6 @@ for (const file of files) {
   }
 }
 assert.equal(total,100); assert.equal(vocab,800); assert.equal(examples,400); assert.equal(checks,400);
+assert.deepEqual([...ids].sort(), Array.from({length:100}, (_, i) => 'sw-a2-' + String(i + 1).padStart(3, '0')), 'lesson IDs must cover every number from 001 through 100');
 console.log('PASS — Kiswahili A2 draft foundation: 100 lessons, 800 vocabulary entries, 400 bilingual examples, 400 explained checks.');
 console.log('DRAFT ONLY — not registered or exposed to learners; native-speaker review and remaining A2 lessons required.');
