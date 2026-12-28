@@ -43,6 +43,21 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 20 lessons, 160 vocabulary pairs, 80 bilingual examples, 80 explained checks.
 
+### Batch 021–030 — 30% drafted
+
+21. Comparing policies, institutional systems and measurable outcomes.
+22. Examining causal claims, confounding factors and alternative hypotheses.
+23. Evaluating evidence quality, source independence and sampling limitations.
+24. Distinguishing statistical significance from practical importance.
+25. Writing qualified conclusions that remain within the evidence.
+26. Assessing risk, uncertainty, sensitivity and mitigation plans.
+27. Identifying indirect effects, delayed costs and unintended behaviour.
+28. Using theoretical and practical models while stating their limits.
+29. Interpreting group differences, selection effects and adjusted comparisons.
+30. Producing integrated analytical reports with evidence-linked recommendations.
+
+**Cumulative structural inventory:** 30 lessons, 240 vocabulary pairs, 120 bilingual examples, 120 explained checks.
+
 ## Remaining batches
 
 - 011–020: advanced writing, register, rhetorical emphasis and cohesion.
