@@ -53,5 +53,6 @@ assert.equal(vocabularyCount, 800);
 assert.equal(exampleCount, 400);
 assert.equal(checkCount, 400);
 console.log('PASS — Kiswahili B1 combined draft: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained checks.');
-if (repeatedExamples.length) console.warn('EDITORIAL REVIEW — exact repeated examples across batches: ' + repeatedExamples.length);
+assert.equal(repeatedExamples.length, 0, 'exact repeated Kiswahili examples across B1 lessons: ' + repeatedExamples.join('; '));
+console.log('PASS — no exact repeated Kiswahili example sentences across the 100 lessons.');
 console.log('DRAFT ONLY — not activated in the learner catalogue; qualified editorial review is still required.');
