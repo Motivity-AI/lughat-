@@ -1268,7 +1268,6 @@ L(91,'Kujadili ushirikiano wa kikanda — مناقشة التعاون الإقل
 ['تسهل الاتفاقيات المشتركة حركة السلع بين البلدان.','Makubaliano ya pamoja hurahisisha usafirishaji wa bidhaa kati ya nchi.'],
 ['يساعد تبادل الخبرات على معالجة التحديات المشتركة.','Kubadilishana ujuzi husaidia kushughulikia changamoto za pamoja.'],
 ['ينبغي أن تراعي المشاريع مصالح جميع الأطراف المشاركة.','Miradi inapaswa kuzingatia maslahi ya pande zote zinazoshiriki.']
-['ينبغي أن تراعي المشاريع مصالح جميع الأطراف المشاركة.','Miradi inapaswa kuzingatia maslahi ya pande zote zinazoshiriki.']
 ],[
 ['ما معنى biashara ya mipakani؟',['التجارة عبر الحدود','التجارة المحلية فقط','بيع العقارات'],'التجارة عبر الحدود','biashara تعني تجارة وmipakani تعني عند الحدود.'],
 ['ما الذي تسهله الاتفاقيات المشتركة؟',['حركة السلع بين البلدان','إغلاق المعابر','إلغاء التعاون'],'حركة السلع بين البلدان','hurahisisha usafirishaji wa bidhaa تعني تسهل نقل السلع.'],
@@ -1287,7 +1286,6 @@ L(92,'Kueleza mipango ya dharura — شرح خطط الطوارئ',[
 ['تساعد تدريبات السلامة على توضيح دور كل شخص أثناء الطوارئ.','Mazoezi ya usalama husaidia kufafanua jukumu la kila mtu wakati wa dharura.'],
 ['يجب فحص معدات الإسعافات الأولية وتجديدها عند الحاجة.','Vifaa vya huduma ya kwanza vinapaswa kukaguliwa na kujazwa upya inapohitajika.'],
 ['يساعد التقييم بعد الحادث على تحسين خطة الطوارئ.','Tathmini baada ya tukio husaidia kuboresha mpango wa dharura.']
-['Tathmini baada ya tukio husaidia kuboresha mpango wa dharura.','Tathmini baada ya tukio husaidia kuboresha mpango wa dharura.']
 ],[
 ['ما معنى njia ya uokoaji؟',['مسار إخلاء','طريق تجاري','مدخل رئيسي'],'مسار إخلاء','njia تعني طريق وuokoaji تعني إنقاذ أو إخلاء.'],
 ['ما فائدة تدريبات السلامة؟',['توضيح أدوار الأشخاص أثناء الطوارئ','زيادة الارتباك','إلغاء خطة الطوارئ'],'توضيح أدوار الأشخاص أثناء الطوارئ','kufafanua jukumu la kila mtu تعني توضيح دور كل شخص.'],
@@ -1305,7 +1303,6 @@ L(93,'Kujadili ubora wa huduma za umma — مناقشة جودة الخدمات 
 ['تساعد آراء المواطنين على تحديد جوانب الخدمة التي تحتاج إلى تطوير.','Maoni ya wananchi husaidia kutambua sehemu za huduma zinazohitaji kuboreshwa.'],
 ['يمكن تقليل وقت الانتظار من خلال تنظيم المواعيد بوضوح.','Muda wa kusubiri unaweza kupunguzwa kwa kupanga miadi kwa uwazi.'],
 ['تعزز شفافية المعلومات ثقة الجمهور في المؤسسات.','Uwazi wa taarifa huimarisha imani ya umma katika taasisi.'],
-['ينبغي نشر معايير الخدمة حتى يعرف الناس ما يمكن توقعه.','Viwango vya huduma vinapaswa kutangazwa ili watu wajue wanachoweza kutarajia.']
 ['ينبغي نشر معايير الخدمة حتى يعرف الناس ما يمكن توقعه.','Viwango vya huduma vinapaswa kutangazwa ili watu wajue wanachoweza kutarajia.']
 ],[
 ['ما معنى muda wa kusubiri؟',['وقت الانتظار','ساعات العمل','مدة السفر'],'وقت الانتظار','muda تعني وقت وkusubiri تعني الانتظار.'],
@@ -1325,7 +1322,6 @@ L(94,'Kueleza mawasiliano wakati wa mabadiliko — شرح التواصل أثن�
 ['يساعد الاستماع إلى آراء الفريق على اكتشاف المخاوف مبكراً.','Kusikiliza maoni ya timu husaidia kutambua wasiwasi mapema.'],
 ['قد يحتاج الموظفون إلى دعم تدريبي خلال الفترة الانتقالية.','Wafanyakazi wanaweza kuhitaji msaada wa mafunzo katika kipindi cha mpito.'],
 ['تساعد النتائج المتوقعة الواضحة على تقييم نجاح التغيير.','Matokeo yanayotarajiwa yaliyo wazi husaidia kutathmini mafanikio ya mabadiliko.']
-['تساعد النتائج المتوقعة الواضحة على تقييم نجاح التغيير.','Matokeo yanayotarajiwa yaliyo wazi husaidia kutathmini mafanikio ya mabadiliko.']
 ],[
 ['ما معنى kipindi cha mpito؟',['فترة انتقالية','فترة إجازة','موعد نهائي'],'فترة انتقالية','kipindi تعني فترة وmpito تعني انتقال.'],
 ['لماذا نستمع إلى آراء الفريق؟',['لاكتشاف المخاوف مبكراً','لمنع المشاركة','لتأخير التواصل'],'لاكتشاف المخاوف مبكراً','kutambua wasiwasi mapema تعني اكتشاف المخاوف مبكراً.'],
@@ -1343,8 +1339,7 @@ L(95,'Kujadili matumizi ya nishati — مناقشة استخدام الطاقة'
 ['يمكن خفض تكاليف الطاقة باستخدام أجهزة أكثر كفاءة.','Gharama za nishati zinaweza kupunguzwa kwa kutumia vifaa vyenye ufanisi zaidi.'],
 ['يساعد إطفاء الأجهزة غير المستخدمة على تقليل استهلاك الكهرباء.','Kuzima vifaa visivyotumiwa husaidia kupunguza matumizi ya umeme.'],
 ['ينبغي مراجعة استهلاك الطاقة بانتظام لاكتشاف الهدر.','Matumizi ya nishati yanapaswa kukaguliwa mara kwa mara ili kugundua upotevu.'],
-['يختلف توفر مصادر الطاقة المتجددة من منطقة إلى أخرى.','Upatikanaji wa vyanzo vya nishati jadidifu hutofautiana kutoka eneo moja hadi jingine.'],
-['يعتمد اختيار مصدر الطاقة على التكلفة والتوفر والأثر البيئي.','Uchaguzi wa chanzo cha nishati hutegemea gharama, upatikanaji na athari kwa mazingira.']
+['يختلف توفر مصادر الطاقة المتجددة من منطقة إلى أخرى.','Upatikanaji wa vyanzo vya nishati jadidifu hutofautiana kutoka eneo moja hadi jingine.']
 ],[
 ['ما معنى ufanisi wa nishati؟',['كفاءة الطاقة','انقطاع الكهرباء','سعر الوقود'],'كفاءة الطاقة','ufanisi تعني كفاءة وnishati تعني الطاقة.'],
 ['كيف يمكن خفض تكاليف الطاقة؟',['باستخدام أجهزة أكثر كفاءة','بترك الأجهزة تعمل دائماً','بتجاهل الاستهلاك'],'باستخدام أجهزة أكثر كفاءة','vifaa vyenye ufanisi zaidi تعني أجهزة ذات كفاءة أعلى.'],
@@ -1362,7 +1357,6 @@ L(96,'Kueleza usimamizi wa taarifa — شرح إدارة المعلومات',[
 ['ينبغي تحديث المعلومات حتى لا يعتمد الموظفون على بيانات قديمة.','Taarifa zinapaswa kusasishwa ili wafanyakazi wasitegemee data za zamani.'],
 ['يجب تقييد الوصول إلى الوثائق الحساسة وفق الصلاحيات.','Upatikanaji wa nyaraka nyeti unapaswa kudhibitiwa kulingana na ruhusa.'],
 ['يساعد الحفظ الآمن على حماية السجلات الرقمية من الفقدان.','Hifadhi salama husaidia kulinda kumbukumbu za kidijitali zisipotee.'],
-['تتطلب سلامة المعلومات التحقق من مصدر البيانات ودقتها.','Uadilifu wa taarifa unahitaji kuthibitisha chanzo na usahihi wa data.']
 ['تتطلب سلامة المعلومات التحقق من مصدر البيانات ودقتها.','Uadilifu wa taarifa unahitaji kuthibitisha chanzo na usahihi wa data.']
 ],[
 ['ما معنى usahihi wa data؟',['دقة البيانات','حجم الملف','سرعة الإنترنت'],'دقة البيانات','usahihi تعني دقة وdata تعني بيانات.'],
@@ -1382,7 +1376,6 @@ L(97,'Kujadili mawasiliano kati ya tamaduni — مناقشة التواصل بي
 ['ينبغي احترام وجهات النظر المختلفة حتى عند وجود خلاف.','Mitazamo tofauti inapaswa kuheshimiwa hata kunapokuwa na kutokubaliana.'],
 ['قد تختلف دلالات لغة الجسد بين المجتمعات.','Maana za lugha ya mwili zinaweza kutofautiana kati ya jamii.'],
 ['يسهم الاستماع باحترام في بناء التفاهم بين الثقافات.','Kusikiliza kwa heshima huchangia kujenga uelewano kati ya tamaduni.']
-['يسهم الاستماع باحترام في بناء التفاهم بين الثقافات.','Kusikiliza kwa heshima huchangia kujenga uelewano kati ya tamaduni.']
 ],[
 ['ما معنى lugha ya mwili؟',['لغة الجسد','لغة مكتوبة','لغة الإعلانات'],'لغة الجسد','lugha تعني لغة وmwili يعني الجسد.'],
 ['لماذا نفهم السياق؟',['لتجنب سوء تفسير الكلمات والإشارات','لزيادة سوء الفهم','لتجاهل الاختلافات'],'لتجنب سوء تفسير الكلمات والإشارات','kuepuka kutafsiri vibaya تعني تجنب التفسير الخاطئ.'],
@@ -1401,7 +1394,6 @@ L(98,'Kueleza tathmini ya sera — شرح تقييم السياسات',[
 ['قد تكشف الأدلة عن آثار لم تكن متوقعة عند تصميم السياسة.','Ushahidi unaweza kufichua athari ambazo hazikutarajiwa wakati wa kubuni sera.'],
 ['يجب أن تراعي التوصيات تكاليف التنفيذ واحتياجات المجتمع.','Mapendekezo yanapaswa kuzingatia gharama za utekelezaji na mahitaji ya jamii.'],
 ['يساعد التقييم المنتظم على تحسين عملية اتخاذ القرار.','Tathmini ya mara kwa mara husaidia kuboresha mchakato wa uamuzi.']
-['يساعد التقييم المنتظم على تحسين عملية اتخاذ القرار.','Tathmini ya mara kwa mara husaidia kuboresha mchakato wa uamuzi.']
 ],[
 ['ما معنى lengo la sera؟',['هدف السياسة','ميزانية الأسرة','موقع المؤسسة'],'هدف السياسة','lengo تعني هدف وsera تعني سياسة.'],
 ['بماذا تقارن نتائج السياسة؟',['بالأهداف المحددة','بآراء غير مرتبطة','بأسماء الموظفين'],'بالأهداف المحددة','malengo yaliyowekwa تعني الأهداف التي تم تحديدها.'],
@@ -1418,7 +1410,6 @@ L(99,'Kujadili uongozi na uwajibikaji — مناقشة القيادة والمس
 ],[
 ['تعزز شفافية القرارات ثقة الموظفين والجمهور.','Uwazi wa maamuzi huimarisha imani ya wafanyakazi na umma.'],
 ['ينبغي تحديد الصلاحيات والمسؤوليات لتجنب تضارب الأدوار.','Mamlaka na majukumu yanapaswa kufafanuliwa ili kuepuka mgongano wa nafasi.'],
-['تساعد أخلاقيات العمل على بناء بيئة يسود فيها الاحترام.','Maadili ya kazi husaidia kujenga mazingira yenye heshima.']
 ['تتطلب القيادة المسؤولة الاستماع إلى الفريق ومراجعة الأداء.','Uongozi wenye uwajibikaji unahitaji kusikiliza timu na kutathmini utendaji.'],
 ['تساعد أخلاقيات العمل على بناء بيئة يسود فيها الاحترام.','Maadili ya kazi husaidia kujenga mazingira yenye heshima.']
 ],[
@@ -1438,7 +1429,6 @@ L(100,'Kuunganisha maarifa na kupanga hatua zijazo — دمج المعارف و�
 ['يساعد تلخيص التقدم على تحديد ما تحقق وما بقي من العمل.','Muhtasari wa maendeleo husaidia kutambua yaliyofikiwa na kazi iliyobaki.'],
 ['ينبغي أن تستند الأهداف المستقبلية إلى المهارات التي اكتسبتها.','Malengo ya baadaye yanapaswa kutegemea ujuzi ulioupata.'],
 ['تحدد خطة التنفيذ المسؤوليات والموارد والمواعيد بوضوح.','Mpango wa utekelezaji hufafanua majukumu, rasilimali na muda kwa uwazi.'],
-['يتطلب التعلم المستمر مراجعة مجالات التحسين وتطبيق ما تعلمته.','Kujifunza endelevu kunahitaji kupitia maeneo ya kuboresha na kutumia ulichojifunza.']
 ['يتطلب التعلم المستمر مراجعة مجالات التحسين وتطبيق ما تعلمته.','Kujifunza endelevu kunahitaji kupitia maeneo ya kuboresha na kutumia ulichojifunza.']
 ],[
 ['ما معنى hatua zinazofuata؟',['الخطوات التالية','الخطوات السابقة','الأهداف الملغاة'],'الخطوات التالية','hatua تعني خطوات وzinazofuata تعني التي تأتي بعد ذلك.'],
