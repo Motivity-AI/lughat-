@@ -112,6 +112,8 @@ jobs:
         run: node scripts/validate-browser-entry.mjs
       - name: Validate multilingual runtime integration
         run: node scripts/validate-runtime-integration.mjs
+      - name: Validate all published language course switches
+        run: node scripts/validate-course-switch-matrix.mjs
       - name: Validate speech locale selection and utterance safety
         run: node scripts/validate-speech-engine.mjs
       - name: Validate placement calibration and evidence thresholds
