@@ -42,6 +42,45 @@ const session = sessionWindow.LUGHAT_COURSE_SESSION.create({
 session.validateCourse(a1.data, 'sw', 'A1');
 session.validateCourse(a2.data, 'sw', 'A2');
 
+// Simulate the production registry's script injection and session preparation.
+const publishedFixture = {
+  baseLanguage: 'en',
+  languages: [{
+    code: 'sw', name: 'Kiswahili', nativeName: 'Kiswahili',
+    status: 'available', direction: 'ltr', speechLocale: 'sw-KE',
+    levels: ['A1', 'A2'], courseFiles: { A1: 'sw-a1.js', A2: 'sw-a2.js' }
+  }]
+};
+const runtimeWindow = {
+  fetch: async () => ({ ok: true, json: async () => publishedFixture }),
+  LUGHAT_LEARNER_STORE: { read: () => null, write: () => true },
+  LUGHAT_LOCALE_CORE: { get: code => ({ speech: code === 'sw' ? 'sw-KE' : 'en-US', direction: 'ltr' }) }
+};
+const fakeDocument = {
+  createElement: () => ({}),
+  head: {
+    appendChild(script) {
+      const file = String(script.src || '').replace(/^\.\//, '');
+      assert.ok(['sw-a1.js', 'sw-a2.js'].includes(file), 'unexpected runtime course file: ' + file);
+      const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+      vm.runInNewContext(source, { window: runtimeWindow }, { timeout: 10000 });
+      script.onload();
+    }
+  }
+};
+runtimeWindow.document = fakeDocument;
+const registrySource = fs.readFileSync(new URL('../course-registry.js', import.meta.url), 'utf8');
+const sessionSource = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
+vm.runInNewContext(registrySource, { window: runtimeWindow }, { timeout: 5000 });
+vm.runInNewContext(sessionSource, { window: runtimeWindow }, { timeout: 5000 });
+const prepared = await runtimeWindow.LUGHAT_COURSE_SESSION.create().prepare('sw', publishedFixture);
+assert.deepEqual(Object.keys(prepared.courses), ['A1', 'A2']);
+assert.equal(prepared.courses.A1.length, 100);
+assert.equal(prepared.courses.A2.length, 100);
+assert.equal(prepared.speech, 'sw-KE');
+assert.equal(runtimeWindow.LESSONS_A1, undefined, 'temporary A1 global must be restored');
+assert.equal(runtimeWindow.LESSONS_A2, undefined, 'temporary A2 global must be restored');
+
 const catalogue = JSON.parse(fs.readFileSync(new URL('../languages.json', import.meta.url), 'utf8'));
 const swahili = catalogue.languages.find(item => item.code === 'sw');
 assert.ok(swahili, 'Kiswahili catalogue entry missing');
