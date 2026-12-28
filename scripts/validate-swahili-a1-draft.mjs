@@ -43,5 +43,36 @@ assert.deepEqual(
   Array.from({length:100}, (_, i) => 'sw-a1-' + String(i + 1).padStart(3, '0')),
   'lesson IDs must cover every number from 001 through 100'
 );
+// Editorial overlap audit: repetition can be useful spaced recycling, so
+// report it for review rather than failing the structural validator.
+const auditLessons = [];
+for (const file of files) {
+  const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+  const sandbox = { window: {} };
+  vm.runInNewContext(source, sandbox, { timeout: 5000 });
+  auditLessons.push(...sandbox.window.LESSONS_A1);
+}
+const vocabOccurrences = new Map();
+const exampleOccurrences = new Map();
+for (const lesson of auditLessons) {
+  for (const [word] of lesson.w) {
+    const key = word.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    if (!vocabOccurrences.has(key)) vocabOccurrences.set(key, []);
+    vocabOccurrences.get(key).push(lesson.id);
+  }
+  for (const [arabic, swahili] of lesson.s) {
+    const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    if (!exampleOccurrences.has(key)) exampleOccurrences.set(key, []);
+    exampleOccurrences.get(key).push({ lesson: lesson.id, arabic });
+  }
+}
+const repeatedVocab = [...vocabOccurrences].filter(([, locations]) => locations.length > 1);
+const repeatedExamples = [...exampleOccurrences].filter(([, locations]) => locations.length > 1);
+console.warn('EDITORIAL REVIEW — repeated vocabulary entries across A1: ' + repeatedVocab.length + ' terms.');
+console.warn('EDITORIAL REVIEW — repeated example sentences across A1: ' + repeatedExamples.length + ' sentences.');
+console.warn('Review intentional recycling versus accidental duplication before release.');
+console.warn('Vocabulary sample: ' + JSON.stringify(repeatedVocab.slice(0, 15)));
+console.warn('Sentence sample: ' + JSON.stringify(repeatedExamples.slice(0, 15)));
+
 console.log('PASS — Kiswahili A1 draft batches: 100 lessons, 800 vocabulary entries, 400 bilingual examples, 400 explained checks.');
 console.log('DRAFT ONLY — A1 content complete as a draft; A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
