@@ -6,8 +6,8 @@ const batches = ['001-010','011-020','021-030','031-040','041-050','051-060','06
 const vocab = new Map();
 const examples = new Map();
 const prompts = new Map();
-const normalize = value => String(value).normalize('NFKC').trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
-const hasArabic = value => /[\\u0600-\\u06FF]/u.test(value);
+const normalize = value => String(value).normalize('NFKC').trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
+const hasArabic = value => /[\u0600-\u06FF]/u.test(value);
 let count = 0;
 let questionCount = 0;
 
