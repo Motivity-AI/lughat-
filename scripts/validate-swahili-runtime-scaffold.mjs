@@ -70,9 +70,9 @@ const fakeDocument = {
 };
 runtimeWindow.document = fakeDocument;
 const registrySource = fs.readFileSync(new URL('../course-registry.js', import.meta.url), 'utf8');
-const sessionSource = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
+const sessionSourceE2E = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
 vm.runInNewContext(registrySource, { window: runtimeWindow }, { timeout: 5000 });
-vm.runInNewContext(sessionSource, { window: runtimeWindow }, { timeout: 5000 });
+vm.runInNewContext(sessionSourceE2E, { window: runtimeWindow }, { timeout: 5000 });
 const prepared = await runtimeWindow.LUGHAT_COURSE_SESSION.create().prepare('sw', publishedFixture);
 assert.deepEqual(Object.keys(prepared.courses), ['A1', 'A2']);
 assert.equal(prepared.courses.A1.length, 100);
