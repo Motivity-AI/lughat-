@@ -75,6 +75,10 @@
       const globalKey = 'LESSONS_' + String(level).toUpperCase();
       const hadPrevious = Object.prototype.hasOwnProperty.call(root, globalKey);
       const previous = root[globalKey];
+      // Legacy bundles use `window.LESSONS_* = window.LESSONS_* || []`.
+      // Start each load with a fresh array so switching languages cannot append
+      // a new course to the previously active language's lessons.
+      root[globalKey] = [];
       const script = doc.createElement('script');
       let settled = false;
       function restore() {

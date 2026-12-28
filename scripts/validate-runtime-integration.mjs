@@ -288,6 +288,25 @@ for (const level of dynamicPreparedItalian.levels) {
 }
 assert.equal(dynamicPreparedItalian.courses.C1[99].id, 'it-c1-100');
 
+// Regression: switching from a populated language global must not let a legacy
+// LESSONS_* || [] bundle append its lessons to the previous course.
+const previousEnglishA1 = [{ id: 'en-a1-sentinel' }];
+dynamicWindow.LESSONS_A1 = previousEnglishA1;
+const dynamicSwahiliA1 = await dynamicRegistry.loadCourse('sw', 'A1');
+assert.equal(dynamicSwahiliA1.length, 100, 'Swahili A1 must load into a clean lesson array');
+assert.equal(dynamicSwahiliA1[0].id, 'sw-a1-001');
+assert.equal(dynamicSwahiliA1[99].id, 'sw-a1-100');
+assert.strictEqual(dynamicWindow.LESSONS_A1, previousEnglishA1, 'Swahili loading must restore the previous active array');
+
+// Simulate Swahili as the active language, then switch to German. This catches
+// the reverse transition that a Swahili-only initializer cannot fix.
+dynamicWindow.LESSONS_A1 = dynamicSwahiliA1;
+const dynamicGermanA1 = await dynamicRegistry.loadCourse('de', 'A1');
+assert.equal(dynamicGermanA1.length, 100, 'German A1 must not inherit Swahili lessons');
+assert.equal(dynamicGermanA1[0].id, 'de-a1-01');
+assert.equal(dynamicGermanA1[99].id, 'de-a1-100');
+assert.strictEqual(dynamicWindow.LESSONS_A1, dynamicSwahiliA1, 'German loading must restore the previously active Swahili array');
+
 
 /* French A1–C1 release acceptance: all five 100-lesson courses must pass
    the same preparation, persistence, speech-locale and placement contracts. */
