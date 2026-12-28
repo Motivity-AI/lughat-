@@ -4,7 +4,7 @@ window.LESSONS_B1.push(
 L(1,'Kutoa maoni na kuyahalalisha — إبداء الرأي وتبريره',[
 ['kwa maoni yangu','في رأيي'],['sababu','سبب'],['hoja','حجة/نقطة'],['ushahidi','دليل'],['ingawa','رغم أن'],['hata hivyo','مع ذلك'],['kwa hiyo','لذلك'],['mtazamo','وجهة نظر']
 ],[
-['في رأيي، العمل الجماعي أفضل لأنه يجمع خبرات مختلفة.','Kwa maoni yangu, kufanya kazi pamoja ni bora kwa sababu kunaleta uzoefu tofauti.'],
+['في رأيي، العمل الجماعي أفضل لأنه يجمع خبرات مختلفة.','Kwa maoni yangu, kufanya kazi pamoja ni bora kwa sababu kunaleta pamoja watu wenye uzoefu tofauti.'],
 ['رغم أن الفكرة جيدة، فإنها تحتاج إلى دليل واضح.','Ingawa wazo ni zuri, linahitaji ushahidi wa wazi.'],
 ['أفهم وجهة نظرك، ومع ذلك لدي رأي مختلف.','Ninaelewa mtazamo wako; hata hivyo, nina maoni tofauti.'],
 ['لذلك أرى أن علينا مناقشة هذه النقطة أولاً.','Kwa hiyo, ninaona kwamba tunapaswa kujadili hoja hii kwanza.']
@@ -85,7 +85,7 @@ L(7,'Kufupisha taarifa — تلخيص المعلومات',[
 ['باختصار، التقرير يوضح أن استخدام الماء ازداد هذا العام.','Kwa kifupi, ripoti inaonyesha kwamba matumizi ya maji yameongezeka mwaka huu.'],
 ['الفكرة الرئيسية هي أن النقل العام يقلل الازدحام.','Wazo kuu ni kwamba usafiri wa umma hupunguza msongamano.'],
 ['لا حاجة إلى ذكر كل التفاصيل؛ ركز على المعلومات المهمة.','Hakuna haja ya kutaja maelezo yote; zingatia taarifa muhimu.'],
-['في الختام، يقترح الكاتب تحسين خدمات النقل.','Kwa hitimisho, mwandishi anapendekeza kuboresha huduma za usafiri.']
+['في الختام، يقترح الكاتب تحسين خدمات النقل.','Kwa kumalizia, mwandishi anapendekeza kuboresha huduma za usafiri.']
 ],[
 ['ما معنى muhtasari؟',['ملخص','مصدر','ازدحام'],'ملخص','muhtasari تعني ملخصاً موجزاً للمعلومات.'],
 ['ما الفكرة الرئيسية في المثال الثاني؟',['النقل العام يقلل الازدحام','الماء أصبح أرخص','الطرق أُغلقت'],'النقل العام يقلل الازدحام','الجملة تبدأ بـ wazo kuu، أي الفكرة الرئيسية.'],
@@ -121,7 +121,7 @@ L(9,'Kuwasiliana kwa heshima — التواصل باحترام',[
 L(10,'Barua pepe ya kikazi — رسالة بريد إلكتروني للعمل',[
 ['mada','موضوع الرسالة'],['kiambatisho','مرفق'],['kupokea','يستلم'],['kutuma','يرسل'],['kujulisha','يُعلم'],['tarehe ya mwisho','الموعد النهائي'],['uthibitisho','تأكيد'],['kwa heri','مع التحية/وداعاً']
 ],[
-['أرسل إليكم التقرير مرفقاً بهذه الرسالة.','Ninawatumiwa ripoti ikiwa imeambatishwa kwenye barua pepe hii.'],
+['أرسل إليكم التقرير مرفقاً بهذه الرسالة.','Nimeambatisha ripoti kwenye barua pepe hii.'],
 ['يرجى تأكيد استلام المستندات قبل يوم الجمعة.','Tafadhali thibitisheni kupokea nyaraka kabla ya Ijumaa.'],
 ['أود إعلامكم بأن الموعد النهائي قد تغير.','Ningependa kuwajulisha kwamba tarehe ya mwisho imebadilika.'],
 ['إذا احتجتم إلى معلومات إضافية، يرجى التواصل معي.','Ikiwa mtahitaji taarifa zaidi, tafadhali wasilianeni nami.']
