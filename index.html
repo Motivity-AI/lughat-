@@ -1943,7 +1943,7 @@ const A={
   },
   saveProfileName(){
     const input=document.getElementById('profileName');
-    const name=String(input?.value||'').trim().replace(/\\s+/g,' ').slice(0,40);
+    const name=String(input?.value||'').trim().replace(/\s+/g,' ').slice(0,40);
     S.name=name;save();msg=name?'أهلاً بك يا '+name+'! أصبحت مساحتك جاهزة.':'يمكنك إضافة اسمك في أي وقت.';render();
   },
   lv(v){S.activeLv=v;save();render()},
