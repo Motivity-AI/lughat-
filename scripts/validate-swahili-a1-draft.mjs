@@ -35,5 +35,10 @@ for (const file of files) {
   }
 }
 assert.equal(total,100); assert.equal(vocab,800); assert.equal(examples,400); assert.equal(checks,400);
+assert.deepEqual(
+  [...ids].sort(),
+  Array.from({length:100}, (_, i) => 'sw-a1-' + String(i + 1).padStart(3, '0')),
+  'lesson IDs must cover every number from 001 through 100'
+);
 console.log('PASS — Kiswahili A1 draft batches: 100 lessons, 800 vocabulary entries, 400 bilingual examples, 400 explained checks.');
-console.log('DRAFT ONLY — A1 content complete as a draft; A2–C1, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
+console.log('DRAFT ONLY — A1 content complete as a draft; A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
