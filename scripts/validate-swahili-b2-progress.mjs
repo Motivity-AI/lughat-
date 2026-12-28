@@ -30,6 +30,17 @@ const examples = new Set();
 for (const lesson of all) {
   assert.ok(!ids.has(lesson.id), 'duplicate B2 lesson ID: ' + lesson.id);
   ids.add(lesson.id);
+  assert.equal(lesson.w.length, 8, lesson.id + ': expected eight vocabulary pairs');
+  assert.equal(lesson.s.length, 4, lesson.id + ': expected four bilingual examples');
+  assert.equal(lesson.c.length, 4, lesson.id + ': expected four comprehension checks');
+  for (const [question, options, answer, explanation] of lesson.c) {
+    assert.ok(question.trim(), lesson.id + ': empty question');
+    assert.equal(options.length, 3, lesson.id + ': each check must have three options');
+    assert.equal(new Set(options).size, 3, lesson.id + ': repeated options');
+    assert.ok(options.includes(answer), lesson.id + ': correct answer missing from options');
+    assert.ok(/[\\u0600-\\u06FF]/.test(explanation), lesson.id + ': explanation must include Arabic guidance');
+    assert.ok(!explanation.includes('المصطلح'), lesson.id + ': unrelated vocabulary-definition explanation pattern');
+  }
   for (const [swahili] of lesson.w) {
     const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!vocabulary.has(key), lesson.id + ': exact Kiswahili vocabulary repeated across B2 batches: ' + swahili);
