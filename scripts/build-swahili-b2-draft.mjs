@@ -11,7 +11,7 @@ const parts = [
 ];
 for (const [index, file] of batches.entries()) {
   const source = fs.readFileSync(path.resolve(file), 'utf8');
-  parts.push(`/* Batch ${index + 1}: ${file} */\\n(()=>{\\n${source}\\n})();`);
+  parts.push(`/* Batch ${index + 1}: ${file} */\n(()=>{\n${source}\n})();`);
 }
-fs.writeFileSync('sw-b2-draft.js', parts.join('\\n\\n') + '\\n');
+fs.writeFileSync('sw-b2-draft.js', parts.join('\n\n') + '\n');
 console.log('Built sw-b2-draft.js from ten ordered Kiswahili B2 draft batches.');
