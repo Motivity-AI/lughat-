@@ -59,9 +59,9 @@ for (const language of published) {
     const actual = await registry.loadCourse(language.code, level);
     assert.ok(Array.isArray(actual), language.code + ' ' + level + ' must load an array');
     assert.equal(actual.length, 100, language.code + ' ' + level + ' must contain 100 lessons');
-    assert.deepEqual(
-      actual.map(lesson => lesson && lesson.id),
-      expected.map(lesson => lesson && lesson.id),
+    assert.equal(
+      JSON.stringify(actual.map(lesson => lesson && lesson.id)),
+      JSON.stringify(expected.map(lesson => lesson && lesson.id)),
       language.code + ' ' + level + ' IDs must match the isolated source bundle'
     );
     assert.equal(new Set(actual.map(lesson => lesson && lesson.id)).size, 100,
