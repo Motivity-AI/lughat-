@@ -14,7 +14,7 @@ assert.equal(lessons.length, 10, 'sixth B1 batch must contain exactly ten lesson
 const ids = new Set();
 const examples = new Set();
 for (const lesson of lessons) {
-  assert.match(lesson.id, /^sw-b1-\\d{3}$/);
+  assert.match(lesson.id, /^sw-b1-\d{3}$/);
   assert.ok(!ids.has(lesson.id), 'duplicate lesson ID: ' + lesson.id);
   ids.add(lesson.id);
   assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': title missing');
@@ -43,4 +43,4 @@ for (const lesson of lessons) {
 }
 assert.deepEqual([...ids].sort(), Array.from({ length: 10 }, (_, i) => 'sw-b1-' + String(i + 51).padStart(3, '0')));
 console.log('PASS — Kiswahili B1 batch 051–060: 10 lessons, 80 vocabulary items, 40 bilingual examples, 40 explained checks.');
-console.log('PARTIAL DRAFT — this is the fifth of ten B1 batches; the level remains incomplete, hidden, and pending qualified editorial review.');
+console.log('PARTIAL DRAFT — this is the sixth of ten B1 batches; the level remains incomplete, hidden, and pending qualified editorial review.');
