@@ -27,7 +27,7 @@ L(22,'Kazi na taaluma — العمل والمهن',[
 L(23,'Shule na kujifunza — المدرسة والتعلم',[
 ['shule','مدرسة'],['darasa','صف / فصل'],['mwalimu','معلم / معلمة'],['mwanafunzi','طالب / طالبة'],['somo','درس / مادة'],['kalamu','قلم'],['daftari','دفتر'],['kujifunza','التعلم']
 ],[
-['المعلم يكتب على السبورة.','Mwalimu anaandika ubaoni.'],['أدرس في الصف.','Ninasoma darasani.'],['هذا دفتري.','Hili ni daftari langu.'],['أريد تعلم السواحلية.','Ninataka kujifunza Kiswahili.']
+['المعلم يكتب على السبورة.','Mwalimu anaandika ubaoni.'],['أدرس في الصف.','Ninasoma darasani.'],['هذا دفتري.','Hili ni daftari langu.'],['أنهي التمارين مساءً.','Ninamaliza mazoezi jioni.']
 ],[
 ['«Darasa» تعني…',['صف دراسي','قلم','كتاب'],'صف دراسي','Darasa تعني غرفة الصف أو الفصل الدراسي.'],
 ['«Daftari» تعني…',['دفتر','مدرسة','درس'],'دفتر','Daftari هي دفتر للكتابة.'],
@@ -47,7 +47,7 @@ L(24,'Mwili na afya — الجسم والصحة',[
 L(25,'Nguo na vitu binafsi — الملابس والأغراض الشخصية',[
 ['nguo','ملابس'],['shati','قميص'],['suruali','بنطال'],['kiatu','حذاء'],['kofia','قبعة'],['mfuko','حقيبة'],['saa ya mkononi','ساعة يد'],['kuvaa','ارتداء']
 ],[
-['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['حذائي جديد.','Kiatu changu ni kipya.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
+['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['أرتدي بنطالاً اليوم.','Ninavaa suruali leo.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
 ],[
 ['«Nguo» تعني…',['ملابس','طعام','أثاث'],'ملابس','Nguo كلمة عامة للملابس أو الثياب.'],
 ['«Kuvaa» تعني…',['ارتداء','شراء','غسل'],'ارتداء','Kuvaa هو فعل ارتداء الملابس أو الأشياء.'],
@@ -87,7 +87,7 @@ L(28,'Mapendeleo na hisia — التفضيلات والمشاعر',[
 L(29,'Jana na kesho — الحديث البسيط عن الماضي والمستقبل',[
 ['jana','أمس'],['kesho','غداً'],['juzi','أول أمس'],['wiki iliyopita','الأسبوع الماضي'],['wiki ijayo','الأسبوع القادم'],['nilisoma','درست / قرأت'],['nitasoma','سأدرس / سأقرأ'],['nilikwenda','ذهبت']
 ],[
-['درست أمس.','Nilisoma jana.'],['سأدرس غداً.','Nitasoma kesho.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
+['درست أمس.','Nilisoma jana.'],['قرأت كتاباً أول أمس.','Nilisoma kitabu juzi.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
 ],[
 ['في «nilisoma»، السابقة «-li-» تدل على…',['الماضي','المستقبل','النفي'],'الماضي','-li- علامة زمن الماضي في هذا المثال.'],
 ['في «nitasoma»، السابقة «-ta-» تدل على…',['المستقبل','الماضي','الأمر'],'المستقبل','-ta- علامة زمن المستقبل في هذا المثال.'],

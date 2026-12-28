@@ -30,7 +30,7 @@ window.LESSONS_A1.push(
     ['karatasi','ورقة'],['kalamu','قلم'],['andika','اكتب'],['soma','اقرأ']
   ],[
     ['أكتب رسالة إلكترونية.','Ninaandika barua pepe.'],['الحاسوب على المكتب.','Kompyuta iko ofisini.'],
-    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['هاتفي جديد.','Simu yangu ni mpya.']
+    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['بطارية هاتفي ممتلئة.','Betri ya simu yangu imejaa.']
   ],[
     ['ما معنى ofisi؟',['مكتب','هاتف','ورقة'],'مكتب','ofisi تعني مكتباً.'],
     ['كيف نقول «قلم»؟',['kalamu','karatasi','kompyuta'],'kalamu','kalamu تعني قلم.'],
@@ -53,8 +53,8 @@ window.LESSONS_A1.push(
     ['tafadhali','من فضلك'],['asante','شكراً'],['samahani','عذراً'],['karibu','أهلاً/تفضل'],
     ['pole','آسف/سلامتك'],['hongera','تهانينا'],['naomba','أرجو/أطلب'],['radhi','عفو/مسامحة']
   ],[
-    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['شكراً على المساعدة.','Asante kwa msaada.'],
-    ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
+    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['أشكرك على إرشادي.','Nashukuru kwa kunielekeza.'],
+    ['عذراً على التأخر.','Samahani kwa kuchelewa.'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
   ],[
     ['ما معنى tafadhali؟',['من فضلك','شكراً','عذراً'],'من فضلك','tafadhali تستخدم للطلب بأدب.'],
     ['كيف نقول «تهانينا»؟',['hongera','pole','radhi'],'hongera','hongera تعني تهانينا.'],
@@ -65,7 +65,7 @@ window.LESSONS_A1.push(
     ['furaha','فرح'],['huzuni','حزن'],['hasira','غضب'],['hofu','خوف'],
     ['uchovu','تعب'],['njaa','جوع'],['kiu','عطش'],['amani','سلام']
   ],[
-    ['أنا أشعر بالفرح اليوم.','Nina furaha leo.'],['هو يشعر بالتعب.','Ana uchovu.'],
+    ['أشعر أنني بخير اليوم.','Ninajisikia vizuri leo.'],['هو يشعر بالتعب.','Ana uchovu.'],
     ['الأطفال جائعون.','Watoto wana njaa.'],['نريد السلام.','Tunataka amani.']
   ],[
     ['ما معنى huzuni؟',['حزن','فرح','سلام'],'حزن','huzuni تعني الحزن.'],
@@ -101,7 +101,7 @@ window.LESSONS_A1.push(
     ['pasipoti','جواز سفر'],['tiketi','تذكرة'],['begi','حقيبة'],['safari','رحلة'],
     ['uwanja wa ndege','مطار'],['hoteli','فندق'],['weka','ضع'],['sahau','انسَ']
   ],[
-    ['جواز سفري في الحقيبة.','Pasipoti yangu iko kwenye begi.'],['اشتريت تذكرة.','Nimenunua tiketi.'],
+    ['أحفظ جواز سفري في مكان آمن.','Ninahifadhi pasipoti yangu mahali salama.'],['تذكرتي جاهزة للرحلة.','Tiketi yangu iko tayari kwa safari.'],
     ['المطار بعيد.','Uwanja wa ndege uko mbali.'],['لا تنسَ حقيبتك.','Usisahau begi lako.']
   ],[
     ['ما معنى pasipoti؟',['جواز سفر','تذكرة','حقيبة'],'جواز سفر','pasipoti تعني جواز سفر.'],

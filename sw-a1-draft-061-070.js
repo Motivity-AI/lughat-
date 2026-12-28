@@ -37,7 +37,7 @@ L(63,'Mgahawani — في المطعم والمقهى',[
 L(64,'Mialiko na wageni — الدعوات والضيوف',[
 ['alika','ادعُ'],['mwaliko','دعوة'],['mgeni','ضيف'],['karibisha','رحّب'],['tembelea','زُر'],['karibu nyumbani','أهلاً في البيت'],['tafadhali ingia','تفضل بالدخول'],['furaha','فرح']
 ],[
-['أدعوك إلى منزلي.','Ninakualika nyumbani kwangu.'],['أهلاً بك في بيتنا.','Karibu nyumbani kwetu.'],['الضيف هنا.','Mgeni yuko hapa.'],['يسعدني أن أراك.','Ninafurahi kukuona.']
+['أدعوك إلى منزلي.','Ninakualika nyumbani kwangu.'],['تسعد عائلتنا باستقبالك.','Familia yetu inafurahi kukupokea.'],['الضيف هنا.','Mgeni yuko hapa.'],['يسعدني أن أراك.','Ninafurahi kukuona.']
 ],[
 ['«Mgeni» تعني…',['ضيف','صديق فقط','جار'],'ضيف','Mgeni تعني ضيفاً أو زائراً.'],
 ['«Alika» تعني…',['ادعُ','غادر','انتظر'],'ادعُ','Alika فعل أمر بمعنى ادعُ.'],
@@ -77,7 +77,7 @@ L(67,'Darasani — في الفصل الدراسي',[
 L(68,'Usafiri wa umma — المواصلات العامة',[
 ['usafiri','مواصلات / نقل'],['treni','قطار'],['tiketi','تذكرة'],['ratiba','جدول'],['kituo','محطة'],['safari','رحلة'],['ondoka','غادر'],['chelewa','تأخر']
 ],[
-['أين محطة القطار؟','Kituo cha treni kiko wapi?'],['اشتريت تذكرة.','Nimenunua tiketi.'],['القطار يغادر الآن.','Treni inaondoka sasa.'],['الحافلة متأخرة.','Basi limechelewa.']
+['متى يصل القطار؟','Treni inafika saa ngapi?'],['اشتريت تذكرة.','Nimenunua tiketi.'],['القطار يغادر الآن.','Treni inaondoka sasa.'],['الحافلة متأخرة.','Basi limechelewa.']
 ],[
 ['«Tiketi» تعني…',['تذكرة','محطة','رحلة'],'تذكرة','Tiketi تعني تذكرة سفر.'],
 ['«Ratiba» تعني…',['جدول','شارع','مقعد'],'جدول','Ratiba تعني جدولاً أو برنامج مواعيد.'],
@@ -87,7 +87,7 @@ L(68,'Usafiri wa umma — المواصلات العامة',[
 L(69,'Kulinganisha na kuchagua — المقارنة والاختيار',[
 ['zaidi','أكثر'],['kidogo zaidi','أقل قليلاً'],['sawa','متساوٍ / حسناً'],['kuliko','من (للمقارنة)'],['bora','أفضل'],['rahisi','سهل / رخيص'],['ghali','غالي'],['chagua','اختر']
 ],[
-['هذا أفضل من ذلك.','Hii ni bora kuliko ile.'],['هذا السعر غالٍ.','Bei hii ni ghali.'],['اختر الكتاب من فضلك.','Chagua kitabu tafadhali.'],['هذا الطريق أسهل.','Njia hii ni rahisi zaidi.']
+['هذا أفضل من ذلك.','Hii ni bora kuliko ile.'],['سعر المنتج ارتفع.','Bei ya bidhaa imepanda.'],['اختر الكتاب من فضلك.','Chagua kitabu tafadhali.'],['هذا الطريق أسهل.','Njia hii ni rahisi zaidi.']
 ],[
 ['«Zaidi» تعني…',['أكثر','أقل','قديم'],'أكثر','Zaidi تعني أكثر أو زيادة.'],
 ['«Ghali» تعني…',['غالٍ','رخيص','سهل'],'غالٍ','Ghali تعني مرتفع السعر أو غالياً.'],
@@ -97,7 +97,7 @@ L(69,'Kulinganisha na kuchagua — المقارنة والاختيار',[
 L(70,'Mazungumzo ya kila siku — حوار يومي ومراجعة',[
 ['habari za leo','أخبار اليوم / كيف الحال اليوم'],['ninafurahi','أنا سعيد'],['tutaonana','سنلتقي'],['baadaye','لاحقاً'],['karibu tena','أهلاً بك مجدداً'],['sawa kabisa','حسناً تماماً'],['hakuna shida','لا مشكلة'],['kwaheri','وداعاً']
 ],[
-['كيف حالك اليوم؟','Habari za leo?'],['أنا سعيد بلقائك.','Ninafurahi kukutana nawe.'],['سنلتقي لاحقاً.','Tutaonana baadaye.'],['لا مشكلة، أهلاً بك مجدداً.','Hakuna shida, karibu tena.']
+['كيف حالك اليوم؟','Habari za leo?'],['أنا سعيد بلقائك.','Ninafurahi kukutana nawe.'],['أراك في الاجتماع القادم.','Nitakuona kwenye mkutano ujao.'],['لا مشكلة، أهلاً بك مجدداً.','Hakuna shida, karibu tena.']
 ],[
 ['«Baadaye» تعني…',['لاحقاً','أمس','الآن'],'لاحقاً','Baadaye تعني في وقت لاحق.'],
 ['«Kwaheri» تعني…',['وداعاً','مرحباً','شكراً'],'وداعاً','Kwaheri عبارة تستخدم عند الوداع.'],

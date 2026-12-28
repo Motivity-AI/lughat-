@@ -20,6 +20,8 @@ jobs:
           node-version: "20"
       - name: Validate Kiswahili A1 draft batches
         run: node scripts/validate-swahili-a1-draft.mjs
+      - name: Validate Kiswahili A2 draft foundation
+        run: node scripts/validate-swahili-a2-draft.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
