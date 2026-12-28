@@ -64,25 +64,21 @@ The A2 scan identified these exact repeats:
 
 **Normalization note:** the sentence list above is a human-review sample, not a complete substitute for rerunning the audit. The source scan normalizes whitespace and case; editorial review must also check punctuation variants and near-duplicates.
 
-## Post-correction exact-sentence scan
+## Full-level exact-sentence scan — 28 December 2026
 
-After the subsequent A1 correction pass, fresh normalized scans found:
+A complete scan was rerun against all ten source batches for each level after the second correction pass.
 
-- A1 lessons 001–050: no exact repeated example sentences within this half.
-- A1 lessons 051–100: no exact repeated example sentences within this half.
-- A2 lessons 001–100: no exact repeated example sentences across the full level.
-- A combined cross-check between A1 lessons 001–050 and 051–100 remains outstanding; therefore do not report the entire A1 level as globally duplicate-free yet.
-- These scans normalize case and whitespace. They do not detect near-duplicates, punctuation variants, or linguistic/semantic repetition.
+- A1: 100 lessons and 400 example sentences scanned; **zero exact duplicate Kiswahili example sentences**.
+- A2: 100 lessons and 400 example sentences scanned; **zero exact duplicate Kiswahili example sentences**.
+- Normalization: trimmed leading/trailing whitespace, collapsed repeated whitespace, and compared case-insensitively.
+- This is an exact-text audit only. It does not establish that examples are idiomatic, grammatically correct, culturally appropriate, CEFR-aligned, or free of near-duplicates.
+- The historical duplicate tables below document issues found before correction; they are not unresolved current findings.
 
-The earlier sentence-overlap tables above describe the pre-correction baseline and are retained as historical examples of issues found; they are not a current list of unresolved duplicates.
-
-## Second editorial correction pass — 28 December 2026
-
-Further edits were made across eight A1 batch files (lessons 021–100) to remove the remaining exact repeats found within each 50-lesson half. Both halves now pass separate exact-sentence scans with no within-half duplicate examples. A2's full 100-lesson scan also remains clear of exact duplicate examples. The cross-half A1 comparison and all near-duplicate/linguistic reviews are still pending.
+The full audit used the actual ten batch files per level and inspected each lesson's four example sentences. Any later content edits must trigger this audit again.
 
 ## First editorial correction pass — 28 December 2026
 
-Seven source batch files were edited to remove selected exact sentence repeats. These are draft editorial changes and have not been reviewed by a native speaker.
+Seven source batch files were initially edited to remove selected exact sentence repeats. These are draft editorial changes and have not been reviewed by a native speaker.
 
 | Original repeated example | Lesson changed | Replacement example |
 |---|---|---|
