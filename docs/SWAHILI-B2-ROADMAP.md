@@ -28,6 +28,21 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Current structural inventory:** 10 lessons, 80 vocabulary pairs, 40 bilingual examples, 40 explained checks.
 
+### Batch 011–020 — 20% drafted
+
+11. Choosing register and vocabulary for the intended audience.
+12. Persuasive writing and structured counterarguments.
+13. Cohesion, logical connectors and paragraph flow.
+14. Paraphrasing, source synthesis and academic integrity.
+15. Planning and delivering an academic presentation.
+16. Expressing nuanced opinions and qualified positions.
+17. Professional correspondence and clear action requests.
+18. Participating in complex discussions and meetings.
+19. Comparing systems, evidence and outcomes.
+20. Editing drafts for terminology consistency, clarity and precision.
+
+**Cumulative structural inventory:** 20 lessons, 160 vocabulary pairs, 80 bilingual examples, 80 explained checks.
+
 ## Remaining batches
 
 - 011–020: advanced writing, register, rhetorical emphasis and cohesion.
