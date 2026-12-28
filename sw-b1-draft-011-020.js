@@ -5,9 +5,9 @@ L(11,'Kubadilisha mipango ya safari — تغيير خطط السفر',[
 ['kuchelewa kwa safari','تأخر الرحلة'],['tiketi ya kurudi','تذكرة العودة'],['nafasi iliyopo','المقعد/المكان المتاح'],['kuhairisha safari','تأجيل الرحلة'],['ratiba mpya','جدول جديد'],['kituo cha basi','محطة الحافلات'],['abiria','راكب'],['gharama ya ziada','تكلفة إضافية']
 ],[
 ['بسبب المطر، تأخرت رحلتنا ساعتين.','Kwa sababu ya mvua, safari yetu imechelewa kwa saa mbili.'],
-['Ningependa kubadilisha tiketi yangu ya kurudi.','أود تغيير تذكرة عودتي.'],
-['Je, kuna nafasi iliyopo kwenye basi linaloondoka jioni?','هل يوجد مقعد متاح في الحافلة التي تغادر مساءً؟'],
-['Tafadhali nijulishe ikiwa kubadilisha tarehe kutakuwa na gharama ya ziada.','يرجى إخباري إن كان تغيير التاريخ سيترتب عليه تكلفة إضافية.']
+['أود تغيير تذكرة عودتي.','Ningependa kubadilisha tiketi yangu ya kurudi.'],
+['هل يوجد مقعد متاح في الحافلة التي تغادر مساءً؟','Je, kuna nafasi iliyopo kwenye basi linaloondoka jioni?'],
+['يرجى إخباري إن كان تغيير التاريخ سيترتب عليه تكلفة إضافية.','Tafadhali nijulishe ikiwa kubadilisha tarehe kutakuwa na gharama ya ziada.']
 ],[
 ['ما معنى abiria؟',['راكب','سائق','موظف'],'راكب','abiria تعني راكباً أو مسافراً.'],
 ['لماذا تأخرت الرحلة؟',['بسبب المطر','بسبب ازدحام السوق','بسبب عطل الهاتف'],'بسبب المطر','الجملة تبدأ بـ Kwa sababu ya mvua، أي بسبب المطر.'],
@@ -17,10 +17,10 @@ L(11,'Kubadilisha mipango ya safari — تغيير خطط السفر',[
 L(12,'Makazi na maisha ya jirani — السكن والحياة في الحي',[
 ['mazingira ya makazi','بيئة السكن'],['jirani','جار'],['kelele','ضوضاء'],['matengenezo','صيانة'],['mpangaji','مستأجر'],['mwenye nyumba','مالك المنزل'],['ada ya pango','قيمة الإيجار'],['usalama','أمان']
 ],[
-['Majirani wamekubaliana kuweka eneo hili safi.','اتفق الجيران على إبقاء هذه المنطقة نظيفة.'],
-['Kelele za usiku zimeathiri usingizi wa wakazi.','أثرت ضوضاء الليل في نوم السكان.'],
-['Mpangaji alimjulisha mwenye nyumba kuhusu bomba lililovuja.','أبلغ المستأجر مالك المنزل عن الأنبوب المتسرب.'],
-['Usalama wa eneo hili ni mojawapo ya mambo muhimu kwangu.','يُعد أمان هذه المنطقة أحد الأمور المهمة بالنسبة لي.']
+['اتفق الجيران على إبقاء هذه المنطقة نظيفة.','Majirani wamekubaliana kuweka eneo hili safi.'],
+['أثرت ضوضاء الليل في نوم السكان.','Kelele za usiku zimeathiri usingizi wa wakazi.'],
+['أبلغ المستأجر مالك المنزل عن الأنبوب المتسرب.','Mpangaji alimjulisha mwenye nyumba kuhusu bomba lililovuja.'],
+['يُعد أمان هذه المنطقة أحد الأمور المهمة بالنسبة لي.','Usalama wa eneo hili ni mojawapo ya mambo muhimu kwangu.']
 ],[
 ['ما معنى mpangaji؟',['مستأجر','مالك المنزل','جار'],'مستأجر','mpangaji تعني مستأجراً.'],
 ['ما الذي أثّر في نوم السكان؟',['ضوضاء الليل','أعمال الحديقة','تغيير الإيجار'],'ضوضاء الليل','kelele za usiku تعني ضوضاء الليل.'],
@@ -30,10 +30,10 @@ L(12,'Makazi na maisha ya jirani — السكن والحياة في الحي',[
 L(13,'Kutunza mazingira — المحافظة على البيئة',[
 ['uchafuzi wa mazingira','تلوث البيئة'],['taka zinazoweza kutumika tena','نفايات قابلة لإعادة الاستخدام'],['kuokoa maji','توفير الماء'],['kupunguza matumizi','تقليل الاستهلاك'],['nishati safi','طاقة نظيفة'],['misitu','غابات'],['rasilimali','موارد'],['uhifadhi','حماية/صون']
 ],[
-['Tukipunguza matumizi ya plastiki, tutapunguza uchafuzi wa mazingira.','إذا قللنا استخدام البلاستيك، فسنحد من تلوث البيئة.'],
-['Wananchi wameanzisha mpango wa kupanda miti kando ya barabara.','بدأ السكان مبادرة لزراعة الأشجار على جانبي الطريق.'],
-['Ni muhimu kuokoa maji, hasa wakati wa kiangazi.','من المهم توفير الماء، خاصة في موسم الجفاف.'],
-['Shule yetu inawahimiza wanafunzi kutenganisha taka zinazoweza kutumika tena.','تشجع مدرستنا الطلاب على فرز النفايات القابلة لإعادة الاستخدام.']
+['إذا قللنا استخدام البلاستيك، فسنحد من تلوث البيئة.','Tukipunguza matumizi ya plastiki, tutapunguza uchafuzi wa mazingira.'],
+['بدأ السكان مبادرة لزراعة الأشجار على جانبي الطريق.','Wananchi wameanzisha mpango wa kupanda miti kando ya barabara.'],
+['من المهم توفير الماء، خاصة في موسم الجفاف.','Ni muhimu kuokoa maji, hasa wakati wa kiangazi.'],
+['تشجع مدرستنا الطلاب على فرز النفايات القابلة لإعادة الاستخدام.','Shule yetu inawahimiza wanafunzi kutenganisha taka zinazoweza kutumika tena.']
 ],[
 ['ما معنى uchafuzi wa mazingira؟',['تلوث البيئة','حماية الغابات','طاقة نظيفة'],'تلوث البيئة','uchafuzi wa mazingira تعني تلوث البيئة.'],
 ['ماذا يحدث إذا قللنا استخدام البلاستيك؟',['نحد من التلوث','يزداد الجفاف','تقل الأشجار'],'نحد من التلوث','الجملة تستخدم Tukipunguza... tutapunguza لربط الشرط بالنتيجة.'],
@@ -43,10 +43,10 @@ L(13,'Kutunza mazingira — المحافظة على البيئة',[
 L(14,'Kusimamia kazi na muda — إدارة العمل والوقت',[
 ['jukumu','مسؤولية/مهمة'],['kipaumbele cha kwanza','الأولوية الأولى'],['kukamilisha','يُكمل'],['makataa','موعد نهائي'],['mgawanyo wa kazi','توزيع العمل'],['rasilimali zilizopo','الموارد المتاحة'],['kuwasilisha ripoti','تقديم التقرير'],['tathmini ya maendeleo','تقييم التقدم']
 ],[
-['Tunahitaji kupanga majukumu kulingana na vipaumbele.','نحتاج إلى تنظيم المهام وفقاً للأولويات.'],
-['Ikiwa tutagawana kazi vizuri, tunaweza kukamilisha mradi kwa wakati.','إذا وزعنا العمل جيداً، يمكننا إكمال المشروع في الوقت المحدد.'],
-['Tafadhali wasilisha ripoti kabla ya makataa ya Ijumaa.','يرجى تقديم التقرير قبل الموعد النهائي يوم الجمعة.'],
-['Meneja atafanya tathmini ya maendeleo mwishoni mwa wiki.','سيجري المدير تقييماً للتقدم في نهاية الأسبوع.']
+['نحتاج إلى تنظيم المهام وفقاً للأولويات.','Tunahitaji kupanga majukumu kulingana na vipaumbele.'],
+['إذا وزعنا العمل جيداً، يمكننا إكمال المشروع في الوقت المحدد.','Ikiwa tutagawana kazi vizuri, tunaweza kukamilisha mradi kwa wakati.'],
+['يرجى تقديم التقرير قبل الموعد النهائي يوم الجمعة.','Tafadhali wasilisha ripoti kabla ya makataa ya Ijumaa.'],
+['سيجري المدير تقييماً للتقدم في نهاية الأسبوع.','Meneja atafanya tathmini ya maendeleo mwishoni mwa wiki.']
 ],[
 ['ما معنى makataa؟',['موعد نهائي','إجازة','مكافأة'],'موعد نهائي','makataa تعني المواعيد النهائية أو آخر موعد.'],
 ['كيف يمكن إكمال المشروع في الوقت المحدد؟',['بتوزيع العمل جيداً','بتأجيل كل المهام','بتجاهل الأولويات'],'بتوزيع العمل جيداً','الجملة تربط توزيع العمل الجيد بإكمال المشروع في الوقت المحدد.'],
@@ -56,10 +56,10 @@ L(14,'Kusimamia kazi na muda — إدارة العمل والوقت',[
 L(15,'Kutatua matatizo ya teknolojia — حل مشكلات التقنية',[
 ['muunganisho wa intaneti','اتصال الإنترنت'],['nenosiri','كلمة المرور'],['sasisho la programu','تحديث البرنامج'],['kifaa kuganda','تجمّد الجهاز'],['kuanzisha upya','إعادة التشغيل'],['nakala rudufu','نسخة احتياطية'],['mpangilio','إعداد'],['msaada wa kiufundi','دعم فني']
 ],[
-['Muunganisho wa intaneti umekuwa dhaifu tangu asubuhi.','كان اتصال الإنترنت ضعيفاً منذ الصباح.'],
-['Jaribu kuanzisha upya kifaa kabla ya kuwasiliana na msaada wa kiufundi.','حاول إعادة تشغيل الجهاز قبل التواصل مع الدعم الفني.'],
-['Usishiriki nenosiri lako na mtu usiyemwamini.','لا تشارك كلمة مرورك مع شخص لا تثق به.'],
-['Ni vizuri kuhifadhi nakala rudufu kabla ya kusasisha programu.','من الأفضل حفظ نسخة احتياطية قبل تحديث البرنامج.']
+['كان اتصال الإنترنت ضعيفاً منذ الصباح.','Muunganisho wa intaneti umekuwa dhaifu tangu asubuhi.'],
+['حاول إعادة تشغيل الجهاز قبل التواصل مع الدعم الفني.','Jaribu kuanzisha upya kifaa kabla ya kuwasiliana na msaada wa kiufundi.'],
+['لا تشارك كلمة مرورك مع شخص لا تثق به.','Usishiriki nenosiri lako na mtu usiyemwamini.'],
+['من الأفضل حفظ نسخة احتياطية قبل تحديث البرنامج.','Ni vizuri kuhifadhi nakala rudufu kabla ya kusasisha programu.']
 ],[
 ['ما معنى nenosiri؟',['كلمة المرور','اسم المستخدم','نسخة احتياطية'],'كلمة المرور','nenosiri تعني كلمة المرور.'],
 ['ماذا ينبغي تجربة قبل التواصل مع الدعم الفني؟',['إعادة تشغيل الجهاز','حذف كل الملفات','شراء جهاز جديد'],'إعادة تشغيل الجهاز','kuanzisha upya kifaa تعني إعادة تشغيل الجهاز.'],
@@ -69,10 +69,10 @@ L(15,'Kutatua matatizo ya teknolojia — حل مشكلات التقنية',[
 L(16,'Kujifunza kwa kujitegemea — التعلم المستقل',[
 ['kujitegemea','الاعتماد على النفس'],['malengo ya kujifunza','أهداف التعلم'],['mazoezi ya mara kwa mara','تدريب منتظم'],['chanzo cha kuaminika','مصدر موثوق'],['kufuatilia maendeleo','متابعة التقدم'],['udhaifu','نقطة ضعف'],['nguvu','نقطة قوة'],['mpango binafsi','خطة شخصية']
 ],[
-['Nimeweka malengo ya kujifunza kwa miezi mitatu ijayo.','وضعت أهدافاً للتعلم خلال الأشهر الثلاثة القادمة.'],
-['Mazoezi ya mara kwa mara hunisaidia kukumbuka maneno mapya.','يساعدني التدريب المنتظم على تذكر الكلمات الجديدة.'],
-['Ni muhimu kuchagua chanzo cha kuaminika cha taarifa.','من المهم اختيار مصدر موثوق للمعلومات.'],
-['Ninafuatilia maendeleo yangu na kurekebisha mpango inapohitajika.','أتابع تقدمي وأعدّل الخطة عند الحاجة.']
+['وضعت أهدافاً للتعلم خلال الأشهر الثلاثة القادمة.','Nimeweka malengo ya kujifunza kwa miezi mitatu ijayo.'],
+['يساعدني التدريب المنتظم على تذكر الكلمات الجديدة.','Mazoezi ya mara kwa mara hunisaidia kukumbuka maneno mapya.'],
+['من المهم اختيار مصدر موثوق للمعلومات.','Ni muhimu kuchagua chanzo cha kuaminika cha taarifa.'],
+['أتابع تقدمي وأعدّل الخطة عند الحاجة.','Ninafuatilia maendeleo yangu na kurekebisha mpango inapohitajika.']
 ],[
 ['ما معنى kujitegemea؟',['الاعتماد على النفس','العمل الجماعي','التأجيل'],'الاعتماد على النفس','kujitegemea تعني الاعتماد على النفس أو الاستقلال.'],
 ['ما الذي يساعد المتحدث على تذكر الكلمات؟',['التدريب المنتظم','السفر فقط','تغيير الهاتف'],'التدريب المنتظم','mazoezi ya mara kwa mara تعني التدريب المتكرر أو المنتظم.'],
@@ -82,10 +82,10 @@ L(16,'Kujifunza kwa kujitegemea — التعلم المستقل',[
 L(17,'Huduma kwa wateja na malalamiko — خدمة العملاء والشكاوى',[
 ['huduma kwa wateja','خدمة العملاء'],['risiti','إيصال'],['bidhaa yenye hitilafu','منتج به عيب'],['marejesho ya fedha','استرداد المال'],['kubadilisha bidhaa','استبدال المنتج'],['dhamana','ضمان'],['malalamiko','شكاوى'],['uthibitisho wa malipo','إثبات الدفع']
 ],[
-['Nimenunua bidhaa hii, lakini ina hitilafu.','اشتريت هذا المنتج، لكنه به عيب.'],
-['Nina risiti na uthibitisho wa malipo.','لدي الإيصال وإثبات الدفع.'],
-['Ningependa kujua kama ninaweza kubadilisha bidhaa hii.','أود معرفة ما إذا كان بإمكاني استبدال هذا المنتج.'],
-['Tafadhali nieleze masharti ya dhamana na marejesho ya fedha.','يرجى شرح شروط الضمان واسترداد المال لي.']
+['اشتريت هذا المنتج، لكنه به عيب.','Nimenunua bidhaa hii, lakini ina hitilafu.'],
+['لدي الإيصال وإثبات الدفع.','Nina risiti na uthibitisho wa malipo.'],
+['أود معرفة ما إذا كان بإمكاني استبدال هذا المنتج.','Ningependa kujua kama ninaweza kubadilisha bidhaa hii.'],
+['يرجى شرح شروط الضمان واسترداد المال لي.','Tafadhali nieleze masharti ya dhamana na marejesho ya fedha.']
 ],[
 ['ما معنى risiti؟',['إيصال','ضمان','شكوى'],'إيصال','risiti تعني إيصال الشراء.'],
 ['ما المشكلة في المنتج؟',['به عيب','وصل مبكراً','لونه مختلف فقط'],'به عيب','ina hitilafu تعني به خلل أو عيب.'],
@@ -95,10 +95,10 @@ L(17,'Huduma kwa wateja na malalamiko — خدمة العملاء والشكاو
 L(18,'Kushiriki katika shughuli za jamii — المشاركة في أنشطة المجتمع',[
 ['shughuli za jamii','أنشطة مجتمعية'],['kujitolea','يتطوع'],['mchango','مساهمة'],['mkutano wa wakazi','اجتماع السكان'],['kipaumbele cha jamii','أولوية المجتمع'],['kushirikiana','يتعاون'],['mpango wa maendeleo','خطة تنمية'],['maoni ya wananchi','آراء المواطنين']
 ],[
-['Wakazi wameitisha mkutano ili kujadili usafi wa eneo lao.','دعا السكان إلى اجتماع لمناقشة نظافة منطقتهم.'],
-['Vijana wengi wamejitolea kusaidia katika kituo cha jamii.','تطوع كثير من الشباب للمساعدة في المركز المجتمعي.'],
-['Maoni ya wananchi yatasaidia kuboresha mpango wa maendeleo.','ستساعد آراء المواطنين على تحسين خطة التنمية.'],
-['Tukishirikiana, tunaweza kupata suluhisho linalofaa kwa jamii nzima.','إذا تعاونا، يمكننا إيجاد حل مناسب للمجتمع كله.']
+['دعا السكان إلى اجتماع لمناقشة نظافة منطقتهم.','Wakazi wameitisha mkutano ili kujadili usafi wa eneo lao.'],
+['تطوع كثير من الشباب للمساعدة في المركز المجتمعي.','Vijana wengi wamejitolea kusaidia katika kituo cha jamii.'],
+['ستساعد آراء المواطنين على تحسين خطة التنمية.','Maoni ya wananchi yatasaidia kuboresha mpango wa maendeleo.'],
+['إذا تعاونا، يمكننا إيجاد حل مناسب للمجتمع كله.','Tukishirikiana, tunaweza kupata suluhisho linalofaa kwa jamii nzima.']
 ],[
 ['ما معنى kujitolea؟',['يتطوع','يشتكي','يسافر'],'يتطوع','kujitolea تعني التطوع أو تقديم المساعدة طوعاً.'],
 ['لماذا دعا السكان إلى اجتماع؟',['لمناقشة نظافة منطقتهم','لتغيير أسماء الشوارع','لإلغاء المركز'],'لمناقشة نظافة منطقتهم','ili kujadili تعني من أجل مناقشة.'],
@@ -108,10 +108,10 @@ L(18,'Kushiriki katika shughuli za jamii — المشاركة في أنشطة ا
 L(19,'Kuelewa habari na vyanzo vyake — فهم الأخبار ومصادرها',[
 ['chanzo cha habari','مصدر الخبر'],['taarifa za uongo','معلومات مضللة'],['uthibitishaji','تحقق'],['kichwa cha habari','عنوان الخبر'],['mwandishi wa habari','صحفي'],['ushahidi wa kutosha','أدلة كافية'],['mtazamo wa upande mmoja','وجهة نظر أحادية'],['kusambaza taarifa','نشر المعلومات']
 ],[
-['Kabla ya kusambaza taarifa, hakikisha chanzo chake kinaaminika.','قبل نشر المعلومات، تأكد من أن مصدرها موثوق.'],
-['Kichwa cha habari kinaweza kuvutia, lakini soma makala nzima.','قد يكون عنوان الخبر جذاباً، لكن اقرأ المقال كاملاً.'],
-['Ni muhimu kulinganisha vyanzo tofauti ili kupata picha pana.','من المهم مقارنة مصادر مختلفة للحصول على صورة أوسع.'],
-['Usikubali dai bila ushahidi wa kutosha.','لا تقبل ادعاءً دون أدلة كافية.']
+['قبل نشر المعلومات، تأكد من أن مصدرها موثوق.','Kabla ya kusambaza taarifa, hakikisha chanzo chake kinaaminika.'],
+['قد يكون عنوان الخبر جذاباً، لكن اقرأ المقال كاملاً.','Kichwa cha habari kinaweza kuvutia, lakini soma makala nzima.'],
+['من المهم مقارنة مصادر مختلفة للحصول على صورة أوسع.','Ni muhimu kulinganisha vyanzo tofauti ili kupata picha pana.'],
+['لا تقبل ادعاءً دون أدلة كافية.','Usikubali dai bila ushahidi wa kutosha.']
 ],[
 ['ما معنى taarifa za uongo؟',['معلومات مضللة','أخبار مؤكدة','تقارير مالية'],'معلومات مضللة','taarifa za uongo تعني معلومات كاذبة أو مضللة.'],
 ['ماذا ينبغي فعله قبل نشر المعلومات؟',['التأكد من موثوقية المصدر','قراءة العنوان فقط','إرسالها فوراً'],'التأكد من موثوقية المصدر','hakikisha chanzo chake kinaaminika تعني تأكد من موثوقية مصدرها.'],
@@ -121,10 +121,10 @@ L(19,'Kuelewa habari na vyanzo vyake — فهم الأخبار ومصادرها'
 L(20,'Kuzungumzia mipango ya baadaye — الحديث عن الخطط المستقبلية',[
 ['endapo','إذا/في حال'],['mradi tu','بشرط أن'],['uwezekano wa','احتمال'],['kutimiza lengo','تحقيق الهدف'],['kujiandaa','يستعد'],['matarajio','توقعات/آمال'],['mpango wa muda mrefu','خطة طويلة الأمد'],['kufanikiwa','ينجح']
 ],[
-['Endapo tutapata ufadhili, tutaanza mradi mwezi ujao.','إذا حصلنا على التمويل، فسنبدأ المشروع الشهر القادم.'],
-['Mradi tu tujiandae mapema, tutaweza kukamilisha kazi kwa wakati.','بشرط أن نستعد مبكراً، سنتمكن من إكمال العمل في الوقت المحدد.'],
-['Ninatumaini kutimiza lengo langu kabla ya mwisho wa mwaka.','آمل تحقيق هدفي قبل نهاية العام.'],
-['Matarajio yetu ni kupanua mpango huu katika miaka ijayo.','توقعاتنا هي توسيع هذه الخطة في السنوات القادمة.']
+['إذا حصلنا على التمويل، فسنبدأ المشروع الشهر القادم.','Endapo tutapata ufadhili, tutaanza mradi mwezi ujao.'],
+['بشرط أن نستعد مبكراً، سنتمكن من إكمال العمل في الوقت المحدد.','Mradi tu tujiandae mapema, tutaweza kukamilisha kazi kwa wakati.'],
+['آمل تحقيق هدفي قبل نهاية العام.','Ninatumaini kutimiza lengo langu kabla ya mwisho wa mwaka.'],
+['توقعاتنا هي توسيع هذه الخطة في السنوات القادمة.','Matarajio yetu ni kupanua mpango huu katika miaka ijayo.']
 ],[
 ['ما معنى endapo؟',['إذا/في حال','رغم ذلك','في الماضي'],'إذا/في حال','endapo تُستخدم لتقديم شرط أو احتمال.'],
 ['ما الشرط لإكمال العمل في الوقت المحدد؟',['الاستعداد مبكراً','تغيير الفريق يومياً','إلغاء الخطة'],'الاستعداد مبكراً','mradi tu tujiandae mapema تعني بشرط أن نستعد مبكراً.'],
