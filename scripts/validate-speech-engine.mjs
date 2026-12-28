@@ -13,14 +13,15 @@ const voices = [
   { name: 'French Voice', lang: 'fr-FR' },
   { name: 'German Voice', lang: 'de-DE' },
   { name: 'Turkish Voice', lang: 'tr-TR' },
-  { name: 'Russian Voice', lang: 'ru-RU' }
+  { name: 'Russian Voice', lang: 'ru-RU' },
+  { name: 'Swahili Voice', lang: 'sw-KE' }
 ];
 class MockUtterance {
   constructor(text) { this.text = text; this.lang = ''; this.rate = 1; this.voice = null; }
 }
 let currentVoices = voices;
 const engine = window.LUGHAT_SPEECH_ENGINE.create({
-  localeFor: code => ({ es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ru: 'ru-RU' })[code] || 'en-US',
+  localeFor: code => ({ es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', de: 'de-DE', tr: 'tr-TR', ru: 'ru-RU', sw: 'sw-KE' })[code] || 'en-US',
   voicesFor: () => currentVoices,
   Utterance: MockUtterance
 });
@@ -37,6 +38,12 @@ assert.equal(spanish.rate, 0.68);
 
 assert.deepEqual(Array.from(engine.listVoices('it'), v => v.lang), ['it-IT']);
 assert.equal(engine.selectVoice('it').lang, 'it-IT');
+
+assert.deepEqual(Array.from(engine.listVoices('sw'), v => v.lang), ['sw-KE']);
+assert.equal(engine.selectVoice('sw').lang, 'sw-KE');
+const swahili = engine.createUtterance('Habari, unaendeleaje?', 'sw', engine.selectVoice('sw'), 0.9);
+assert.equal(swahili.lang, 'sw-KE');
+assert.equal(swahili.voice.lang, 'sw-KE');
 const italian = engine.createUtterance('Buongiorno, come stai?', 'it', engine.selectVoice('it'), 0.9);
 assert.equal(italian.lang, 'it-IT');
 assert.equal(italian.voice.lang, 'it-IT');
