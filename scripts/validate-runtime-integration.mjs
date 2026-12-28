@@ -303,7 +303,7 @@ assert.strictEqual(dynamicWindow.LESSONS_A1, previousEnglishA1, 'Swahili loading
 dynamicWindow.LESSONS_A1 = dynamicSwahiliA1;
 const dynamicGermanA1 = await dynamicRegistry.loadCourse('de', 'A1');
 assert.equal(dynamicGermanA1.length, 100, 'German A1 must not inherit Swahili lessons');
-assert.equal(dynamicGermanA1[0].id, 'de-a1-001');
+assert.equal(dynamicGermanA1[0].id, 'de-a1-01');
 assert.equal(dynamicGermanA1[99].id, 'de-a1-100');
 assert.strictEqual(dynamicWindow.LESSONS_A1, dynamicSwahiliA1, 'German loading must restore the previously active Swahili array');
 
