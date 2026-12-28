@@ -1,17 +1,18 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const file = 'sw-a2-draft-001-010.js';
-const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
-new vm.Script(source, {filename:file});
-const sandbox = {window:{}};
-vm.runInNewContext(source, sandbox, {timeout:5000});
-const lessons = sandbox.window.LESSONS_A2;
-assert.ok(Array.isArray(lessons), 'LESSONS_A2 missing');
-assert.equal(lessons.length, 10, 'expected ten A2 draft lessons');
+const files = ['sw-a2-draft-001-010.js','sw-a2-draft-011-020.js'];
 const ids = new Set();
-let vocab=0, examples=0, checks=0;
-for (const lesson of lessons) {
+let vocab=0, examples=0, checks=0, total=0;
+for (const file of files) {
+  const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+  new vm.Script(source, {filename:file});
+  const sandbox = {window:{}};
+  vm.runInNewContext(source, sandbox, {timeout:5000});
+  const lessons = sandbox.window.LESSONS_A2;
+  assert.ok(Array.isArray(lessons), file + ': LESSONS_A2 missing');
+  assert.equal(lessons.length, 10, file + ': expected ten A2 draft lessons');
+  for (const lesson of lessons) {
   assert.ok(!ids.has(lesson.id), 'duplicate lesson id '+lesson.id); ids.add(lesson.id);
   assert.match(lesson.id,/^sw-a2-\d{3}$/);
   assert.ok(lesson.t && lesson.t.trim());
@@ -30,8 +31,9 @@ for (const lesson of lessons) {
     assert.ok(q[1].includes(q[2]),lesson.id+': correct answer absent');
     assert.ok(q[3].trim(),lesson.id+': explanation missing');
   }
-  vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
+    total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
+  }
 }
-assert.equal(vocab,80); assert.equal(examples,40); assert.equal(checks,40);
-console.log('PASS — Kiswahili A2 draft foundation: 10 lessons, 80 vocabulary entries, 40 bilingual examples, 40 explained checks.');
+assert.equal(total,20); assert.equal(vocab,160); assert.equal(examples,80); assert.equal(checks,80);
+console.log('PASS — Kiswahili A2 draft foundation: 20 lessons, 160 vocabulary entries, 80 bilingual examples, 80 explained checks.');
 console.log('DRAFT ONLY — not registered or exposed to learners; native-speaker review and remaining A2 lessons required.');
