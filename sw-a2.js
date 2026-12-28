@@ -1,4 +1,8 @@
-(function () {
+/* Kiswahili A2 — combined draft bundle. Hidden pending editorial approval. */
+window.LESSONS_A2 = window.LESSONS_A2 || [];
+
+/* Batch 1: sw-a2-draft-001-010.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -106,7 +110,8 @@ L(10,'Kusimulia siku yenye shughuli — سرد يوم مزدحم',[
 
 })();
 
-(function () {
+/* Batch 2: sw-a2-draft-011-020.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -214,7 +219,8 @@ L(20,'Mapitio: mawasiliano ya kila siku — مراجعة التواصل اليو
 
 })();
 
-(function () {
+/* Batch 3: sw-a2-draft-021-030.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -322,7 +328,8 @@ L(30,'Mapitio: kupanga na kutatua matatizo — مراجعة التخطيط وح�
 
 })();
 
-(function () {
+/* Batch 4: sw-a2-draft-031-040.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -430,7 +437,8 @@ L(40,'Mapitio: mawasiliano na mipango — مراجعة التواصل والتخ
 
 })();
 
-(function () {
+/* Batch 5: sw-a2-draft-041-050.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -468,7 +476,8 @@ L(50,'Mapitio ya A2: maisha, kazi na jamii — مراجعة A2: الحياة و�
 
 })();
 
-(function () {
+/* Batch 6: sw-a2-draft-051-060.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -492,7 +501,7 @@ L(56,'Usafiri na miundombinu — النقل والبنية التحتية',[
 ],[['صيانة الطرق تقلل الحوادث.','Matengenezo ya barabara hupunguza ajali.'],['إشارات المرور واضحة عند التقاطع.','Alama za barabarani zinaonekana wazi kwenye makutano.'],['النقل بالقطار مريح في هذه الرحلة.','Usafiri wa reli ni rahisi katika safari hii.'],['نحتاج إلى نقل يسهل الوصول إليه للجميع.','Tunahitaji usafiri unaofikika kwa kila mtu.']],[['ما معنى matengenezo ya barabara؟',['صيانة الطرق','بناء المنازل','إشارات المرور'],'صيانة الطرق','matengenezo ya barabara تعني أعمال صيانة الطرق.'],['كيف نقول «السلامة المرورية»؟',['usalama barabarani','foleni ndefu','usafiri wa reli'],'usalama barabarani','usalama barabarani تعني السلامة على الطرق.'],['ما معنى foleni ndefu؟',['ازدحام طويل','طريق سريع','جسر جديد'],'ازدحام طويل','foleni ndefu تعني طابوراً أو ازدحاماً طويلاً.'],['ما الذي تقلله صيانة الطرق؟',['الحوادث','المسافات','المحطات'],'الحوادث','الجملة الأولى تربط صيانة الطرق بتقليل الحوادث.']]),
 L(57,'Mawasiliano na hisia — التواصل والمشاعر',[
 ['kuonyesha huruma','يُظهر التعاطف'],['kusikiliza kwa makini','ينصت باهتمام'],['kueleza hisia','يعبّر عن المشاعر'],['kutokubaliana kwa heshima','يختلف باحترام'],['lugha ya mwili','لغة الجسد'],['ujumbe usioeleweka','رسالة غير واضحة'],['kujenga uaminifu','يبني الثقة'],['kuomba ufafanuzi','يطلب توضيحاً']
-],[['استمع باهتمام قبل الرد.','Sikiliza kwa makini kabla ya kujibu.'],['من المهم التعبير عن المشاعر بوضوح.','Ni muhimu kueleza hisia kwa uwazi.'],['يمكننا الاختلاف باحترام.','Tunaweza kutokubaliana kwa heshima.'],['طلب التوضيح يمنع سوء الفهم.','Kuomba ufafanuzi huzuia kutokuelewana.']],[['ما معنى kuonyesha huruma؟',['يُظهر التعاطف','يصدر أمراً','يغيّر الموضوع'],'يُظهر التعاطف','kuonyesha huruma تعني إظهار التعاطف.'],['كيف نقول «لغة الجسد»؟',['lugha ya mwili','lugha ya alama','ujumbe mfupi'],'lugha ya mwili','lugha ya mwili تعني لغة الجسد.'],['ما معنى kujenga uaminifu؟',['يبني الثقة','يفقد الأمل','ينهي الحوار'],'يبني الثقة','kujenga uaminifu تعني بناء الثقة.'],['ما فائدة طلب التوضيح؟',['منع سوء الفهم','زيادة الغموض','تأخير الإجابة'],'منع سوء الفهم','الجملة الرابعة توضح أن طلب التوضيح يمنع سوء الفهم.']]),
+],[['استمع باهتمام قبل الرد.','Sikiliza kwa makini kabla ya kujibu.'],['من المهم التعبير عن المشاعر بوضوح.','Ni muhimu kueleza hisia kwa uwazi.'],['من المهم احترام الآراء المختلفة.','Ni muhimu kuheshimu maoni tofauti.'],['طلب التوضيح يمنع سوء الفهم.','Kuomba ufafanuzi huzuia kutokuelewana.']],[['ما معنى kuonyesha huruma؟',['يُظهر التعاطف','يصدر أمراً','يغيّر الموضوع'],'يُظهر التعاطف','kuonyesha huruma تعني إظهار التعاطف.'],['كيف نقول «لغة الجسد»؟',['lugha ya mwili','lugha ya alama','ujumbe mfupi'],'lugha ya mwili','lugha ya mwili تعني لغة الجسد.'],['ما معنى kujenga uaminifu؟',['يبني الثقة','يفقد الأمل','ينهي الحوار'],'يبني الثقة','kujenga uaminifu تعني بناء الثقة.'],['ما فائدة طلب التوضيح؟',['منع سوء الفهم','زيادة الغموض','تأخير الإجابة'],'منع سوء الفهم','الجملة الرابعة توضح أن طلب التوضيح يمنع سوء الفهم.']]),
 L(58,'Utalii na ukarimu — السياحة والضيافة',[
 ['mwongoza watalii','مرشد سياحي'],['vivutio vya eneo','معالم المنطقة'],['malazi ya wageni','إقامة الزوار'],['ukarimu wa wenyeji','كرم السكان المحليين'],['ziara ya kuongozwa','جولة بصحبة مرشد'],['ada ya kuingia','رسوم الدخول'],['hifadhi ya asili','محمية طبيعية'],['utalii endelevu','سياحة مستدامة']
 ],[['المرشد السياحي شرح تاريخ المدينة.','Mwongoza watalii alieleza historia ya mji.'],['رسوم الدخول غير مرتفعة.','Ada ya kuingia si kubwa.'],['السياحة المستدامة تحترم البيئة.','Utalii endelevu huheshimu mazingira.'],['كرم السكان المحليين أسعد الزوار.','Ukarimu wa wenyeji uliwafurahisha wageni.']],[['ما معنى vivutio vya eneo؟',['معالم المنطقة','أسعار الفنادق','وسائل النقل'],'معالم المنطقة','vivutio vya eneo تعني الأماكن الجاذبة أو معالم المنطقة.'],['كيف نقول «سياحة مستدامة»؟',['utalii endelevu','ziara ya kuongozwa','hifadhi ya asili'],'utalii endelevu','utalii endelevu تعني السياحة المستدامة.'],['ما معنى ada ya kuingia؟',['رسوم الدخول','رسوم الإقامة','رسوم النقل'],'رسوم الدخول','ada ya kuingia تعني المبلغ المدفوع للدخول.'],['ما الذي أسعد الزوار؟',['كرم السكان المحليين','طول الطريق','ارتفاع الرسوم'],'كرم السكان المحليين','الجملة الرابعة تذكر كرم السكان سبباً لسعادة الزوار.']]),
@@ -506,7 +515,8 @@ L(60,'Mapitio ya A2: huduma na maisha ya kila siku — مراجعة A2: الخد
 
 })();
 
-(function () {
+/* Batch 7: sw-a2-draft-061-070.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -544,13 +554,14 @@ L(70,'Mapitio ya A2: mawasiliano na huduma — مراجعة A2: التواصل �
 
 })();
 
-(function () {
+/* Batch 8: sw-a2-draft-071-080.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
 L(71,'Mabadiliko ya tabianchi — تغير المناخ',[
 ['mabadiliko ya tabianchi','تغير المناخ'],['ongezeko la joto duniani','الاحتباس الحراري'],['uzalishaji wa hewa chafu','انبعاثات الغازات الملوثة'],['athari za mazingira','آثار بيئية'],['kiwango cha bahari','مستوى سطح البحر'],['kukabiliana na mabadiliko','التكيف مع التغيرات'],['kupunguza uzalishaji','خفض الانبعاثات'],['nishati safi','طاقة نظيفة']
-],[['تغير المناخ يؤثر في الزراعة.','Mabadiliko ya tabianchi yanaathiri kilimo.'],['خفض الانبعاثات يساعد على حماية البيئة.','Kupunguza uzalishaji husaidia kulinda mazingira.'],['مستوى سطح البحر قد يرتفع.','Kiwango cha bahari kinaweza kupanda.'],['نحتاج إلى طاقة نظيفة.','Tunahitaji nishati safi.']],[['ما معنى ongezeko la joto duniani؟',['الاحتباس الحراري','انخفاض الأمطار','تلوث المياه'],'الاحتباس الحراري','ongezeko la joto duniani تعني ارتفاع حرارة الأرض.'],['كيف نقول «طاقة نظيفة»؟',['nishati safi','nishati ghafi','maji safi'],'nishati safi','nishati safi تعني الطاقة النظيفة.'],['ما الذي يساعد على حماية البيئة؟',['خفض الانبعاثات','زيادة النفايات','حرق الغابات'],'خفض الانبعاثات','الجملة الثانية تربط خفض الانبعاثات بحماية البيئة.'],['ما الذي قد يرتفع؟',['مستوى سطح البحر','عدد الأشجار','جودة الهواء'],'مستوى سطح البحر','kiwango cha bahari kinaweza kupanda تعني أن مستوى البحر قد يرتفع.']]),
+],[['تغير المناخ يؤثر في الزراعة.','Mabadiliko ya tabianchi yanaathiri kilimo.'],['خفض الانبعاثات يساعد على حماية البيئة.','Kupunguza uzalishaji husaidia kulinda mazingira.'],['مستوى سطح البحر قد يرتفع.','Kiwango cha bahari kinaweza kupanda.'],['استخدام الطاقة النظيفة يقلل التلوث.','Matumizi ya nishati safi hupunguza uchafuzi.']],[['ما معنى ongezeko la joto duniani؟',['الاحتباس الحراري','انخفاض الأمطار','تلوث المياه'],'الاحتباس الحراري','ongezeko la joto duniani تعني ارتفاع حرارة الأرض.'],['كيف نقول «طاقة نظيفة»؟',['nishati safi','nishati ghafi','maji safi'],'nishati safi','nishati safi تعني الطاقة النظيفة.'],['ما الذي يساعد على حماية البيئة؟',['خفض الانبعاثات','زيادة النفايات','حرق الغابات'],'خفض الانبعاثات','الجملة الثانية تربط خفض الانبعاثات بحماية البيئة.'],['ما الذي قد يرتفع؟',['مستوى سطح البحر','عدد الأشجار','جودة الهواء'],'مستوى سطح البحر','kiwango cha bahari kinaweza kupanda تعني أن مستوى البحر قد يرتفع.']]),
 L(72,'Afya ya jamii na huduma za kinga — صحة المجتمع والخدمات الوقائية',[
 ['kampeni ya afya','حملة صحية'],['uchunguzi wa afya','فحص صحي'],['huduma za kinga','خدمات وقائية'],['lishe bora','تغذية سليمة'],['mazoezi ya mwili','تمارين بدنية'],['chanzo cha maambukizi','مصدر العدوى'],['kuzuia kuenea','منع الانتشار'],['ushauri wa lishe','إرشادات غذائية']
 ],[['الحملة الصحية تقدم معلومات للمجتمع.','Kampeni ya afya hutoa taarifa kwa jamii.'],['التغذية السليمة تدعم الصحة.','Lishe bora husaidia afya.'],['الفحص الصحي يساعد على المتابعة.','Uchunguzi wa afya husaidia ufuatiliaji.'],['من المهم منع انتشار العدوى.','Ni muhimu kuzuia kuenea kwa maambukizi.']],[['ما معنى lishe bora؟',['تغذية سليمة','وجبة سريعة','دواء يومي'],'تغذية سليمة','lishe bora تعني تغذية جيدة ومتوازنة.'],['كيف نقول «فحص صحي»؟',['uchunguzi wa afya','kampeni ya afya','ushauri wa lishe'],'uchunguzi wa afya','uchunguzi wa afya تعني الفحص الصحي.'],['ما معنى kuzuia؟',['يمنع','ينشر','يؤخر'],'يمنع','kuzuia تعني المنع أو الوقاية.'],['ما الذي تدعمه التغذية السليمة؟',['الصحة','الازدحام','التلوث'],'الصحة','الجملة الثانية تقول إن التغذية السليمة تدعم الصحة.']]),
@@ -582,7 +593,8 @@ L(80,'Mapitio ya A2: maendeleo na maisha ya jamii — مراجعة A2: التن�
 
 })();
 
-(function () {
+/* Batch 9: sw-a2-draft-081-090.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
@@ -620,7 +632,8 @@ L(90,'Mapitio ya A2: huduma, kazi na maendeleo — مراجعة A2: الخدما
 
 })();
 
-(function () {
+/* Batch 10: sw-a2-draft-091-100.js */
+(()=>{
 window.LESSONS_A2 = window.LESSONS_A2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A2.push(
