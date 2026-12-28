@@ -37,7 +37,7 @@ L(33,'Mahali na maelekezo — الأماكن والاتجاهات',[
 L(34,'Duka na manunuzi — المتجر والتسوق',[
 ['duka','متجر'],['bei','سعر'],['pesa','مال'],['kununua','الشراء'],['kuuza','البيع'],['ghali','غالي'],['nafuu','رخيص / مناسب السعر'],['chenji','باقي النقود']
 ],[
-['كم سعر هذا؟','Hii ni bei gani?'],['أريد شراء الخبز.','Ninataka kununua mkate.'],['هذا غالٍ.','Hii ni ghali.'],['أعطني الباقي من فضلك.','Nipe chenji tafadhali.']
+['كم سعر هذا؟','Hii ni bei gani?'],['أريد شراء هذا المنتج.','Ninataka kununua bidhaa hii.'],['هذا غالٍ.','Hii ni ghali.'],['أعطني الباقي من فضلك.','Nipe chenji tafadhali.']
 ],[
 ['«Bei» تعني…',['سعر','مال','متجر'],'سعر','Bei تعني السعر أو الثمن.'],
 ['«Kununua» تعني…',['الشراء','البيع','الدفع'],'الشراء','Kununua هو فعل الشراء.'],
@@ -97,7 +97,7 @@ L(39,'Wakati na mipango — الوقت والخطط',[
 L(40,'Mazungumzo ya kila siku — محادثات الحياة اليومية',[
 ['habari za asubuhi','صباح الخير'],['habari za jioni','مساء الخير'],['nzuri','جيد'],['asante sana','شكراً جزيلاً'],['karibu tena','أهلاً بك مجدداً'],['samahani','عذراً'],['hakuna shida','لا مشكلة'],['kwa heri','وداعاً']
 ],[
-['صباح الخير، كيف حالك؟','Habari za asubuhi, hujambo?'],['أنا بخير، شكراً جزيلاً.','Nzuri, asante sana.'],['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['لا مشكلة، إلى اللقاء.','Hakuna shida, kwa heri.']
+['صباح الخير، كيف حالك؟','Habari za asubuhi, hujambo?'],['أنا بخير، شكراً جزيلاً.','Nzuri, asante sana.'],['عذراً، هل يمكنك إرشادي؟','Samahani, unaweza kunielekeza?'],['لا مشكلة، إلى اللقاء.','Hakuna shida, kwa heri.']
 ],[
 ['«Habari za asubuhi» تعني…',['صباح الخير','مساء الخير','تصبح على خير'],'صباح الخير','تحية الصباح هي Habari za asubuhi.'],
 ['«Samahani» تعني…',['عذراً','شكراً','وداعاً'],'عذراً','Samahani تُستخدم للاعتذار أو لفت الانتباه بأدب.'],
