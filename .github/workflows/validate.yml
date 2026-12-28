@@ -22,6 +22,8 @@ jobs:
         run: node scripts/validate-swahili-a1-draft.mjs
       - name: Validate Kiswahili A2 draft foundation
         run: node scripts/validate-swahili-a2-draft.mjs
+      - name: Validate Kiswahili runtime bundles and planned catalogue entry
+        run: node scripts/validate-swahili-runtime-scaffold.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
