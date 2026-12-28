@@ -7,7 +7,7 @@ window.LESSONS_A1.push(
 L(51,'Nambari na kiasi — الأرقام والكميات',[
 ['moja','واحد'],['mbili','اثنان'],['tatu','ثلاثة'],['nne','أربعة'],['tano','خمسة'],['nyingi','كثير'],['chache','قليل'],['kiasi','كمية']
 ],[
-['لدي كتابان.','Nina vitabu viwili.'],['هناك ثلاثة كراسي.','Kuna viti vitatu.'],['أريد قليلاً من الماء.','Ninataka maji kidogo.'],['لدينا كتب كثيرة.','Tuna vitabu vingi.']
+['قرأت كتابين.','Nimesoma vitabu viwili.'],['هناك ثلاثة كراسي.','Kuna viti vitatu.'],['أريد قليلاً من الماء.','Ninataka maji kidogo.'],['لدينا كتب كثيرة.','Tuna vitabu vingi.']
 ],[
 ['«Tano» تعني…',['خمسة','ثلاثة','اثنان'],'خمسة','Tano هو العدد خمسة.'],
 ['«Chache» تعني…',['قليل','كثير','كبير'],'قليل','Chache تدل على عدد قليل.'],
@@ -17,7 +17,7 @@ L(51,'Nambari na kiasi — الأرقام والكميات',[
 L(52,'Siku na miezi — أيام الأسبوع والشهور',[
 ['Jumatatu','الاثنين'],['Jumanne','الثلاثاء'],['Jumatano','الأربعاء'],['Alhamisi','الخميس'],['Ijumaa','الجمعة'],['Jumamosi','السبت'],['Jumapili','الأحد'],['mwezi','شهر / قمر']
 ],[
-['اليوم يوم الاثنين.','Leo ni Jumatatu.'],['غداً يوم الجمعة.','Kesho ni Ijumaa.'],['الأحد يوم راحة.','Jumapili ni siku ya mapumziko.'],['هذا الشهر طويل.','Mwezi huu ni mrefu.']
+['اليوم يوم الاثنين.','Leo ni Jumatatu.'],['غداً يوم الجمعة.','Kesho ni Ijumaa.'],['نزور العائلة يوم الأحد.','Tunatembelea familia siku ya Jumapili.'],['هذا الشهر طويل.','Mwezi huu ni mrefu.']
 ],[
 ['«Jumatano» تعني…',['الأربعاء','الاثنين','السبت'],'الأربعاء','Jumatano هو يوم الأربعاء.'],
 ['«Ijumaa» تعني…',['الجمعة','الخميس','الأحد'],'الجمعة','Ijumaa هو يوم الجمعة.'],
