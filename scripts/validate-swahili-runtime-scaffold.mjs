@@ -45,11 +45,14 @@ session.validateCourse(a2.data, 'sw', 'A2');
 // Simulate the production registry's script injection and session preparation.
 const publishedFixture = {
   baseLanguage: 'en',
-  languages: [{
-    code: 'sw', name: 'Kiswahili', nativeName: 'Kiswahili',
-    status: 'available', direction: 'ltr', speechLocale: 'sw-KE',
-    levels: ['A1', 'A2'], courseFiles: { A1: 'sw-a1.js', A2: 'sw-a2.js' }
-  }]
+  languages: [
+    { code: 'en', name: 'English', nativeName: 'English', status: 'available', direction: 'ltr', levels: ['A1'], courseFiles: { A1: 'a1.js' } },
+    {
+      code: 'sw', name: 'Kiswahili', nativeName: 'Kiswahili',
+      status: 'available', direction: 'ltr', speechLocale: 'sw-KE',
+      levels: ['A1', 'A2'], courseFiles: { A1: 'sw-a1.js', A2: 'sw-a2.js' }
+    }
+  ]
 };
 const runtimeWindow = {
   fetch: async () => ({ ok: true, json: async () => publishedFixture }),
