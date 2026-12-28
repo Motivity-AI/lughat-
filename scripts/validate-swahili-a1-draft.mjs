@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 const files = ['sw-a1-draft-001-010.js','sw-a1-draft-011-020.js','sw-a1-draft-021-030.js','sw-a1-draft-031-040.js','sw-a1-draft-041-050.js','sw-a1-draft-051-060.js','sw-a1-draft-061-070.js','sw-a1-draft-071-080.js','sw-a1-draft-081-090.js','sw-a1-draft-091-100.js'];
 const ids = new Set();
 let total = 0, vocab = 0, examples = 0, checks = 0;
+const exampleSentences = new Map();
 for (const file of files) {
   const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
   new vm.Script(source, {filename:file});
@@ -35,5 +36,7 @@ for (const file of files) {
   }
 }
 assert.equal(total,100); assert.equal(vocab,800); assert.equal(examples,400); assert.equal(checks,400);
+const repeatedExamples = [...exampleSentences].filter(([, locations]) => locations.length > 1);
+assert.equal(repeatedExamples.length, 0, 'exact repeated Kiswahili examples: ' + JSON.stringify(repeatedExamples));
 console.log('PASS — Kiswahili A1 draft batches: 100 lessons, 800 vocabulary entries, 400 bilingual examples, 400 explained checks.');
 console.log('DRAFT ONLY — A1 content complete as a draft; A2–C1, A2–C1, runtime/placement integration, device speech QA and native-speaker editorial review remain required.');
