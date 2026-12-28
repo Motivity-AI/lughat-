@@ -2,7 +2,7 @@ window.LESSONS_B2 = window.LESSONS_B2 || [];
 const L = (n,t,w,s,c) => ({id:'sw-b2-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_B2.push(
 L(81,"Misingi ya mazungumzo ya kimkakati — أسس الحوار الاستراتيجي",[
-["ajenda ya mazungumzo","جدول أعمال المحادثات"],["lengo la pamoja","هدف مشترك"],["wigo wa mazungumzo","هامش التفاوض"],["msimamo wa awali","موقف أولي"],["maslahi ya msingi","مصالح جوهرية"],["chaguo mbadala","خيارات بديلة"],["masharti ya makubaliano","شروط الاتفاق"],["maandalizi ya kina","تحضير متعمق"]
+["ajenda ya mazungumzo","جدول أعمال المحادثات"],["lengo la pamoja","هدف مشترك"],["wigo wa mazungumzo","هامش التفاوض"],["msimamo wa awali","موقف أولي"],["mahitaji ya kiini","مصالح جوهرية"],["chaguo mbadala","خيارات بديلة"],["masharti ya makubaliano","شروط الاتفاق"],["maandalizi ya kina","تحضير متعمق"]
 ],[["ينبغي تحديد الهدف قبل بدء التفاوض.","Lengo linapaswa kufafanuliwa kabla ya kuanza mazungumzo."],["فهم المصالح أعمق من تكرار المواقف المعلنة.","Kuelewa maslahi ni muhimu kuliko kurudia misimamo iliyotangazwa."],["البدائل الواقعية تقوي الاستعداد للتفاوض.","Chaguo mbadala zinazowezekana huimarisha maandalizi ya mazungumzo."],["جدول الأعمال المنظم يقلل الالتباس بين الأطراف.","Ajenda iliyopangwa hupunguza mkanganyiko kati ya wahusika."]],[
 ["متى يحدد الهدف؟",["kabla ya kuanza mazungumzo","baada ya kusaini","bila kujadili"],"kabla ya kuanza mazungumzo","تحديد الغاية مسبقاً يساعد الأطراف على توجيه النقاش وتقييم ما إذا كان الاتفاق يحققها."],
 ["ما الأعمق من تكرار المواقف المعلنة؟",["kuelewa maslahi","kuongeza madai","kubadili majina"],"kuelewa maslahi","المصالح تكشف الاحتياجات والدوافع خلف المواقف، ولذلك تساعد على ابتكار حلول أوسع."],
