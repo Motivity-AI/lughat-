@@ -14,7 +14,7 @@ assert.equal(lessons.length, 10, 'fifth B1 batch must contain exactly ten lesson
 const ids = new Set();
 const examples = new Set();
 for (const lesson of lessons) {
-  assert.match(lesson.id, /^sw-b1-\\d{3}$/);
+  assert.match(lesson.id, /^sw-b1-\d{3}$/);
   assert.ok(!ids.has(lesson.id), 'duplicate lesson ID: ' + lesson.id);
   ids.add(lesson.id);
   assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': title missing');
