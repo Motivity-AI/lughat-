@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
-const files = ['sw-a2-draft-001-010.js','sw-a2-draft-011-020.js'];
+const files = ['sw-a2-draft-001-010.js','sw-a2-draft-011-020.js','sw-a2-draft-021-030.js'];
 const ids = new Set();
 let vocab=0, examples=0, checks=0, total=0;
 for (const file of files) {
@@ -34,6 +34,6 @@ for (const file of files) {
     total++; vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
   }
 }
-assert.equal(total,20); assert.equal(vocab,160); assert.equal(examples,80); assert.equal(checks,80);
-console.log('PASS — Kiswahili A2 draft foundation: 20 lessons, 160 vocabulary entries, 80 bilingual examples, 80 explained checks.');
+assert.equal(total,30); assert.equal(vocab,240); assert.equal(examples,120); assert.equal(checks,120);
+console.log('PASS — Kiswahili A2 draft foundation: 30 lessons, 240 vocabulary entries, 120 bilingual examples, 120 explained checks.');
 console.log('DRAFT ONLY — not registered or exposed to learners; native-speaker review and remaining A2 lessons required.');
