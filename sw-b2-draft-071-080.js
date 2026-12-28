@@ -80,4 +80,4 @@ L(80,"Kutunga msimamo wa kimaadili wenye hoja — صياغة موقف أخلاق
 ["ما الذي ينبغي توضيحه؟",["thamani zilizopewa kipaumbele na sababu","majina ya washiriki pekee","gharama bila muktadha"],"thamani zilizopewa kipaumbele na sababu","إعلان الأولويات ومسوغاتها يجعل المفاضلة الأخلاقية مفهومة وقابلة للنقاش."],
 ["كيف يختار القرار العملي الأفضل؟",["kwa kupunguza madhara na kulinda haki","kwa kupuuza haki","kwa kuficha gharama"],"kwa kupunguza madhara na kulinda haki","الموازنة المسؤولة تبحث عن خيار قابل للتنفيذ يقلل الضرر ولا يتجاهل الحقوق الأساسية."],
 ["لماذا تراجع النتائج؟",["ili kujua kama uamuzi unahitaji kurekebishwa","ili kuzuia kujifunza","ili kuficha athari"],"ili kujua kama uamuzi unahitaji kurekebishwa","مراجعة النتائج تقارن ما حدث بما كان متوقعاً وتحدد الحاجة إلى تصحيح المسار."]
-])
+]));
