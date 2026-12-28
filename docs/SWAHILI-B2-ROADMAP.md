@@ -75,14 +75,17 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 ## Remaining batches
 
-- 011–020: advanced writing, register, rhetorical emphasis and cohesion.
-- 031–040: complex workplace communication and cross-functional leadership.
 - 041–050: public policy, governance and institutional reform.
 - 051–060: economics, sustainability and risk assessment.
 - 061–070: research interpretation, evidence quality and statistical caution.
 - 071–080: cultural discourse, identity and ethical dilemmas.
 - 081–090: negotiation strategy, mediation and international cooperation.
 - 091–100: synthesis, presentations, proposals and independent B2 performance.
+
+
+## Cross-batch exact-repetition audit — 28 December 2026
+
+A direct source audit across batches 001–040 found 40 lessons, 320 vocabulary pairs, 160 bilingual examples and 160 checks. After correcting one repeated exact term in lesson 032, the audit found no exact repeated Kiswahili vocabulary items and no exact repeated Kiswahili example sentences across the four batches. This does not detect paraphrases, semantic overlap, grammar errors or CEFR misalignment; qualified editorial review remains necessary.
 
 ## Release gates
 
