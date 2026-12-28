@@ -73,9 +73,23 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 40 lessons, 320 vocabulary pairs, 160 bilingual examples, 160 explained checks.
 
+### Batch 041–050 — 50% drafted
+
+41. Analysing public-policy design, consultation and policy-impact pathways.
+42. Evaluating institutional capacity, transparency and oversight.
+43. Understanding accountability systems, whistleblower safeguards and independent inquiry.
+44. Assessing equitable access to public services and eligibility criteria.
+45. Examining regulatory implementation, compliance costs and enforcement.
+46. Evaluating meaningful citizen participation and the handling of public input.
+47. Comparing gradual reform, rapid change and pilot programmes.
+48. Reviewing budget transparency, public expenditure and financial audit.
+49. Assessing policy outcomes over time and delayed effects.
+50. Writing evidence-based reform recommendations with owners, timelines and measures.
+
+**Cumulative structural inventory:** 50 lessons, 400 vocabulary pairs, 200 bilingual examples, 200 explained checks.
+
 ## Remaining batches
 
-- 041–050: public policy, governance and institutional reform.
 - 051–060: economics, sustainability and risk assessment.
 - 061–070: research interpretation, evidence quality and statistical caution.
 - 071–080: cultural discourse, identity and ethical dilemmas.
@@ -104,3 +118,7 @@ The latest B1 041–050 validator review found a second over-escaped pattern in 
 ## Latest B2 CI repair note
 
 The first CI run containing batch 031–040 passed B2 batches 001–030 and all A1–B1 checks, then found over-escaped regular-expression patterns in the new 031–040 validator. The lesson-ID, Arabic Unicode and whitespace patterns have been corrected. The cross-batch progression validator was also adjusted to normalize VM-created arrays and whitespace correctly. A fresh CI run is in progress; no post-fix pass is claimed yet.
+
+## Five-batch exact-repetition audit
+
+A source audit across B2 batches 001–050 found 50 lessons, 400 vocabulary pairs, 200 bilingual examples and 200 checks. Two repeated exact vocabulary items were corrected in lesson 043. The resulting audit found no exact repeated Kiswahili vocabulary items and no exact repeated Kiswahili example sentences across the five batches. This does not establish semantic uniqueness or linguistic/CEFR correctness; specialist editorial review remains required.
