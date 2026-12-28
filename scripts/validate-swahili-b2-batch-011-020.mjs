@@ -46,5 +46,9 @@ for (const lesson of lessons) {
   }
 }
 assert.deepEqual([...ids].sort(), Array.from({length:10},(_,i)=>'sw-b2-'+String(i+11).padStart(3,'0')));
+assert.equal(lessons.reduce((n, lesson) => n + lesson.w.length, 0), 80);
+assert.equal(lessons.reduce((n, lesson) => n + lesson.s.length, 0), 40);
+assert.equal(lessons.reduce((n, lesson) => n + lesson.c.length, 0), 40);
+assert.equal(examples.size, 40, 'expected 40 unique example sentences in this batch');
 console.log('PASS — Kiswahili B2 draft batch 011–020: 10 lessons, 80 vocabulary pairs, 40 bilingual examples, 40 explained checks.');
 console.log('DRAFT ONLY — 80 B2 lessons remain; qualified editorial review is required.');
