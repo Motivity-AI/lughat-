@@ -12,20 +12,20 @@ assert.equal(lessons.length, 100, 'combined B2 draft must contain exactly 100 le
 const ids = new Set(), vocabulary = new Set(), examples = new Set();
 let vocabularyCount = 0, exampleCount = 0, checkCount = 0;
 for (const lesson of lessons) {
-  assert.match(lesson.id, /^sw-b2-\\d{3}$/);
+  assert.match(lesson.id, /^sw-b2-\d{3}$/);
   assert.ok(!ids.has(lesson.id), 'duplicate lesson ID: ' + lesson.id); ids.add(lesson.id);
   assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': title missing');
   assert.ok(Array.isArray(lesson.w) && lesson.w.length === 8, lesson.id + ': expected eight vocabulary pairs');
   assert.ok(Array.isArray(lesson.s) && lesson.s.length === 4, lesson.id + ': expected four bilingual examples');
   assert.ok(Array.isArray(lesson.c) && lesson.c.length === 4, lesson.id + ': expected four checks');
   for (const [sw, ar] of lesson.w) {
-    assert.match(sw, /[A-Za-z]/); assert.match(ar, /[\\u0600-\\u06FF]/);
-    const key = sw.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    assert.match(sw, /[A-Za-z]/); assert.match(ar, /[\u0600-\u06FF]/);
+    const key = sw.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!vocabulary.has(key), lesson.id + ': repeated B2 vocabulary: ' + sw); vocabulary.add(key);
   }
   for (const [ar, sw] of lesson.s) {
-    assert.match(ar, /[\\u0600-\\u06FF]/); assert.match(sw, /[A-Za-z]/);
-    const key = sw.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    assert.match(ar, /[\u0600-\u06FF]/); assert.match(sw, /[A-Za-z]/);
+    const key = sw.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!examples.has(key), lesson.id + ': repeated B2 example: ' + sw); examples.add(key);
   }
   for (const [question, options, answer, explanation] of lesson.c) {
