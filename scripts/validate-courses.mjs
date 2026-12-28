@@ -250,12 +250,16 @@ if (!fs.existsSync(registryPath)) {
       }
     }
     const availableLanguages = registry.available(catalogue).map(item => item.code);
-    if (availableLanguages.length !== 7 ||
+    if (availableLanguages.length !== 8 ||
         !availableLanguages.includes("en") || !availableLanguages.includes("it") ||
         !availableLanguages.includes("es") || !availableLanguages.includes("fr") ||
         !availableLanguages.includes("de") || !availableLanguages.includes("tr") ||
-        !availableLanguages.includes("ru")) {
-      fail("Course registry available-language list must contain English, Italian, Spanish, French, German, Turkish and Russian");
+        !availableLanguages.includes("ru") || !availableLanguages.includes("sw")) {
+      fail("Course registry available-language list must contain English, Italian, Spanish, French, German, Turkish, Russian and Kiswahili");
+    }
+    if (registry.resolve(catalogue, "sw", "A1") !== "sw-a1.js" ||
+        registry.resolve(catalogue, "sw", "C1") !== "sw-c1.js") {
+      fail("Course registry does not resolve the published Kiswahili A1–C1 curriculum");
     }
     if (registry.resolve(catalogue, "it", "A1") !== "it-a1.js" ||
         registry.resolve(catalogue, "it", "C1") !== "it-c1.js") {
