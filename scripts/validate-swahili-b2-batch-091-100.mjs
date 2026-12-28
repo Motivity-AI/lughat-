@@ -14,7 +14,7 @@ for(const lesson of lessons){
  assert.equal(lesson.w.length,8);assert.equal(lesson.s.length,4);assert.equal(lesson.c.length,4);
  for(const [sw,ar] of lesson.w){assert.ok(/[A-Za-z]/.test(sw)&&/[\u0600-\u06FF]/.test(ar));const k=sw.trim().replace(/\s+/g,' ').toLocaleLowerCase('sw');assert.ok(!vocabulary.has(k),'repeated vocabulary '+sw);vocabulary.add(k);}
  for(const [ar,sw] of lesson.s){assert.ok(/[\u0600-\u06FF]/.test(ar)&&/[A-Za-z]/.test(sw));const k=sw.trim().replace(/\s+/g,' ').toLocaleLowerCase('sw');assert.ok(!examples.has(k),'repeated example '+sw);examples.add(k);}
- for(const [question,options,answer,explanation] of lesson.c){assert.ok(question.trim());assert.equal(options.length,3);assert.equal(new Set(options).size,3);assert.ok(options.includes(answer));assert.match(explanation,/[\u0600-\u06FF]/);assert.ok(explanation.trim().length>=30);assert.ok(!/^المصطلح\\s+.+\\s+يعني/.test(explanation));}
+ for(const [question,options,answer,explanation] of lesson.c){assert.ok(question.trim());assert.equal(options.length,3);assert.equal(new Set(options).size,3);assert.ok(options.includes(answer));assert.match(explanation,/[\u0600-\u06FF]/);assert.ok(explanation.trim().length>=30);assert.ok(!/^المصطلح\s+.+\s+يعني/.test(explanation));}
 }
 assert.deepEqual([...ids].sort(),Array.from({length:10},(_,i)=>'sw-b2-'+String(i+91).padStart(3,'0')));
 assert.equal(vocabulary.size,80);assert.equal(examples.size,40);
