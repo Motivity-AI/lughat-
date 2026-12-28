@@ -20,7 +20,7 @@ L(92,'Kueleza mipango ya dharura — شرح خطط الطوارئ',[
 ['ينبغي أن يعرف الموظفون مسارات الإخلاء في مكان العمل.','Wafanyakazi wanapaswa kujua njia za uokoaji mahali pa kazi.'],
 ['تساعد تدريبات السلامة على توضيح دور كل شخص أثناء الطوارئ.','Mazoezi ya usalama husaidia kufafanua jukumu la kila mtu wakati wa dharura.'],
 ['يجب فحص معدات الإسعافات الأولية وتجديدها عند الحاجة.','Vifaa vya huduma ya kwanza vinapaswa kukaguliwa na kujazwa upya inapohitajika.'],
-['يساعد التقييم بعد الحادث على kuboresha mpango wa dharura.','Tathmini baada ya tukio husaidia kuboresha mpango wa dharura.']
+['Tathmini baada ya tukio husaidia kuboresha mpango wa dharura.','Tathmini baada ya tukio husaidia kuboresha mpango wa dharura.']
 ],[
 ['ما معنى njia ya uokoaji؟',['مسار إخلاء','طريق تجاري','مدخل رئيسي'],'مسار إخلاء','njia تعني طريق وuokoaji تعني إنقاذ أو إخلاء.'],
 ['ما فائدة تدريبات السلامة؟',['توضيح أدوار الأشخاص أثناء الطوارئ','زيادة الارتباك','إلغاء خطة الطوارئ'],'توضيح أدوار الأشخاص أثناء الطوارئ','kufafanua jukumu la kila mtu تعني توضيح دور كل شخص.'],
@@ -57,7 +57,7 @@ L(95,'Kujadili matumizi ya nishati — مناقشة استخدام الطاقة'
 ['matumizi ya nishati','استخدام الطاقة'],['matumizi bora ya umeme','الاستخدام الكفء للكهرباء'],['vifaa vinavyotumia nishati kidogo','أجهزة قليلة استهلاك الطاقة'],['gharama za nishati','تكاليف الطاقة'],['chanzo cha nishati','مصدر الطاقة'],['ukaguzi wa matumizi','مراجعة الاستهلاك'],['kupunguza upotevu','تقليل الهدر'],['ufanisi wa nishati','كفاءة الطاقة']
 ],[
 ['يمكن خفض تكاليف الطاقة باستخدام أجهزة أكثر كفاءة.','Gharama za nishati zinaweza kupunguzwa kwa kutumia vifaa vyenye ufanisi zaidi.'],
-['يساعد إطفاء vifaa visivyotumika kupunguza matumizi ya umeme.','Kuzima vifaa visivyotumiwa husaidia kupunguza matumizi ya umeme.'],
+['Kuzima vifaa visivyotumiwa husaidia kupunguza matumizi ya umeme.','Kuzima vifaa visivyotumiwa husaidia kupunguza matumizi ya umeme.'],
 ['ينبغي مراجعة استهلاك الطاقة بانتظام لاكتشاف الهدر.','Matumizi ya nishati yanapaswa kukaguliwa mara kwa mara ili kugundua upotevu.'],
 ['يعتمد اختيار مصدر الطاقة على التكلفة والتوفر والأثر البيئي.','Uchaguzi wa chanzo cha nishati hutegemea gharama, upatikanaji na athari kwa mazingira.']
 ],[
