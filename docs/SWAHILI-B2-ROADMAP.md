@@ -58,10 +58,24 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 30 lessons, 240 vocabulary pairs, 120 bilingual examples, 120 explained checks.
 
+### Batch 031–040 — 40% drafted
+
+31. Coordinating cross-functional work, shared responsibilities and information flow.
+32. Facilitating decision meetings and documenting accountable next steps.
+33. Giving specific, behaviour-focused feedback and agreeing follow-up.
+34. Resolving workplace conflict through listening, mediation and clear escalation.
+35. Managing organisational change, stakeholder readiness and adoption.
+36. Prioritising under pressure while accounting for dependencies and opportunity cost.
+37. Establishing team accountability, service expectations and corrective action.
+38. Communicating concise decision briefs and risks to senior leadership.
+39. Managing partner expectations, scope changes and realistic commitments.
+40. Evaluating leadership through outcomes, stakeholder feedback and development plans.
+
+**Cumulative structural inventory:** 40 lessons, 320 vocabulary pairs, 160 bilingual examples, 160 explained checks.
+
 ## Remaining batches
 
 - 011–020: advanced writing, register, rhetorical emphasis and cohesion.
-- 021–030: comparative analysis, causal reasoning and qualified conclusions.
 - 031–040: complex workplace communication and cross-functional leadership.
 - 041–050: public policy, governance and institutional reform.
 - 051–060: economics, sustainability and risk assessment.
