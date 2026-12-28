@@ -66,3 +66,5 @@ A source audit found one repeated exact vocabulary item within the second batch.
 ## Latest inherited CI correction
 
 The next validation attempt confirmed that the B1 source syntax repair worked and passed batches 001–040, but then found an over-escaped lesson-ID regular expression in the 041–050 validator. That validator has now been corrected. A fresh workflow run is needed to confirm this correction and continue through the remaining checks.
+
+The latest B1 041–050 validator review found a second over-escaped pattern in its Arabic-script assertion. Both the ID and Arabic Unicode patterns are now corrected alongside the source syntax repair. The full validation sequence still needs to be rerun.
