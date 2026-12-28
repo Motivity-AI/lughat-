@@ -14,7 +14,7 @@ assert.equal(lessons.length, 10, 'fifth B1 batch must contain exactly ten lesson
 const ids = new Set();
 const examples = new Set();
 for (const lesson of lessons) {
-  assert.match(lesson.id, /^sw-b1-\\d{3}$/);
+  assert.match(lesson.id, /^sw-b1-\d{3}$/);
   assert.ok(!ids.has(lesson.id), 'duplicate lesson ID: ' + lesson.id);
   ids.add(lesson.id);
   assert.ok(typeof lesson.t === 'string' && lesson.t.trim(), lesson.id + ': title missing');
@@ -26,7 +26,7 @@ for (const lesson of lessons) {
     assert.ok(Array.isArray(pair) && pair.length === 2 && pair.every(x => typeof x === 'string' && x.trim()), lesson.id + ': malformed bilingual pair');
   }
   for (const [arabic, swahili] of lesson.s) {
-    assert.match(arabic, /[\\u0600-\\u06FF]/, lesson.id + ': Arabic example missing');
+    assert.match(arabic, /[\u0600-\u06FF]/, lesson.id + ': Arabic example missing');
     assert.match(swahili, /[A-Za-z]/, lesson.id + ': Kiswahili example missing');
     const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!examples.has(key), lesson.id + ': repeated exact Kiswahili example');
