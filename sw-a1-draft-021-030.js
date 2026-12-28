@@ -27,7 +27,7 @@ L(22,'Kazi na taaluma — العمل والمهن',[
 L(23,'Shule na kujifunza — المدرسة والتعلم',[
 ['shule','مدرسة'],['darasa','صف / فصل'],['mwalimu','معلم / معلمة'],['mwanafunzi','طالب / طالبة'],['somo','درس / مادة'],['kalamu','قلم'],['daftari','دفتر'],['kujifunza','التعلم']
 ],[
-['المعلم يكتب على السبورة.','Mwalimu anaandika ubaoni.'],['أدرس في الصف.','Ninasoma darasani.'],['هذا دفتري.','Hili ni daftari langu.'],['أريد تعلم السواحلية.','Ninataka kujifunza Kiswahili.']
+['المعلم يكتب على السبورة.','Mwalimu anaandika ubaoni.'],['أدرس في الصف.','Ninasoma darasani.'],['هذا دفتري.','Hili ni daftari langu.'],['أنهي التمارين مساءً.','Ninamaliza mazoezi jioni.']
 ],[
 ['«Darasa» تعني…',['صف دراسي','قلم','كتاب'],'صف دراسي','Darasa تعني غرفة الصف أو الفصل الدراسي.'],
 ['«Daftari» تعني…',['دفتر','مدرسة','درس'],'دفتر','Daftari هي دفتر للكتابة.'],
@@ -87,7 +87,7 @@ L(28,'Mapendeleo na hisia — التفضيلات والمشاعر',[
 L(29,'Jana na kesho — الحديث البسيط عن الماضي والمستقبل',[
 ['jana','أمس'],['kesho','غداً'],['juzi','أول أمس'],['wiki iliyopita','الأسبوع الماضي'],['wiki ijayo','الأسبوع القادم'],['nilisoma','درست / قرأت'],['nitasoma','سأدرس / سأقرأ'],['nilikwenda','ذهبت']
 ],[
-['درست أمس.','Nilisoma jana.'],['سأدرس غداً.','Nitasoma kesho.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
+['درست أمس.','Nilisoma jana.'],['قرأت كتاباً أول أمس.','Nilisoma kitabu juzi.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
 ],[
 ['في «nilisoma»، السابقة «-li-» تدل على…',['الماضي','المستقبل','النفي'],'الماضي','-li- علامة زمن الماضي في هذا المثال.'],
 ['في «nitasoma»، السابقة «-ta-» تدل على…',['المستقبل','الماضي','الأمر'],'المستقبل','-ta- علامة زمن المستقبل في هذا المثال.'],
