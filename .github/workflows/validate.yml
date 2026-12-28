@@ -48,6 +48,35 @@ jobs:
         run: node scripts/validate-swahili-b1-bundle.mjs
       - name: Audit Kiswahili progression across A1, A2 and B1
         run: node scripts/audit-swahili-level-progression.mjs
+      - name: Validate first Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-001-010.mjs
+      - name: Validate second Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-011-020.mjs
+      - name: Validate third Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-021-030.mjs
+      - name: Validate fourth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-031-040.mjs
+      - name: Validate fifth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-041-050.mjs
+      - name: Validate sixth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-051-060.mjs
+      - name: Validate seventh Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-061-070.mjs
+      - name: Validate eighth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-071-080.mjs
+      - name: Validate ninth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-081-090.mjs
+      # Final Kiswahili B2 draft batch; keep the full progression audit immediately after it.
+      # Progress audit verifies unique lesson IDs, vocabulary, examples and answer integrity across all 100 lessons.
+      - name: Validate tenth Kiswahili B2 draft batch
+        run: node scripts/validate-swahili-b2-batch-091-100.mjs
+      - name: Audit complete Kiswahili B2 progression across all ten batches
+        run: node scripts/validate-swahili-b2-progress.mjs
+      - name: Build combined Kiswahili B2 draft bundle
+        run: node scripts/build-swahili-b2-draft.mjs
+      # Recheck contextual explanations across all 100 B2 lessons in the assembled bundle.
+      - name: Validate combined Kiswahili B2 draft bundle
+        run: node scripts/validate-swahili-b2-bundle.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
