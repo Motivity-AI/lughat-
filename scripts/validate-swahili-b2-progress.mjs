@@ -23,7 +23,7 @@ for (const batch of batches) {
   assert.deepEqual([...lessons].map(x => x.id), Array.from({ length: 10 }, (_, i) => 'sw-b2-' + String(batch.first + i).padStart(3, '0')));
   all.push(...lessons);
 }
-assert.equal(all.length, 70, 'first seven B2 batches must contain 60 lessons');
+assert.equal(all.length, 70, 'first seven B2 batches must contain 70 lessons');
 const ids = new Set();
 const vocabulary = new Set();
 const examples = new Set();
