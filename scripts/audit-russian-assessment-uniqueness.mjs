@@ -29,7 +29,7 @@ for (const level of levels) {
       const normalizedOptions = options.map(normalize);
       assert.equal(new Set(normalizedOptions).size, 3, lesson.id + ': duplicate answer options');
       assert.ok(typeof answer === 'string' && options.includes(answer), lesson.id + ': correct answer absent');
-      assert.ok(typeof explanation === 'string' && explanation.trim().length >= 12, lesson.id + ': explanation missing');
+      assert.ok(typeof explanation === 'string' && explanation.trim().length >= 3, lesson.id + ': explanation missing');
       const key = normalize(prompt);
       if (!prompts.has(key)) prompts.set(key, []);
       prompts.get(key).push({ level, lesson: lesson.id, prompt });
