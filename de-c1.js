@@ -1003,10 +1003,10 @@ L(64, 'Fachsprache Wirtschaft', [
   ['der Umsatz', 'المبيعات'], ['der Gewinn', 'الربح'], ['der Verlust', 'الخسارة'], ['die Bilanz', 'الميزانية'],
   ['die Aktie', 'السهم'], ['der Kredit', 'القرض'], ['die Investition', 'الاستثمار'], ['der Zins', 'الفائدة']
 ], [
-  ['المبيعات ارتفعت.', 'Der Umsatz ist gestiegen.'],
-  ['الربح كبير.', 'Der Gewinn ist groß.'],
-  ['الخسارة صغيرة.', 'Der Verlust ist klein.'],
-  ['القرض مهم.', 'Der Kredit ist wichtig.']
+  ['المبيعات ارتفعت.', 'Die Umsätze haben sich im letzten Quartal deutlich erhöht.'],
+  ['الربح كبير.', 'Der Gewinn übertraf die ursprüngliche Prognose.'],
+  ['الخسارة صغيرة.', 'Der Verlust wurde durch Rücklagen ausgeglichen.'],
+  ['القرض مهم.', 'Die Bank genehmigte den Kredit nach einer gründlichen Prüfung.']
 ], [
   ['Der ___ ist gestiegen.', ['Umsatz', 'Gewinn', 'Verlust'], 'Umsatz', 'المبيعات.'],
   ['Der ___ ist groß.', ['Gewinn', 'Verlust', 'Zins'], 'Gewinn', 'الربح.'],
@@ -1018,8 +1018,8 @@ L(65, 'Fachsprache Recht', [
   ['das Gesetz', 'القانون'], ['die Vorschrift', 'اللائحة'], ['der Paragraph', 'المادة'], ['der Vertrag', 'العقد'],
   ['die Klausel', 'البند'], ['die Haftung', 'المسؤولية'], ['der Anspruch', 'الحق'], ['die Frist', 'الموعد']
 ], [
-  ['القانون واضح.', 'Das Gesetz ist klar.'],
-  ['اللائحة مهمة.', 'Die Vorschrift ist wichtig.'],
+  ['القانون واضح.', 'Das Gesetz trat nach der Veröffentlichung im Amtsblatt in Kraft.'],
+  ['اللائحة مهمة.', 'Die Vorschrift gilt für sämtliche zugelassenen Betriebe.'],
   ['العقد ملزم.', 'Der Vertrag ist bindend.'],
   ['الحق مهم.', 'Der Anspruch ist wichtig.']
 ], [
@@ -1033,8 +1033,8 @@ L(66, 'Fachsprache Medizin', [
   ['die Diagnose', 'التشخيص'], ['die Therapie', 'العلاج'], ['das Symptom', 'العَرَض'], ['die Krankheit', 'المرض'],
   ['die Behandlung', 'العلاج'], ['die Prognose', 'الإنذار'], ['die Prävention', 'الوقاية'], ['die Untersuchung', 'الفحص']
 ], [
-  ['التشخيص مبكر.', 'Die Diagnose ist früh.'],
-  ['العلاج فعال.', 'Die Therapie ist wirksam.'],
+  ['التشخيص مبكر.', 'Nach mehreren Untersuchungen bestätigte das Labor die Diagnose.'],
+  ['العلاج فعال.', 'Die Therapie wird regelmäßig an den Verlauf angepasst.'],
   ['الأعراض خطيرة.', 'Die Symptome sind ernst.'],
   ['الفحص ضروري.', 'Die Untersuchung ist notwendig.']
 ], [
@@ -1048,8 +1048,8 @@ L(67, 'Fachsprache Technik', [
   ['das Verfahren', 'الإجراء'], ['die Anlage', 'المحطة'], ['das System', 'النظام'], ['die Schnittstelle', 'الواجهة'],
   ['die Komponente', 'المكون'], ['die Funktion', 'الوظيفة'], ['die Leistung', 'الأداء'], ['die Wartung', 'الصيانة']
 ], [
-  ['الإجراء فعال.', 'Das Verfahren ist effektiv.'],
-  ['المحطة كبيرة.', 'Die Anlage ist groß.'],
+  ['الإجراء فعال.', 'Das Verfahren reduziert den Zeitaufwand bei der Bearbeitung.'],
+  ['المحطة كبيرة.', 'Die Anlage wird jährlich technisch überprüft.'],
   ['النظام معقد.', 'Das System ist komplex.'],
   ['الصيانة ضرورية.', 'Die Wartung ist notwendig.']
 ], [
@@ -1063,9 +1063,9 @@ L(68, 'Fachsprache Umwelt', [
   ['die Nachhaltigkeit', 'الاستدامة'], ['der Klimawandel', 'تغير المناخ'], ['die Emission', 'الانبعاث'], ['die Ressource', 'المورد'],
   ['der Umweltschutz', 'حماية البيئة'], ['die Artenvielfalt', 'التنوع الحيوي'], ['der Fußabdruck', 'البصمة'], ['die Energie', 'الطاقة']
 ], [
-  ['الاستدامة مهمة.', 'Die Nachhaltigkeit ist wichtig.'],
-  ['تغير المناخ مشكلة.', 'Der Klimawandel ist ein Problem.'],
-  ['حماية البيئة ضرورية.', 'Der Umweltschutz ist notwendig.'],
+  ['الاستدامة مهمة.', 'Kommunen berücksichtigen Nachhaltigkeit bei langfristigen Bauvorhaben.'],
+  ['تغير المناخ مشكلة.', 'Der Klimawandel beeinflusst bereits regionale Wasserreserven.'],
+  ['حماية البيئة ضرورية.', 'Wirksamer Umweltschutz setzt verbindliche Standards voraus.'],
   ['الطاقة مهمة.', 'Die Energie ist wichtig.']
 ], [
   ['Die ___ ist wichtig.', ['Nachhaltigkeit', 'Emission', 'Energie'], 'Nachhaltigkeit', 'الاستدامة.'],
@@ -1078,8 +1078,8 @@ L(69, 'Fachsprache Informatik', [
   ['die Software', 'البرمجيات'], ['die Hardware', 'العتاد'], ['die Datenbank', 'قاعدة البيانات'], ['der Algorithmus', 'الخوارزمية'],
   ['die Schnittstelle', 'الواجهة'], ['das Netzwerk', 'الشبكة'], ['die Sicherheit', 'الأمن'], ['die Verschlüsselung', 'التشفير']
 ], [
-  ['البرمجيات مهمة.', 'Die Software ist wichtig.'],
-  ['الخوارزمية تحلل البيانات.', 'Der Algorithmus analysiert die Daten.'],
+  ['البرمجيات مهمة.', 'Die Software verarbeitet vertrauliche Informationen nach festgelegten Regeln.'],
+  ['الخوارزمية تحلل البيانات.', 'Der Algorithmus erkennt ungewöhnliche Muster in großen Datenmengen.'],
   ['الشبكة آمنة.', 'Das Netzwerk ist sicher.'],
   ['التشفير ضروري.', 'Die Verschlüsselung ist notwendig.']
 ], [
@@ -1093,8 +1093,8 @@ L(70, 'Fachsprache Pädagogik', [
   ['die Didaktik', 'التربية العامة'], ['die Methodik', 'المنهجية'], ['der Lehrplan', 'المنهج'], ['die Kompetenz', 'الكفاءة'],
   ['die Evaluation', 'التقييم'], ['die Motivation', 'التحفيز'], ['das Curriculum', 'المقرر'], ['die Prüfung', 'الاختبار']
 ], [
-  ['التربية العامة مهمة.', 'Die Didaktik ist wichtig.'],
-  ['المنهج صعب.', 'Der Lehrplan ist schwierig.'],
+  ['التربية العامة مهمة.', 'Die Didaktik untersucht, wie Lerninhalte verständlich vermittelt werden.'],
+  ['المنهج صعب.', 'Der Lehrplan verbindet theoretische Grundlagen mit praktischen Projekten.'],
   ['التقييم ضروري.', 'Die Evaluation ist notwendig.'],
   ['التحفيز مهم.', 'Die Motivation ist wichtig.']
 ], [
