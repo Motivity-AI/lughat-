@@ -67,7 +67,7 @@ L(76,'Familia na mahusiano — العائلة والعلاقات',[
 L(77,'Mahali na majengo — الأماكن والمباني',[
 ['jengo','مبنى'],['ghorofa','طابق / مبنى سكني'],['ngazi','درج'],['lifti','مصعد'],['mlango','باب'],['ufunguo','مفتاح'],['paa','سقف'],['ukuta','جدار']
 ],[
-['المفتاح على الطاولة.','Ufunguo uko mezani.'],['المصعد هنا.','Lifti iko hapa.'],['افتح الباب من فضلك.','Fungua mlango tafadhali.'],['الغرفة في الطابق الثاني.','Chumba kiko ghorofa ya pili.']
+['المفتاح على الطاولة.','Ufunguo uko mezani.'],['المصعد هنا.','Lifti iko hapa.'],['أغلق النافذة من فضلك.','Funga dirisha tafadhali.'],['الغرفة في الطابق الثاني.','Chumba kiko ghorofa ya pili.']
 ],[
 ['«Ufunguo» تعني…',['مفتاح','باب','جدار'],'مفتاح','Ufunguo هو المفتاح.'],
 ['«Ngazi» تعني…',['درج','مصعد','سقف'],'درج','Ngazi تعني الدرج أو السلالم.'],
@@ -87,7 +87,7 @@ L(78,'Safari: maandalizi — الاستعداد للسفر',[
 L(79,'Hisia na maoni — المشاعر والآراء',[
 ['furahi','افرح'],['huzuni','حزن'],['hasira','غضب'],['ogopa','خف'],['penda','أحب'],['chukia','أكره'],['fikiri','فكّر'],['amini','اعتقد / آمن']
 ],[
-['أنا سعيد اليوم.','Nina furaha leo.'],['لا تخف.','Usiogope.'],['أحب هذا الكتاب.','Ninapenda kitabu hiki.'],['أعتقد أن هذا جيد.','Nafikiri hii ni nzuri.']
+['أشعر بالنشاط اليوم.','Ninajisikia mwenye nguvu leo.'],['لا تخف.','Usiogope.'],['أحب هذا الكتاب.','Ninapenda kitabu hiki.'],['أعتقد أن هذا جيد.','Nafikiri hii ni nzuri.']
 ],[
 ['«Huzuni» تعني…',['حزن','فرح','غضب'],'حزن','Huzuni تعني الحزن.'],
 ['«Ogopa» تعني…',['خف','افرح','أحب'],'خف','Ogopa فعل بمعنى خف أو اشعر بالخوف.'],
