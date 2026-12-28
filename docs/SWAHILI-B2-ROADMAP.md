@@ -88,9 +88,23 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 50 lessons, 400 vocabulary pairs, 200 bilingual examples, 200 explained checks.
 
+### Batch 051–060 — 60% drafted
+
+51. Analysing economic cycles, inflation, employment and market trends.
+52. Comparing costs, social benefits, present value and investment options.
+53. Understanding supply-chain resilience, lead times and supplier concentration.
+54. Measuring business sustainability, energy efficiency and waste reduction.
+55. Evaluating energy investments through lifecycle costs and reliability.
+56. Assessing environmental policy, pollution costs and ecosystem restoration.
+57. Applying circular-economy principles to repair, reuse and material recovery.
+58. Measuring community resilience, food security and continuity of essential services.
+59. Analysing cash flow, liquidity, interest-rate and currency risks.
+60. Integrating inclusive growth, environmental goals and a just transition.
+
+**Cumulative structural inventory:** 60 lessons, 480 vocabulary pairs, 240 bilingual examples, 240 explained checks.
+
 ## Remaining batches
 
-- 051–060: economics, sustainability and risk assessment.
 - 061–070: research interpretation, evidence quality and statistical caution.
 - 071–080: cultural discourse, identity and ethical dilemmas.
 - 081–090: negotiation strategy, mediation and international cooperation.
@@ -122,3 +136,7 @@ The first CI run containing batch 031–040 passed B2 batches 001–030 and all 
 ## Five-batch exact-repetition audit
 
 A source audit across B2 batches 001–050 found 50 lessons, 400 vocabulary pairs, 200 bilingual examples and 200 checks. Two repeated exact vocabulary items were corrected in lesson 043. The resulting audit found no exact repeated Kiswahili vocabulary items and no exact repeated Kiswahili example sentences across the five batches. This does not establish semantic uniqueness or linguistic/CEFR correctness; specialist editorial review remains required.
+
+## Six-batch exact-repetition audit
+
+The direct source audit across batches 001–060 now covers 60 lessons, 480 vocabulary pairs and 240 bilingual examples. It found no exact repeated Kiswahili vocabulary items and no exact repeated Kiswahili example sentences across the six batches. This remains a structural exact-match check, not semantic review or proof of linguistic accuracy.
