@@ -1,5 +1,11 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Combined draft bundle and whole-level checks — 28 December 2026
+
+All ten B1 lesson batches (001–100) have now been assembled into `sw-b1-draft.js`. The assembly is reproducible through `scripts/build-swahili-b1-draft.mjs`, which wraps each batch in an isolated scope to avoid top-level declaration collisions. `scripts/validate-swahili-b1-bundle.mjs` checks JavaScript syntax, all 100 sequential lesson IDs, 8 vocabulary pairs, 4 bilingual examples, and 4 explained checks per lesson, plus the whole-level totals (800 vocabulary items, 400 examples, 400 checks). Exact repeated Kiswahili examples across batches are reported for editorial review.
+
+The workflow now rebuilds the bundle from the ten source batches and validates the combined result. This is an automated structural check, not proof of linguistic accuracy, CEFR alignment, cultural suitability, or device speech quality. The bundle remains a draft and has not been added to the active learner catalogue.
+
 ## Tenth batch progress — 28 December 2026
 
 The tenth and final authored batch, `sw-b1-draft-091-100.js`, adds lessons on regional cooperation, emergency planning, public-service quality, communication during organizational change, energy use, information management, intercultural communication, policy evaluation, accountable leadership, and consolidating learning into next steps.
