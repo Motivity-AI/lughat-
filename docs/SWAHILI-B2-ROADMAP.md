@@ -1,6 +1,6 @@
 # Kiswahili B2 — Draft Roadmap
 
-**Status:** draft authoring; 80 of 100 lessons drafted; not registered as an available learner level.  
+**Status:** draft authoring; 90 of 100 lessons drafted; not registered as an available learner level.  
 **Branch:** `feat/swahili-b2-draft-001-010`
 
 ## Lesson contract
@@ -134,9 +134,23 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 80 lessons, 640 vocabulary pairs, 320 bilingual examples, 320 explained checks.
 
-## Remaining batches
+### Batch 081–090 — 90% drafted
 
-- 081–090: negotiation strategy, mediation and international cooperation.
+81. Strategic negotiation preparation, interests and alternatives.
+82. Building balanced agreements and testing practical solutions.
+83. Mediation, impartiality, confidentiality and voluntary participation.
+84. Managing difficult conversations, tension and respectful dialogue.
+85. Multilateral cooperation, institutional roles and policy coordination.
+86. Diplomacy, official communication and confidence-building measures.
+87. Resource allocation, shared access and sustainable arrangements.
+88. Monitoring agreements through indicators, evidence and corrective action.
+89. Responding to negotiation deadlock and restarting dialogue.
+90. Drafting international agreements, legal review and entry into force.
+
+**Cumulative structural inventory:** 90 lessons, 720 vocabulary pairs, 360 bilingual examples, 360 explained checks.
+
+## Remaining batch
+
 - 091–100: synthesis, presentations, proposals and independent B2 performance.
 
 
@@ -178,3 +192,8 @@ The seventh batch adds 10 lessons, 80 vocabulary pairs, 40 contextual examples a
 ## Eight-batch source audit — 28 December 2026
 
 Batch 071–080 adds 10 lessons, 80 vocabulary pairs, 40 contextual examples and 40 explained checks on cultural discourse, identity and ethical decision-making. A new batch validator checks lesson structure, answer-option integrity, Arabic explanations and within-batch exact repetitions. The cross-batch progression validator and CI workflow now include batches 001–080. The complete cross-batch run is pending; exact-match checks do not replace native-speaker review or CEFR assessment.
+
+
+## Nine-batch source audit — 28 December 2026
+
+Batch 081–090 adds 10 lessons on strategic negotiation, agreement design, mediation, diplomacy, international cooperation, resource allocation, implementation monitoring and agreement drafting. A dedicated validator and the CI workflow now include the ninth batch. A direct exact-match audit across batches 001–090 found 90 lessons, 720 unique vocabulary pairs and 360 unique bilingual examples after removing repeated terms in lessons 075, 076, 078, 081, 084, 085 and 088. This does not replace linguistic review by a qualified Kiswahili editor or CEFR assessment. The full cross-batch CI rerun is pending.
