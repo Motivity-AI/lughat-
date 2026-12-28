@@ -1,5 +1,13 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Fifth batch progress — 28 December 2026
+
+The fifth batch, `sw-b1-draft-041-050.js`, adds lessons on cultural traditions, community events, intercultural differences, local heritage, civic participation, generational change, inclusion, media responsibility, community mediation, and evaluating social change.
+
+Across batches 001–050, the draft now contains 50 lessons, 400 vocabulary items, 200 bilingual examples, and 200 explained checks. A dedicated validator for lessons 041–050 has been added and wired into `.github/workflows/validate.yml`. The new validator checks syntax, lesson IDs, per-lesson counts, bilingual pair shape and language order, duplicate vocabulary within each lesson, exact repeated examples within the batch, and quiz answer consistency.
+
+The latest pull-request head is the workflow commit, but no GitHub Actions run is currently returned for that exact head. Therefore this is recorded as authored and validator-wired, not CI-passed. The complete B1 level remains partial, hidden from learners, and pending qualified Kiswahili editorial review.
+
 ## Fourth batch progress — 28 December 2026
 
 The fourth batch, `sw-b1-draft-031-040.js`, adds lessons on weather and climate, energy use, contracts, product quality, confidential information, education challenges, sustainable tourism, business growth, relocation, and evidence-based decisions.
