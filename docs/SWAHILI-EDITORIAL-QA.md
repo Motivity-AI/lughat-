@@ -16,6 +16,18 @@ These are review flags, not automatic errors. Planned recycling may be pedagogic
 
 The A1 validator now fails if any exact Kiswahili example sentence is repeated within its 100-lesson draft, using case-insensitive comparison and whitespace normalization. The A2 validator's editorial scan whitespace normalization was corrected so repeated-space variants are compared consistently across A1 and A2. These checks catch exact-text regressions; they do not replace a human linguistic review.
 
+## Vocabulary recycling audit — 28 December 2026
+
+The successful course-validation workflow reported 198 repeated Kiswahili vocabulary terms within A1 and 283 repeated terms across the combined A1/A2 scan. These are **term-occurrence overlap signals**, not 198 or 283 erroneous lessons. The sample includes essential beginner expressions such as `hujambo`, `asante`, `karibu`, `tafadhali`, pronouns, numbers, and `mwalimu`, which can reasonably recur in greetings, introductions, classroom language, and spaced review.
+
+Editorial decision:
+- Do not mechanically delete repeated high-frequency words; that would weaken useful retrieval practice and create unnatural lesson vocabulary.
+- Review each repeated term in context: confirm it is intentionally recycled, appears in a new communicative task or review cycle, and does not displace new level-appropriate vocabulary.
+- Flag accidental same-lesson repetition separately; the structural validators already reject duplicate vocabulary within a lesson.
+- Before publication, a Kiswahili editor should review frequency, level progression, natural collocations, and whether A2 adds new meaning/use rather than simply repeating A1.
+
+The current validator reports aggregate overlap and a small sample. It does not yet classify intentional recycling, measure distribution across lessons, or assess semantic progression.
+
 ## Native-speaker review required
 
 For every lesson, a qualified Kiswahili reviewer should verify:
