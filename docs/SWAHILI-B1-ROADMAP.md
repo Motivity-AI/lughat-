@@ -4,7 +4,7 @@
 
 The first authoring batch now exists as `sw-b1-draft-001-010.js` with ten draft lessons covering opinion and justification, causes and outcomes, event sequencing, comparing options, problem-solving dialogue, describing experience, summarising information, meetings, respectful disagreement, and work email.
 
-Current batch totals: 10 lessons, 80 vocabulary items, 40 bilingual examples, and 40 explained checks. A dedicated structural validator is wired into the repository validation workflow.
+Current batch totals: 10 lessons, 80 vocabulary items, 40 bilingual examples, and 40 explained checks. A dedicated structural validator is wired into the repository validation workflow. The batch was syntax-checked and its lesson counts, IDs, vocabulary uniqueness, bilingual examples, and quiz-answer contracts were inspected directly; the most recent GitHub Actions validation run predates this B1 addition, so a fresh CI pass is still pending.
 
 **This is only 10% of the planned B1 level.** Batches 011–100 do not yet exist. The batch is not registered in the learner catalogue and must remain hidden. Its Kiswahili phrasing still needs qualified editorial review; structural validation is not linguistic approval.
 
