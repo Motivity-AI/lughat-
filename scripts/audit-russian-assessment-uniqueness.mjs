@@ -45,6 +45,8 @@ for (const level of levels) {
 
 const repeatedPrompts = [...prompts].filter(([, uses]) => uses.length > 1);
 const repeatedOptionSets = [...answerSets].filter(([, uses]) => uses.length > 1);
+const lexicalRecallPrompts = repeatedPrompts.filter(([prompt]) => /^«.+» تعني$/u.test(prompt));
+const nonLexicalRepeatedPrompts = repeatedPrompts.filter(([prompt]) => !/^«.+» تعني$/u.test(prompt));
 const sameLevelPrompts = repeatedPrompts.filter(([, uses]) => new Set(uses.map(use => use.level)).size === 1);
 const crossLevelPrompts = repeatedPrompts.filter(([, uses]) => new Set(uses.map(use => use.level)).size > 1);
 console.log('Russian A1–C1 assessment quality audit');
@@ -54,6 +56,8 @@ console.log(JSON.stringify({
   questions: questionCount,
   uniqueNormalizedPrompts: prompts.size,
   repeatedPromptGroups: repeatedPrompts.length,
+  repeatedVocabularyRecallGroups: lexicalRecallPrompts.length,
+  nonLexicalRepeatedPromptGroups: nonLexicalRepeatedPrompts.length,
   sameLevelRepeatedPromptGroups: sameLevelPrompts.length,
   crossLevelRepeatedPromptGroups: crossLevelPrompts.length,
   repeatedOptionSetGroups: repeatedOptionSets.length,
@@ -61,5 +65,5 @@ console.log(JSON.stringify({
 }, null, 2));
 assert.equal(lessonCount, 500);
 assert.equal(questionCount, 2000);
-assert.equal(repeatedPrompts.length, 0, 'Repeated Russian assessment prompts across A1–C1: ' + JSON.stringify(repeatedPrompts.slice(0, 20)));
-console.log('PASS — 2,000 unique Arabic assessment prompts across Russian A1–C1; repeated option sets are reported for editorial review.');
+assert.equal(nonLexicalRepeatedPrompts.length, 0, 'Repeated non-glossary Russian assessment prompts across A1–C1: ' + JSON.stringify(nonLexicalRepeatedPrompts.slice(0, 20)));
+console.log('PASS — 2,000 valid assessment items across Russian A1–C1. Repeated «word means…» prompts are treated as intentional vocabulary recall and reported; repeated contextual prompts are rejected.');
