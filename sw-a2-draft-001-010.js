@@ -82,7 +82,7 @@ L(8,'Kazi za kila siku — مسؤوليات العمل اليومية',[
 ['متى اجتماع الفريق؟',['صباحاً','مساءً','غداً فقط'],'صباحاً','asubuhi تعني صباحاً.']
 ]),
 L(9,'Jamii na mazingira — المجتمع والبيئة',[
-['mazingira','بيئة'],['taka','نفايات'],['kusafisha','ينظف'],['kuhifadhi','يحافظ على'],['rasilimali','موارد'],['jirani','جار'],['kuj volontia','يتطوع'],['kampeni','حملة']
+['mazingira','بيئة'],['taka','نفايات'],['kusafisha','ينظف'],['kuhifadhi','يحافظ على'],['rasilimali','موارد'],['jirani','جار'],['kujitolea','يتطوع'],['kampeni','حملة']
 ],[
 ['يجب أن نحافظ على البيئة.','Tunapaswa kuhifadhi mazingira.'],['ينظف الجيران الشارع معاً.','Majirani wanasafisha barabara pamoja.'],['لا ترمِ النفايات هنا.','Usitupe taka hapa.'],['نشارك في حملة تنظيف.','Tunashiriki katika kampeni ya usafi.']
 ],[
