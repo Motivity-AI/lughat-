@@ -31,7 +31,7 @@ for (const lesson of lessons) {
   for (const [question, options, answer, explanation] of lesson.c) {
     assert.ok(question.trim()); assert.equal(options.length, 3);
     assert.equal(new Set(options).size, 3); assert.ok(options.includes(answer));
-    assert.ok(explanation.trim().length >= 30);
+    assert.ok(explanation.trim().length >= 30); assert.match(explanation, /[\\u0600-\\u06FF]/, lesson.id + ': explanation must include Arabic guidance');
   }
   vocabularyCount += lesson.w.length; exampleCount += lesson.s.length; checkCount += lesson.c.length;
 }
