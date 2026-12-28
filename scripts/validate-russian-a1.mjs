@@ -21,7 +21,7 @@ for(const [i,lesson] of lessons.entries()){
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
 console.log('PASS — Russian A1 foundation: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
-console.log('DRAFT — A1 has 100 lessons; native-speaker review and A2–C1 development remain required before publication.');
+console.log('BETA — A1–C1 each contain 100 lessons; native-speaker editorial and pronunciation review remain required before full release.');
 
 // The letter Ё is a stressed vowel letter; its realization depends on position.
 const alphabetLesson = lessons.find(lesson => lesson.id === 'ru-a1-002');
