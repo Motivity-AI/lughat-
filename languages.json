@@ -161,6 +161,30 @@
       },
       "releaseStage": "beta",
       "editorialNote": "All five CEFR levels have 100-lesson structural validation and runtime catalogue integration; native-speaker editorial and pronunciation review remain required before a full release."
+    },
+    {
+      "code": "sw",
+      "name": "Swahili",
+      "nativeName": "Kiswahili",
+      "speechLocale": "sw-KE",
+      "direction": "ltr",
+      "status": "available",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "courseFiles": {
+        "A1": "sw-a1.js",
+        "A2": "sw-a2.js",
+        "B1": "sw-b1.js",
+        "B2": "sw-b2.js",
+        "C1": "sw-c1.js"
+      },
+      "releaseStage": "beta",
+      "editorialNote": "All five CEFR levels have 100-lesson runtime bundles and structural, placement and speech-locale integration checks. Native-speaker editorial and device pronunciation review remain recommended; speech voice availability depends on the device."
     }
   ],
   "courseContract": {

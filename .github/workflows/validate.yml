@@ -76,6 +76,8 @@ jobs:
         run: node scripts/validate-swahili-c1-batch-091-100.mjs
       - name: Audit Kiswahili C1 progression and cross-batch repetition
         run: node scripts/audit-swahili-c1-cross-batch.mjs
+      - name: Validate Kiswahili learner runtime, placement and speech locale
+        run: node scripts/validate-swahili-runtime.mjs
       - name: Validate Turkish A1 course
         run: node scripts/validate-turkish-a1.mjs
       - name: Validate Turkish A2 course
