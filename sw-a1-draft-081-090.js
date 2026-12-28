@@ -31,7 +31,7 @@ window.LESSONS_A1.push(
   L(84,'Saa na miadi — الوقت والمواعيد',[
     ['saa','ساعة/وقت'],['dakika','دقيقة'],['nusu saa','نصف ساعة'],['mapema','مبكراً'],
     ['baadaye','لاحقاً'],['sasa','الآن'],['miadi','موعد'],['chelewa','تأخر']
-  ],[["لدي موعد الساعة الثانية.","Nina miadi saa mbili."],["وصلت مبكراً.","Nimefika mapema."],["خذ استراحة قصيرة.","Pumzika kwa muda mfupi."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
+  ],[["سنلتقي بعد العمل.","Tutakutana baada ya kazi."],["وصلت مبكراً.","Nimefika mapema."],["خذ استراحة قصيرة.","Pumzika kwa muda mfupi."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
     ['ما معنى sasa؟',['الآن','لاحقاً','مبكراً'],'الآن','sasa تعني الآن.'],
     ['كيف نقول «دقيقة»؟',['dakika','saa','miadi'],'dakika','dakika تعني دقيقة.'],
     ['ما معنى baadaye؟',['لاحقاً','الآن','تأخر'],'لاحقاً','baadaye تعني لاحقاً.'],
