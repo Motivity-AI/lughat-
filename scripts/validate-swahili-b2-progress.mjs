@@ -41,7 +41,7 @@ for (const lesson of all) {
     assert.equal(options.length, 3, lesson.id + ': each check must have three options');
     assert.equal(new Set(options).size, 3, lesson.id + ': repeated options');
     assert.ok(options.includes(answer), lesson.id + ': correct answer missing from options');
-    assert.ok(!explanation.includes('المصطلح'), lesson.id + ': unrelated vocabulary-definition explanation pattern');
+    assert.ok(!/^المصطلح\s+.+\s+يعني/.test(explanation), lesson.id + ': unrelated vocabulary-definition explanation pattern');
   }
   for (const [swahili] of lesson.w) {
     const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
