@@ -1,5 +1,13 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## Final batch structural repair and A1–B1 progression audit — 28 December 2026
+
+The latest cross-level audit exposed a malformed array boundary in the final B1 source batch. Lessons 091–100 have been rebuilt as clean lesson objects, each with 8 Kiswahili–Arabic vocabulary pairs, 4 Arabic–Kiswahili examples, and 4 explained checks. The combined `sw-b1-draft.js` bundle was regenerated from all ten batches. Validators for B1 batches 041–090 had an incorrectly escaped whitespace-normalization pattern; this has been corrected, and the final-batch validator's stale partial-draft message was replaced.
+
+A fresh source audit confirms 100 lessons per level for A1, A2 and B1 (2,400 vocabulary pairs, 1,200 examples and 1,200 checks in total). It found no exact repeated Kiswahili example sentence across the three levels. Exact vocabulary recycling is reported for editorial review rather than automatically rejected, because a later level may reuse a high-frequency term in a more demanding collocation or context. The check is wired through `scripts/audit-swahili-level-progression.mjs`.
+
+The audit is structural and exact-text based. It does not establish idiomaticity, grammatical correctness, semantic non-repetition, CEFR alignment or cultural suitability. Native-speaker review remains mandatory. B1 remains hidden and the overall Kiswahili language remains planned until A1–C1, integration, specialist review and real-device speech QA are complete.
+
 ## Whole-level example audit — 28 December 2026
 
 A source-level audit across all ten B1 batches found one repeated Kiswahili sentence between the community-health and public-health lessons. The wording in the later batch was revised. The audit also found that the final batch's example arrays had inconsistent counts and repeated entries. Lessons 091–100 were normalized to exactly four Arabic–Kiswahili examples each, and the combined bundle was rebuilt.
