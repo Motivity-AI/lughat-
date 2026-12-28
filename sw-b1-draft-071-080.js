@@ -4,7 +4,7 @@ window.LESSONS_B1.push(
 L(71,'Kushiriki katika huduma za afya — المشاركة في الخدمات الصحية',[
 ['huduma za afya','الخدمات الصحية'],['kinga ya magonjwa','الوقاية من الأمراض'],['uchunguzi wa kawaida','فحص دوري'],['ushauri wa daktari','نصيحة الطبيب'],['chanjo zinazopendekezwa','التطعيمات الموصى بها'],['dalili za awali','أعراض مبكرة'],['kituo cha afya','مركز صحي'],['elimu ya afya','التثقيف الصحي']
 ],[
-['تساعد الفحوصات الدورية على اكتشاف بعض المشكلات الصحية مبكراً.','Uchunguzi wa kawaida husaidia kugundua baadhi ya matatizo ya afya mapema.'],
+['يساعد الفحص الصحي المنتظم على اكتشاف المشكلات في مراحل مبكرة.','Uchunguzi wa afya wa mara kwa mara husaidia kutambua matatizo mapema.'],
 ['ينبغي طلب نصيحة الطبيب عند ظهور أعراض غير معتادة.','Ni muhimu kutafuta ushauri wa daktari dalili zisizo za kawaida zinapoonekana.'],
 ['يسهم التثقيف الصحي في الوقاية من الأمراض داخل المجتمع.','Elimu ya afya huchangia kinga ya magonjwa katika jamii.'],
 ['يقدم المركز الصحي معلومات عن التطعيمات الموصى بها.','Kituo cha afya hutoa taarifa kuhusu chanjo zinazopendekezwa.']
