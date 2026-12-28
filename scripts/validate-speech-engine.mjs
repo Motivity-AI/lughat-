@@ -68,7 +68,13 @@ assert.equal(engine.selectVoice('ru').lang, 'ru-RU');
 const russian = engine.createUtterance('Здравствуйте! Как дела?', 'ru', engine.selectVoice('ru'), 0.82);
 assert.equal(russian.lang, 'ru-RU');
 assert.equal(russian.voice.lang, 'ru-RU');
+
 assert.equal(russian.rate, 0.82);
+const russianSafeFallback = engine.createUtterance('Привет!', 'ru', { name: 'English Voice', lang: 'en-US' }, 2);
+assert.equal(russianSafeFallback.lang, 'ru-RU', 'a saved English voice must never change Russian speech locale');
+assert.equal(russianSafeFallback.voice, null, 'Russian speech must not attach a voice from another language');
+assert.equal(russianSafeFallback.rate, 1.15, 'Russian speech rate must remain within the supported range');
+
 
 assert.deepEqual(Array.from(engine.listVoices('sw'), v => v.lang), ['sw-KE']);
 assert.equal(engine.selectVoice('sw').lang, 'sw-KE');
