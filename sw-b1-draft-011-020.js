@@ -4,7 +4,7 @@ window.LESSONS_B1.push(
 L(11,'Kubadilisha mipango ya safari — تغيير خطط السفر',[
 ['kuchelewa kwa safari','تأخر الرحلة'],['tiketi ya kurudi','تذكرة العودة'],['nafasi iliyopo','المقعد/المكان المتاح'],['kuhairisha safari','تأجيل الرحلة'],['ratiba mpya','جدول جديد'],['kituo cha basi','محطة الحافلات'],['abiria','راكب'],['gharama ya ziada','تكلفة إضافية']
 ],[
-['Kwa sababu ya mvua, safari yetu imechelewa kwa saa mbili.','بسبب المطر، تأخرت رحلتنا ساعتين.'],
+['بسبب المطر، تأخرت رحلتنا ساعتين.','Kwa sababu ya mvua, safari yetu imechelewa kwa saa mbili.'],
 ['Ningependa kubadilisha tiketi yangu ya kurudi.','أود تغيير تذكرة عودتي.'],
 ['Je, kuna nafasi iliyopo kwenye basi linaloondoka jioni?','هل يوجد مقعد متاح في الحافلة التي تغادر مساءً؟'],
 ['Tafadhali nijulishe ikiwa kubadilisha tarehe kutakuwa na gharama ya ziada.','يرجى إخباري إن كان تغيير التاريخ سيترتب عليه تكلفة إضافية.']
@@ -129,6 +129,6 @@ L(20,'Kuzungumzia mipango ya baadaye — الحديث عن الخطط المست
 ['ما معنى endapo؟',['إذا/في حال','رغم ذلك','في الماضي'],'إذا/في حال','endapo تُستخدم لتقديم شرط أو احتمال.'],
 ['ما الشرط لإكمال العمل في الوقت المحدد؟',['الاستعداد مبكراً','تغيير الفريق يومياً','إلغاء الخطة'],'الاستعداد مبكراً','mradi tu tujiandae mapema تعني بشرط أن نستعد مبكراً.'],
 ['متى يأمل المتحدث تحقيق هدفه؟',['قبل نهاية العام','بعد خمس سنوات','الأسبوع الماضي'],'قبل نهاية العام','kabla ya mwisho wa mwaka تعني قبل نهاية العام.'],
-['ماذا تريد المجموعة أن تفعل بالخطة؟',['توسيعها في السنوات القادمة','إيقافها فوراً','استبدالها بخطة قديمة'],'توسيعها في السنوات القادمة','kupana mpango تعني توسيع الخطة.']
+['ماذا تريد المجموعة أن تفعل بالخطة؟',['توسيعها في السنوات القادمة','إيقافها فوراً','استبدالها بخطة قديمة'],'توسيعها في السنوات القادمة','kupanua mpango تعني توسيع الخطة.']
 ])
 );
