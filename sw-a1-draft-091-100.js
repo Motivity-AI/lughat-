@@ -30,7 +30,7 @@ window.LESSONS_A1.push(
     ['karatasi','ورقة'],['kalamu','قلم'],['andika','اكتب'],['soma','اقرأ']
   ],[
     ['أكتب رسالة إلكترونية.','Ninaandika barua pepe.'],['الحاسوب على المكتب.','Kompyuta iko ofisini.'],
-    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['هاتفي جديد.','Simu yangu ni mpya.']
+    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['بطارية هاتفي ممتلئة.','Betri ya simu yangu imejaa.']
   ],[
     ['ما معنى ofisi؟',['مكتب','هاتف','ورقة'],'مكتب','ofisi تعني مكتباً.'],
     ['كيف نقول «قلم»؟',['kalamu','karatasi','kompyuta'],'kalamu','kalamu تعني قلم.'],
