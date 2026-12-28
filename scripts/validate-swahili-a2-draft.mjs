@@ -39,5 +39,43 @@ for (const file of files) {
 }
 assert.equal(total,100); assert.equal(vocab,800); assert.equal(examples,400); assert.equal(checks,400);
 assert.deepEqual([...ids].sort(), Array.from({length:100}, (_, i) => 'sw-a2-' + String(i + 1).padStart(3, '0')), 'lesson IDs must cover every number from 001 through 100');
+// Editorial overlap audit: report repetition for human review without treating
+// intentional spaced recycling as an automatic validation failure.
+const auditFiles = ['a1','a2'].flatMap(level => Array.from({length:10}, (_,i) => {
+  const start = String(i * 10 + 1).padStart(3, '0');
+  const end = String((i + 1) * 10).padStart(3, '0');
+  return { level, file: 'sw-' + level + '-draft-' + start + '-' + end + '.js' };
+}));
+const auditLessons = { a1: [], a2: [] };
+for (const item of auditFiles) {
+  const source = fs.readFileSync(new URL('../' + item.file, import.meta.url), 'utf8');
+  const sandbox = { window: {} };
+  vm.runInNewContext(source, sandbox, { timeout: 5000 });
+  auditLessons[item.level].push(...sandbox.window['LESSONS_' + item.level.toUpperCase()]);
+}
+const wordOccurrences = new Map();
+const exampleOccurrences = new Map();
+for (const level of ['a1', 'a2']) {
+  for (const lesson of auditLessons[level]) {
+    for (const [word] of lesson.w) {
+      const key = word.trim().toLocaleLowerCase('sw');
+      if (!wordOccurrences.has(key)) wordOccurrences.set(key, []);
+      wordOccurrences.get(key).push(level.toUpperCase() + ':' + lesson.id);
+    }
+    for (const [arabic, swahili] of lesson.s) {
+      const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+      if (!exampleOccurrences.has(key)) exampleOccurrences.set(key, []);
+      exampleOccurrences.get(key).push({ lesson: level.toUpperCase() + ':' + lesson.id, arabic });
+    }
+  }
+}
+const repeatedWords = [...wordOccurrences].filter(([, locations]) => locations.length > 1);
+const repeatedSentences = [...exampleOccurrences].filter(([, locations]) => locations.length > 1);
+console.warn('EDITORIAL REVIEW — repeated Kiswahili vocabulary across A1/A2: ' + repeatedWords.length + ' terms.');
+console.warn('EDITORIAL REVIEW — repeated Kiswahili example sentences across A1/A2: ' + repeatedSentences.length + ' sentences.');
+console.warn('Review these for purposeful spaced recycling versus accidental duplication before publication.');
+console.warn('Vocabulary overlap sample: ' + JSON.stringify(repeatedWords.slice(0, 15)));
+console.warn('Sentence overlap sample: ' + JSON.stringify(repeatedSentences.slice(0, 15)));
+
 console.log('PASS — Kiswahili A2 draft foundation: 100 lessons, 800 vocabulary entries, 400 bilingual examples, 400 explained checks.');
 console.log('DRAFT ONLY — all 100 A2 lessons are present; not registered or exposed to learners. Native-speaker review and runtime integration are still required.');
