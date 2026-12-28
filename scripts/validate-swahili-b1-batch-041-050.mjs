@@ -26,7 +26,7 @@ for (const lesson of lessons) {
     assert.ok(Array.isArray(pair) && pair.length === 2 && pair.every(x => typeof x === 'string' && x.trim()), lesson.id + ': malformed bilingual pair');
   }
   for (const [arabic, swahili] of lesson.s) {
-    assert.match(arabic, /[\\u0600-\\u06FF]/, lesson.id + ': Arabic example missing');
+    assert.match(arabic, /[\u0600-\u06FF]/, lesson.id + ': Arabic example missing');
     assert.match(swahili, /[A-Za-z]/, lesson.id + ': Kiswahili example missing');
     const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!examples.has(key), lesson.id + ': repeated exact Kiswahili example');
