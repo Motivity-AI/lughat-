@@ -22,7 +22,7 @@ L(83,"Usuluhishi na nafasi ya mpatanishi — الوساطة ودور الوسي�
 ],[["الوسيط يسهل الحوار ولا يفرض النتيجة.","Mpatanishi hurahisisha mazungumzo bila kulazimisha matokeo."],["الثقة تتطلب وضوحاً بشأن السرية وحدودها.","Uaminifu unahitaji uwazi kuhusu usiri na mipaka yake."],["الوساطة الطوعية تحفظ حق الأطراف في قبول الحل أو رفضه.","Usuluhishi wa hiari huhifadhi haki ya wahusika kukubali au kukataa suluhisho."],["يجب الإفصاح عن تضارب المصالح المحتمل.","Mgongano wa maslahi unaowezekana unapaswa kufichuliwa."]],[
 ["ما وظيفة الوسيط؟",["kurahisisha mazungumzo","kuamuru suluhisho","kuwakilisha upande mmoja"],"kurahisisha mazungumzo","الوسيط يدير العملية ويساعد على التواصل، بينما يبقى القرار النهائي للأطراف."],
 ["ما الذي يعزز الثقة بشأن السرية؟",["uwazi kuhusu mipaka yake","ahadi zisizoeleweka","kuficha taratibu"],"uwazi kuhusu mipaka yake","شرح ما سيظل سرياً والاستثناءات المحتملة يمنع توقعات غير واقعية."],
-["ماذا تحفظ الوساطة الطوعية؟",["haki ya kukubali au kukataa","mamlaka ya mpatanishi","matokeo yaliyفرضwa"],"haki ya kukubali au kukataa","لا يكون الاتفاق طوعياً إذا سُلب الأطراف حقهم في رفض المقترح."],
+["ماذا تحفظ الوساطة الطوعية؟",["haki ya kukubali au kukataa","mamlaka ya mpatanishi","matokeo ya kulazimishwa"],"haki ya kukubali au kukataa","لا يكون الاتفاق طوعياً إذا سُلب الأطراف حقهم في رفض المقترح."],
 ["ما الذي يجب الإفصاح عنه؟",["mgongano wa maslahi unaowezekana","maoni ya siri ya kila mtu","maوضوع zisizohusika"],"mgongano wa maslahi unaowezekana","الإفصاح المبكر عن المصالح المتعارضة يساعد الأطراف على تقييم حياد الوسيط."]
 ]),
 L(84,"Kusimamia mazungumzo magumu — إدارة المحادثات الصعبة",[
