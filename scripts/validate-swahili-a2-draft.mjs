@@ -1,0 +1,37 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const file = 'sw-a2-draft-001-010.js';
+const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+new vm.Script(source, {filename:file});
+const sandbox = {window:{}};
+vm.runInNewContext(source, sandbox, {timeout:5000});
+const lessons = sandbox.window.LESSONS_A2;
+assert.ok(Array.isArray(lessons), 'LESSONS_A2 missing');
+assert.equal(lessons.length, 10, 'expected ten A2 draft lessons');
+const ids = new Set();
+let vocab=0, examples=0, checks=0;
+for (const lesson of lessons) {
+  assert.ok(!ids.has(lesson.id), 'duplicate lesson id '+lesson.id); ids.add(lesson.id);
+  assert.match(lesson.id,/^sw-a2-\d{3}$/);
+  assert.ok(lesson.t && lesson.t.trim());
+  assert.equal(lesson.w.length,8); assert.equal(lesson.s.length,4); assert.equal(lesson.c.length,4);
+  assert.equal(new Set(lesson.w.map(x=>x[0].trim().toLocaleLowerCase('sw'))).size,8,lesson.id+': duplicate vocabulary');
+  for (const pair of [...lesson.w,...lesson.s]) {
+    assert.ok(Array.isArray(pair)&&pair.length===2&&pair.every(x=>typeof x==='string'&&x.trim()),lesson.id+': malformed pair');
+  }
+  for (const pair of lesson.s) {
+    assert.match(pair[0],/[\u0600-\u06FF]/,lesson.id+': Arabic prompt missing');
+    assert.match(pair[1],/[A-Za-z]/,lesson.id+': Kiswahili example missing');
+  }
+  for (const q of lesson.c) {
+    assert.equal(q.length,4); assert.ok(q[0].trim()); assert.equal(q[1].length,3);
+    assert.equal(new Set(q[1]).size,3,lesson.id+': duplicate options');
+    assert.ok(q[1].includes(q[2]),lesson.id+': correct answer absent');
+    assert.ok(q[3].trim(),lesson.id+': explanation missing');
+  }
+  vocab+=lesson.w.length; examples+=lesson.s.length; checks+=lesson.c.length;
+}
+assert.equal(vocab,80); assert.equal(examples,40); assert.equal(checks,40);
+console.log('PASS — Kiswahili A2 draft foundation: 10 lessons, 80 vocabulary entries, 40 bilingual examples, 40 explained checks.');
+console.log('DRAFT ONLY — not registered or exposed to learners; native-speaker review and remaining A2 lessons required.');
