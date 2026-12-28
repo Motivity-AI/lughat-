@@ -47,7 +47,7 @@ L(24,'Mwili na afya — الجسم والصحة',[
 L(25,'Nguo na vitu binafsi — الملابس والأغراض الشخصية',[
 ['nguo','ملابس'],['shati','قميص'],['suruali','بنطال'],['kiatu','حذاء'],['kofia','قبعة'],['mfuko','حقيبة'],['saa ya mkononi','ساعة يد'],['kuvaa','ارتداء']
 ],[
-['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['حذائي جديد.','Kiatu changu ni kipya.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
+['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['أرتدي بنطالاً اليوم.','Ninavaa suruali leo.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
 ],[
 ['«Nguo» تعني…',['ملابس','طعام','أثاث'],'ملابس','Nguo كلمة عامة للملابس أو الثياب.'],
 ['«Kuvaa» تعني…',['ارتداء','شراء','غسل'],'ارتداء','Kuvaa هو فعل ارتداء الملابس أو الأشياء.'],
