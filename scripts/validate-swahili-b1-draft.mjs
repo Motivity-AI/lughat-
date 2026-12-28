@@ -12,7 +12,7 @@ assert.equal(lessons.length,10,'expected ten B1 draft lessons');
 const ids=new Set();
 let vocab=0,examples=0,checks=0;
 for(const lesson of lessons){
-  assert.ok(/^sw-b1-\\d{3}$/.test(lesson.id),'invalid lesson id: '+lesson.id);
+  assert.ok(/^sw-b1-[0-9]{3}$/.test(lesson.id),'invalid lesson id: '+lesson.id);
   assert.ok(!ids.has(lesson.id),'duplicate lesson id: '+lesson.id);
   ids.add(lesson.id);
   assert.ok(typeof lesson.t==='string'&&lesson.t.trim(),'lesson title missing: '+lesson.id);
