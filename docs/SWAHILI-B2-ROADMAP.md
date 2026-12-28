@@ -122,7 +122,6 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 ## Remaining batches
 
 - 071–080: cultural discourse, identity and ethical dilemmas.
-- 071–080: cultural discourse, identity and ethical dilemmas.
 - 081–090: negotiation strategy, mediation and international cooperation.
 - 091–100: synthesis, presentations, proposals and independent B2 performance.
 
