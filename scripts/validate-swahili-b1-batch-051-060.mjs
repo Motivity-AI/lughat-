@@ -28,7 +28,7 @@ for (const lesson of lessons) {
   for (const [arabic, swahili] of lesson.s) {
     assert.match(arabic, /[\u0600-\u06FF]/, lesson.id + ': Arabic example missing');
     assert.match(swahili, /[A-Za-z]/, lesson.id + ': Kiswahili example missing');
-    const key = swahili.trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
+    const key = swahili.trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
     assert.ok(!examples.has(key), lesson.id + ': repeated exact Kiswahili example');
     examples.add(key);
   }
