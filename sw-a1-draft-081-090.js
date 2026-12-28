@@ -76,7 +76,7 @@ window.LESSONS_A1.push(
   L(89,'Shughuli za jamii — أنشطة المجتمع',[
     ['mkutano','اجتماع'],['sherehe','احتفال'],['muziki','موسيقى'],['wimbo','أغنية'],
     ['cheza','ارقص/العب'],['imba','غنِّ'],['karibu','أهلاً/مرحباً'],['pamoja','معاً']
-  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["الأطفال يلعبون.","Watoto wanacheza."]],[
+  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["الناس يرقصون معاً.","Watu wanacheza pamoja."]],[
     ['ما معنى mkutano؟',['اجتماع','احتفال','أغنية'],'اجتماع','mkutano تعني اجتماع.'],
     ['كيف نقول «موسيقى»؟',['muziki','wimbo','cheza'],'muziki','muziki تعني موسيقى.'],
     ['ما معنى pamoja؟',['معاً','اليوم','أهلاً'],'معاً','pamoja تعني معاً.'],
