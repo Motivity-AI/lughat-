@@ -103,9 +103,25 @@ The first CI run on the stacked B2 pull request successfully validated A1, A2 an
 
 **Cumulative structural inventory:** 60 lessons, 480 vocabulary pairs, 240 bilingual examples, 240 explained checks.
 
+
+### Batch 061–070 — 70% drafted
+
+61. Interpreting research findings, indicators, confidence levels and cautious conclusions.
+62. Evaluating source credibility, measurement validity, researcher bias and independent verification.
+63. Understanding sampling frames, representativeness, selection bias and response rates.
+64. Distinguishing statistical association from causation, confounding variables and alternative hypotheses.
+65. Reading statistical significance, practical importance, effect size, p-values and confidence intervals cautiously.
+66. Examining uncertainty, sensitivity analysis, model assumptions, missing data and alternative estimates.
+67. Assessing reproducibility, data availability, research protocols and contextual differences.
+68. Explaining study limitations, generalisability, follow-up periods and future research needs.
+69. Reporting negative findings transparently, disclosing conflicts and avoiding exaggerated claims.
+70. Integrating evidence into feasible recommendations, implementation steps and monitoring indicators.
+
+**Cumulative structural inventory:** 70 lessons, 560 vocabulary pairs, 280 bilingual examples, 280 explained checks.
+
 ## Remaining batches
 
-- 061–070: research interpretation, evidence quality and statistical caution.
+- 071–080: cultural discourse, identity and ethical dilemmas.
 - 071–080: cultural discourse, identity and ethical dilemmas.
 - 081–090: negotiation strategy, mediation and international cooperation.
 - 091–100: synthesis, presentations, proposals and independent B2 performance.
@@ -140,3 +156,7 @@ A source audit across B2 batches 001–050 found 50 lessons, 400 vocabulary pair
 ## Six-batch exact-repetition audit
 
 The direct source audit across batches 001–060 now covers 60 lessons, 480 vocabulary pairs and 240 bilingual examples. It found no exact repeated Kiswahili vocabulary items and no exact repeated Kiswahili example sentences across the six batches. This remains a structural exact-match check, not semantic review or proof of linguistic accuracy.
+
+## Seven-batch exact-repetition audit — 28 December 2026
+
+The seventh batch adds 10 lessons, 80 vocabulary pairs, 40 contextual examples and 40 explained checks. The cross-batch validator now covers lessons 001–070 and rejects exact repeated Kiswahili vocabulary strings and example sentences across all seven batches. This exact-match control does not assess semantic overlap, grammar, idiomatic usage or CEFR alignment; native-speaker editorial review remains required.
