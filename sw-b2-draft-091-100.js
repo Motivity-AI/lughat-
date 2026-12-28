@@ -68,7 +68,7 @@ L(98,"Kusimamia mradi wa lugha na maarifa — إدارة مشروع لغوي و�
 L(99,"Kukamilisha jalada la ushahidi — استكمال ملف الأدلة",[
 ["jalada la kazi","ملف الأعمال"],["sampuli iliyochaguliwa","عينة مختارة"],["maelezo ya mchakato","شرح العملية"],["ushahidi wa maendeleo","دليل التقدم"],["maoni ya mrejesho","ملاحظات التغذية الراجعة"],["marekebisho yaliyooneshwa","تعديلات موضحة"],["matokeo ya mwisho","النتيجة النهائية"],["tafsiri ya mafanikio","تفسير الإنجاز"]
 ],[["ملف الأعمال يعرض نماذج تمثل مستوى الأداء.","Jalada la kazi huonyesha sampuli zinazowakilisha kiwango cha utendaji."],["شرح العملية يبين كيف تطور العمل.","Maelezo ya mchakato huonyesha jinsi kazi ilivyokua."],["الملاحظات تصبح مفيدة عندما ترتبط بتعديل واضح.","Mrejesho huwa na manufaa unapohusishwa na marekebisho yaliyo wazi."],["تفسير الإنجاز يربط النتائج بالأهداف الأصلية.","Tafsiri ya mafanikio huunganisha matokeo na malengo ya awali."]],[
-["ماذا يعرض ملف الأعمال؟",["sampuli zinazowakilisha kiwango cha utendaji","kazi zisizara","maoni bila ushahidi"],"sampuli zinazowakilisha kiwango cha utendaji","اختيار عينات مناسبة يعطي صورة أدق عن القدرات بدلاً من تجميع مواد غير ممثلة."],
+["ماذا يعرض ملف الأعمال؟",["sampuli zinazowakilisha kiwango cha utendaji","kazi zisizowakilisha kiwango","maoni bila ushahidi"],"sampuli zinazowakilisha kiwango cha utendaji","اختيار عينات مناسبة يعطي صورة أدق عن القدرات بدلاً من تجميع مواد غير ممثلة."],
 ["ماذا يبين شرح العملية؟",["jinsi kazi ilivyokua","gharama za vifaa pekee","majina ya washiriki"],"jinsi kazi ilivyokua","توضيح مراحل العمل يبين القرارات والتعديلات التي أدت إلى النتيجة."],
 ["متى تصبح الملاحظات مفيدة؟",["zinapohusishwa na marekebisho","zinapohifadhiwa bila kusomwa","zinapofichwa"],"zinapohusishwa na marekebisho","التغذية الراجعة تتحول إلى تعلم عندما تقود إلى تحسين محدد يمكن ملاحظته."],
 ["بماذا يربط تفسير الإنجاز؟",["matokeo na malengo ya awali","idadi ya kurasa","maoni ya hadhira pekee"],"matokeo na malengo ya awali","مقارنة النتائج بالأهداف توضح ما تحقق وما بقي وما يمكن تطويره."]
@@ -79,5 +79,4 @@ L(100,"Tathmini jumuishi ya uwezo wa B2 — التقييم الشامل لكفا
 ["ما الذي يجمعه المستوى المتقدم؟",["ufahamu, uzalishaji na mwingiliano","msamiati pekee","mazoezi ya kusoma tu"],"ufahamu, uzalishaji na mwingiliano","الكفاءة المتوازنة تشمل فهم النصوص وإنتاج اللغة والتفاعل في مواقف متنوعة."],
 ["هل تعني الطلاقة غياب الأخطاء تماماً؟",["hapana","ndiyo","katika kila hali"],"hapana","المتعلم الطليق يستطيع التواصل بفعالية مع استمرار وجود أخطاء لا تعيق المعنى."],
 ["ما الذي يحتاجه تقييم الكفاءة؟",["kazi mbalimbali","swali moja pekee","maoni ya mwalimu tu"],"kazi mbalimbali","تنوع المهام يكشف قدرة المتعلم على استخدام اللغة في القراءة والكتابة والاستماع والتحدث."],
-["ماذا تحدد خطة التطوير؟",["hatua inayofuata ya kujifunza","matokeo ya zamani pekee","idadi ya vyeti"],"hatua inayofuata ya kujifunza","الخطة تحول نتيجة التقييم إلى أهداف عملية تساعد على مواصلة التقدم بعد B2."]
-])
+["ماذا تحدد خطة التطوير؟",["hatua inayofuata ya kujifunza","matokeo ya zamani pekee","idadi ya vyeti"],"hatua inayofuata ya kujifunza","الخطة تحول نتيجة التقييم إلى أهداف عملية تساعد على مواصلة التقدم بعد B2."]]));
