@@ -14,8 +14,8 @@ const vocab = new Set();
 const examples = new Set();
 const prompts = new Set();
 const questionSignatures = new Set();
-const normalize = value => String(value).normalize('NFKC').trim().replace(/\\s+/g, ' ').toLocaleLowerCase('sw');
-const hasArabic = value => /[\\u0600-\\u06FF]/u.test(value);
+const normalize = value => String(value).normalize('NFKC').trim().replace(/\s+/g, ' ').toLocaleLowerCase('sw');
+const hasArabic = value => /[\u0600-\u06FF]/u.test(value);
 
 for (let i = 0; i < lessons.length; i++) {
   const lesson = lessons[i];
