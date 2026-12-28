@@ -1,0 +1,66 @@
+# Kiswahili B1 — Curriculum Roadmap (Draft)
+
+**Status:** planning only. This document does not publish, activate, or certify a B1 course.
+
+## Release principles
+
+- Keep B1 hidden until the full course is authored, independently validated, reviewed by a proficient Kiswahili editor, and tested in the app.
+- Use CEFR B1 as the outcome target: learners can understand the main points of clear standard input on familiar matters, manage common situations, produce connected text, and briefly explain opinions and plans.
+- Do not treat lesson count, vocabulary count, or passing a schema validator as proof of CEFR alignment.
+- Recycle A1/A2 language deliberately in richer contexts; do not repeat identical example sentences or reuse a lower-level lesson with only a new title.
+- Do not claim native-speaker review unless a named, qualified reviewer has actually completed it.
+
+## Proposed structure
+
+Plan 100 lessons in ten reviewable batches of ten. Each lesson should have one communicative outcome, a short contextual dialogue or reading, vocabulary in context, one focused grammar/pragmatics target, comprehension or production practice, and an explained answer key.
+
+| Batch | Communicative focus | Language development |
+|---|---|---|
+| 001–010 | Personal experiences, life changes, biographies | Past-event narration; time sequencing; present perfect-like meanings expressed idiomatically |
+| 011–020 | Work, study, and goals | Giving reasons; plans and intentions; polite requests and workplace interaction |
+| 021–030 | Travel, services, and unexpected problems | Asking for clarification; reporting problems; conditional meaning in natural Kiswahili |
+| 031–040 | Health, wellbeing, and advice | Describing symptoms; recommendations; obligation and possibility |
+| 041–050 | Community, culture, and social events | Comparing practices; expressing agreement/disagreement tactfully |
+| 051–060 | News, media, and information | Summarising key points; reported information; distinguishing fact from opinion |
+| 061–070 | Environment and public issues | Cause and effect; proposals; supporting an argument with examples |
+| 071–080 | Stories, memories, and descriptions | Narrative cohesion; relative clauses and descriptive precision |
+| 081–090 | Consumer choices, money, and technology | Evaluating options; negotiating; explaining advantages and disadvantages |
+| 091–100 | Integrated B1 tasks and review | Longer connected speech/writing; functional review; CEFR-style integrated tasks |
+
+The grammar labels above are planning prompts, not permission to force English grammatical categories onto Kiswahili. Final targets and terminology must be checked against authentic Kiswahili usage.
+
+## Lesson quality gate
+
+Every lesson must:
+
+1. State a measurable learner-facing communicative outcome.
+2. Use natural, idiomatic Kiswahili, with consistent spelling and register.
+3. Include vocabulary that is useful in context, with accurate Arabic glosses.
+4. Provide examples that demonstrate the target naturally and are not copied verbatim from other lessons.
+5. Include exercises that test meaning and use, not only word recognition.
+6. Explain why the correct answer is correct; distractors must be plausible but unambiguous.
+7. Avoid cultural stereotypes and include context where a phrase is regionally or socially marked.
+8. Distinguish learner production tasks from automatically gradable questions.
+
+## Editorial and technical validation
+
+Before a batch can be considered review-ready:
+
+- Run the schema and runtime validators.
+- Check duplicate lesson IDs, within-lesson duplicate vocabulary, cross-lesson vocabulary recycling, and exact repeated sentences.
+- Review A2-to-B1 overlap to confirm that recycled terms gain new communicative depth.
+- Check Arabic translations and punctuation direction in the RTL interface.
+- Verify that audio controls never silently substitute an unrelated language voice. A correct locale tag is not proof that a device has an installed Kiswahili voice.
+- Test lesson loading, progress, review scheduling, offline access, and backup/restore in the app.
+
+## Publication gate
+
+B1 remains **planned/hidden** until:
+- all 100 lessons are complete and validators pass;
+- a proficient Kiswahili reviewer has documented review and corrections;
+- editorial overlap flags have been dispositioned;
+- app integration and regression tests pass;
+- audio and pronunciation behavior has been checked on supported real devices;
+- the project owner explicitly approves activation.
+
+No placeholder lesson batches, synthetic review claims, or successful CI run alone can satisfy this gate.
