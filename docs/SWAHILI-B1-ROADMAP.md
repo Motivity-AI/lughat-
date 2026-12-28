@@ -1,5 +1,9 @@
 # Kiswahili B1 — Curriculum Roadmap (Draft)
 
+## B1 batch 041–050 validator follow-up
+
+The latest CI attempt also exposed an over-escaped Arabic Unicode range in the same batch validator. Both the lesson-ID pattern and Arabic-script check have now been corrected. The source file's missing closing parenthesis is repaired. A complete CI run is still needed to verify all corrections and the remaining batches.
+
 ## Follow-up validator correction — 28 December 2026
 
 After the missing closing parenthesis was repaired, the next CI attempt reached B1 batch 041–050 and exposed an over-escaped lesson-ID regular expression in that batch's validator. The validator pattern has now been corrected to match IDs such as `sw-b1-041`. No full post-fix CI success is confirmed yet.
