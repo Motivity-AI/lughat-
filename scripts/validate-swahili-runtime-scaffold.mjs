@@ -27,11 +27,21 @@ function loadBundle(path, level) {
   assert.equal(vocabulary, 800);
   assert.equal(examples, 400);
   assert.equal(checks, 400);
-  return { lessons: lessons.length, vocabulary, examples, checks };
+  return { lessons: lessons.length, vocabulary, examples, checks, data: lessons };
 }
 
 const a1 = loadBundle('sw-a1.js', 'A1');
 const a2 = loadBundle('sw-a2.js', 'A2');
+// Exercise the same course contract used by the learner runtime, not only bundle counts.
+const sessionSource = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
+const sessionWindow = {};
+vm.runInNewContext(sessionSource, { window: sessionWindow }, { timeout: 5000 });
+const session = sessionWindow.LUGHAT_COURSE_SESSION.create({
+  registry: {}, store: {}, locale: {}
+});
+session.validateCourse(a1.data, 'sw', 'A1');
+session.validateCourse(a2.data, 'sw', 'A2');
+
 const catalogue = JSON.parse(fs.readFileSync(new URL('../languages.json', import.meta.url), 'utf8'));
 const swahili = catalogue.languages.find(item => item.code === 'sw');
 assert.ok(swahili, 'Kiswahili catalogue entry missing');
