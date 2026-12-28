@@ -115,3 +115,14 @@ The inventory totals and overlap counts above describe the earlier baseline scan
 The audit found 30 forms shared between A1 and A2, for example: `hali ya hewa`, `wageni`, `kuchelewa`, `ratiba`, `daktari`, `maumivu`, `kusafisha`, `wiki iliyopita`, `kujibu`, `mazoezi`, `kutuma`, `mtandao`, `baadaye`, `kufunga`, `huduma`, `msaada wa dharura`, `mapumziko`, `usalama`, `hatari`, `tahadhari`, `polepole`, `dawa`, `jirani`, `pasipoti`, `kumbuka`, `kwa sababu`, `miadi`, `sherehe`, and `suluhisho`.
 
 For each shared form, confirm that A2 adds a more demanding use, collocation, grammatical pattern, or communicative context. Do not remove useful high-frequency recycling solely to make the overlap count zero.
+
+
+## Current A1–B1 progression audit — 28 December 2026
+
+A fresh source audit after the latest content corrections confirms 100 lessons in each of A1, A2 and B1, with 8 vocabulary pairs, 4 bilingual examples and 4 checks per lesson (2,400 vocabulary pairs, 1,200 examples and 1,200 checks across the three levels). The audit found no exact repeated Kiswahili example sentence between A1/A2, A1/B1 or A2/B1. Exact vocabulary forms do recur across levels; this is a progression review item rather than an automatic failure, because useful recycling can be appropriate when later lessons add new collocations, grammar or communicative complexity.
+
+A reproducible check is now wired into `scripts/audit-swahili-level-progression.mjs` and the validation workflow. It validates the three levels' lesson contracts, fails on exact cross-level example duplication, and reports cross-level vocabulary recycling for editorial disposition. This check does not detect paraphrased repetition, unnatural language, incorrect translations, or CEFR misalignment.
+
+During this audit, the B1 final batch (091–100) was found to have malformed vocabulary/example array boundaries. The ten lessons were rebuilt with exactly 8 vocabulary pairs, 4 Arabic–Kiswahili examples and 4 explained checks each. The combined B1 bundle was regenerated from all ten source batches. The final-batch validator's whitespace normalization and completion message were corrected, and the same whitespace-regex defect was corrected in validators for batches 041–090.
+
+These are source-level structural findings, not native-speaker approval. A qualified Kiswahili reviewer must still verify idiomaticity, grammar, spelling, regional usage and CEFR progression before activation.
