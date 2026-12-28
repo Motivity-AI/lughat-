@@ -13,7 +13,7 @@ window.LESSONS_A1.push(
   L(82,'Kununua sokoni — الشراء في السوق',[
     ['bei','سعر'],['pesa','مال'],['kilo','كيلوغرام'],['nusu','نصف'],
     ['nunua','اشترِ'],['uza','بِع'],['ghali','غالٍ'],['nafuu','رخيص/مناسب السعر']
-  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["هذا السعر غالٍ.","Bei hii ni ghali."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
+  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["سعر المنتج أعلى من سعر البديل.","Bei ya bidhaa ni ya juu kuliko ya mbadala."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
     ['ما معنى bei؟',['سعر','مال','كيلوغرام'],'سعر','bei تعني السعر.'],
     ['كيف نقول «نصف»؟',['nusu','kilo','ghali'],'nusu','nusu تعني نصف.'],
     ['ما عكس ghali في هذا الدرس؟',['nafuu','pesa','nunua'],'nafuu','nafuu تعني مناسب السعر أو رخيص.'],
@@ -31,7 +31,7 @@ window.LESSONS_A1.push(
   L(84,'Saa na miadi — الوقت والمواعيد',[
     ['saa','ساعة/وقت'],['dakika','دقيقة'],['nusu saa','نصف ساعة'],['mapema','مبكراً'],
     ['baadaye','لاحقاً'],['sasa','الآن'],['miadi','موعد'],['chelewa','تأخر']
-  ],[["سنلتقي لاحقاً.","Tutaonana baadaye."],["وصلت مبكراً.","Nimefika mapema."],["انتظر خمس دقائق.","Subiri dakika tano."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
+  ],[["لدي موعد الساعة الثانية.","Nina miadi saa mbili."],["وصلت مبكراً.","Nimefika mapema."],["خذ استراحة قصيرة.","Pumzika kwa muda mfupi."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
     ['ما معنى sasa؟',['الآن','لاحقاً','مبكراً'],'الآن','sasa تعني الآن.'],
     ['كيف نقول «دقيقة»؟',['dakika','saa','miadi'],'dakika','dakika تعني دقيقة.'],
     ['ما معنى baadaye؟',['لاحقاً','الآن','تأخر'],'لاحقاً','baadaye تعني لاحقاً.'],
