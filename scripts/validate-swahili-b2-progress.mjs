@@ -11,7 +11,8 @@ const batches = [
   { file: 'sw-b2-draft-051-060.js', first: 51 },
   { file: 'sw-b2-draft-061-070.js', first: 61 },
   { file: 'sw-b2-draft-071-080.js', first: 71 },
-  { file: 'sw-b2-draft-081-090.js', first: 81 }
+  { file: 'sw-b2-draft-081-090.js', first: 81 },
+  { file: 'sw-b2-draft-091-100.js', first: 91 }
 ];
 const all = [];
 for (const batch of batches) {
@@ -25,7 +26,7 @@ for (const batch of batches) {
   assert.deepEqual([...lessons].map(x => x.id), Array.from({ length: 10 }, (_, i) => 'sw-b2-' + String(batch.first + i).padStart(3, '0')));
   all.push(...lessons);
 }
-assert.equal(all.length, 90, 'first nine B2 batches must contain 90 lessons');
+assert.equal(all.length, 100, 'all ten B2 batches must contain 100 lessons');
 const ids = new Set();
 const vocabulary = new Set();
 const examples = new Set();
@@ -53,7 +54,7 @@ for (const lesson of all) {
     examples.add(key);
   }
 }
-assert.equal(vocabulary.size, 720);
-assert.equal(examples.size, 360);
-console.log('PASS — Kiswahili B2 progression audit: 90 lessons, 720 unique vocabulary items, 360 unique bilingual examples across batches 001–090.');
-console.log('DRAFT ONLY — 10 B2 lessons remain; semantic repetition and linguistic quality require editorial review.');
+assert.equal(vocabulary.size, 800);
+assert.equal(examples.size, 400);
+console.log('PASS — Kiswahili B2 progression audit: 100 lessons, 800 unique vocabulary items, 400 unique bilingual examples across batches 001–100.');
+console.log('DRAFT ONLY — all 100 B2 lessons are drafted; qualified editorial review and runtime integration remain required; semantic repetition and linguistic quality require editorial review.');
