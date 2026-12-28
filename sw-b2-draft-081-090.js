@@ -79,5 +79,4 @@ L(90,"Kuandaa makubaliano ya kimataifa — إعداد اتفاق دولي",[
 ["كيف ينبغي أن تكون الالتزامات؟",["maalumu na yanayoeleweka","ya jumla bila mipaka","yasiyoandikwa"],"maalumu na yanayoeleweka","الصياغة المحددة تقلل اختلاف التفسير وتوضح ما يتعين على كل طرف القيام به."],
 ["من يراجع النص النهائي؟",["mtaalamu wa sheria","mtazamaji asiyehusika","mwandishi mmoja pekee"],"mtaalamu wa sheria","المراجعة القانونية تكشف التعارضات والثغرات وتتحقق من اتساق النص مع الأطر ذات الصلة."],
 ["ما الذي توضحه شروط النفاذ؟",["wakati wa kuanza kwa makubaliano","idadi ya wajumbe","mahali pa mkutano"],"wakati wa kuanza kwa makubaliano","تحدد شروط النفاذ متى يصبح الاتفاق واجب التطبيق وفق ما نصت عليه أحكامه."],
-["لماذا تحفظ النسخ المعتمدة؟",["kuepuka mgogoro kuhusu maandishi","kubadilisha wajibu kimya kimya","kufuta historia"],"kuepuka mgogoro kuhusu maandishi","النسخة المعتمدة مرجع مشترك يثبت الصياغة التي وافقت عليها الأطراف."]
-])
+["لماذا تحفظ النسخ المعتمدة؟",["kuepuka mgogoro kuhusu maandishi","kubadilisha wajibu kimya kimya","kufuta historia"],"kuepuka mgogoro kuhusu maandishi","النسخة المعتمدة مرجع مشترك يثبت الصياغة التي وافقت عليها الأطراف."]]));
