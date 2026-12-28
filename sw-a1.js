@@ -21,7 +21,7 @@ window.LESSONS_A1.push(
 L(1, 'Salamu na adabu — التحيات والعبارات المهذبة', [
   ['habari','مرحباً / ما الأخبار؟'], ['hujambo','كيف حالك؟ (مفرد)'], ['sijambo','أنا بخير'], ['asante','شكراً'], ['karibu','أهلاً وسهلاً / تفضل'], ['tafadhali','من فضلك'], ['kwaheri','إلى اللقاء'], ['samahani','عذراً / المعذرة']
 ], [
-  ['مرحباً، كيف حالك؟','Habari, hujambo?'], ['أنا بخير، شكراً.','Sijambo, asante.'], ['أهلاً بك في دارنا.','Karibu nyumbani kwetu.'], ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?']
+  ['مرحباً، كيف حالك؟','Habari, hujambo?'], ['أنا بخير، شكراً.','Sijambo, asante.'], ['أهلاً بك في صفّنا.','Karibu kwenye darasa letu.'], ['عذراً، هل يمكنك مساعدتي؟','Samahani, unaweza kunisaidia?']
 ], [
   ['ما الرد الشائع على «Hujambo»؟',['Sijambo','Kwaheri','Asante'],'Sijambo','Sijambo تعني أنني بخير، وهي إجابة شائعة على Hujambo.'],
   ['«Tafadhali» تعني…',['من فضلك','إلى اللقاء','صباح الخير'],'من فضلك','Tafadhali تُستخدم لجعل الطلب مهذباً.'],
@@ -31,7 +31,7 @@ L(1, 'Salamu na adabu — التحيات والعبارات المهذبة', [
 L(2, 'Kujitambulisha — التعارف وتقديم النفس', [
   ['jina','اسم'], ['naitwa','اسمي / أُدعى'], ['mimi','أنا'], ['wewe','أنت'], ['yeye','هو / هي'], ['ninatoka','أنا من'], ['ninaishi','أنا أسكن'], ['nchi','بلد']
 ], [
-  ['اسمي أمينة.','Naitwa Amina.'], ['أنا من السودان.','Mimi ninatoka Sudan.'], ['أسكن في دبي.','Ninaishi Dubai.'], ['ما اسمك؟','Jina lako nani?']
+  ['اسمي أمينة.','Naitwa Amina.'], ['أنا من السودان.','Mimi ninatoka Sudan.'], ['أسكن بالقرب من البحر.','Mimi ninaishi karibu na bahari.'], ['ما اسمك؟','Jina lako nani?']
 ], [
   ['«Naitwa Amina» تعني…',['اسمي أمينة','أنا من أمينة','أين أمينة؟'],'اسمي أمينة','Naitwa يتبعها الاسم، ومعناها أُدعى.'],
   ['كيف تقول «أنا من السودان»؟',['Mimi ninatoka Sudan','Mimi nina maji','Wewe unatoka Sudan'],'Mimi ninatoka Sudan','Ninatoka تعني أنا قادم من أو أنا من.'],
@@ -51,7 +51,7 @@ L(3, 'Viwakilishi na sentensi rahisi — الضمائر والجمل البسي�
 L(4, 'Namba na umri — الأرقام والعمر', [
   ['sifuri','صفر'], ['moja','واحد'], ['mbili','اثنان'], ['tatu','ثلاثة'], ['nne','أربعة'], ['tano','خمسة'], ['kumi','عشرة'], ['umri','العمر']
 ], [
-  ['لدي كتابان.','Nina vitabu viwili.'], ['عمري عشرون سنة.','Nina miaka ishirini.'], ['أريد ثلاثة أقلام.','Ninataka kalamu tatu.'], ['رقم هاتفي يبدأ بواحد.','Nambari yangu ya simu inaanza na moja.']
+  ['لدي أربعة أقلام.','Nina kalamu nne.'], ['عمري عشرون سنة.','Nina miaka ishirini.'], ['أريد ثلاثة أقلام.','Ninataka kalamu tatu.'], ['رقم هاتفي يبدأ بواحد.','Nambari yangu ya simu inaanza na moja.']
 ], [
   ['«Tano» تعني…',['خمسة','أربعة','عشرة'],'خمسة','Tano هو العدد خمسة.'],
   ['«Kumi» تعني…',['عشرة','اثنان','صفر'],'عشرة','Kumi هو العدد عشرة.'],
@@ -71,7 +71,7 @@ L(5, 'Familia na watu — الأسرة والأشخاص', [
 L(6, 'Nyumba na vitu — المنزل والأشياء', [
   ['nyumba','منزل'], ['chumba','غرفة'], ['mlango','باب'], ['dirisha','نافذة'], ['meza','طاولة'], ['kiti','كرسي'], ['kitabu','كتاب'], ['vitabu','كتب']
 ], [
-  ['الكتاب على الطاولة.','Kitabu kiko juu ya meza.'], ['الغرفة كبيرة.','Chumba ni kikubwa.'], ['افتح الباب من فضلك.','Fungua mlango tafadhali.'], ['النافذة مفتوحة.','Dirisha liko wazi.']
+  ['الكرسي قرب النافذة.','Kiti kiko karibu na dirisha.'], ['الغرفة كبيرة.','Chumba ni kikubwa.'], ['ضع الكوب على الطاولة من فضلك.','Weka kikombe mezani tafadhali.'], ['الستارة بيضاء.','Pazia ni jeupe.']
 ], [
   ['«Nyumba» تعني…',['منزل','نافذة','كرسي'],'منزل','Nyumba هي كلمة المنزل أو البيت.'],
   ['ما جمع «kitabu»؟',['vitabu','watoto','viti'],'vitabu','في فئة KI/VI تتحول بادئة KI إلى VI في الجمع: kitabu/vitabu.'],
@@ -101,7 +101,7 @@ L(8, 'Mahali na maelekezo — الأماكن والاتجاهات', [
 L(9, 'Wakati na siku — الوقت وأيام الأسبوع', [
   ['leo','اليوم'], ['kesho','غداً'], ['jana','أمس'], ['sasa','الآن'], ['asubuhi','الصباح'], ['jioni','المساء'], ['Jumatatu','الاثنين'], ['Jumapili','الأحد']
 ], [
-  ['سأدرس غداً.','Nitasoma kesho.'], ['أنا أعمل اليوم.','Ninafanya kazi leo.'], ['نلتقي في المساء.','Tunakutana jioni.'], ['الأحد يوم راحة.','Jumapili ni siku ya mapumziko.']
+  ['سأطبخ الطعام غداً.','Nitapika chakula kesho.'], ['أنا أعمل اليوم.','Ninafanya kazi leo.'], ['نلتقي في المساء.','Tunakutana jioni.'], ['نزور جدتنا يوم السبت.','Tunamtembelea bibi Jumamosi.']
 ], [
   ['«Kesho» تعني…',['غداً','أمس','اليوم'],'غداً','Kesho تعني اليوم التالي، أي غداً.'],
   ['«Jana» تعني…',['أمس','الآن','الأسبوع القادم'],'أمس','Jana تشير إلى اليوم السابق.'],
@@ -111,7 +111,7 @@ L(9, 'Wakati na siku — الوقت وأيام الأسبوع', [
 L(10, 'Shughuli za kila siku — الأنشطة اليومية', [
   ['kuamka','الاستيقاظ'], ['kuenda','الذهاب'], ['kula','الأكل'], ['kunywa','الشرب'], ['kusoma','الدراسة / القراءة'], ['kufanya kazi','العمل'], ['kulala','النوم'], ['kila siku','كل يوم']
 ], [
-  ['أستيقظ في الصباح.','Ninaamka asubuhi.'], ['أذهب إلى العمل.','Ninaenda kazini.'], ['أدرس السواحلية كل يوم.','Ninasoma Kiswahili kila siku.'], ['أنام في الليل.','Ninalala usiku.']
+  ['أستحم قبل الإفطار.','Ninaoga kabla ya kifungua kinywa.'], ['أذهب إلى العمل.','Ninaenda kazini.'], ['أدرس السواحلية كل يوم.','Ninasoma Kiswahili kila siku.'], ['أنام في الليل.','Ninalala usiku.']
 ], [
   ['«Kulala» تعني…',['النوم','الأكل','الذهاب'],'النوم','Kulala هو المصدر الذي يعني النوم.'],
   ['«Kila siku» تعني…',['كل يوم','كل أسبوع','كل شهر'],'كل يوم','Kila siku تعني يومياً أو كل يوم.'],
@@ -134,7 +134,7 @@ window.LESSONS_A1.push(
 L(11,'Usafiri na safari — المواصلات والسفر',[
 ['basi','حافلة'],['gari','سيارة'],['treni','قطار'],['ndege','طائرة'],['kituo','محطة'],['tiketi','تذكرة'],['safari','رحلة'],['kuondoka','المغادرة']
 ],[
-['أذهب إلى السوق بالحافلة.','Ninaenda sokoni kwa basi.'],['أين محطة القطار؟','Kituo cha treni kiko wapi?'],['أريد تذكرة واحدة.','Ninataka tiketi moja.'],['تغادر الطائرة اليوم.','Ndege inaondoka leo.']
+['أذهب إلى السوق بالحافلة.','Ninaenda sokoni kwa basi.'],['متى تصل الحافلة؟','Basi linafika saa ngapi?'],['أريد تذكرة واحدة.','Ninataka tiketi moja.'],['تغادر الطائرة اليوم.','Ndege inaondoka leo.']
 ],[
 ['«Basi» تعني…',['حافلة','قطار','سيارة'],'حافلة','Basi هي الحافلة.'],
 ['«Tiketi» تعني…',['تذكرة','محطة','رحلة'],'تذكرة','Tiketi هي تذكرة السفر أو الدخول.'],
@@ -144,7 +144,7 @@ L(11,'Usafiri na safari — المواصلات والسفر',[
 L(12,'Ununuzi na bei — التسوق والأسعار',[
 ['kununua','الشراء'],['kuuza','البيع'],['bei','سعر'],['pesa','مال'],['ghali','غالٍ'],['rahisi','رخيص / سهل بحسب السياق'],['duka','متجر'],['kiasi','كمية / مقدار']
 ],[
-['كم سعر هذا؟','Hii ni bei gani?'],['هذا غالٍ جداً.','Hii ni ghali sana.'],['أريد شراء الخبز.','Ninataka kununua mkate.'],['لدي مال قليل.','Nina pesa kidogo.']
+['هل يمكنني الدفع بالهاتف؟','Naweza kulipa kwa simu?'],['هذا غالٍ جداً.','Hii ni ghali sana.'],['أريد شراء الفواكه من السوق.','Ninataka kununua matunda sokoni.'],['لدي مال قليل.','Nina pesa kidogo.']
 ],[
 ['«Bei» تعني…',['سعر','متجر','مال'],'سعر','Bei هي السعر أو الثمن.'],
 ['«Kununua» تعني…',['الشراء','البيع','الدفع'],'الشراء','Kununua هو فعل الشراء.'],
@@ -154,7 +154,7 @@ L(12,'Ununuzi na bei — التسوق والأسعار',[
 L(13,'Rangi na sifa — الألوان والصفات',[
 ['rangi','لون'],['nyekundu','أحمر'],['nyeupe','أبيض'],['nyeusi','أسود'],['kubwa','كبير'],['dogo','صغير'],['zuri','جميل (مؤنث/فئة توافقية)'],['safi','نظيف']
 ],[
-['السيارة حمراء.','Gari ni jekundu.'],['الكتاب أبيض.','Kitabu ni cheupe.'],['المنزل كبير.','Nyumba ni kubwa.'],['الغرفة نظيفة.','Chumba ni safi.']
+['السيارة حمراء.','Gari ni jekundu.'],['الكتاب أبيض.','Kitabu ni cheupe.'],['المنزل كبير.','Nyumba ni kubwa.'],['غرفة الجلوس فيها ثلاثة كراسٍ.','Sebule ina viti vitatu.']
 ],[
 ['«Rangi» تعني…',['لون','حجم','سعر'],'لون','Rangi تعني اللون.'],
 ['ما معنى «nyeupe»؟',['أبيض','أسود','أحمر'],'أبيض','Nyeupe صفة اللون الأبيض، ويتغير شكل الصفة أحياناً حسب فئة الاسم.'],
@@ -164,7 +164,7 @@ L(13,'Rangi na sifa — الألوان والصفات',[
 L(14,'Hali ya hewa — الطقس',[
 ['hali ya hewa','الطقس'],['jua','شمس'],['mvua','مطر'],['upepo','رياح'],['baridi','برد'],['joto','حرارة'],['mawingu','غيوم'],['kunyesha','أن تمطر']
 ],[
-['الطقس حار اليوم.','Hali ya hewa ni ya joto leo.'],['تمطر الآن.','Mvua inanyesha sasa.'],['الشمس مشرقة.','Jua linawaka.'],['الجو بارد في الصباح.','Hali ya hewa ni baridi asubuhi.']
+['الطقس حار اليوم.','Hali ya hewa ni ya joto leo.'],['الرياح تهب بقوة.','Upepo unavuma kwa nguvu.'],['الشمس مشرقة.','Jua linawaka.'],['الجو بارد في الصباح.','Hali ya hewa ni baridi asubuhi.']
 ],[
 ['«Mvua» تعني…',['مطر','شمس','رياح'],'مطر','Mvua هي المطر.'],
 ['«Baridi» تعني…',['بارد','حار','مشرق'],'بارد','Baridi تعني بارد أو البرودة.'],
