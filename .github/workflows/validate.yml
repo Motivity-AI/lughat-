@@ -74,6 +74,7 @@ jobs:
         run: node scripts/validate-swahili-b2-progress.mjs
       - name: Build combined Kiswahili B2 draft bundle
         run: node scripts/build-swahili-b2-draft.mjs
+      # Recheck contextual explanations across all 100 B2 lessons in the assembled bundle.
       - name: Validate combined Kiswahili B2 draft bundle
         run: node scripts/validate-swahili-b2-bundle.mjs
       - name: Validate Turkish A1 course
