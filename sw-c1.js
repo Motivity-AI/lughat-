@@ -1,6 +1,6 @@
 /* LUGHAT GLOBAL — Kiswahili C1 learner runtime course. Generated from validated draft batches. */
 
-window.LESSONS_C1 = window.LESSONS_C1 || [];
+window.LESSONS_C1 = [];
 
 /* sw-c1-draft-001-010.js */
 (()=>{
