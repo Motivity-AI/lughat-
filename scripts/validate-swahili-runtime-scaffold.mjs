@@ -32,6 +32,7 @@ function loadBundle(path, level) {
 
 const a1 = loadBundle('sw-a1.js', 'A1');
 const a2 = loadBundle('sw-a2.js', 'A2');
+const b1 = loadBundle('sw-b1.js', 'B1');
 // Exercise the same course contract used by the learner runtime, not only bundle counts.
 const sessionSource = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
 const sessionWindow = {};
@@ -41,6 +42,7 @@ const session = sessionWindow.LUGHAT_COURSE_SESSION.create({
 });
 session.validateCourse(a1.data, 'sw', 'A1');
 session.validateCourse(a2.data, 'sw', 'A2');
+session.validateCourse(b1.data, 'sw', 'B1');
 
 // Simulate the production registry's script injection and session preparation.
 const publishedFixture = {
@@ -95,5 +97,6 @@ const localeWindow = {};
 vm.runInNewContext(localeSource, { window: localeWindow }, { timeout: 5000 });
 assert.equal(localeWindow.LUGHAT_LOCALE_CORE.get('sw').speech, 'sw-KE');
 assert.equal(localeWindow.LUGHAT_LOCALE_CORE.get('sw').direction, 'ltr');
-console.log('PASS — Kiswahili A1/A2 bundles register 200 lessons, 1,600 vocabulary entries, 800 examples and 800 checks.');
+console.log('PASS — Kiswahili A1/A2/B1 draft bundles register 300 lessons, 2,400 vocabulary entries, 1,200 examples and 1,200 checks.');
+console.log('PASS — B1 lesson objects satisfy the course-session contract but are not exposed in the learner catalogue.');
 console.log('PASS — Kiswahili remains planned and hidden; speech locale sw-KE is configured.');
