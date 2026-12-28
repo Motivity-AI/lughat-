@@ -1,4 +1,5 @@
 (function () {
+(function () {
 'use strict';
 
 /* LUGHAT GLOBAL — Kiswahili A1
@@ -115,7 +116,9 @@ L(10, 'Shughuli za kila siku — الأنشطة اليومية', [
 );
 
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 011–020. Not yet published. */
@@ -224,7 +227,9 @@ L(20,'Upatanisho wa nomino — التوافق بين الاسم والصفة و�
 ])
 );
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 021–030. Not yet published. */
@@ -333,7 +338,9 @@ L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 ])
 );
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 031–040. Not yet published. */
@@ -442,7 +449,9 @@ L(40,'Mazungumzo ya kila siku — محادثات الحياة اليومية',[
 ])
 );
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 041–050. Not yet published. */
@@ -551,7 +560,9 @@ L(50,'Marudio ya A1 — مراجعة المستوى التأسيسي',[
 ])
 );
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 051–060. Not yet published. */
@@ -660,7 +671,9 @@ L(60,'Mazungumzo na marudio — محادثة ومراجعة',[
 ])
 );
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 061–070. Not yet published. */
@@ -769,7 +782,9 @@ L(70,'Mazungumzo ya kila siku — حوار يومي ومراجعة',[
 ])
 );
 })();
+})();
 
+(function () {
 (function () {
 'use strict';
 /* LUGHAT GLOBAL — Kiswahili A1 draft lessons 071–080. Not yet published. */
@@ -878,7 +893,9 @@ L(80,'Marudio: maisha ya kila siku — مراجعة الحياة اليومية'
 ])
 );
 })();
+})();
 
+(function () {
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
@@ -974,7 +991,9 @@ window.LESSONS_A1.push(
   ])
 );
 
+})();
 
+(function () {
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
@@ -1099,3 +1118,5 @@ window.LESSONS_A1.push(
     ['ماذا تعني Ninajifunza Kiswahili kila siku؟',['أتعلم السواحلية كل يوم','أعمل في المكتب','أشرب الماء فقط'],'أتعلم السواحلية كل يوم','ninajifunza أتعلم، وkila siku كل يوم.']
   ])
 );
+
+})();
