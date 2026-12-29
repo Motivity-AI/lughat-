@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'lughat-app-v24';
+const CACHE_NAME = 'lughat-app-v25';
 const APP_SHELL = [
   './',
   './index.html',
@@ -55,7 +55,8 @@ const APP_SHELL = [
   './language-runtime.js',
   './placement-engine.js',
   './manifest.webmanifest',
-  './icon.svg'
+  './icon.svg',
+  './icon-maskable.svg'
 ];
 
 self.addEventListener('install', event => {
