@@ -672,6 +672,47 @@ button:active,.act:active,.tab:active{transform:scale(.985)}
   .journey-primary,.journey-secondary,.act,.tab,.mini,.language-option,.cefr-step,.insight-action{transition:none}
 }
 
+
+
+/* =========================================================
+   LUGHAT ACCESSIBILITY & TOUCH REFINEMENT
+   Larger mobile targets, clearer keyboard focus and resilient
+   text/input behaviour. Presentation only; no learner data changes.
+   ========================================================= */
+input,textarea{cursor:text}
+button,a,summary,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+a:focus-visible,summary:focus-visible,[role="button"]:focus-visible{
+  outline:3px solid var(--sun);
+  outline-offset:3px;
+  scroll-margin-block:18px;
+}
+.act,.tab,.mini,.journey-actions button,.go,.opt,.chip,.cefr-step,
+.language-option,.insight-action,.learner-save{min-height:44px}
+.tab,.mini{display:inline-flex;align-items:center;justify-content:center}
+.act{display:flex;align-items:center;justify-content:center}
+.journey-actions button{display:inline-flex;align-items:center;justify-content:center;line-height:1.5}
+.x{width:44px;height:44px;display:grid;place-items:center;flex:0 0 44px}
+.stats button.pill{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.opt{display:flex;align-items:center;justify-content:center;line-height:1.55}
+.chip{display:inline-flex;align-items:center;justify-content:center}
+.language-option{scroll-margin-block:16px}
+.tabs{scroll-snap-type:x proximity;overscroll-behavior-inline:contain}
+.tabs>*{scroll-snap-align:start}
+.ti,input,select,textarea{max-width:100%}
+.note{overflow-wrap:anywhere;line-height:1.75}
+@media(max-width:390px){
+  #app{padding-inline:12px}
+  .stats{gap:5px}
+  .stats .pill{padding-inline:7px}
+  .journey-actions button{min-height:48px}
+  .opt{padding:13px 12px;font-size:17px}
+}
+@media(forced-colors:active){
+  button,a,summary,[role="button"]{forced-color-adjust:auto}
+  button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid Highlight}
+}
+
 </style>
 </head>
 <body>
