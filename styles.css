@@ -564,3 +564,11 @@ button:active:not(:disabled){transform:scale(.985)}
 
 /* Semantic aliases used by newer dashboard components. */
 :root{--card:var(--s);--t:var(--ink)}
+
+
+/* Keyboard accessibility: make the learner settings disclosure visibly focused. */
+.learner-settings>summary:focus-visible{
+  outline:3px solid var(--focus, #38bdf8);
+  outline-offset:4px;
+  border-radius:8px;
+}
