@@ -376,7 +376,7 @@ L(27,'Kukabiliana na hali ya dharura — التعامل مع حالة طارئة
 ['ماذا ينبغي التأكد منه قبل تقديم المساعدة؟',['أن المكان آمن','أن الطريق مزدحم','أن الهاتف مشحون فقط'],'أن المكان آمن','eneo liko salama تعني المكان آمن.'],
 ['لماذا انتقل السكان إلى مكان آمن؟',['لتجنب الخطر','لزيارة السوق','لإقامة اجتماع'],'لتجنب الخطر','ili kuepuka hatari تعني لتجنب الخطر.']
 ]),
-L(28,'Kujiandaa kwa mahojiano ya kazi — الاستعداد لمقابلة عمل',[
+L(28,'Kujibu maswali ya mahojiano kwa mifano — الإجابة عن أسئلة المقابلة بالأمثلة',[
 ['mahojiano ya kazi','مقابلة عمل'],['wasifu binafsi','سيرة ذاتية'],['uzoefu unaohusiana','خبرة ذات صلة'],['uwezo wa kuwasiliana','مهارة التواصل'],['matarajio ya mshahara','توقعات الراتب'],['kujitambulisha','يعرّف بنفسه'],['maswali ya mwajiri','أسئلة صاحب العمل'],['nafasi ya kazi','وظيفة شاغرة']
 ],[
 ['قبل المقابلة، اقرأ عن الشركة وخدماتها.','Kabla ya mahojiano, soma kuhusu kampuni na huduma zake.'],
@@ -715,7 +715,7 @@ L(51,'Kueleza huduma za afya ya jamii — شرح خدمات الصحة المج�
 ['لماذا أحالت الممرضة المريض إلى المستشفى؟',['لإجراء فحوصات إضافية','لشراء الطعام','لحضور اجتماع'],'لإجراء فحوصات إضافية','uchunguzi zaidi تعني فحوصات أو مزيداً من الفحص.'],
 ['لمن ينبغي إتاحة خدمات العلاج؟',['لسكان المناطق النائية أيضاً','للموظفين فقط','للمدن الكبيرة وحدها'],'لسكان المناطق النائية أيضاً','wakazi wa maeneo ya mbali تعني سكان المناطق البعيدة.']
 ]),
-L(52,'Kujadili usalama barabarani — مناقشة السلامة المرورية',[
+L(52,'Kuzuia ajali na kuimarisha usalama barabarani — منع الحوادث وتعزيز السلامة المرورية',[
 ['usalama barabarani','السلامة على الطرق'],['alama za barabarani','إشارات المرور'],['kuvuka barabara','عبور الطريق'],['ukomo wa mwendo','حد السرعة'],['mkanda wa usalama','حزام الأمان'],['mtumiaji wa barabara','مستخدم الطريق'],['ajali ya barabarani','حادث مروري'],['miundombinu salama','بنية تحتية آمنة']
 ],[
 ['يجب على السائقين احترام حدود السرعة قرب المدارس.','Madereva wanapaswa kuheshimu ukomo wa mwendo karibu na shule.'],
@@ -767,7 +767,7 @@ L(55,'Kujadili ubora wa huduma kwa wateja — مناقشة جودة خدمة ا�
 ['كيف ينبغي شرح خطوات الحل؟',['بلغة واضحة','بمصطلحات غامضة','دون الاستماع'],'بلغة واضحة','lugha iliyo wazi تعني لغة واضحة.'],
 ['متى قاس الفريق مستوى رضا العملاء؟',['بعد كل مكالمة','قبل تأسيس الشركة','مرة واحدة قبل الافتتاح'],'بعد كل مكالمة','baada ya kila simu تعني بعد كل اتصال.']
 ]),
-L(56,'Kueleza usimamizi wa muda — شرح إدارة الوقت',[
+L(56,'Kupanga vipaumbele na kufuatilia muda — ترتيب الأولويات ومتابعة الوقت',[
 ['usimamizi wa muda','إدارة الوقت'],['kipaumbele cha kazi','أولوية العمل'],['ratiba inayobadilika','جدول مرن'],['tarehe ya mwisho','موعد نهائي'],['kugawa kazi','تقسيم العمل'],['mapumziko mafupi','استراحات قصيرة'],['kuahirisha jukumu','تأجيل مهمة'],['kupima maendeleo','قياس التقدم']
 ],[
 ['ابدأ بالمهام التي لها موعد نهائي قريب.','Anza na majukumu yenye tarehe ya mwisho iliyo karibu.'],
