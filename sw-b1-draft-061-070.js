@@ -14,7 +14,7 @@ L(61,'Kujadili ubora wa elimu — مناقشة جودة التعليم',[
 ['ما الذي تساعد عليه أساليب التدريس المتنوعة؟',['إشراك الطلاب','تقليل فرص المشاركة','إلغاء الدرس'],'إشراك الطلاب','kuwashirikisha wanafunzi تعني إشراك الطلاب.'],
 ['هل النتائج الأكاديمية وحدها تكفي لقياس كل مهارات الطالب؟',['لا','نعم دائماً','فقط في الامتحانات'],'لا','النص يقول matokeo pekee hayaonyeshi ujuzi wote؛ أي لا تُظهر النتائج وحدها كل المهارات.']
 ]),
-L(62,'Kujiandaa kwa mahojiano ya kazi — الاستعداد لمقابلة عمل',[
+L(62,'Kujibu maswali ya mahojiano kwa mifano — الإجابة عن أسئلة المقابلة بالأمثلة',[
 ['mahojiano ya kazi','مقابلة عمل'],['wasifu wa kitaaluma','سيرة مهنية'],['uzoefu husika','خبرة ذات صلة'],['sifa zinazohitajika','المؤهلات المطلوبة'],['maswali ya mwajiri','أسئلة صاحب العمل'],['kujieleza kwa ufupi','التعريف بالنفس بإيجاز'],['matarajio ya mshahara','توقعات الراتب'],['barua ya shukrani','رسالة شكر']
 ],[
 ['راجع وصف الوظيفة قبل الذهاب إلى المقابلة.','Pitia maelezo ya kazi kabla ya kwenda kwenye mahojiano.'],
