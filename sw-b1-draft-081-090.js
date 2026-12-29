@@ -27,7 +27,7 @@ L(82,'Kujadili huduma za kifedha — مناقشة الخدمات المالية'
 ['بماذا يساعد كشف الحساب؟',['متابعة الدخل والمصروفات','تغيير العملة تلقائياً','إلغاء الرسوم'],'متابعة الدخل والمصروفات','kufuatilia mapato na matumizi تعني متابعة الإيرادات والمصروفات.'],
 ['على ماذا ينبغي أن تتناسب خطة السداد؟',['قدرة المقترض','عدد فروع البنك','عمر الجهاز'],'قدرة المقترض','uwezo wa mkopaji تعني قدرة الشخص المقترض.']
 ]),
-L(83,'Kueleza usimamizi wa muda — شرح إدارة الوقت',[
+L(83,'Kupanga vipaumbele na kufuatilia muda — ترتيب الأولويات ومتابعة الوقت',[
 ['usimamizi wa muda','إدارة الوقت'],['kipaumbele cha kazi','أولوية العمل'],['ratiba inayowezekana','جدول قابل للتنفيذ'],['muda wa mapumziko','وقت الراحة'],['kuahirisha kazi','تأجيل العمل'],['mgawanyo wa majukumu','توزيع المسؤوليات'],['tarehe ya mwisho','الموعد النهائي'],['kupima maendeleo','قياس التقدم']
 ],[
 ['حدد أولويات العمل قبل إعداد جدول يومي.','Tambua vipaumbele vya kazi kabla ya kuandaa ratiba ya kila siku.'],
@@ -66,7 +66,7 @@ L(85,'Kueleza uhifadhi wa urithi — شرح الحفاظ على التراث',[
 ['ما الذي توثقه الروايات التقليدية؟',['تجارب المجتمعات وتاريخها','أسعار المنتجات فقط','مواعيد القطارات'],'تجارب المجتمعات وتاريخها','uzoefu na historia ya jamii تعني تجارب المجتمع وتاريخه.'],
 ['ما الذي يعززه الحفاظ على التراث؟',['فهم الهوية الثقافية','نسيان التاريخ','تغيير اللغة الرسمية'],'فهم الهوية الثقافية','uelewa wa utambulisho wa kitamaduni تعني فهم الهوية الثقافية.']
 ]),
-L(86,'Kujadili usalama barabarani — مناقشة السلامة المرورية',[
+L(86,'Kuzuia ajali na kuimarisha usalama barabarani — منع الحوادث وتعزيز السلامة المرورية',[
 ['usalama barabarani','السلامة المرورية'],['alama za barabarani','إشارات المرور'],['mwendo unaoruhusiwa','السرعة المسموح بها'],['mkanda wa usalama','حزام الأمان'],['kuvuka kwa tahadhari','العبور بحذر'],['dereva makini','سائق منتبه'],['matengenezo ya gari','صيانة المركبة'],['ajali za barabarani','حوادث الطرق']
 ],[
 ['يساعد احترام إشارات المرور على تقليل الحوادث.','Kuheshimu alama za barabarani husaidia kupunguza ajali.'],
