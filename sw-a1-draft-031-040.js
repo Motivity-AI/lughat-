@@ -4,7 +4,7 @@
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
-L(31,'Hali ya hewa — الطقس',[
+L(31,'Mabadiliko ya hali ya hewa — تغيرات الطقس',[
 ['hali ya hewa','حالة الطقس'],['mvua','مطر'],['jua','شمس'],['upepo','رياح'],['mawingu','غيوم'],['baridi','برد'],['joto','حرارة'],['kunyesha','يهطل / تمطر']
 ],[
 ['اليوم الجو حار.','Leo kuna joto.'],['المطر يهطل الآن.','Mvua inanyesha sasa.'],['الشمس مشرقة.','Jua linawaka.'],['الرياح قوية.','Upepo una nguvu.']
@@ -14,7 +14,7 @@ L(31,'Hali ya hewa — الطقس',[
 ['«Mawingu» تعني…',['غيوم','أمطار','شمس'],'غيوم','Mawingu جمع wingu، أي الغيوم.'],
 ['كيف تقول «الجو حار»؟',['Kuna joto','Kuna baridi','Kuna mvua'],'Kuna joto','Joto تعني الحرارة، والتعبير kuna joto شائع لوصف الجو الحار.']
 ]),
-L(32,'Usafiri na safari — المواصلات والسفر',[
+L(32,'Kupanga safari kwa usafiri wa umma — التخطيط للسفر بالمواصلات العامة',[
 ['usafiri','مواصلات / نقل'],['basi','حافلة'],['gari','سيارة'],['treni','قطار'],['ndege','طائرة'],['kituo','محطة'],['tiketi','تذكرة'],['kusafiri','السفر']
 ],[
 ['أذهب بالحافلة.','Ninasafiri kwa basi.'],['المحطة قريبة.','Kituo kiko karibu.'],['لدي تذكرة.','Nina tiketi.'],['الطائرة تصل اليوم.','Ndege inawasili leo.']
@@ -24,7 +24,7 @@ L(32,'Usafiri na safari — المواصلات والسفر',[
 ['«Kusafiri» تعني…',['السفر','الطبخ','الدراسة'],'السفر','Kusafiri هو فعل السفر.'],
 ['«Kituo» تعني…',['محطة','شارع','منزل'],'محطة','Kituo تعني محطة أو مركزاً بحسب السياق.']
 ]),
-L(33,'Mahali na maelekezo — الأماكن والاتجاهات',[
+L(33,'Kutoa maelekezo ya njia — إعطاء إرشادات الطريق',[
 ['kushoto','يسار'],['kulia','يمين'],['mbele','أمام'],['nyuma','خلف'],['karibu','قريب'],['mbali','بعيد'],['barabara','طريق'],['kona','زاوية']
 ],[
 ['المتجر على اليمين.','Duka liko upande wa kulia.'],['المدرسة قريبة.','Shule iko karibu.'],['امشِ إلى الأمام.','Tembea mbele.'],['المنزل بعيد.','Nyumba iko mbali.']
@@ -84,7 +84,7 @@ L(38,'Hisia na hali — المشاعر والحالات اليومية',[
 ['«Amani» تعني…',['سلام','خوف','سرعة'],'سلام','Amani تعني السلام.'],
 ['«Kiko sawa» تعني…',['على ما يرام','بعيد جداً','غالي'],'على ما يرام','Kiko sawa تعبير بمعنى أنه بخير أو على ما يرام.']
 ]),
-L(39,'Wakati na mipango — الوقت والخطط',[
+L(39,'Kupanga miadi na shughuli — تنظيم المواعيد والأنشطة',[
 ['sasa','الآن'],['baadaye','لاحقاً'],['karibu','قريباً'],['mpango','خطة'],['kukutana','الالتقاء'],['kuondoka','المغادرة'],['kuwasili','الوصول'],['tarehe','تاريخ']
 ],[
 ['سأعود لاحقاً.','Nitarudi baadaye.'],['سنلتقي غداً.','Tutakutana kesho.'],['موعدنا يوم الاثنين.','Miadi yetu ni Jumatatu.'],['متى ستصل؟','Utafika lini?']
@@ -97,7 +97,7 @@ L(39,'Wakati na mipango — الوقت والخطط',[
 L(40,'Mazungumzo ya kila siku — محادثات الحياة اليومية',[
 ['habari za asubuhi','صباح الخير'],['habari za jioni','مساء الخير'],['nzuri','جيد'],['asante sana','شكراً جزيلاً'],['karibu tena','أهلاً بك مجدداً'],['samahani','عذراً'],['hakuna shida','لا مشكلة'],['kwa heri','وداعاً']
 ],[
-['صباح الخير، كيف حالك؟','Habari za asubuhi, hujambo?'],['أنا بخير، شكراً جزيلاً.','Nzuri, asante sana.'],['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['لا مشكلة، إلى اللقاء.','Hakuna shida, kwa heri.']
+['صباح الخير، كيف حالك؟','Habari za asubuhi, hujambo?'],['أنا بخير، شكراً جزيلاً.','Nzuri, asante sana.'],['عذراً، هل يمكنك قول ذلك مرة أخرى؟','Samahani, unaweza kusema tena?'],['لا مشكلة، إلى اللقاء.','Hakuna shida, kwa heri.']
 ],[
 ['«Habari za asubuhi» تعني…',['صباح الخير','مساء الخير','تصبح على خير'],'صباح الخير','تحية الصباح هي Habari za asubuhi.'],
 ['«Samahani» تعني…',['عذراً','شكراً','وداعاً'],'عذراً','Samahani تُستخدم للاعتذار أو لفت الانتباه بأدب.'],

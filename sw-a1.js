@@ -88,7 +88,7 @@ L(7, 'Chakula na vinywaji — الطعام والمشروبات', [
   ['«Wali» هو…',['أرز مطبوخ','خبز','لحم'],'أرز مطبوخ','Wali هو الأرز المطبوخ، ويُعد طعاماً أساسياً في مناطق كثيرة.'],
   ['كيف تقول «أنا أحب الشاي»؟',['Ninapenda chai','Ninakunywa nyumba','Ninatoka chai'],'Ninapenda chai','Ninapenda تعني أنا أحب، وchai تعني الشاي.']
 ]),
-L(8, 'Mahali na maelekezo — الأماكن والاتجاهات', [
+L(8, 'Kutoa maelekezo ya njia — إعطاء إرشادات الطريق', [
   ['wapi','أين'], ['hapa','هنا'], ['pale','هناك'], ['karibu na','بالقرب من'], ['mbali na','بعيد عن'], ['shule','مدرسة'], ['hospitali','مستشفى'], ['soko','سوق']
 ], [
   ['أين المدرسة؟','Shule iko wapi?'], ['المستشفى قريب من السوق.','Hospitali iko karibu na soko.'], ['أنا هنا.','Mimi niko hapa.'], ['المنزل بعيد عن المحطة.','Nyumba iko mbali na kituo.']
@@ -131,7 +131,7 @@ L(10, 'Shughuli za kila siku — الأنشطة اليومية', [
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
-L(11,'Usafiri na safari — المواصلات والسفر',[
+L(11,'Kupanga safari kwa usafiri wa umma — التخطيط للسفر بالمواصلات العامة',[
 ['basi','حافلة'],['gari','سيارة'],['treni','قطار'],['ndege','طائرة'],['kituo','محطة'],['tiketi','تذكرة'],['safari','رحلة'],['kuondoka','المغادرة']
 ],[
 ['أذهب إلى السوق بالحافلة.','Ninaenda sokoni kwa basi.'],['متى تصل الحافلة؟','Basi linafika saa ngapi?'],['أريد تذكرة واحدة.','Ninataka tiketi moja.'],['تغادر الطائرة اليوم.','Ndege inaondoka leo.']
@@ -161,7 +161,7 @@ L(13,'Rangi na sifa — الألوان والصفات',[
 ['أي جملة تعني «المنزل كبير»؟',['Nyumba ni kubwa','Nyumba ni dogo','Gari ni jekundu'],'Nyumba ni kubwa','Kubwa تعني كبير، وتستخدم مع nyumba في هذا المثال.'],
 ['«Safi» تعني…',['نظيف','غالٍ','بعيد'],'نظيف','Safi تعني نظيف أو مرتب بحسب السياق.']
 ]),
-L(14,'Hali ya hewa — الطقس',[
+L(14,'Mabadiliko ya hali ya hewa — تغيرات الطقس',[
 ['hali ya hewa','الطقس'],['jua','شمس'],['mvua','مطر'],['upepo','رياح'],['baridi','برد'],['joto','حرارة'],['mawingu','غيوم'],['kunyesha','أن تمطر']
 ],[
 ['الطقس حار اليوم.','Hali ya hewa ni ya joto leo.'],['الرياح تهب بقوة.','Upepo unavuma kwa nguvu.'],['الشمس مشرقة.','Jua linawaka.'],['الجو بارد في الصباح.','Hali ya hewa ni baridi asubuhi.']
@@ -435,7 +435,7 @@ L(38,'Hisia na hali — المشاعر والحالات اليومية',[
 ['«Amani» تعني…',['سلام','خوف','سرعة'],'سلام','Amani تعني السلام.'],
 ['«Kiko sawa» تعني…',['على ما يرام','بعيد جداً','غالي'],'على ما يرام','Kiko sawa تعبير بمعنى أنه بخير أو على ما يرام.']
 ]),
-L(39,'Wakati na mipango — الوقت والخطط',[
+L(39,'Kupanga miadi na shughuli — تنظيم المواعيد والأنشطة',[
 ['sasa','الآن'],['baadaye','لاحقاً'],['karibu','قريباً'],['mpango','خطة'],['kukutana','الالتقاء'],['kuondoka','المغادرة'],['kuwasili','الوصول'],['tarehe','تاريخ']
 ],[
 ['سأعود لاحقاً.','Nitarudi baadaye.'],['سنلتقي غداً.','Tutakutana kesho.'],['موعدنا يوم الاثنين.','Miadi yetu ni Jumatatu.'],['متى ستصل؟','Utafika lini?']
@@ -448,7 +448,7 @@ L(39,'Wakati na mipango — الوقت والخطط',[
 L(40,'Mazungumzo ya kila siku — محادثات الحياة اليومية',[
 ['habari za asubuhi','صباح الخير'],['habari za jioni','مساء الخير'],['nzuri','جيد'],['asante sana','شكراً جزيلاً'],['karibu tena','أهلاً بك مجدداً'],['samahani','عذراً'],['hakuna shida','لا مشكلة'],['kwa heri','وداعاً']
 ],[
-['صباح الخير، كيف حالك؟','Habari za asubuhi, hujambo?'],['أنا بخير، شكراً جزيلاً.','Nzuri, asante sana.'],['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['لا مشكلة، إلى اللقاء.','Hakuna shida, kwa heri.']
+['صباح الخير، كيف حالك؟','Habari za asubuhi, hujambo?'],['أنا بخير، شكراً جزيلاً.','Nzuri, asante sana.'],['عذراً، هل يمكنك قول ذلك مرة أخرى؟','Samahani, unaweza kusema tena?'],['لا مشكلة، إلى اللقاء.','Hakuna shida, kwa heri.']
 ],[
 ['«Habari za asubuhi» تعني…',['صباح الخير','مساء الخير','تصبح على خير'],'صباح الخير','تحية الصباح هي Habari za asubuhi.'],
 ['«Samahani» تعني…',['عذراً','شكراً','وداعاً'],'عذراً','Samahani تُستخدم للاعتذار أو لفت الانتباه بأدب.'],
