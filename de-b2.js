@@ -1037,13 +1037,13 @@ L(65, 'Literatur und Lesen', [
   ['Figur', 'شخصية'], ['Fiktion', 'خيال'], ['Sachbuch', 'غير خيالي'], ['Biografie', 'سيرة'],
   ['Autobiografie', 'سيرة ذاتية'], ['Bestseller', 'الأكثر مبيعاً']
 ], [
-  ['أقرأ رواية.', 'Ich lese einen Roman.'],
-  ['المؤلف مشهور.', 'Der Autor ist berühmt.'],
-  ['أحب الشعر.', 'Ich liebe Lyrik.'],
-  ['هذه السيرة الذاتية مؤثرة.', 'Diese Autobiografie ist bewegend.']
+  ['تدور أحداث الرواية في مدينة ساحلية.', 'Die Handlung des Romans spielt in einer Küstenstadt.'],
+  ['نال المؤلف جائزة أدبية.', 'Der Autor erhielt einen Literaturpreis.'],
+  ['تُنشر القصائد في المجلة الأدبية.', 'Die Gedichte erscheinen in der Literaturzeitschrift.'],
+  ['كتب الكاتب سيرته الذاتية بعد سنوات من البحث.', 'Der Schriftsteller verfasste seine Autobiografie nach jahrelanger Recherche.'],
 ], [
   ['Ich lese einen ___', ['Roman', 'Autor', 'Lyrik'], 'Roman', 'الرواية.'],
-  ['Der ___ ist berühmt.', ['Autor', 'Roman', 'Handlung'], 'Autor', 'المؤلف.'],
+  ['Welche Person verfasst einen Roman?', ['Autor', 'Roman', 'Handlung'], 'Autor', 'المؤلف هو الشخص الذي يكتب الرواية.'],
   ['« Fiktion » bedeutet:', ['خيال', 'واقع', 'شعر'], 'خيال', 'الخيال.'],
   ['« Biografie » bedeutet:', ['سيرة', 'رواية', 'شعر'], 'سيرة', 'السيرة.']
 ]),
@@ -1159,7 +1159,7 @@ L(72, 'Entdeckungen und Erfindungen', [
   ['سجلنا براءة اختراع.', 'Wir haben ein Patent angemeldet.']
 ], [
   ['Die ___ ist erstaunlich.', ['Erfindung', 'Patent', 'Prototyp'], 'Erfindung', 'الاختراع.'],
-  ['Der ___ ist berühmt.', ['Erfinder', 'Erfindung', 'Fortschritt'], 'Erfinder', 'المخترع.'],
+  ['Wer entwickelt eine neue technische Idee bis zum Prototyp?', ['Erfinder', 'Erfindung', 'Fortschritt'], 'Erfinder', 'المخترع هو الشخص الذي يطوّر الفكرة إلى اختراع أو نموذج أولي.'],
   ['« Patent » bedeutet:', ['براءة اختراع', 'اكتشاف', 'ابتكار'], 'براءة اختراع', 'براءة الاختراع.'],
   ['« Durchbruch » bedeutet:', ['اختراق', 'ابتكار', 'تقدم'], 'اختراق', 'الاختراق.']
 ]),
@@ -1235,7 +1235,7 @@ L(77, 'Kino und Theater', [
   ['الحبكة مثيرة.', 'Die Handlung ist spannend.'],
   ['شخصيتي المفضلة هي البطل.', 'Meine Lieblingsfigur ist der Held.']
 ], [
-  ['Der ___ ist berühmt.', ['Regisseur', 'Schauspieler', 'Figur'], 'Regisseur', 'المخرج.'],
+  ['Wer leitet die künstlerische Umsetzung eines Films?', ['Regisseur', 'Schauspieler', 'Figur'], 'Regisseur', 'المخرج هو من يقود التنفيذ الفني للفيلم.'],
   ['Die ___ ist spannend.', ['Handlung', 'Trailer', 'Fortsetzung'], 'Handlung', 'الحبكة.'],
   ['« Trailer » bedeutet:', ['إعلان', 'فيلم', 'مخرج'], 'إعلان', 'الإعلان.'],
   ['« Fortsetzung » bedeutet:', ['جزء ثانٍ', 'إعلان', 'فيلم أول'], 'جزء ثانٍ', 'الجزء الثاني.']
