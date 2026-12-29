@@ -1321,14 +1321,14 @@ L(82, 'Weiterbildung', [
   ['« Kompetenz » bedeutet:', ['كفاءة', 'شهادة', 'تدريب'], 'كفاءة', 'الكفاءة.']
 ]),
 
-L(83, 'Reisen und Tourismus', [
+L(83, 'Reiseplanung und Unterkunft', [
   ['Reiseziel', 'وجهة'], ['Reiseroute', 'مسار'], ['Unterkunft', 'إقامة'], ['Souvenir', 'تذكار'],
   ['Sehenswürdigkeit', 'معلم سياحي'], ['Pauschalreise', 'رحلة منظمة'], ['lokale Küche', 'مأكولات محلية'], ['Reiseversicherung', 'تأمين سفر']
 ], [
-  ['ما هي وجهتك؟', 'Was ist dein Reiseziel?'],
+  ['Welche Stadt möchtest du während deiner Geschäftsreise besuchen?', 'Welche Stadt möchten Sie während Ihrer Geschäftsreise besuchen?'],
   ['أحتاج مساراً.', 'Ich brauche eine Reiseroute.'],
-  ['الإقامة جيدة.', 'Die Unterkunft ist gut.'],
-  ['أحب المأكولات المحلية.', 'Ich liebe die lokale Küche.']
+  ['الفندق قريب من مركز المدينة.', 'Das Hotel liegt in der Nähe des Stadtzentrums.'],
+  ['أرغب في تجربة الأطباق التقليدية في المنطقة.', 'Ich möchte die regionalen Spezialitäten probieren.']
 ], [
   ['Was ist dein ___?', ['Reiseziel', 'Souvenir', 'Reiseroute'], 'Reiseziel', 'الوجهة.'],
   ['Ich brauche eine ___', ['Reiseroute', 'Unterkunft', 'Souvenir'], 'Reiseroute', 'المسار.'],
@@ -1336,15 +1336,15 @@ L(83, 'Reisen und Tourismus', [
   ['« Souvenir » bedeutet:', ['تذكار', 'رحلة', 'وجهة'], 'تذكار', 'التذكار.']
 ]),
 
-L(84, 'Verkehrsmittel', [
+L(84, 'Mobilität und Verkehrsplanung', [
   ['Stau', 'زحام مروري'], ['Hauptverkehrszeit', 'ساعة الذروة'], ['öffentlicher Verkehr', 'نقل عام'],
   ['Fahrpreis', 'أجرة'], ['Fußgänger', 'مشاة'], ['Radfahrer', 'راكب دراجة'], ['Fahrspur', 'مسار'],
   ['Autobahn', 'طريق سريع'], ['Ampel', 'إشارة مرور'], ['Fußgängerüberweg', 'معبر مشاة']
 ], [
-  ['الزحام المروري فظيع.', 'Der Stau ist schrecklich.'],
-  ['أستخدم النقل العام.', 'Ich nutze öffentlichen Verkehr.'],
-  ['ساعة الذروة مزدحمة.', 'Die Hauptverkehrszeit ist überfüllt.'],
-  ['هناك إشارة مرور.', 'Es gibt eine Ampel.']
+  ['تزداد حركة المرور قرب المطار في المساء.', 'Der Verkehr nimmt abends in der Nähe des Flughafens zu.'],
+  ['أستقل القطار للوصول إلى عملي كل صباح.', 'Jeden Morgen fahre ich mit der Bahn zur Arbeit.'],
+  ['تستغرق الرحلة وقتاً أطول خلال ساعات الذروة.', 'Während der Stoßzeiten dauert die Fahrt länger.'],
+  ['يجب على السائقين التوقف عند الإشارة الحمراء.', 'Autofahrer müssen bei Rot an der Ampel halten.']
 ], [
   ['Der ___ ist schrecklich.', ['Stau', 'Fahrpreis', 'Fahrspur'], 'Stau', 'الزحام المروري.'],
   ['Ich nutze öffentlichen ___.', ['Verkehr', 'Fußgänger', 'Fahrpreis'], 'Verkehr', 'النقل العام.'],
@@ -1373,10 +1373,10 @@ L(86, 'Wohnen und Immobilien', [
   ['Mietvertrag', 'عقد إيجار'], ['Nebenkosten', 'خدمات'], ['möbliert', 'مفروش'], ['Kaution', 'وديعة'],
   ['Nachbarschaft', 'حي'], ['umziehen', 'ينتقل للسكن']
 ], [
-  ['أدفع الإيجار شهرياً.', 'Ich zahle die Miete monatlich.'],
-  ['المالك لطيف.', 'Der Vermieter ist freundlich.'],
-  ['الشقة مفروشة.', 'Die Wohnung ist möbliert.'],
-  ['أحتاج وديعة.', 'Ich brauche eine Kaution.']
+  ['ينص العقد على تحويل الإيجار في أول كل شهر.', 'Der Vertrag sieht vor, die Miete jeweils am Monatsersten zu überweisen.'],
+  ['تواصلت مع مالك العقار بشأن إصلاح التدفئة.', 'Ich habe den Vermieter wegen der Reparatur der Heizung kontaktiert.'],
+  ['تحتوي الشقة على مطبخ مجهز وغرفة معيشة واسعة.', 'Die Wohnung verfügt über eine Einbauküche und ein geräumiges Wohnzimmer.'],
+  ['يجب إيداع ضمان الإيجار قبل استلام المفاتيح.', 'Die Mietkaution muss vor der Schlüsselübergabe hinterlegt werden.']
 ], [
   ['Ich zahle die ___', ['Miete', 'Kaution', 'Mietvertrag'], 'Miete', 'الإيجار.'],
   ['Der ___ ist freundlich.', ['Vermieter', 'Mieter', 'Kaution'], 'Vermieter', 'المالك.'],
@@ -1384,15 +1384,15 @@ L(86, 'Wohnen und Immobilien', [
   ['« möbliert » bedeutet:', ['مفروش', 'فارغ', 'جديد'], 'مفروش', 'مفروش.']
 ]),
 
-L(87, 'Einkaufen und Konsum', [
+L(87, 'Verbraucherverhalten und Kaufentscheidungen', [
   ['Konsument', 'مستهلك'], ['Marke', 'ماركة'], ['Rabatt', 'خصم'], ['Schnäppchen', 'صفقة'],
   ['Erstattung', 'استرداد'], ['Garantie', 'ضمان'], ['Kauf', 'شراء'], ['Quittung', 'إيصال'],
   ['Kundenkarte', 'بطاقة ولاء'], ['Einkaufsbummel', 'جولة تسوق']
 ], [
-  ['المستهلك يشتري كثيراً.', 'Der Konsument kauft viel.'],
-  ['هذه ماركة مشهورة.', 'Das ist eine bekannte Marke.'],
-  ['كانت صفقة رابحة.', 'Es war ein Schnäppchen.'],
-  ['أريد استرداد أموالي.', 'Ich möchte eine Erstattung.']
+  ['يقارن المستهلك الأسعار قبل اتخاذ قرار الشراء.', 'Der Verbraucher vergleicht die Preise, bevor er eine Kaufentscheidung trifft.'],
+  ['تشتهر هذه العلامة التجارية بجودة منتجاتها.', 'Diese Marke ist für die Qualität ihrer Produkte bekannt.'],
+  ['حصلت على خصم كبير خلال التخفيضات الموسمية.', 'Während des Schlussverkaufs habe ich einen erheblichen Rabatt erhalten.'],
+  ['قدمت طلباً لاسترجاع المبلغ بعد وصول المنتج تالفاً.', 'Ich habe eine Rückerstattung beantragt, nachdem das Produkt beschädigt angekommen war.']
 ], [
   ['Das ist eine bekannte ___', ['Marke', 'Schnäppchen', 'Kauf'], 'Marke', 'الماركة.'],
   ['Es war ein ___', ['Schnäppchen', 'Marke', 'Quittung'], 'Schnäppchen', 'الصفقة.'],
@@ -1405,10 +1405,10 @@ L(88, 'Kochen und Gastronomie', [
   ['braten', 'يحمّر'], ['kochen', 'يغلي'], ['frittieren', 'يقلي'], ['backen', 'يخبز'],
   ['Gewürz', 'توابل'], ['lecker', 'لذيذ']
 ], [
-  ['الوصفة سهلة.', 'Das Rezept ist einfach.'],
-  ['ما هي المكونات؟', 'Was sind die Zutaten?'],
-  ['الطعام لذيذ.', 'Das Essen ist lecker.'],
-  ['أحب المأكولات الإيطالية.', 'Ich liebe die italienische Küche.']
+  ['تتطلب هذه الوصفة تحضير المكونات مسبقاً.', 'Für dieses Rezept müssen die Zutaten vorher vorbereitet werden.'],
+  ['هل يمكنك كتابة مقادير الصلصة في قائمة التسوق؟', 'Könnten Sie die Zutaten für die Soße auf die Einkaufsliste schreiben?'],
+  ['أضافت الأعشاب الطازجة نكهة مميزة إلى الطبق.', 'Die frischen Kräuter haben dem Gericht eine besondere Note verliehen.'],
+  ['تشتهر مناطق إيطاليا بتنوع أطباقها التقليدية.', 'Die italienischen Regionen sind für ihre vielfältigen traditionellen Gerichte bekannt.']
 ], [
   ['Das ___ ist einfach.', ['Rezept', 'Küche', 'Gewürz'], 'Rezept', 'الوصفة.'],
   ['Das Essen ist ___.', ['lecker', 'Küche', 'Zutat'], 'lecker', 'لذيذ.'],
@@ -1432,15 +1432,15 @@ L(89, 'Freizeit und Hobbys', [
   ['« Stricken » bedeutet:', ['حياكة', 'رسم', 'صيد'], 'حياكة', 'الحياكة.']
 ]),
 
-L(90, 'Sport', [
+L(90, 'Wettkampf und Sportorganisation', [
   ['Athlet', 'رياضي'], ['Meisterschaft', 'بطولة'], ['Turnier', 'دورة'], ['Schiedsrichter', 'حكم'],
   ['Zuschauer', 'متفرج'], ['Spielstand', 'نتيجة'], ['Trainer', 'مدرب'], ['Teamkollege', 'زميل فريق'],
   ['Gegner', 'خصم'], ['Medaille', 'ميدالية']
 ], [
-  ['الفريق فاز بالمباراة.', 'Das Team hat das Spiel gewonnen.'],
-  ['البطولة تبدأ غداً.', 'Die Meisterschaft beginnt morgen.'],
-  ['الحكم أعطى بطاقة حمراء.', 'Der Schiedsrichter gab eine rote Karte.'],
-  ['فاز بالميدالية الذهبية.', 'Er gewann die Goldmedaille.']
+  ['تأهل الفريق إلى الدور النهائي بعد فوزه المستحق.', 'Nach seinem verdienten Sieg hat sich das Team für das Finale qualifiziert.'],
+  ['ستُقام المباراة الافتتاحية على الملعب الوطني.', 'Das Eröffnungsspiel findet im Nationalstadion statt.'],
+  ['احتسب الحكم ركلة جزاء بعد مراجعة اللقطة.', 'Nach der Überprüfung der Szene entschied der Schiedsrichter auf Elfmeter.'],
+  ['حطمت العداءة الرقم القياسي الوطني في سباق 400 متر.', 'Die Läuferin stellte im 400-Meter-Lauf einen neuen nationalen Rekord auf.']
 ], [
   ['Die ___ beginnt morgen.', ['Meisterschaft', 'Medaille', 'Spielstand'], 'Meisterschaft', 'البطولة.'],
   ['Der ___ gab eine rote Karte.', ['Schiedsrichter', 'Trainer', 'Zuschauer'], 'Schiedsrichter', 'الحكم.'],
