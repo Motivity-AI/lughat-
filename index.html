@@ -543,6 +543,15 @@ button:active:not(:disabled){transform:scale(.985)}
 @media(max-width:380px){.stats .pill{padding:4px 6px}.language-filter{padding:7px 8px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){.language-option,.language-filter,.act,.journey-actions button{transition:none!important}}
 
+/* Touch-friendly controls on phones and tablets */
+@media (pointer:coarse){
+  .language-filter,.tab,.mini,.pill,.x{min-height:44px}
+  .language-filter,.tab,.mini{display:inline-flex;align-items:center;justify-content:center}
+  .language-search{min-height:46px}
+  .language-search input{min-height:44px}
+  .cefr-step{min-height:76px}
+}
+
 
 /* ===== CEFR PROGRESS ROADMAP ===== */
 .cefr-roadmap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:0 0 16px}
