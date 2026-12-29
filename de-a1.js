@@ -292,7 +292,7 @@ L(19, 'الأفعال اليومية والروتين', [
   ['aufwachen', 'يستيقظ'], ['aufstehen', 'ينهض'], ['waschen', 'يغسل'], ['essen', 'يأكل'],
   ['trinken', 'يشرب'], ['gehen', 'يذهب'], ['arbeiten', 'يعمل'], ['schlafen', 'ينام']
 ], [
-  ['أستيقظ في السادسة صباحاً.', 'Ich wache um sechs Uhr morgens auf.'],
+  ['في عطلة نهاية الأسبوع أنهض في الثامنة.', 'Am Wochenende stehe ich um acht Uhr auf.'],
   ['أغسل وجهي كل صباح.', 'Ich wasche mein Gesicht jeden Morgen.'],
   ['أذهب إلى العمل في الثامنة.', 'Ich gehe um acht Uhr zur Arbeit.'],
   ['أعود إلى المنزل مساءً.', 'Ich komme abends nach Hause.']
@@ -466,7 +466,7 @@ L(30, 'الساعة والمواعيد والحياة اليومية', [
   ['لدي موعد في الساعة العاشرة.', 'Ich habe eine Verabredung um zehn Uhr.'],
   ['أنا متأخر خمس دقائق.', 'Ich bin fünf Minuten zu spät.'],
   ['سأراك غداً.', 'Ich sehe dich morgen.'],
-  ['أذهب إلى العمل مبكراً.', 'Ich gehe früh zur Arbeit.']
+  ['القطار يغادر مبكراً.', 'Der Zug fährt früh ab.']
 ], [
   ['Die Besprechung beginnt ___ acht Uhr.', ['um', 'am', 'im'], 'um', 'نستخدم um مع الساعة المحددة.'],
   ['Morgen means:', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Morgen تعني غداً.'],
@@ -620,7 +620,7 @@ L(40, 'صيغ الجمع', [
   ['Bücher', 'كتب'], ['Kinder', 'أطفال'], ['Frauen', 'نساء'], ['Männer', 'رجال'],
   ['Füße', 'أقدام'], ['Zähne', 'أسنان'], ['Leute', 'أشخاص'], ['Fische', 'أسماك']
 ], [
-  ['لدي ثلاثة كتب.', 'Ich habe drei Bücher.'],
+  ['الأطفال يقرؤون الكتب في المكتبة.', 'Die Kinder lesen Bücher in der Bibliothek.'],
   ['الأطفال يلعبون.', 'Die Kinder spielen.'],
   ['النساء يعملن.', 'Die Frauen arbeiten.'],
   ['أسنانك نظيفة.', 'Deine Zähne sind sauber.']
@@ -983,7 +983,7 @@ L(63, 'وصف المظهر', [
   ['groß', 'طويل'], ['klein', 'قصير'], ['dünn', 'نحيف'], ['dick', 'سمين'],
   ['jung', 'شاب'], ['alt', 'كبير'], ['gutaussehend', 'وسيم'], ['lockige Haare', 'شعر مجعد']
 ], [
-  ['أخي طويل.', 'Mein Bruder ist groß.'],
+  ['أخي لديه شعر قصير.', 'Mein Bruder hat kurze Haare.'],
   ['صديقتي جميلة.', 'Meine Freundin ist schön.'],
   ['جدي كبير السن.', 'Mein Großvater ist alt.'],
   ['شعري مجعد.', 'Meine Haare sind lockig.']
@@ -1232,7 +1232,7 @@ L(79, 'العائلة الممتدة والعلاقات', [
   ['Großvater', 'جد'], ['Großmutter', 'جدة'], ['Onkel', 'عم / خال'], ['Tante', 'عمة / خالة'],
   ['Cousin', 'ابن عم'], ['Neffe', 'ابن أخ'], ['Ehemann', 'زوج'], ['verheiratet', 'متزوج']
 ], [
-  ['جدي كبير السن.', 'Mein Großvater ist alt.'],
+  ['جدي يحب أن يروي القصص.', 'Mein Großvater erzählt gern Geschichten.'],
   ['عمي في السوق.', 'Mein Onkel ist auf dem Markt.'],
   ['ابن عمي طالب.', 'Mein Cousin ist Student.'],
   ['هي متزوجة.', 'Sie ist verheiratet.']
@@ -1247,9 +1247,9 @@ L(80, 'المعلومات الشخصية', [
   ['Name', 'اسم'], ['Alter', 'عمر'], ['Adresse', 'عنوان'], ['Telefonnummer', 'رقم الهاتف'],
   ['Staatsangehörigkeit', 'جنسية'], ['verheiratet', 'متزوج'], ['ledig', 'أعزب'], ['Beruf', 'مهنة']
 ], [
-  ['ما اسمك؟', 'Wie heißt du?'],
+  ['ما رقم هاتفك؟', 'Wie ist deine Telefonnummer?'],
   ['عمري 25 سنة.', 'Ich bin 25 Jahre alt.'],
-  ['أنا من السودان.', 'Ich komme aus dem Sudan.'],
+  ['أعمل في شركة دولية.', 'Ich arbeite in einem internationalen Unternehmen.'],
   ['رقم هاتفي هو 123456.', 'Meine Telefonnummer ist 123456.']
 ], [
   ['Wie ist dein ___?', ['Name', 'Adresse', 'Alter'], 'Name', 'Name = اسم.'],
@@ -1283,7 +1283,7 @@ L(82, 'مراجعة أدوات الاستفهام', [
   ['warum', 'لماذا'], ['wie', 'كيف'], ['welche', 'أي'], ['wie viel', 'كم (سعر)']
 ], [
   ['ما هذا؟', 'Was ist das?'],
-  ['أين تعيش؟', 'Wo wohnst du?'],
+  ['أين تقع المكتبة؟', 'Wo befindet sich die Bibliothek?'],
   ['من هو؟', 'Wer ist er?'],
   ['كم عمرك؟', 'Wie alt bist du?']
 ], [
@@ -1328,8 +1328,8 @@ L(85, 'مراجعة حروف جر المكان', [
   ['in', 'في'], ['auf', 'على'], ['unter', 'تحت'], ['über', 'فوق'],
   ['hinter', 'خلف'], ['vor', 'أمام'], ['zwischen', 'بين'], ['neben', 'بجانب']
 ], [
-  ['الكتاب على الطاولة.', 'Das Buch ist auf dem Tisch.'],
-  ['القطة تحت الكرسي.', 'Die Katze ist unter dem Stuhl.'],
+  ['المصباح موضوع على الرف.', 'Die Lampe steht auf dem Regal.'],
+  ['الكرة تحت الأريكة.', 'Der Ball liegt unter dem Sofa.'],
   ['أنا في المنزل.', 'Ich bin zu Hause.'],
   ['البنك بين المدرسة والمستشفى.', 'Die Bank ist zwischen der Schule und dem Krankenhaus.']
 ], [
@@ -1361,7 +1361,7 @@ L(87, 'الفرق بين mögen و möchten', [
   ['أحب القهوة.', 'Ich mag Kaffee.'],
   ['أود قهوة.', 'Ich möchte einen Kaffee.'],
   ['هل تود الجلوس؟', 'Möchten Sie sich setzen?'],
-  ['أفضل الشاي.', 'Ich bevorzuge Tee.']
+  ['في المقهى أطلب الشاي غالباً.', 'Im Café bestelle ich meistens Tee.']
 ], [
   ['Ich ___ jetzt Wasser.', ['möchte', 'mag', 'liebe'], 'möchte', 'Möchte = أود (محدد).'],
   ['Ich ___ Tee sehr.', ['mag', 'möchte', 'will'], 'mag', 'Mag = يحب عام.'],
@@ -1373,7 +1373,7 @@ L(88, 'too / very / really', [
   ['zu', 'أكثر من اللازم'], ['sehr', 'جداً'], ['wirklich', 'حقاً'], ['so', 'جداً'],
   ['ziemlich', 'إلى حد ما'], ['genug', 'كفاية'], ['viel', 'كثير'], ['ein bisschen', 'قليلاً']
 ], [
-  ['هذا كبير جداً.', 'Das ist zu groß.'],
+  ['هذه السترة أكبر من مقاسي.', 'Die Jacke ist mir zu groß.'],
   ['أنا متعب جداً.', 'Ich bin sehr müde.'],
   ['الفيلم ممتع حقاً.', 'Der Film ist wirklich interessant.'],
   ['هذا جيد بما يكفي.', 'Das ist gut genug.']
@@ -1388,7 +1388,7 @@ L(89, 'مراجعة some / any / much / many', [
   ['etwas', 'بعض'], ['einige', 'بعض'], ['viel', 'كثير'], ['viele', 'كثير (جمع)'],
   ['wenig', 'قليل'], ['wenige', 'قليل (جمع)'], ['alles', 'كل'], ['genug', 'كفاية']
 ], [
-  ['عندي بعض الماء.', 'Ich habe etwas Wasser.'],
+  ['نحتاج إلى بعض الماء لتحضير الشاي.', 'Wir brauchen etwas Wasser für den Tee.'],
   ['ليس لدي أطفال.', 'Ich habe keine Kinder.'],
   ['كم من الوقت؟', 'Wie viel Zeit?'],
   ['قليل من المال.', 'Wenig Geld.']
@@ -1454,7 +1454,7 @@ L(93, 'مراجعة: تكوين الأسئلة', [
   ['Fragewort', 'أداة استفهام'], ['Inversion', 'قلب الفعل'], ['Hilfsverb', 'فعل مساعد'],
   ['Was', 'ماذا'], ['Wo', 'أين']
 ], [
-  ['هل تعرف أحمد؟', 'Kennst du Ahmed?'],
+  ['هل تعرف الجار الجديد؟', 'Kennst du den neuen Nachbarn?'],
   ['أين ذهبت؟', 'Wo bist du hingegangen?'],
   ['متى ستأتي؟', 'Wann wirst du kommen?'],
   ['لماذا تأخرت؟', 'Warum bist du zu spät gekommen?']
@@ -1469,10 +1469,10 @@ L(94, 'الأرقام والكميات', [
   ['eins', 'واحد'], ['zehn', 'عشرة'], ['hundert', 'مئة'], ['tausend', 'ألف'],
   ['Hälfte', 'نصف'], ['Viertel', 'ربع'], ['Paar', 'زوج'], ['Dutzend', 'دستة']
 ], [
-  ['مئة قلم.', 'Hundert Stifte.'],
-  ['ألف شخص.', 'Tausend Menschen.'],
-  ['نصف الكعكة.', 'Die Hälfte des Kuchens.'],
-  ['اشتريت دستة بيض.', 'Ich habe ein Dutzend Eier gekauft.']
+  ['مئة ضيف يحتفلون اليوم.', 'Hundert Gäste feiern heute.'],
+  ['ألف مشجع يزورون الملعب.', 'Tausend Zuschauer besuchen das Stadion.'],
+  ['نصف المشاركين سيصلون بالحافلة.', 'Die Hälfte der Teilnehmer kommt mit dem Bus.'],
+  ['المتجر يبيع دستة بيض في كل عبوة.', 'Der Laden verkauft ein Dutzend Eier pro Packung.']
 ], [
   ['100 =', ['hundert', 'tausend', 'zehn'], 'hundert', '100 = hundert.'],
   ['1,000 =', ['tausend', 'hundert', 'eine Million'], 'tausend', '1,000 = tausend.'],
@@ -1484,7 +1484,7 @@ L(95, 'ظروف الزمن والتعبيرات الزمنية', [
   ['heute', 'اليوم'], ['gestern', 'أمس'], ['morgen', 'غداً'], ['jetzt', 'الآن'],
   ['dann', 'ثم'], ['bald', 'قريباً'], ['schon', 'بالفعل'], ['noch', 'لا يزال']
 ], [
-  ['اليوم هو الاثنين.', 'Heute ist Montag.'],
+  ['اليوم المتحف مفتوح.', 'Heute ist das Museum geöffnet.'],
   ['أمس ذهبت إلى السوق.', 'Gestern bin ich zum Markt gegangen.'],
   ['غداً سأدرس.', 'Morgen werde ich lernen.'],
   ['أنا مشغول الآن.', 'Ich bin jetzt beschäftigt.']
