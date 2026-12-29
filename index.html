@@ -1334,6 +1334,7 @@ function optsHtml(list){
 function ipaFor(word){return IPA_MAP[word]||''}
 
 let LANGUAGE_CATALOGUE=null;
+let LANGUAGE_CATALOGUE_ERROR='';
 let languageQuery='';
 let languageFilter='all';
 function applyLanguageFilters(){
@@ -1353,7 +1354,7 @@ function applyLanguageFilters(){
   if(empty)empty.hidden=visible>0;
 }
 function languagePicker(){
-  if(!LANGUAGE_CATALOGUE)return '<section class="card language-explorer"><h3>🌐 اختر وجهتك اللغوية</h3><p>نجهّز لك مسارات تعلّم متكاملة…</p></section>';
+  if(!LANGUAGE_CATALOGUE)return '<section class="card language-explorer" aria-labelledby="languageHeading"><h3 id="languageHeading">🌐 اختر وجهتك اللغوية</h3><p role="status" aria-live="polite">'+(LANGUAGE_CATALOGUE_ERROR?'تعذّر تحميل قائمة اللغات. مناهجك محفوظة؛ أعد المحاولة لإظهار جميع اللغات المتاحة.':'نحمّل قائمة اللغات والمسارات…')+'</p>'+(LANGUAGE_CATALOGUE_ERROR?'<button class="act pri" type="button" data-a="retryCatalogue">↻ إعادة تحميل اللغات</button>':'')+'</section>';
   const languages=LANGUAGE_CATALOGUE.languages.filter(item=>item.code!=='ar');
   const symbols={en:'🇬🇧',es:'🇪🇸',it:'🇮🇹',de:'🇩🇪',fr:'🇫🇷',tr:'🇹🇷',ru:'🇷🇺',sw:'🌍',zh:'🇨🇳',ja:'🇯🇵'};
   const arabicNames={en:'الإنجليزية',es:'الإسبانية',it:'الإيطالية',de:'الألمانية',fr:'الفرنسية',tr:'التركية',ru:'الروسية',sw:'السواحلية',zh:'الصينية',ja:'اليابانية'};
@@ -2123,6 +2124,19 @@ const A={
     S=def();save();render();
   },
   languageFilter(v){languageFilter=['all','stable','beta','soon'].includes(v)?v:'all';render()},
+  async retryCatalogue(){
+    LANGUAGE_CATALOGUE_ERROR='';render();
+    try{
+      const data=await LUGHAT_COURSE_REGISTRY.loadCatalogue({refresh:true});
+      LANGUAGE_CATALOGUE=data;
+      LANGUAGE_RUNTIME=window.LUGHAT_LANGUAGE_RUNTIME.create({session:window.LUGHAT_COURSE_SESSION.create(),catalogue:async()=>LANGUAGE_CATALOGUE,apply:(prepared)=>{installCourseSession(prepared);}});
+      if(view==='home')render();
+    }catch(error){
+      console.warn('تعذرت إعادة تحميل سجل اللغات:',error);
+      LANGUAGE_CATALOGUE_ERROR='catalogue-unavailable';
+      if(view==='home')render();
+    }
+  },
   welcome(){welcomeOpen=true;showWelcome()},
   dismissWelcome(){closeWelcome()},
   installWelcome(){if(installPrompt){closeWelcome();A.install()}},
@@ -2280,7 +2294,7 @@ window.addEventListener('beforeinstallprompt',e=>{
   if(view==='home')render();
 });
 render();
-LUGHAT_COURSE_REGISTRY.loadCatalogue().then(data=>{LANGUAGE_CATALOGUE=data;LANGUAGE_RUNTIME=window.LUGHAT_LANGUAGE_RUNTIME.create({session:window.LUGHAT_COURSE_SESSION.create(),catalogue:async()=>LANGUAGE_CATALOGUE,apply:(prepared)=>{installCourseSession(prepared);}});if(view==='home')render()}).catch(error=>{console.warn('تعذر تحميل سجل اللغات:',error);LANGUAGE_CATALOGUE={languages:[{code:'en',name:'English',nativeName:'English',status:'available'}]};if(view==='home')render()});
+LUGHAT_COURSE_REGISTRY.loadCatalogue().then(data=>{LANGUAGE_CATALOGUE=data;LANGUAGE_CATALOGUE_ERROR='';LANGUAGE_RUNTIME=window.LUGHAT_LANGUAGE_RUNTIME.create({session:window.LUGHAT_COURSE_SESSION.create(),catalogue:async()=>LANGUAGE_CATALOGUE,apply:(prepared)=>{installCourseSession(prepared);}});if(view==='home')render()}).catch(error=>{console.warn('تعذر تحميل سجل اللغات:',error);LANGUAGE_CATALOGUE=null;LANGUAGE_CATALOGUE_ERROR='catalogue-unavailable';if(view==='home')render()});
 initCloud();
 
 setInterval(()=>{
