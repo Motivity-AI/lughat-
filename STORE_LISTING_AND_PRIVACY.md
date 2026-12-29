@@ -10,8 +10,8 @@ This is a publication draft, not a declaration that the app has been approved by
 - Category: Education
 - Primary listing language: Arabic
 - Secondary listing language: English
-- Support website: **REQUIRED — insert the maintained support URL before submission**
-- Privacy policy: **REQUIRED — publish a public privacy policy URL before submission**
+- Support website: https://motivity-ai.github.io/lughat-/support.html
+- Privacy policy: https://motivity-ai.github.io/lughat-/privacy.html
 
 ## Google Play listing — Arabic
 
@@ -87,7 +87,7 @@ The current app source inspected for this draft indicates:
 1. Review every dependency and native plugin, including its data collection and third-party processing disclosures.
 2. Test Android and iOS permission prompts and confirm microphone access is never requested on app launch.
 3. Verify backup export/import on both platforms and document that files are controlled by the learner.
-4. Publish a privacy policy that explains local storage, optional display name, speech recognition, backups, deletion/reset, and support contact.
+4. Publish and review the public privacy policy at https://motivity-ai.github.io/lughat-/privacy.html; support contact: iaraby309@gmail.com.
 5. Complete Google Play Data safety and Apple App Privacy disclosures based on the final release binary and SDK behaviour — do not infer answers from the absence of analytics code alone.
 
 ## Store assets still required
@@ -96,7 +96,7 @@ The current app source inspected for this draft indicates:
 - Real iPhone screenshots for the required display classes.
 - Google Play feature graphic (1024 × 500).
 - Final app icon exports generated from the approved brand artwork.
-- Support URL and public privacy policy URL.
+- Support URL: https://motivity-ai.github.io/lughat-/support.html; public privacy policy URL: https://motivity-ai.github.io/lughat-/privacy.html; support email: iaraby309@gmail.com.
 - Store age/content rating and target audience declarations.
 - Final review of all Arabic and English store text.
 
