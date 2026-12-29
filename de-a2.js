@@ -1333,7 +1333,7 @@ L(86, 'البادئات الشائعة (Präfixe)', [
 ], [
   ['هذا غير لطيف.', 'Das ist unfreundlich.'],
   ['هذا غير صحيح.', 'Das ist inkorrekt.'],
-  ['سأعود قريباً.', 'Ich komme bald zurück.'],
+  ['أعود إلى المكتب بعد الاستراحة.', 'Ich kehre nach der Pause ins Büro zurück.'],
   ['أعد الدرس.', 'Bereite die Lektion vor.']
 ], [
   ['The opposite of "freundlich":', ['unfreundlich', 'freundlich', 'freundlicherweise'], 'unfreundlich', 'Un- نفي.'],
@@ -1441,7 +1441,7 @@ L(93, 'الطلبات المهذبة', [
   ['Könnten Sie?', 'هل يمكنك؟'], ['Würden Sie?', 'هل تود؟'], ['Können Sie?', 'هل تستطيع؟'], ['Bitte', 'من فضلك'],
   ['Darf ich?', 'هل يمكنني؟'], ['Entschuldigung', 'عذراً'], ['Es tut mir leid', 'آسف'], ['Verzeihung', 'عذراً']
 ], [
-  ['هل يمكنك فتح النافذة؟', 'Könnten Sie das Fenster öffnen?'],
+  ['هل يمكنكم شرح هذه الاستمارة لي؟', 'Könnten Sie mir dieses Formular erklären?'],
   ['هل تمانع في إغلاق الباب؟', 'Würden Sie die Tür schließen?'],
   ['هل يمكنني الجلوس هنا؟', 'Darf ich hier sitzen?'],
   ['عذراً، أين الحمام؟', 'Entschuldigung, wo ist die Toilette?']
@@ -1456,7 +1456,7 @@ L(94, 'تقديم النصيحة', [
   ['Du solltest', 'ينبغي لك'], ['Du musst', 'يجب عليك'], ['Man sollte', 'ينبغي أن'], ['Warum nicht?', 'لمَ لا'],
   ['An deiner Stelle', 'لو كنت مكانك'], ['Versuch zu', 'حاول أن'], ['Es ist eine gute Idee', 'فكرة جيدة'], ['Ich rate dir', 'أنصحك']
 ], [
-  ['ينبغي أن ترتاح.', 'Du solltest dich ausruhen.'],
+  ['ينبغي أن تنام بما يكفي قبل الاختبار.', 'Du solltest vor der Prüfung ausreichend schlafen.'],
   ['من الأفضل أن ترى الطبيب.', 'Es wäre besser, einen Arzt zu sehen.'],
   ['لو كنت مكانك، سأعتذر.', 'An deiner Stelle würde ich mich entschuldigen.'],
   ['لمَ لا تحاول مرة أخرى؟', 'Warum versuchst du es nicht noch einmal?']
