@@ -444,7 +444,7 @@ L(28, 'Infinitiv mit zu: Bedeutungswechsel', [
 ], [
   ['Ich habe daran gedacht, die Tür zu schließen.', 'تذكرت أن أغلق الباب.'],
   ['Ich erinnere mich daran, die Tür geschlossen zu haben.', 'أتذكر إغلاق الباب.'],
-  ['Er hat aufgehört zu rauchen.', 'توقف عن التدخين.'],
+  ['Nach dem Streit hat er aufgehört, ständig Nachrichten zu schicken.', 'بعد الخلاف توقف عن إرسال الرسائل باستمرار.'],
   ['Er hat angehalten, um zu rauchen.', 'توقف ليدخن سيجارة.']
 ], [
   ['Ich erinnere mich daran, die Tür ___ zu haben.', ['geschlossen', 'schließen', 'schloss'], 'geschlossen', 'Erinnern + Partizip II + zu haben = يتذكر حدثاً ماضياً.'],
@@ -1489,7 +1489,7 @@ L(92, 'Vorschläge machen', [
   ['lass uns', 'دعنا'], ['sollen wir', 'هل'], ['es könnte eine gute Idee sein', 'قد تكون فكرة جيدة'], ['du könntest', 'يمكنك'],
   ['in Betracht ziehen', 'يفكر في'], ['versuchen', 'يحاول']
 ], [
-  ['Ich schlage vor zu gehen.', 'أقترح الذهاب.'],
+  ['Ich schlage vor, den Termin auf Freitag zu verschieben.', 'أقترح تأجيل الموعد إلى يوم الجمعة.'],
   ['Ich empfehle dieses Restaurant.', 'أوصي بهذا المطعم.'],
   ['Wie wäre es mit einem Film?', 'ما رأيك في فيلم؟'],
   ['Warum probieren wir es nicht?', 'لمَ لا نجرب؟']
