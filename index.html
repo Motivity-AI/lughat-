@@ -572,6 +572,26 @@ button:active:not(:disabled){transform:scale(.985)}
 
 /* Smart spaced-repetition center */
 .srs-center{display:grid;gap:14px}.srs-hero{padding:20px;border-radius:20px;background:linear-gradient(135deg,var(--prit),var(--card));border:1px solid var(--line)}.srs-hero h1{margin:4px 0 6px;font-size:clamp(23px,5vw,30px)}.srs-hero p{margin:0;color:var(--mute);font-size:13px}.srs-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.srs-stat{padding:14px 9px;border:1px solid var(--line);border-radius:15px;background:var(--card);text-align:center}.srs-stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.srs-stat span{font-size:11px;color:var(--mute)}.srs-track{height:9px;border-radius:99px;background:var(--s);overflow:hidden;margin-top:10px}.srs-track i{display:block;height:100%;background:var(--ok);border-radius:99px}.srs-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}.srs-word{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.srs-word-main{min-width:0;display:grid;gap:3px}.srs-word-main b{font-size:16px;overflow-wrap:anywhere}.srs-word-main span{font-size:12px;color:var(--mute)}.srs-due{flex:none;font-size:10px;padding:5px 8px;border-radius:99px;background:var(--prit);color:var(--pri)}.srs-actions{display:flex;gap:9px;flex-wrap:wrap}.srs-actions>*{flex:1;min-width:150px}.srs-empty{padding:24px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:16px}@media(max-width:420px){.srs-stats{gap:6px}.srs-stat{padding:11px 5px}.srs-stat b{font-size:21px}.srs-word{padding:10px}}
+
+/* Mobile readability: keep compact navigation and CEFR labels legible */
+@media(max-width:600px){
+  .language-filter{font-size:11px;line-height:1.35}
+  .language-result-count{font-size:11px;line-height:1.5}
+  .language-kicker{font-size:10px}
+  .language-count small,.language-count-note{font-size:10px}
+  .language-status{font-size:10px}
+  .language-levels i{font-size:10px}
+  .language-card-cta{font-size:11px}
+  .language-progress-copy b{font-size:11px}
+  .language-progress-copy small{font-size:10px;line-height:1.4}
+  .cefr-step-state{font-size:10px;line-height:1.35;text-align:center;overflow-wrap:anywhere}
+  .cefr-step-foot{font-size:9px;line-height:1.35}
+}
+@media(max-width:380px){
+  .language-filter{font-size:10px}
+  .cefr-step-state{font-size:9px}
+  .cefr-step-foot{font-size:9px}
+}
 </style>
 </head>
 <body>
