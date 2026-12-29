@@ -38,7 +38,7 @@ This is a publication draft, not a declaration that the app has been approved by
 - استخدم ميزات النطق والتعرف على الكلام عندما تكون مدعومة على جهازك ولغتك.
 - لاستخدام الميكروفون، ابدأ تمرين النطق بنفسك وامنح الإذن عند الطلب.
 
-تتضمن النسخة الحالية مناهج الإنجليزية والإسبانية والإيطالية والألمانية والفرنسية، إضافة إلى التركية والروسية بصفة تجريبية مع استمرار المراجعة والتحسين.
+تتضمن النسخة الحالية مناهج الإنجليزية والإسبانية والإيطالية والألمانية والفرنسية. كما تتوفر مناهج التركية والروسية والسواحلية بصفة تجريبية، مع استمرار المراجعة التحريرية وتحسين النطق.
 
 ابدأ بخطوتك الأولى، واجعل كل درس تقدماً جديداً.
 
@@ -67,7 +67,7 @@ LUGHAT GLOBAL brings language lessons, interactive practice, review, and learnin
 - Export and restore a learner backup when moving to another device.
 - Use speech practice on supported devices and languages.
 
-Current course catalogue: English, Spanish, Italian, German, and French, with Turkish and Russian marked as beta courses while editorial review continues.
+Current course catalogue: English, Spanish, Italian, German, and French, with Turkish, Russian, and Swahili marked as beta courses while editorial and pronunciation review continues.
 
 LUGHAT GLOBAL is designed to help learners build a consistent study habit, one lesson at a time.
 
