@@ -10,7 +10,7 @@ for(const [language,token] of Object.entries(languageMarkers)) assert.ok(body.in
 for(const token of ['please','пожалуйста','tafadhali','flight','рейс','رحلة','work','работа','اجتماع','problem','مشكلة','msaada']) assert.ok(body.includes(token),'missing contextual intent marker: '+token);
 for(const id of ['introduce','cafe','hotel','shopping','airport','directions','work','work-meeting','phone-call']) assert.ok(body.includes(id),'missing scenario category mapping: '+id);
 assert.match(body,/:'support'/,'issue-resolution scenarios must use the support fallback');
-assert.match(body,/accepted:meaningful\|\|complete\|\|intent!=='statement'/,'reply path must use transparent intent-aware heuristics');
+assert.match(body,/const accepted=meaningful\|\|complete\|\|intent!=='statement'/,'reply path must use transparent intent-aware heuristics');
 assert.match(html,/التحليل إرشادي|مؤشرات لغوية/,'the UI must disclose that feedback is heuristic');
 assert.match(html,/id="conversationReply"/,'learner must be able to type a free response');
 assert.match(html,/data-a="conversationSubmit"/,'free response submit control must be wired');
