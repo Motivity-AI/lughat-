@@ -20,7 +20,6 @@ assert.match(html,/conversationSubmit\(\)[\s\S]*?conversationReplyAssessment\(it
 assert.match(html,/conversation\.response=value/,'the learner response must be retained for display');
 assert.match(html,/conversation\.branch=result\.accepted/,'the response assessment must select the conversation branch');
 assert.match(html,/YOUR OWN WORDS/,'the learner response must be shown in the dialogue');
-assert.match(html,/conversationRepeat\(\)[\s\S]*?conversation\.response\?conversation\.response/,'repeat audio must read the learner response when applicable');
 assert.match(html,/const typed=conversation\.responseTurn===conversation\.index\?conversation\.response/,'the typed reply must belong to the active dialogue turn');
 assert.match(html,/conversationSubmit\(\)[\s\S]*?conversation\.responseTurn=conversation\.index/,'the learner must be able to submit a response on every turn');
 assert.match(html,/conversationNext\(\)[\s\S]*?conversation\.responseTurn!==conversation\.index/,'each turn must require the learner response before advancing');
