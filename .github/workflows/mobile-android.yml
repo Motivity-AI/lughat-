@@ -2,7 +2,7 @@ name: Build LUGHAT Android preview
 on:
   push:
     branches: [main]
-    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
+    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','scripts/validate-android-target-api.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
   pull_request:
     paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
   workflow_dispatch:
@@ -30,7 +30,7 @@ jobs:
       - uses: android-actions/setup-android@v3
         name: Set up Android SDK
         with:
-          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+          packages: 'platform-tools platforms;android-37 build-tools;37.0.0'
       - name: Install mobile dependencies
         run: npm install --no-audit --no-fund
       - name: Prepare and validate complete mobile bundle
@@ -41,6 +41,8 @@ jobs:
         run: npx @capawesome/capacitor-assets generate --android
       - name: Sync native Android project
         run: npx cap sync android
+      - name: Verify Google Play target API compliance
+        run: node scripts/validate-android-target-api.mjs
       - name: Build installable Android debug APK
         working-directory: android
         run: ./gradlew assembleDebug
