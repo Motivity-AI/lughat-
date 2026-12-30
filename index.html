@@ -1414,7 +1414,7 @@ let homeSection='start';
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
-let conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};
+let conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',branchIntent:'statement',replyFeedback:''};
 let welcomeOpen=false;
 const WELCOME_KEY='lughat_welcome_seen_v1';
 
@@ -2304,7 +2304,7 @@ function conversationBranchTurn(item,accepted,intent){
 }
 function conversationPath(item){
  if(conversation.branch===null||conversation.branch===undefined||!item.turns[1])return item.turns;
- return [item.turns[0],conversationBranchTurn(item,conversation.branch,conversation.responseIntent),...item.turns.slice(1)]
+ return [item.turns[0],conversationBranchTurn(item,conversation.branch,conversation.branchIntent),...item.turns.slice(1)]
 }
 function vConversation(){
  const chosen=CONVERSATION_SCENARIOS.find(item=>item.id===conversation.scenario);
@@ -2731,13 +2731,13 @@ const A={
     msg='';save();view='lucky';render();
   },
 
-  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};view='conversation';render()},
-  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};pr=null;view='conversation';render()},
-  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;conversation.response='';conversation.replyFeedback='';conversation.branch=!!options[choice].correct;pr=null;render()},
-  conversationSubmit(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);const field=document.getElementById('conversationReply');const value=String(field&&field.value||'').trim();if(!item||value.length<2){msg='اكتب ردّك أولاً حتى نتمكن من متابعته.';render();return}const result=conversationReplyAssessment(item,value);conversation.response=value;conversation.responseTurn=conversation.index;conversation.replyFeedback=result.feedback;conversation.responseIntent=result.intent;if(conversation.index===0){conversation.branch=result.accepted;conversation.choice=null}pr=null;render()},
-  conversationRetry(){conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.responseIntent='statement';conversation.replyFeedback='';if(conversation.index===0)conversation.branch=null;pr=null;render()},
+  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',branchIntent:'statement',replyFeedback:''};view='conversation';render()},
+  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',branchIntent:'statement',replyFeedback:''};pr=null;view='conversation';render()},
+  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;conversation.response='';conversation.replyFeedback='';conversation.branch=!!options[choice].correct;conversation.branchIntent='statement';pr=null;render()},
+  conversationSubmit(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);const field=document.getElementById('conversationReply');const value=String(field&&field.value||'').trim();if(!item||value.length<2){msg='اكتب ردّك أولاً حتى نتمكن من متابعته.';render();return}const result=conversationReplyAssessment(item,value);conversation.response=value;conversation.responseTurn=conversation.index;conversation.replyFeedback=result.feedback;conversation.responseIntent=result.intent;if(conversation.index===0){conversation.branch=result.accepted;conversation.branchIntent=result.intent;conversation.choice=null}pr=null;render()},
+  conversationRetry(){conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.responseIntent='statement';if(conversation.index===0){conversation.branch=null;conversation.branchIntent='statement'}conversation.replyFeedback='';pr=null;render()},
   conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=conversationPath(item)[conversation.index];if(turn)speak(conversation.responseTurn===conversation.index&&conversation.response?conversation.response:conversationText(turn.say))}},
-  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null&&conversation.responseTurn!==0)return;if(conversation.index>0&&conversation.responseTurn!==conversation.index)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.responseIntent='statement';conversation.replyFeedback='';pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
+  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null&&conversation.responseTurn!==0)return;if(conversation.index>0&&conversation.responseTurn!==conversation.index)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.responseIntent='statement';conversation.replyFeedback='';pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',branchIntent:'statement',replyFeedback:''};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
     let questions=[];
