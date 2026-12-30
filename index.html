@@ -840,6 +840,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
   .journey-primary,.insight-card,.language-option,.act,.cefr-step{transition:none!important}
 }
 
+
+/* ===== PERSONAL FLUENCY MAP ===== */
+.fluency-launch{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:16px 0;padding:17px;background:linear-gradient(120deg,var(--s),var(--prit));border-color:color-mix(in srgb,var(--pri) 25%,var(--line))}
+.fluency-launch h3{margin:4px 0;font-size:17px}.fluency-launch p{margin:0;color:var(--mute);font-size:12px}
+.fluency-page{padding:5px 0 32px}.fluency-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:18px}.fluency-head .x{flex:none}.fluency-head small{font-size:10px;letter-spacing:1.3px;color:var(--pri);font-weight:900}.fluency-head h1{font-size:25px;margin:3px 0}.fluency-head p{margin:0;color:var(--mute);font-size:12px}
+.fluency-overview{display:flex;align-items:center;gap:17px;padding:19px;border-radius:20px;background:linear-gradient(125deg,#172554,#4338a8 60%,#0e7490);color:#fff;margin-bottom:14px}.fluency-orbit{width:92px;height:92px;flex:none;border:5px solid rgba(255,255,255,.3);border-top-color:#fbbf24;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}.fluency-orbit strong{font-size:25px}.fluency-orbit small{font-size:9px;color:#e0e7ff}.fluency-overview b{font-size:15px}.fluency-overview p{font-size:11px;line-height:1.8;color:#e0e7ff;margin:5px 0 0}
+.fluency-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fluency-skill{padding:14px;border:1px solid var(--line);border-radius:17px;background:var(--s);min-width:0}.fluency-skill-head{display:flex;align-items:center;gap:7px}.fluency-skill-head span{font-size:21px}.fluency-skill-head b{font-size:13px;flex:1}.fluency-skill-head strong{font-size:15px;color:var(--pri)}.fluency-skill p{font-size:11px;line-height:1.7;color:var(--mute);min-height:38px;margin:8px 0}.fluency-track{height:7px;border-radius:9px;background:var(--line);overflow:hidden}.fluency-track i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4f46e5,#14b8a6)}.fluency-skill>small{display:block;color:var(--mute);font-size:9px;margin-top:7px}.fluency-speaking{grid-column:1/-1}.fluency-speaking-note{padding:9px;border-radius:10px;background:var(--prit);font-size:10px;color:var(--mute)}.fluency-next{margin-top:14px;padding:17px;border:1px solid color-mix(in srgb,var(--pri) 25%,var(--line));border-radius:18px;background:var(--prit)}.fluency-next>span{font-size:10px;color:var(--pri);font-weight:900}.fluency-next h3{margin:5px 0;font-size:17px}.fluency-next p{font-size:12px;color:var(--mute);line-height:1.8}.fluency-next .go{width:100%}.fluency-disclaimer{text-align:center;color:var(--mute);font-size:10px;line-height:1.8;margin:14px 6px}
+@media(max-width:390px){.fluency-grid{grid-template-columns:1fr}.fluency-skill p{min-height:0}.fluency-overview{gap:12px;padding:14px}.fluency-orbit{width:78px;height:78px}}
 </style>
 </head>
 <body>
@@ -1790,6 +1798,10 @@ function vHome(){
     <button class="act" data-a="randomLesson">🎯 درس عشوائي</button>
     ${resumeBtn?`<button class="act pri" data-a="resume">▶ استئناف</button>`:`<button class="act" data-a="wotdsay">🔊 كلمة اليوم</button>`}
   </div>
+  <section class="card fluency-launch" aria-labelledby="fluencyLaunchTitle">
+    <div><span class="language-kicker">YOUR SKILL JOURNEY</span><h3 id="fluencyLaunchTitle">🧭 خريطة مهاراتك</h3><p>اكتشف أين تتقدم، وما المهارة التي تستحق خطوتك القادمة.</p></div>
+    <button class="mini pri" data-a="fluencyMap">استكشف خريطتي ←</button>
+  </section>
   <section class="card" aria-labelledby="cefrRoadmapTitle" style="margin-bottom:16px">
     <div class="journey-section-title"><h3 id="cefrRoadmapTitle">🧭 خريطة رحلتك · CEFR</h3><small>اختر أي مستوى للانتقال إليه</small></div>
     <div class="cefr-roadmap">${levelRoadmap}</div>
@@ -2100,6 +2112,7 @@ function render(){
     view==='place'?vPlace():
     view==='lesson'?vLesson():
     view==='result'?vResult():
+    view==='fluency'?vFluencyMap():
     view==='srs'?vSrs():
     view==='fail'?vFail():
     view==='lucky'?vLucky():
@@ -2208,6 +2221,8 @@ function analyze(t){
    الإجراءات
    ============================================================ */
 const A={
+  fluencyMap(){view='fluency';render()},
+
   say:(v,t)=>speak(v,+t.dataset.r||.95),
   mic:(v,t)=>mic(v,t.dataset.t),
   theme(){
