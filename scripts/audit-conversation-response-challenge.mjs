@@ -3,7 +3,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
 const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-const match = html.match(/const\\s+CONVERSATION_SCENARIOS\\s*=\\s*(\\[[\\s\\S]*?\\n\\]);\\s*function\\s+conversationText/u);
+const match = html.match(/const\s+CONVERSATION_SCENARIOS\s*=\s*(\[[\s\S]*?\n\]);\s*function\s+conversationText/u);
 assert.ok(match, 'Conversation Lab scenario array was not found');
 
 const sandbox = {};
