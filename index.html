@@ -1745,6 +1745,12 @@ function adaptiveCoachCard(){
     '</section>';
 }
 
+function currentDailyPhrase(){
+  const phrasePool=ALL.flatMap(l=>(l.s||[]).filter(p=>Array.isArray(p)&&p[0]&&p[1]).map(p=>({ar:p[0],target:p[1],lesson:l.t||''})));
+  const phraseIndex=phrasePool.length?Math.abs((today()*2246822519)>>>0)%phrasePool.length:0;
+  return phrasePool[phraseIndex]||null;
+}
+
 function vHome(){
   regen();
   const lvl=ALL.filter(l=>l.lv===S.activeLv),done=S.done.length;
@@ -1752,9 +1758,7 @@ function vHome(){
   const pct=ALL.length?Math.round(done/ALL.length*100):0;
   const lp=lvl.length?Math.round(lvDone/lvl.length*100):0;
   const due=Object.values(S.srs).filter(r=>r.due<=today()).length;
-  const phrasePool=ALL.flatMap(l=>(l.s||[]).filter(p=>Array.isArray(p)&&p[0]&&p[1]).map(p=>({ar:p[0],target:p[1],lesson:l.t||''})));
-  const phraseIndex=phrasePool.length?Math.abs((today()*2246822519)>>>0)%phrasePool.length:0;
-  const dailyPhrase=phrasePool[phraseIndex]||null;
+  const dailyPhrase=currentDailyPhrase();
   const xd=S.xpDay.d===today()?S.xpDay.v:0;
   const prog=Math.min(1,xd/GOAL);
   const circ=113.1;
@@ -1880,6 +1884,7 @@ function vHome(){
       <p dir="auto" style="font-size:18px;font-weight:800;line-height:1.7;margin:10px 0 3px">${esc(dailyPhrase.target)}</p>
       <p style="font-size:13px;color:var(--mute);margin:0 0 8px">${esc(dailyPhrase.ar)}</p>
       <p style="font-size:11px;color:var(--mute);line-height:1.7;margin:0">اقرأ الجملة بصوت مسموع، لاحظ ترتيب الكلمات، ثم حاول تكوين جملة جديدة على النمط نفسه. ستتغير الجملة يومياً وفق محتوى منهج لغتك الحالية.</p>
+      <button class="go" style="margin-top:12px" data-a="phrasePractice">🎙️ أتدرّب على هذه الجملة ←</button>
     </article>`:''}
   </section>
   ${adaptiveCoachCard()}
@@ -2323,6 +2328,32 @@ function vCert(){
   </div>`;
 }
 
+function vPhrasePractice(){
+  const phrase=currentDailyPhrase();
+  if(!phrase)return '<div class="card"><h2>لا توجد جملة متاحة الآن</h2><button class="go" data-a="home">العودة للرئيسية</button></div>';
+  return `<section class="card" style="margin-top:18px">
+    <div class="lt"><button class="x" data-a="home" aria-label="العودة للرئيسية">←</button><div><small class="language-kicker">DAILY SPEAKING CHALLENGE</small><h1 style="margin:0">🎙️ من الفهم إلى الكلام</h1></div></div>
+    <p style="color:var(--mute);line-height:1.8">تدرّب على جملة اليوم في ثلاث خطوات: استمع إليها، اقرأ معناها، ثم قلها بصوتك. لا تستعجل؛ الوضوح أهم من السرعة.</p>
+    <div class="big sm ltr" dir="auto">${esc(phrase.target)}</div>
+    <p style="text-align:center;font-size:16px;font-weight:800;margin:0 0 14px">${esc(phrase.ar)}</p>
+    <div class="toolbar" style="grid-template-columns:1fr 1fr">
+      <button class="act pri" data-a="say" data-v="${esc(phrase.target)}" data-r="0.88">🔊 استمع للجملة</button>
+      <button class="act" data-a="say" data-v="${esc(phrase.target)}" data-r="0.72">🐢 استمع ببطء</button>
+    </div>
+    <div class="card" style="background:var(--bg);margin:12px 0">
+      <h3>💡 تحدّي الاستخدام</h3>
+      <ol style="padding-inline-start:22px;line-height:2;color:var(--ink);font-size:13px">
+        <li>استمع مرة دون قراءة النص.</li>
+        <li>كرر الجملة كاملة، مع الانتباه إلى نغمة الكلام.</li>
+        <li>غيّر كلمة واحدة لتجعل الجملة تعبّر عنك.</li>
+      </ol>
+      <p style="font-size:11px;color:var(--mute);line-height:1.7;margin-bottom:0">يمكنك المحاولة أكثر من مرة. تقييم النطق آلي وتقريبي، ويتأثر بدعم المتصفح واللغة.</p>
+    </div>
+    ${pronBox('daily-phrase',phrase.target)}
+    <button class="go" style="margin-top:16px" data-a="home">أنهيت التدريب · العودة للرئيسية ✓</button>
+  </section>`;
+}
+
 function render(){
   try {
   document.getElementById('app').innerHTML=
@@ -2331,6 +2362,7 @@ function render(){
     view==='result'?vResult():
     view==='fluency'?vFluencyMap():
     view==='conversation'?vConversation():
+    view==='phrasePractice'?vPhrasePractice():
     view==='srs'?vSrs():
     view==='fail'?vFail():
     view==='lucky'?vLucky():
@@ -2441,6 +2473,7 @@ function analyze(t){
 const A={
   homeSection(v){if(!['start','courses','practice','progress','tools'].includes(v))return;homeSection=v;render()},
   fluencyMap(){view='fluency';render()},
+  phrasePractice(){pr=null;view='phrasePractice';render()},
 
   say:(v,t)=>speak(v,+t.dataset.r||.95),
   mic:(v,t)=>mic(v,t.dataset.t),
