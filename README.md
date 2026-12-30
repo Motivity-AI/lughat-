@@ -149,6 +149,10 @@ A signed App Store IPA can be built manually from Actions after adding these rep
 
 A signed Play Store App Bundle can be built manually from Actions after adding these repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`. The workflow also asks for the next unused Play Console `versionCode` and a release version. It never stores the upload key or passwords in Git. The signed AAB is uploaded as a short-lived build artifact; Play Console submission remains a deliberate release action after device QA.
 
+## بوابة إطلاق المتاجر
+
+راجع [قائمة الجاهزية الكاملة لـ Google Play وApp Store](RELEASE_CHECKLIST.md) قبل أي إصدار. تشمل القائمة قبول تجربة التعلم، والخصوصية، والتوقيع، ومتطلبات API 36، واختبارات الأجهزة الفعلية، والمواد التسويقية.
+
 ## أمان إصدار Android في Google Play
 
 إصدار AAB الموقّع يُبنى يدوياً ولا يُنشر تلقائياً. يلزم إضافة أسرار GitHub Actions التالية: `ANDROID_KEYSTORE_BASE64` و`ANDROID_KEYSTORE_PASSWORD` و`ANDROID_KEY_ALIAS` و`ANDROID_KEY_PASSWORD`. أنشئ مفتاح الرفع مرة واحدة، واحتفظ بنسخة آمنة خارج GitHub، ولا ترفع ملف `.jks` إلى المستودع.
