@@ -146,7 +146,7 @@ L(12,'Ununuzi na bei — التسوق والأسعار',[
 ],[
 ['هل يمكنني الدفع بالهاتف؟','Naweza kulipa kwa simu?'],['هذا غالٍ جداً.','Hii ni ghali sana.'],['أريد شراء الفواكه من السوق.','Ninataka kununua matunda sokoni.'],['لدي مال قليل.','Nina pesa kidogo.']
 ],[
-['«Bei» تعني…',['سعر','متجر','مال'],'سعر','Bei هي السعر أو الثمن.'],
+['Katika sentensi «Bei ya mkate ni shilingi elfu mbili», neno «bei» linamaanisha nini?',['سعر','مال','متجر'],'سعر','Bei ni kiasi cha fedha kinacholipwa kwa bidhaa.'],
 ['«Kununua» تعني…',['الشراء','البيع','الدفع'],'الشراء','Kununua هو فعل الشراء.'],
 ['«Ghali sana» تعني…',['غالٍ جداً','رخيص جداً','قريب جداً'],'غالٍ جداً','Ghali تعني غالٍ وsana تعني جداً.'],
 ['أي عبارة تسأل عن السعر؟',['Hii ni bei gani?','Unatoka wapi?','Unaenda lini?'],'Hii ni bei gani?','Bei gani تعني أي سعر أو كم الثمن.']
@@ -809,7 +809,7 @@ L(71,'Sokoni: matunda na mboga — في السوق: الفواكه والخضر�
 ['أريد كيلوغراماً من الموز.','Nataka kilo moja ya ndizi.'],['كم سعر البرتقال؟','Bei ya machungwa ni ngapi?'],['الطماطم طازجة.','Nyanya ni safi.'],['أشتري الخضروات من السوق.','Ninanunua mboga sokoni.']
 ],[
 ['«Ndizi» تعني…',['موز','برتقال','بطاطس'],'موز','Ndizi تعني الموز.'],
-['«Bei» تعني…',['سعر','سوق','فاكهة'],'سعر','Bei تعني السعر أو الثمن.'],
+['Mteja akiuliza «Bei ya machungwa ni ngapi?», anataka kujua nini?',['سعر البرتقال','مكان السوق','عدد البرتقال'],'سعر البرتقال','Swali linaomba kujua gharama ya machungwa.'],
 ['«Viazi» تعني…',['بطاطس','طماطم','خضروات'],'بطاطس','Viazi تعني البطاطس.'],
 ['«Kilo» تعني…',['كيلوغرام','لتر','قطعة'],'كيلوغرام','Kilo اختصار شائع لكيلوغرام.']
 ]),
