@@ -3,7 +3,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
 const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-const match = html.match(/const\\s+WELCOME_GUIDE\\s*=\\s*(\\[[\\s\\S]*?\\n\\]);\\s*function\\s+showWelcome/u);
+const match = html.match(/const\s+WELCOME_GUIDE\s*=\s*(\[[\s\S]*?\n\]);\s*function\s+showWelcome/u);
 assert.ok(match, 'Detailed first-run guide data was not found');
 const sandbox = {};
 vm.runInNewContext('globalThis.__guide = ' + match[1] + ';', sandbox, {
