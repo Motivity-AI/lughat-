@@ -33,7 +33,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+          packages: 'platform-tools platforms;android-37 build-tools;37.0.0'
       - name: Verify signing secrets are configured
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -55,6 +55,8 @@ jobs:
         run: |
           npm run mobile:add:android
           npx cap sync android
+      - name: Verify Google Play target API compliance
+        run: node scripts/validate-android-target-api.mjs
       - name: Configure signing without exposing credentials
         env:
           ANDROID_KEYSTORE_PATH: ${{ github.workspace }}/android/app/lughat-upload-key.jks
