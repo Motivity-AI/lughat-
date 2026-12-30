@@ -15,8 +15,8 @@ for(const group of groups){
   assert.ok(ask,'missing surprise question for '+group);
   assert.ok(say,'missing suggested learner reply for '+group);
   for(const language of languages){
-    assert.ok(new RegExp('\\\\b'+language+':').test(ask[1]),'missing '+language+' surprise question in '+group);
-    assert.ok(new RegExp('\\\\b'+language+':').test(say[1]),'missing '+language+' suggested reply in '+group);
+    assert.ok(ask[1].includes(language+':'),'missing '+language+' surprise question in '+group);
+    assert.ok(say[1].includes(language+':'),'missing '+language+' suggested reply in '+group);
   }
 }
 assert.match(body,/item\.id==='introduce'/,'social scenario mapping must exist');
