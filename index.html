@@ -2207,7 +2207,8 @@ function conversationPath(item){
 function vConversation(){
  const chosen=CONVERSATION_SCENARIOS.find(item=>item.id===conversation.scenario);
  if(!chosen)return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="home" aria-label="الرئيسية">←</button><div><small>LUGHAT GLOBAL · SPEAKING LAB</small><b>مختبر المحادثة</b></div></div><section class="conversation-intro"><small>REAL LIFE · REAL LANGUAGE</small><h1>تكلّم… فهنا تبدأ الطلاقة.</h1><p>اختر موقفاً من الحياة اليومية. استمع إلى الطرف الآخر، ثم اختر رداً مناسباً أو قل ردّك بصوتك. ستتعلّم من الاختيار قبل متابعة الحوار.</p></section><div class="scenario-grid">'+CONVERSATION_SCENARIOS.map(item=>'<button class="scenario-card" data-a="conversationStart" data-v="'+item.id+'"><i>'+item.icon+'</i><b>'+item.title+'</b><small>'+item.desc+'</small></button>').join('')+'</div><p class="conversation-note">تعمل ميزة الاستماع والتعرّف على الكلام وفق دعم الجهاز واللغة المختارة. نتيجة النطق تقديرية وليست تقييماً بشرياً.</p></div>';
- const turns=conversationPath(chosen);\n const turn=turns[conversation.index],last=conversation.index===turns.length-1;
+ const turns=conversationPath(chosen);
+ const turn=turns[conversation.index],last=conversation.index===turns.length-1;
  const challenge=conversation.index===0;
  const options=challenge?conversationChoices(chosen):[];
  const selected=challenge&&Number.isInteger(conversation.choice)?options[conversation.choice]:null;
