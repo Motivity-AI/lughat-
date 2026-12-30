@@ -2198,9 +2198,9 @@ function conversationReplyAssessment(item,text){
  const hits=(groups[group]||[]).filter(term=>{const key=term.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();return normalized.includes(key)});
  const has=(list)=>list.some(term=>{const key=term.normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g,'').toLocaleLowerCase();return key.includes(' ')?(' '+normalized+' ').includes(' '+key+' '):words.includes(key)});
  const intent=has(['thank','thanks','thankyou','gracias','grazie','merci','danke','спасибо','tesekkurler','teşekkürler','شكرا','شكراً','asante'])?'thanks'
-  :has(['what','how','where','when','why','que','qué','como','cómo','dove','ou','donde','dónde','cuando','cuándo','perche','perché','pourquoi','comment','wo','wann','warum','was','что','как','где','когда','почему','ne','nasil','nasıl','nerede','neden','ماذا','كيف','أين','اين','متى','لماذا','هل','nini','wapi','lini','kwa'])||/[?؟]/.test(original)?'question'
+  :has(['no','not','dont','cannot','cant','never','nunca','non','nein','нет','hayir','hayır','لا','ليس','sio','hapana'])?'negative'
   :has(['please','favor','bitte','пожалуйста','lutfen','lütfen','tafadhali','من فضلك','could','would','can','puede','potrebbe','pouvez','können','можете','yardim','ساعدني','help'])?'request'
-  :has(['no','not','dont','cannot','cant','never','nunca','non','nein','нет','hayir','hayır','لا','ليس','sio','hapana'])?'negative':'statement';
+  :has(['what','how','where','when','why','que','qué','como','cómo','dove','ou','donde','dónde','cuando','cuándo','perche','perché','pourquoi','comment','wo','wann','warum','was','что','как','где','когда','почему','ne','nasil','nasıl','nerede','neden','ماذا','كيف','أين','اين','متى','لماذا','هل','nini','wapi','lini','kwa nini'])||/[?؟]/.test(original)?'question':'statement'
  const complete=words.length>=4;
  const meaningful=hits.length>0;
  const accepted=meaningful||complete||intent!=='statement';
