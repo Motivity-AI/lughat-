@@ -1776,6 +1776,26 @@ function vHome(){
       <span>🔥 ${streakNow()} يوم متواصل</span>
     </div>
   </section>
+  <section class="card" aria-labelledby="dailyStudioTitle" style="margin:16px 0;border:1px solid var(--line);background:linear-gradient(135deg,var(--s),var(--prit));overflow:hidden">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><span class="language-kicker">YOUR DAILY LEARNING STUDIO</span><h2 id="dailyStudioTitle" style="margin:3px 0 2px;font-size:20px">🎯 استوديو إنجاز اليوم</h2><p style="margin:0;color:var(--mute);font-size:13px">ثلاث محطات قصيرة تصنع فرقاً حقيقياً في رحلتك.</p></div>
+      <span class="pill">3 محطات · على وتيرتك</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin-top:14px">
+      <article style="background:var(--s);border:1px solid var(--line);border-radius:14px;padding:13px">
+        <div style="font-size:24px">🚀</div><b>تقدّم خطوة</b><p style="font-size:12px;color:var(--mute);margin:5px 0 10px">${firstLesson?'أكمل الدرس التالي في مسارك.':'راجع مسارك أو اختر مستوى جديداً.'}</p>
+        <button class="mini pri" style="width:100%" ${firstLesson?`data-a="start" data-v="${esc(firstLesson.id)}"`:'data-a="place"'}>${firstLesson?'ابدأ الدرس':'اكتشف مستواك'} ←</button>
+      </article>
+      <article style="background:var(--s);border:1px solid var(--line);border-radius:14px;padding:13px">
+        <div style="font-size:24px">⚡</div><b>جلسة تركيز سريعة</b><p style="font-size:12px;color:var(--mute);margin:5px 0 10px">خمسة تدريبات متنوعة من منهجك، في جلسة قصيرة بلا ضغط.</p>
+        <button class="mini pri" style="width:100%" data-a="quickPractice">ابدأ 5 تدريبات ←</button>
+      </article>
+      <article style="background:var(--s);border:1px solid var(--line);border-radius:14px;padding:13px">
+        <div style="font-size:24px">🧠</div><b>ثبّت ما تعلّمته</b><p style="font-size:12px;color:var(--mute);margin:5px 0 10px">${due?due+' مفردة تنتظر المراجعة.':'راجع مفرداتك لتبقى حاضرة في ذاكرتك.'}</p>
+        <button class="mini pri" style="width:100%" data-a="srs">${due?'راجع الآن':'افتح مركز المراجعة'} ←</button>
+      </article>
+    </div>
+  </section>
   <section class="home-insights" aria-label="ملخص تقدمك السريع">
     <div class="insight-card">
       <span class="insight-icon">📚</span><div><small>إنجازك الكلي</small><b>${done} / ${ALL.length}</b><i><span style="width:${pct}%"></span></i><em>${pct}% من الدروس</em></div>
@@ -2304,6 +2324,16 @@ const A={
   },
   lucky(){
     regen();view='lucky';render();
+  },
+  quickPractice(){
+    const candidates=ALL.filter(item=>item.lv===S.activeLv);
+    const unfinished=candidates.filter(item=>!S.done.includes(item.id));
+    const pool=unfinished.length?unfinished:candidates;
+    if(!pool.length){msg='لا توجد تدريبات متاحة في هذا المستوى حالياً.';return render()}
+    const chosen=pool[Math.floor(Math.random()*pool.length)];
+    const generated=shuffle(buildSteps(chosen)).slice(0,5);
+    if(!generated.length){msg='تعذر إعداد جلسة قصيرة الآن. اختر درساً من المسار.';return render()}
+    begin({id:'review-quick-'+chosen.id,t:'جلسة تركيز · '+chosen.t},generated);
   },
   randomLesson(){
     const und=ALL.filter(l=>!S.done.includes(l.id));
