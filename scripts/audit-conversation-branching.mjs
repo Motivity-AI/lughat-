@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 const html=fs.readFileSync('index.html','utf8');
 const languages=['en','es','it','fr','de','ru','tr','ar','sw'];
-const helper=html.match(/function conversationBranchTurn\(item,accepted\)\{([\s\S]*?)\n\}\nfunction conversationPath/);
+const helper=html.match(/function conversationBranchTurn\(item,accepted,intent\)\{([\s\S]*?)\n\}\nfunction conversationPath/);
 assert.ok(helper,'scenario-aware branch-turn helper must exist');
 const body=helper[1];
 const groups=['social','service','travel','work','support'];
@@ -26,7 +26,7 @@ assert.match(body,/\['work','work-meeting','phone-call'\]/,'work scenarios must 
 assert.match(body,/branchKind:'surprise'/,'successful response path must be marked as a surprise');
 assert.match(body,/branchKind:'recovery'/,'recovery path must be marked');
 assert.match(html,/A SURPRISE FOLLOW-UP/,'surprise state must be visible in the dialogue UI');
-assert.match(html,/function conversationPath\(item\)[\s\S]*?conversationBranchTurn\(item,conversation\.branch\)/);
+assert.match(html,/function conversationPath\(item\)[\s\S]*?conversationBranchTurn\(item,conversation\.branch,conversation\.responseIntent\)/);
 assert.match(html,/const turns=conversationPath\(chosen\)/,'Conversation Lab must render the active branch path');
 assert.match(html,/conversation\.branch=!!options\[choice\]\.correct/,'the selected response must determine the branch');
 assert.match(html,/conversationRetry\(\)\{conversation\.choice=null;conversation\.response='';[\s\S]*?if\(conversation\.index===0\)conversation\.branch=null/,'retry must clear the reply and reset only the first-turn branch');
