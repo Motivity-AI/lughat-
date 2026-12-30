@@ -2,18 +2,16 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 
 const html=fs.readFileSync('index.html','utf8');
-const languages=['en','es','it','fr','de','ru','tr','ar','sw'];
+const languageMarkers={en:'name',es:'llamo',it:'chiamo',fr:'appelle',de:'heisse',ru:'зовут',tr:'adım',ar:'اسمي',sw:'ninaitwa'};
 const helper=html.match(/function conversationReplyAssessment\(item,text\)\{([\s\S]*?)\n\}\nfunction conversationChoices/);
 assert.ok(helper,'learner-written reply assessment must exist');
 const body=helper[1];
-for(const token of ['llamo','chiamo','appelle','зовут','اسمي','ninaitwa','please','пожалуйста','tafadhali','flight','рейс','رحلة','work','работа','اجتماع','problem','مشكلة','msaada']) {
-  assert.ok(body.includes(token),'missing multilingual intent marker: '+token);
-}
-for(const id of ['introduce','cafe','hotel','shopping','airport','directions','work','work-meeting','phone-call','resolve-issue']) {
-  assert.ok(body.includes(id),'missing scenario category mapping: '+id);
-}
+for(const [language,token] of Object.entries(languageMarkers)) assert.ok(body.includes(token),'missing '+language+' intent marker: '+token);
+for(const token of ['please','пожалуйста','tafadhali','flight','рейс','رحلة','work','работа','اجتماع','problem','مشكلة','msaada']) assert.ok(body.includes(token),'missing contextual intent marker: '+token);
+for(const id of ['introduce','cafe','hotel','shopping','airport','directions','work','work-meeting','phone-call']) assert.ok(body.includes(id),'missing scenario category mapping: '+id);
+assert.match(body,/:'support'/,'issue-resolution scenarios must use the support fallback');
 assert.match(body,/accepted:meaningful\|\|complete/,'reply path must use a transparent, non-binary heuristic');
-assert.match(body,/التحليل إرشادي|مؤشرات لغوية/,'the UI must disclose that feedback is heuristic');
+assert.match(html,/التحليل إرشادي|مؤشرات لغوية/,'the UI must disclose that feedback is heuristic');
 assert.match(html,/id="conversationReply"/,'learner must be able to type a free response');
 assert.match(html,/data-a="conversationSubmit"/,'free response submit control must be wired');
 assert.match(html,/conversationSubmit\(\)[\s\S]*?conversationReplyAssessment\(item,value\)/,'submitted text must drive the contextual response');
