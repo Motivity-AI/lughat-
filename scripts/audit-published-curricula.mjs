@@ -50,7 +50,7 @@ for (const language of catalogue.languages || []) {
       for (const lesson of lessons) {
         const title = normalize(lesson.t);
         if (title) { if (!titles.has(title)) titles.set(title, []); titles.get(title).push({ lesson: lesson.id, title: lesson.t }); }
-        const review = /review|revision|repaso|ripasso|révision|مراجعة|اختبار/i.test(lesson.t || '');
+        const review = /review|revision|revisión|repaso|ripasso|ripetizione|revisione|révision|wiederholung|marudio|mapitio|مراجعة|اختبار/i.test(lesson.t || '');
         for (const question of lesson.c || []) {
           const prompt = normalize(question && question[0]);
           if (!prompt) continue;
