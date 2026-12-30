@@ -86,7 +86,8 @@ for (const language of catalogue.languages || []) {
       for (const [title, items] of repeatedTitleGroups) {
         reports.push({
           duplicateTitle: language.code + ' ' + level + ': ' + title,
-          lessons: items.map(item => item.lesson).join(', ')
+          count: items.length,
+          lessons: items.map(item => item.lesson + ' (' + item.title + ')').join('; ')
         });
       }
       for (const [prompt, items] of repeatedGroups) {
