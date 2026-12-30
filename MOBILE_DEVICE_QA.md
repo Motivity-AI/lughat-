@@ -35,6 +35,15 @@ This checklist is the release gate for the Android and iOS native apps. CI succe
 - [ ] Export a new backup through the iOS share sheet and save it to Files.
 - [ ] Test update installation through TestFlight without clearing app data.
 
+## Conversation Lab — multi-turn adaptive dialogue
+
+- [ ] Complete a scenario using the opening multiple-choice response and confirm the correct/recovery branch.
+- [ ] Complete a scenario using a typed free-form reply and confirm the reply is retained in the dialogue.
+- [ ] On a later ordinary dialogue turn, submit a question, request, thanks, and refusal in supported test languages; verify a contextual follow-up is inserted after that turn.
+- [ ] Verify the inserted follow-up is shown as a separate step, can be answered, and does not recursively create another follow-up.
+- [ ] Use Retry on an ordinary turn and confirm its generated follow-up is removed without disturbing earlier dialogue steps.
+- [ ] Dictate a reply where speech recognition is supported, edit the transcript, and submit it; confirm typed input remains available when speech recognition is unavailable.
+
 ## Feature regression matrix
 
 For each published language and every available CEFR level:
