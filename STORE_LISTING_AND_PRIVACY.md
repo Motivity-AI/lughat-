@@ -69,7 +69,6 @@ LUGHAT GLOBAL brings language lessons, interactive practice, review, and learnin
 - Review mistakes and revisit material that needs more practice.
 - Track progress independently for each language on your device.
 - Export and restore a learner backup when moving to another device.
-- Practice real-life conversations with contextual response choices and adaptive follow-up turns.
 - Use speech practice and optional speech-to-text dictation on supported devices and languages.
 
 Current course catalogue: English, Spanish, Italian, German, and French, with Turkish, Russian, and Swahili marked as beta courses while editorial and pronunciation review continues.
