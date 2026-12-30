@@ -120,6 +120,8 @@ jobs:
         run: node scripts/audit-conversation-own-replies.mjs
       - name: Audit adaptive Conversation Lab reply intents
         run: node scripts/audit-conversation-reply-intents.mjs
+      - name: Audit Conversation Lab voice dictation
+        run: node scripts/audit-conversation-voice-dictation.mjs
       - name: Audit detailed skippable first-run guide
         run: node scripts/audit-first-run-guide.mjs
       - name: Audit daily phrase speaking studio
