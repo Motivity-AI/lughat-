@@ -62,10 +62,13 @@ LUGHAT GLOBAL brings language lessons, interactive practice, review, and learnin
 - Explore the languages currently available in the course catalogue.
 - Follow CEFR learning paths from A1 to C1 where a course level is available.
 - Practice vocabulary, sentences, comprehension, and interactive questions.
+- Enter realistic multilingual conversations with response choices, free-form replies, and follow-up dialogue that adapts to the intent of your reply.
+- Use optional speech-to-text dictation on supported devices and languages, then review and edit the transcript before submitting.
 - Review mistakes and revisit material that needs more practice.
 - Track progress independently for each language on your device.
 - Export and restore a learner backup when moving to another device.
-- Use speech practice on supported devices and languages.
+- Practice real-life conversations with contextual response choices and adaptive follow-up turns.
+- Use speech practice and optional speech-to-text dictation on supported devices and languages.
 
 Current course catalogue: English, Spanish, Italian, German, and French, with Turkish, Russian, and Swahili marked as beta courses while editorial and pronunciation review continues.
 
