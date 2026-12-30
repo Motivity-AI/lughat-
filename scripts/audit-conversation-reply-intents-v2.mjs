@@ -30,6 +30,11 @@ for(const [lang,examples] of Object.entries(languages)){
   assert.equal(result.intent,intent,lang+' should detect '+intent+' intent');
  }
 }
+const plain=assess({id:'cafe'},'I am happy to be here');
+assert.equal(plain.intent,'statement','ordinary statements must not be misclassified as a special intent');
+assert.equal(plain.accepted,true,'complete ordinary statements should still be accepted');
+const fragment=assess({id:'cafe'},'Okay');
+assert.equal(fragment.accepted,false,'a one-word unrelated fragment should request clarification');
 for(const intent of ['thanks','question','request','negative']){
  const turn=intentTurn(intent);
  assert.ok(turn,'missing localized reaction for '+intent);
