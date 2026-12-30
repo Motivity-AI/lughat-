@@ -858,6 +858,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .conversation-choice.is-correction{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 6%,var(--bg))}
 .conversation-choice .conversation-answer{background:var(--s)}
 .conversation-choice .mini{margin-top:10px}
+.conversation-own-reply{display:grid;gap:9px;margin-top:15px;padding-top:14px;border-top:1px solid var(--line)}
+.conversation-own-reply label{font-size:13px;font-weight:900}
+.conversation-own-reply textarea{width:100%;resize:vertical;min-height:82px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--s);color:var(--ink);font:inherit;line-height:1.7;direction:auto}
+.conversation-own-reply textarea:focus{outline:2px solid color-mix(in srgb,var(--pri) 45%,transparent);border-color:var(--pri)}
+.conversation-own-reply .go{width:100%;margin:0}
+.conversation-own-reply small{font-size:10px;line-height:1.7;color:var(--mute)}
 .conversation-steps{display:flex;gap:6px;margin:14px 0}.conversation-steps i{height:6px;flex:1;border-radius:9px;background:var(--line)}.conversation-steps i.done{background:var(--ok)}.conversation-steps i.now{background:var(--pri)}.conversation-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}.conversation-actions .go{flex:1;min-width:145px}.conversation-note{font-size:11px;color:var(--mute);line-height:1.8;text-align:center;margin:12px 0}
 @media(max-width:390px){.scenario-grid{gap:7px}.scenario-card{padding:11px;min-height:118px}.conversation-launch{align-items:flex-start;flex-wrap:wrap}.conversation-launch button{margin-inline-start:60px}}
 /* ===== PERSONAL FLUENCY MAP ===== */
@@ -1279,7 +1285,7 @@ function speak(t,r=.95){
   setTimeout(()=>{if(token===SPEECH_TOKEN)speechSynthesis.speak(u)},60);
 }
 const spk=t=>`<span class="spk-wrap"><button class="spk" data-a="say" data-v="${esc(t)}" aria-label="استمع">🔊</button><button class="spk slow" data-a="say" data-v="${esc(t)}" data-r=".68" aria-label="استمع ببطء">🐢</button></span>`;
-const words=s=>window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.tokenize(s):String(s||'').toLowerCase().replace(/[^a-z0-9'\\s]/g,' ').split(/\\s+/).filter(Boolean);
+const words=s=>window.LUGHAT_LOCALE_CORE?window.LUGHAT_LOCALE_CORE.tokenize(s):String(s||'').toLowerCase().replace(/[^a-z0-9'\\s]/g,' ').split(/\s+/).filter(Boolean);
 function lev(a,b){
   const m=[...Array(a.length+1)].map((_,i)=>[i,...Array(b.length).fill(0)]);
   for(let j=1;j<=b.length;j++)m[0][j]=j;
@@ -1408,7 +1414,7 @@ let homeSection='start';
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
-let conversation={scenario:null,index:0,choice:null,branch:null};
+let conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};
 let welcomeOpen=false;
 const WELCOME_KEY='lughat_welcome_seen_v1';
 
@@ -2176,6 +2182,27 @@ const CONVERSATION_SCENARIOS=[
 
 ];
 function conversationText(item){return item[ACTIVE_LANGUAGE]||item.en;}
+function conversationReplyAssessment(item,text){
+ const normalized=String(text||'').normalize('NFKD').toLocaleLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[\p{P}\p{S}]/gu,' ');
+ const words=normalized.split(/\s+/).filter(Boolean);
+ const groups={
+  social:['name','llamo','chiamo','appelle','heisse','зовут','adim','adım','اسمي','ninaitwa','from','soy','sono','viens','komme','работаю','lavoro','انا','أعمل'],
+  service:['please','favor','piacere','plait','bitte','пожалуйста','lutfen','من فضلك','tafadhali','coffee','cafe','caffe','sandwich','قهوة','kahawa','order','pedido','ordinare','commande','bestellen','заказ','siparis','طلب'],
+  travel:['flight','vuelo','volo','vol','flug','рейс','ucus','رحلة','ndege','gate','puerta','porta','porte','ausgang','выход','kapi','بوابة','lango','airport','aeroporto','aeroport','flughafen','аэропорт','havalimani','مطار'],
+  work:['work','trabajo','lavoro','travail','arbeit','работа','iş','عمل','kazi','meeting','reunion','riunione','treffen','встреча','toplanti','اجتماع','mkutano','client','cliente','clienti','kunde','клиент','musteri','عميل'],
+  support:['problem','problema','probleme','problème','проблема','sorun','مشكلة','tatizo','help','ayuda','aiuto','aide','hilfe','помощь','yardim','مساعدة','msaada','issue','error','ошибка','hata','خطأ']
+ };
+ const id=item&&item.id||'';
+ const group=id==='introduce'?'social':['cafe','hotel','shopping'].includes(id)?'service':['airport','directions'].includes(id)?'travel':['work','work-meeting','phone-call'].includes(id)?'work':'support';
+ const hits=(groups[group]||[]).filter(term=>{const key=term.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();return normalized.includes(key)});
+ const complete=words.length>=4;
+ const meaningful=hits.length>0;
+ return {
+  accepted:meaningful||complete,
+  feedback:meaningful?'رائع، استخدمت كلمات مرتبطة بهذا الموقف. سيواصل الطرف الآخر الحديث بناءً على مسار الحوار.':complete?'كتبت جملة كاملة، وهذه بداية جيدة. جرّب في المرة القادمة إضافة كلمة أو تفصيل يرتبط بالموقف.':'ردّك قصير جداً حتى نبني عليه حواراً طبيعياً. أضف تفصيلاً أو سبباً أو طلباً واضحاً ثم أرسله مجدداً.',
+  group,wordCount:words.length,matched:meaningful
+ };
+}
 function conversationChoices(chosen){
  const at=CONVERSATION_SCENARIOS.findIndex(item=>item.id===chosen.id);
  const correct={text:chosen.turns[0].say,correct:true};
@@ -2232,15 +2259,20 @@ function vConversation(){
  const challenge=conversation.index===0;
  const options=challenge?conversationChoices(chosen):[];
  const selected=challenge&&Number.isInteger(conversation.choice)?options[conversation.choice]:null;
- const answer=selected&&selected.correct?selected.text:turn.say;
+ const typed=conversation.responseTurn===conversation.index?conversation.response:'';
+ const answer=typed?conversation.response:(selected&&selected.correct?selected.text:turn.say);
  const choicePanel=challenge?(
-  !selected
-   ? '<section class="conversation-choice"><div class="language-kicker">YOUR TURN · CHOOSE A RESPONSE</div><h3>ما الرد الأنسب في هذا الموقف؟</h3><p>اختر العبارة التي تواصل بها الحديث بشكل طبيعي. فكّر في معنى السؤال قبل الإجابة.</p><div class="conversation-choice-list">'+options.map((option,i)=>'<button class="conversation-choice-btn" data-a="conversationChoose" data-v="'+i+'"><span>'+(i+1)+'</span><b>'+esc(conversationText(option.text))+'</b></button>').join('')+'</div></section>'
-   : '<section class="conversation-choice '+(selected.correct?'is-correct':'is-correction')+'"><div class="language-kicker">'+(selected.correct?'✓ GOOD CHOICE':'LEARNING MOMENT')+'</div><h3>'+(selected.correct?'أحسنت! هذا رد مناسب.':'محاولة جيدة؛ لنراجع الاختيار.')+'</h3><p>'+(selected.correct?'اخترت رداً يجيب عن السؤال ويحافظ على سير المحادثة.':'هذا الرد يعود إلى موقف مختلف. في هذا الحوار، الرد الأنسب هو:')+'</p><div class="conversation-answer"><b>'+(selected.correct?'ردّك المختار':'الرد الأنسب')+'</b><p>'+esc(conversationText(answer))+'</p><small>'+esc(turn.ar)+'</small><div style="text-align:left;margin-top:8px">'+spk(conversationText(answer))+'</div></div><button class="mini" data-a="conversationRetry">جرّب اختياراً آخر</button></section>'
- ):'<div class="conversation-answer"><b>ردّ مقترح · استمع إليه أولاً</b><p>'+esc(conversationText(turn.say))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.say))+'</div><small style="display:block;color:var(--mute);margin-top:7px">'+esc(turn.ar)+'</small></div>';
- const speech=challenge?(selected?pronBox('conv',conversationText(turn.say)):'') : pronBox('conv',conversationText(turn.say));
- const canContinue=!challenge||!!selected;
- return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="conversationHome" aria-label="قائمة المواقف">←</button><div><small>SCENARIO · '+esc(chosen.title)+'</small><b>'+chosen.icon+' '+esc(chosen.title)+'</b></div><span class="pill">'+(conversation.index+1)+' / '+turns.length+'</span></div><div class="conversation-steps">'+turns.map((_,i)=>'<i class="'+(i<conversation.index?'done':i===conversation.index?'now':'')+'"></i>').join('')+'</div><section class="conversation-dialogue"><div class="language-kicker">'+(turn.branchKind==='surprise'?'A SURPRISE FOLLOW-UP':turn.branchKind==='recovery'?'CLARIFYING THE MOMENT':'THE OTHER PERSON SAYS')+'</div><div class="conversation-bubble"><small>الطرف الآخر</small><p>'+esc(conversationText(turn.ask))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.ask))+'</div></div>'+choicePanel+speech+'</section><div class="conversation-actions">'+(canContinue?'<button class="go secondary" data-a="conversationRepeat">🔊 استمع للرد</button><button class="go" data-a="conversationNext">'+(last?'إنهاء الموقف ✓':'المتابعة إلى الرد التالي ←')+'</button>':'<span class="conversation-note">اختر ردّاً أولاً لتفتح الخطوة التالية.</span>')+'</div><p class="conversation-note">تعلّم من ملاءمة الرد للسياق، لا من حفظ جملة واحدة فقط. تقييم النطق تقريبي ويتأثر بدعم المتصفح واللغة.</p></div>';
+  typed
+   ? '<section class="conversation-choice '+(conversation.branch?'is-correct':'is-correction')+'"><div class="language-kicker">YOUR OWN WORDS · ردّك أنت</div><h3>أحسنت على المبادرة والكتابة بنفسك.</h3><div class="conversation-answer"><b>ما كتبته</b><p>'+esc(typed)+'</p></div><p>'+esc(conversation.replyFeedback)+'</p><p>الآن استمع إلى رد الطرف الآخر الذي يتغير حسب ملاءمة ردك للموقف.</p><button class="mini" data-a="conversationRetry">جرّب رداً آخر</button></section>'
+   : !selected
+    ? '<section class="conversation-choice"><div class="language-kicker">YOUR TURN · CHOOSE OR WRITE</div><h3>ما الرد الأنسب في هذا الموقف؟</h3><p>اختر عبارة جاهزة للتدريب، أو اكتب ردك بطريقتك. الكتابة الحرة تمنحك مساحة لتكوين جملة من عندك.</p><div class="conversation-choice-list">'+options.map((option,i)=>'<button class="conversation-choice-btn" data-a="conversationChoose" data-v="'+i+'"><span>'+(i+1)+'</span><b>'+esc(conversationText(option.text))+'</b></button>').join('')+'</div><div class="conversation-own-reply"><label for="conversationReply">أو اكتب ردك باللغة التي تتعلمها</label><textarea id="conversationReply" rows="3" maxlength="240" placeholder="اكتب جملة أو أكثر هنا…"></textarea><button class="go" data-a="conversationSubmit">أرسل ردي وتابع الحوار ←</button><small>ملاحظة: التحليل إرشادي يعتمد على مؤشرات لغوية وسياق الموقف، وليس فهماً بشرياً كاملاً.</small></div></section>'
+    : '<section class="conversation-choice '+(selected.correct?'is-correct':'is-correction')+'"><div class="language-kicker">'+(selected.correct?'✓ GOOD CHOICE':'LEARNING MOMENT')+'</div><h3>'+(selected.correct?'أحسنت! هذا رد مناسب.':'محاولة جيدة؛ لنراجع الاختيار.')+'</h3><p>'+(selected.correct?'اخترت رداً يجيب عن السؤال ويحافظ على سير المحادثة.':'هذا الرد يعود إلى موقف مختلف. في هذا الحوار، الرد الأنسب هو:')+'</p><div class="conversation-answer"><b>'+(selected.correct?'ردّك المختار':'الرد الأنسب')+'</b><p>'+esc(conversationText(answer))+'</p><small>'+esc(turn.ar)+'</small><div style="text-align:left;margin-top:8px">'+spk(conversationText(answer))+'</div></div><button class="mini" data-a="conversationRetry">جرّب اختياراً آخر</button></section>'
+ ):typed
+  ? '<section class="conversation-choice '+(conversation.branch?'is-correct':'is-correction')+'"><div class="language-kicker">YOUR OWN WORDS · ردّك أنت</div><h3>شكراً، هذا ردّك في الحوار.</h3><div class="conversation-answer"><b>ما كتبته</b><p>'+esc(typed)+'</p></div><p>'+esc(conversation.replyFeedback)+'</p><p>قارن ردّك بالعبارة المقترحة، ثم واصل الحديث.</p><div class="conversation-answer"><b>صياغة مقترحة</b><p>'+esc(conversationText(turn.say))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.say))+'</div><small>'+esc(turn.ar)+'</small></div><button class="mini" data-a="conversationRetry">عدّل ردي</button></section>'
+  : '<div class="conversation-answer"><b>ردّ مقترح · استمع إليه أولاً</b><p>'+esc(conversationText(turn.say))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.say))+'</div><small style="display:block;color:var(--mute);margin-top:7px">'+esc(turn.ar)+'</small></div><section class="conversation-own-reply"><label for="conversationReply">اكتب ردّك أنت باللغة التي تتعلمها</label><textarea id="conversationReply" rows="3" maxlength="240" placeholder="اكتب ردك قبل الانتقال إلى الخطوة التالية…"></textarea><button class="go" data-a="conversationSubmit">أرسل ردي وتابع الحوار ←</button><small>تغذية راجعة إرشادية تعتمد على مؤشرات لغوية وسياق الموقف.</small></section>';
+ const speech=challenge?(selected||typed?pronBox('conv',conversationText(turn.say)):'') : (typed?'':pronBox('conv',conversationText(turn.say)));
+ const canContinue=challenge?(!!selected||!!typed):!!typed;
+ return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="conversationHome" aria-label="قائمة المواقف">←</button><div><small>SCENARIO · '+esc(chosen.title)+'</small><b>'+chosen.icon+' '+esc(chosen.title)+'</b></div><span class="pill">'+(conversation.index+1)+' / '+turns.length+'</span></div><div class="conversation-steps">'+turns.map((_,i)=>'<i class="'+(i<conversation.index?'done':i===conversation.index?'now':'')+'"></i>').join('')+'</div><section class="conversation-dialogue"><div class="language-kicker">'+(turn.branchKind==='surprise'?'A SURPRISE FOLLOW-UP':turn.branchKind==='recovery'?'CLARIFYING THE MOMENT':'THE OTHER PERSON SAYS')+'</div><div class="conversation-bubble"><small>الطرف الآخر</small><p>'+esc(conversationText(turn.ask))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.ask))+'</div></div>'+choicePanel+speech+'</section><div class="conversation-actions">'+(canContinue?'<button class="go secondary" data-a="conversationRepeat">🔊 '+(conversation.index===0&&conversation.response?'استمع لردك':'استمع للرد')+'</button><button class="go" data-a="conversationNext">'+(last?'إنهاء الموقف ✓':'المتابعة إلى الرد التالي ←')+'</button>':'<span class="conversation-note">اختر ردّاً أولاً لتفتح الخطوة التالية.</span>')+'</div><p class="conversation-note">تعلّم من ملاءمة الرد للسياق، لا من حفظ جملة واحدة فقط. تقييم النطق تقريبي ويتأثر بدعم المتصفح واللغة.</p></div>';
 }
 
 function vPlace(){
@@ -2576,7 +2608,7 @@ const A={
   },
   saveProfileName(){
     const input=document.getElementById('profileName');
-    const name=String(input?.value||'').trim().replace(/\\s+/g,' ').slice(0,40);
+    const name=String(input?.value||'').trim().replace(/\s+/g,' ').slice(0,40);
     S.name=name;save();msg=name?'أهلاً بك يا '+name+'! أصبحت مساحتك جاهزة.':'يمكنك إضافة اسمك في أي وقت.';render();
   },
   lv(v){S.activeLv=v;save();render()},
@@ -2644,12 +2676,13 @@ const A={
     msg='';save();view='lucky';render();
   },
 
-  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null};view='conversation';render()},
-  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null};pr=null;view='conversation';render()},
-  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;conversation.branch=!!options[choice].correct;pr=null;render()},
-  conversationRetry(){conversation.choice=null;conversation.branch=null;pr=null;render()},
-  conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=conversationPath(item)[conversation.index];if(turn)speak(conversationText(turn.say))}},
-  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
+  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};view='conversation';render()},
+  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};pr=null;view='conversation';render()},
+  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;conversation.response='';conversation.replyFeedback='';conversation.branch=!!options[choice].correct;pr=null;render()},
+  conversationSubmit(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);const field=document.getElementById('conversationReply');const value=String(field&&field.value||'').trim();if(!item||value.length<2){msg='اكتب ردّك أولاً حتى نتمكن من متابعته.';render();return}const result=conversationReplyAssessment(item,value);conversation.response=value;conversation.responseTurn=conversation.index;conversation.replyFeedback=result.feedback;if(conversation.index===0){conversation.branch=result.accepted;conversation.choice=null}pr=null;render()},
+  conversationRetry(){conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.replyFeedback='';if(conversation.index===0)conversation.branch=null;pr=null;render()},
+  conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=conversationPath(item)[conversation.index];if(turn)speak(conversation.responseTurn===conversation.index&&conversation.response?conversation.response:conversationText(turn.say))}},
+  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null&&conversation.responseTurn!==0)return;if(conversation.index>0&&conversation.responseTurn!==conversation.index)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.replyFeedback='';pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
     let questions=[];
