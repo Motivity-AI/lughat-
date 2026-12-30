@@ -1956,7 +1956,10 @@ function vHome(){
       <button class="mini" data-a="reset" style="color:var(--bad)">🗑 إعادة تعيين</button>
     </div>
   </div>
+  </section>
+  <section class="home-panel" data-home-panel="progress" ${homeSection==='progress'?'':'hidden'}>
   <div class="card"><h3>📊 آخر 7 أيام</h3><div class="chart">${chart}</div></div>
+  </section>
   </section>
   <section class="home-panel" data-home-panel="practice" ${homeSection==='practice'?'':'hidden'}>
   <div class="home-panel-heading"><div><h2>🎙️ مساحة التدريب</h2><p>طبّق ما تتعلمه عبر المفردات والنطق وبناء الجمل.</p></div></div>
@@ -1980,7 +1983,8 @@ function vHome(){
     <h3>محلل الجمل</h3>
     ${S.chat.slice(-6).map(m=>`<div class="msg ${m.r}">${esc(m.t)}</div>`).join('')}
     <form id="tf" style="margin-top:8px"><input class="ti" id="ti" placeholder="اكتب جملة لمراجعتها..." maxlength="300"></form>
-  </div>`;
+  </div>
+  </section>`;
 }
 
 function vFluencyMap(){
