@@ -27,7 +27,7 @@ This document is the shared release gate for Google Play and Apple App Store. A 
 ## 3. Android — Google Play
 
 - [ ] Confirm application ID is `com.motivity.lughatglobal` and the package name is final.
-- [ ] Confirm target API level is Android 16 / API 36 or higher for new submissions from 31 August 2026. The current Capacitor 9 Android toolchain targets API 37; keep the SDK/build-tools packages and release validator aligned with the generated project.
+- [ ] Confirm target API level is Android 16 / API 36 or higher for new submissions from 31 August 2026. The release workflow installs the currently available Android SDK packages and runs an automated check against the generated project; do not submit unless the effective target is at least API 36.
 - [ ] Create and safely back up the upload keystore outside GitHub.
 - [ ] Configure the four repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`.
 - [ ] Confirm the next unused Play Console `versionCode`; do not guess or reuse it.
@@ -39,7 +39,6 @@ This document is the shared release gate for Google Play and Apple App Store. A 
 - [ ] Submit for review only after all release gates are signed off.
 
 Official policy references:
-- Capacitor 9 target SDK matrix: https://capacitorjs.com/docs/android/setting-target-sdk
 - Target API: https://support.google.com/googleplay/android-developer/answer/11926878
 - User data and Data safety: https://support.google.com/googleplay/android-developer/answer/10144311
 
