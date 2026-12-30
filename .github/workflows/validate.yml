@@ -152,6 +152,8 @@ jobs:
         run: node scripts/validate-italian-b2.mjs
       - name: Validate Italian C1 foundation batch
         run: node scripts/validate-italian-c1.mjs
+      - name: Audit Italian assessment uniqueness across A1–C1
+        run: node scripts/audit-italian-assessment-uniqueness.mjs
       - name: Audit curriculum outcomes and content repetition
         run: node scripts/audit-curriculum.mjs
       - name: Audit repetition across every published language and level
