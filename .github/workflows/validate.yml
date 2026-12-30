@@ -110,6 +110,8 @@ jobs:
         run: node scripts/validate-app-shell.mjs
       - name: Validate browser entry, script syntax and PWA shell
         run: node scripts/validate-browser-entry.mjs
+      - name: Audit multilingual Conversation Lab scenario coverage
+        run: node scripts/audit-conversation-scenarios.mjs
       - name: Validate multilingual runtime integration
         run: node scripts/validate-runtime-integration.mjs
       - name: Validate all published language course switches
