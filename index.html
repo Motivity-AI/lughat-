@@ -1395,7 +1395,7 @@ let homeSection='start';
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
-let conversation={scenario:null,index:0};
+let conversation={scenario:null,index:0,choice:null};
 let welcomeOpen=false;
 const WELCOME_KEY='lughat_welcome_seen_v1';
 
@@ -2163,11 +2163,37 @@ const CONVERSATION_SCENARIOS=[
 
 ];
 function conversationText(item){return item[ACTIVE_LANGUAGE]||item.en;}
+function conversationChoices(chosen){
+ const at=CONVERSATION_SCENARIOS.findIndex(item=>item.id===chosen.id);
+ const correct={text:chosen.turns[0].say,correct:true};
+ const distractors=[];
+ for(let offset=1;offset<CONVERSATION_SCENARIOS.length&&distractors.length<2;offset++){
+  const other=CONVERSATION_SCENARIOS[(at+offset)%CONVERSATION_SCENARIOS.length];
+  const text=other.turns[0]&&other.turns[0].say;
+  if(text&&!distractors.some(item=>conversationText(item.text)===conversationText(text))&&conversationText(text)!==conversationText(correct.text)){
+   distractors.push({text,correct:false});
+  }
+ }
+ const options=[correct,...distractors];
+ const shift=at%options.length;
+ return options.map((_,i)=>options[(i+shift)%options.length]);
+}
 function vConversation(){
  const chosen=CONVERSATION_SCENARIOS.find(item=>item.id===conversation.scenario);
- if(!chosen)return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="home" aria-label="الرئيسية">←</button><div><small>LUGHAT GLOBAL · SPEAKING LAB</small><b>مختبر المحادثة</b></div></div><section class="conversation-intro"><small>REAL LIFE · REAL LANGUAGE</small><h1>تكلّم… فهنا تبدأ الطلاقة.</h1><p>اختر موقفاً من الحياة اليومية. استمع إلى الطرف الآخر، ثم قل ردّك بصوتك. يمكنك إعادة المحاولة أو متابعة الحوار.</p></section><div class="scenario-grid">'+CONVERSATION_SCENARIOS.map(item=>'<button class="scenario-card" data-a="conversationStart" data-v="'+item.id+'"><i>'+item.icon+'</i><b>'+item.title+'</b><small>'+item.desc+'</small></button>').join('')+'</div><p class="conversation-note">تعمل ميزة الاستماع والتعرّف على الكلام وفق دعم الجهاز واللغة المختارة. نتيجة النطق تقديرية وليست تقييماً بشرياً.</p></div>';
+ if(!chosen)return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="home" aria-label="الرئيسية">←</button><div><small>LUGHAT GLOBAL · SPEAKING LAB</small><b>مختبر المحادثة</b></div></div><section class="conversation-intro"><small>REAL LIFE · REAL LANGUAGE</small><h1>تكلّم… فهنا تبدأ الطلاقة.</h1><p>اختر موقفاً من الحياة اليومية. استمع إلى الطرف الآخر، ثم اختر رداً مناسباً أو قل ردّك بصوتك. ستتعلّم من الاختيار قبل متابعة الحوار.</p></section><div class="scenario-grid">'+CONVERSATION_SCENARIOS.map(item=>'<button class="scenario-card" data-a="conversationStart" data-v="'+item.id+'"><i>'+item.icon+'</i><b>'+item.title+'</b><small>'+item.desc+'</small></button>').join('')+'</div><p class="conversation-note">تعمل ميزة الاستماع والتعرّف على الكلام وفق دعم الجهاز واللغة المختارة. نتيجة النطق تقديرية وليست تقييماً بشرياً.</p></div>';
  const turn=chosen.turns[conversation.index],last=conversation.index===chosen.turns.length-1;
- return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="conversationHome" aria-label="قائمة المواقف">←</button><div><small>SCENARIO · '+esc(chosen.title)+'</small><b>'+chosen.icon+' '+esc(chosen.title)+'</b></div><span class="pill">'+(conversation.index+1)+' / '+chosen.turns.length+'</span></div><div class="conversation-steps">'+chosen.turns.map((_,i)=>'<i class="'+(i<conversation.index?'done':i===conversation.index?'now':'')+'"></i>').join('')+'</div><section class="conversation-dialogue"><div class="language-kicker">THE OTHER PERSON SAYS</div><div class="conversation-bubble"><small>الطرف الآخر</small><p>'+esc(conversationText(turn.ask))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.ask))+'</div></div><div class="conversation-answer"><b>ردّك المقترح · استمع إليه أولاً</b><p>'+esc(conversationText(turn.say))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.say))+'</div><small style="display:block;color:var(--mute);margin-top:7px">'+esc(turn.ar)+'</small></div>'+pronBox('conv',conversationText(turn.say))+'</section><div class="conversation-actions"><button class="go secondary" data-a="conversationRepeat">🔊 استمع للرد</button><button class="go" data-a="conversationNext">'+(last?'إنهاء الموقف ✓':'المتابعة إلى الرد التالي ←')+'</button></div><p class="conversation-note">تحدث بوضوح وبسرعتك الطبيعية. الدرجة تقيس تقارب الكلمات المنطوقة مع الجملة المقترحة، ولا تحكم على لهجتك أو طلاقتك بالكامل.</p></div>';
+ const challenge=conversation.index===0;
+ const options=challenge?conversationChoices(chosen):[];
+ const selected=challenge&&Number.isInteger(conversation.choice)?options[conversation.choice]:null;
+ const answer=selected&&selected.correct?selected.text:turn.say;
+ const choicePanel=challenge?(
+  !selected
+   ? '<section class="conversation-choice"><div class="language-kicker">YOUR TURN · CHOOSE A RESPONSE</div><h3>ما الرد الأنسب في هذا الموقف؟</h3><p>اختر العبارة التي تواصل بها الحديث بشكل طبيعي. فكّر في معنى السؤال قبل الإجابة.</p><div class="conversation-choice-list">'+options.map((option,i)=>'<button class="conversation-choice-btn" data-a="conversationChoose" data-v="'+i+'"><span>'+(i+1)+'</span><b>'+esc(conversationText(option.text))+'</b></button>').join('')+'</div></section>'
+   : '<section class="conversation-choice '+(selected.correct?'is-correct':'is-correction')+'"><div class="language-kicker">'+(selected.correct?'✓ GOOD CHOICE':'LEARNING MOMENT')+'</div><h3>'+(selected.correct?'أحسنت! هذا رد مناسب.':'محاولة جيدة؛ لنراجع الاختيار.')+'</h3><p>'+(selected.correct?'اخترت رداً يجيب عن السؤال ويحافظ على سير المحادثة.':'هذا الرد يعود إلى موقف مختلف. في هذا الحوار، الرد الأنسب هو:')+'</p><div class="conversation-answer"><b>'+(selected.correct?'ردّك المختار':'الرد الأنسب')+'</b><p>'+esc(conversationText(answer))+'</p><small>'+esc(turn.ar)+'</small><div style="text-align:left;margin-top:8px">'+spk(conversationText(answer))+'</div></div><button class="mini" data-a="conversationRetry">جرّب اختياراً آخر</button></section>'
+ ):'<div class="conversation-answer"><b>ردّ مقترح · استمع إليه أولاً</b><p>'+esc(conversationText(turn.say))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.say))+'</div><small style="display:block;color:var(--mute);margin-top:7px">'+esc(turn.ar)+'</small></div>';
+ const speech=challenge?(selected?pronBox('conv',conversationText(turn.say)):'') : pronBox('conv',conversationText(turn.say));
+ const canContinue=!challenge||!!selected;
+ return '<div class="conversation-page" dir="rtl"><div class="conversation-top"><button class="x" data-a="conversationHome" aria-label="قائمة المواقف">←</button><div><small>SCENARIO · '+esc(chosen.title)+'</small><b>'+chosen.icon+' '+esc(chosen.title)+'</b></div><span class="pill">'+(conversation.index+1)+' / '+chosen.turns.length+'</span></div><div class="conversation-steps">'+chosen.turns.map((_,i)=>'<i class="'+(i<conversation.index?'done':i===conversation.index?'now':'')+'"></i>').join('')+'</div><section class="conversation-dialogue"><div class="language-kicker">THE OTHER PERSON SAYS</div><div class="conversation-bubble"><small>الطرف الآخر</small><p>'+esc(conversationText(turn.ask))+'</p><div style="text-align:left;margin-top:8px">'+spk(conversationText(turn.ask))+'</div></div>'+choicePanel+speech+'</section><div class="conversation-actions">'+(canContinue?'<button class="go secondary" data-a="conversationRepeat">🔊 استمع للرد</button><button class="go" data-a="conversationNext">'+(last?'إنهاء الموقف ✓':'المتابعة إلى الرد التالي ←')+'</button>':'<span class="conversation-note">اختر ردّاً أولاً لتفتح الخطوة التالية.</span>')+'</div><p class="conversation-note">تعلّم من ملاءمة الرد للسياق، لا من حفظ جملة واحدة فقط. تقييم النطق تقريبي ويتأثر بدعم المتصفح واللغة.</p></div>';
 }
 
 function vPlace(){
@@ -2571,10 +2597,12 @@ const A={
     msg='';save();view='lucky';render();
   },
 
-  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0};view='conversation';render()},
-  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0};pr=null;view='conversation';render()},
-  conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item)speak(conversationText(item.turns[conversation.index].say))},
-  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index+1<item.turns.length){conversation.index++;pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
+  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null};view='conversation';render()},
+  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null};pr=null;view='conversation';render()},
+  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;pr=null;render()},
+  conversationRetry(){conversation.choice=null;pr=null;render()},
+  conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=item.turns[conversation.index];speak(conversation.index===0?conversationText(turn.say):conversationText(turn.say))}},
+  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null)return;if(conversation.index+1<item.turns.length){conversation.index++;conversation.choice=null;pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
     let questions=[];
