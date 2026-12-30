@@ -980,7 +980,7 @@ L(62, 'Argumentationstechniken (C1)', [
 ], [
   ['Die ___ ist klar.', ['These', 'Argument', 'Beweis'], 'These', 'الأطروحة.'],
   ['Das ___ ist stark.', ['Argument', 'These', 'Beispiel'], 'Argument', 'الحجة.'],
-  ['« die Widerlegung » bedeutet:', ['الدحض', 'الأطروحة', 'الحجة'], 'الدحض', 'الدحض.'],
+  ['Wie nennt man die sachliche Entkräftung einer These oder eines Arguments?', ['الدحض', 'الأطروحة', 'الحجة'], 'الدحض', 'الدحض.'],
   ['« die Prämisse » bedeutet:', ['المقدمة', 'الخلاصة', 'الدليل'], 'المقدمة', 'المقدمة.']
 ]),
 
@@ -1025,8 +1025,8 @@ L(65, 'Fachsprache Recht', [
 ], [
   ['Das ___ ist klar.', ['Gesetz', 'Paragraph', 'Vertrag'], 'Gesetz', 'القانون.'],
   ['Die ___ ist wichtig.', ['Vorschrift', 'Klausel', 'Haftung'], 'Vorschrift', 'اللائحة.'],
-  ['« die Klausel » bedeutet:', ['البند', 'المادة', 'العقد'], 'البند', 'البند.'],
-  ['« die Haftung » bedeutet:', ['المسؤولية', 'الموعد', 'الحق'], 'المسؤولية', 'المسؤولية.']
+  ['Welcher Vertragsbestandteil legt eine besondere Regel oder Bedingung fest?', ['البند', 'المادة', 'العقد'], 'البند', 'البند.'],
+  ['Wer trägt rechtlich die Verantwortung für einen entstandenen Schaden?', ['المسؤولية', 'الموعد', 'الحق'], 'المسؤولية', 'المسؤولية.']
 ]),
 
 L(66, 'Fachsprache Medizin', [
@@ -1071,7 +1071,7 @@ L(68, 'Fachsprache Umwelt', [
   ['Die ___ ist wichtig.', ['Nachhaltigkeit', 'Emission', 'Energie'], 'Nachhaltigkeit', 'الاستدامة.'],
   ['Der ___ ist ein Problem.', ['Klimawandel', 'Umweltschutz', 'Fußabdruck'], 'Klimawandel', 'تغير المناخ.'],
   ['« die Ressource » bedeutet:', ['المورد', 'الطاقة', 'البصمة'], 'المورد', 'المورد.'],
-  ['« die Artenvielfalt » bedeutet:', ['التنوع الحيوي', 'البيئة', 'الطاقة'], 'التنوع الحيوي', 'التنوع الحيوي.']
+  ['Welche Vielfalt von Tier- und Pflanzenarten trägt zur Stabilität eines Ökosystems bei?', ['التنوع الحيوي', 'البيئة', 'الطاقة'], 'التنوع الحيوي', 'التنوع الحيوي.']
 ]),
 
 L(69, 'Fachsprache Informatik', [
@@ -1166,7 +1166,7 @@ L(74, 'Fachsprache Geschichtswissenschaft', [
   ['Die ___ ist wichtig.', ['Geschichte', 'Epoche', 'Revolution'], 'Geschichte', 'التاريخ.'],
   ['Die ___ veränderte die Welt.', ['Revolution', 'Geschichte', 'Zivilisation'], 'Revolution', 'الثورة.'],
   ['« die Epoche » bedeutet:', ['العصر', 'الحدث', 'القرن'], 'العصر', 'العصر.'],
-  ['« die Quelle » bedeutet:', ['المصدر', 'الإمبراطورية', 'الحضارة'], 'المصدر', 'المصدر.']
+  ['Welche Information hilft Forschenden, ein historisches Ereignis anhand von Dokumenten zu belegen?', ['المصدر', 'الإمبراطورية', 'الحضارة'], 'المصدر', 'المصدر.']
 ]),
 
 L(75, 'Fachsprache Linguistik', [
@@ -1548,7 +1548,7 @@ L(98, 'Essay und Abhandlung (C1)', [
   ['Der ___ ist strukturiert.', ['Essay', 'Beispiel', 'Stil'], 'Essay', 'مقال.'],
   ['Die ___ ist klar.', ['These', 'Schluss', 'Einleitung'], 'These', 'أطروحة.'],
   ['« die Struktur » bedeutet:', ['الهيكل', 'الأسلوب', 'الخلاصة'], 'الهيكل', 'الهيكل.'],
-  ['« der Stil » bedeutet:', ['الأسلوب', 'الهيكل', 'الأطروحة'], 'الأسلوب', 'الأسلوب.']
+  ['Wie nennt man die charakteristische sprachliche Gestaltung eines Essays?', ['الأسلوب', 'الهيكل', 'الأطروحة'], 'الأسلوب', 'الأسلوب.']
 ]),
 
 L(99, 'Leseverstehen (C1)', [
