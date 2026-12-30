@@ -30,6 +30,11 @@ for(const [lang,examples] of Object.entries(languages)){
   assert.equal(result.intent,intent,lang+' should detect '+intent+' intent');
  }
 }
+const plain=assess({id:'cafe'},'I am happy to be here');
+assert.equal(plain.intent,'statement','ordinary statements must not be misclassified as a special intent');
+assert.equal(plain.accepted,true,'complete ordinary statements should still be accepted');
+const fragment=assess({id:'cafe'},'Okay');
+assert.equal(fragment.accepted,false,'a one-word unrelated fragment should request clarification');
 for(const intent of ['thanks','question','request','negative']){
  const turn=intentTurn(intent);
  assert.ok(turn,'missing localized reaction for '+intent);
@@ -37,8 +42,9 @@ for(const intent of ['thanks','question','request','negative']){
   assert.ok(turn.ask[lang]&&turn.say[lang],'missing '+lang+' follow-up for '+intent);
  }
 }
-assert.match(html,/conversationBranchTurn\\(item,accepted,intent\\)/,'branch builder must accept learner intent');
-assert.match(html,/conversationBranchTurn\\(item,conversation\\.branch,conversation\\.responseIntent\\)/,'conversation path must use detected intent');
-assert.match(html,/conversation\\.responseIntent=result\\.intent/,'submitted response must persist its intent');
-assert.match(html,/branchKind:'surprise'/,'intent reactions must remain in the surprise-follow-up path');
-console.log('Adaptive reply-intent audit passed: 36 multilingual examples and 36 localized follow-up turns.');
+assert.ok(html.includes('function conversationBranchTurn(item,accepted,intent)'),'branch builder must accept learner intent');
+assert.ok(html.includes('conversationBranchTurn(item,conversation.branch,conversation.branchIntent)'),'conversation path must use the stable first-turn intent');
+assert.ok(html.includes('conversation.responseIntent=result.intent'),'submitted response must persist its current intent');
+assert.ok(html.includes('conversation.branchIntent=result.intent'),'the first reply intent must remain fixed for its follow-up turn');
+assert.ok(html.includes("branchKind:'surprise'"),'intent reactions must remain in the surprise-follow-up path');
+console.log('Adaptive reply-intent audit passed: 36 multilingual examples, 36 localized follow-up turns, statement and short-reply fallbacks.');
