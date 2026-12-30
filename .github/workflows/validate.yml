@@ -114,6 +114,8 @@ jobs:
         run: node scripts/audit-conversation-scenarios.mjs
       - name: Audit contextual Conversation Lab response choices
         run: node scripts/audit-conversation-response-challenge.mjs
+      - name: Audit response-dependent Conversation Lab branches
+        run: node scripts/audit-conversation-branching.mjs
       - name: Audit detailed skippable first-run guide
         run: node scripts/audit-first-run-guide.mjs
       - name: Audit daily phrase speaking studio
