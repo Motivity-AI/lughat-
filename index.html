@@ -1881,6 +1881,32 @@ function vHome(){
   </div>`;
 }
 
+
+function vFluencyMap(){
+  const completed=ALL.filter(item=>S.done.includes(item.id));
+  const stepsDone=completed.flatMap(item=>buildSteps(item));
+  const allSteps=ALL.flatMap(item=>buildSteps(item));
+  const countType=(list,types)=>list.filter(step=>types.includes(step.type)).length;
+  const metrics=[
+    {icon:'📚',name:'المفردات',desc:'التعرّف إلى الكلمات واستخدامها في سياقها.',done:countType(stepsDone,['vocab','mcq']),total:countType(allSteps,['vocab','mcq'])},
+    {icon:'🎧',name:'الاستماع',desc:'التعرّف إلى الكلمات وفهم ما تسمعه.',done:countType(stepsDone,['listen']),total:countType(allSteps,['listen'])},
+    {icon:'📖',name:'القراءة',desc:'قراءة النصوص واستخلاص المعنى.',done:countType(stepsDone,['read']),total:countType(allSteps,['read'])},
+    {icon:'✍️',name:'الكتابة والتركيب',desc:'بناء الجمل وكتابة الإجابات.',done:countType(stepsDone,['type','build']),total:countType(allSteps,['type','build'])}
+  ];
+  const pronunciation=Object.keys(S._paid||{}).length;
+  const overall=ALL.length?Math.round(completed.length/ALL.length*100):0;
+  const weakest=[...metrics].filter(x=>x.total).sort((a,b)=>(a.done/a.total)-(b.done/b.total))[0];
+  return `<div class="fluency-page" dir="rtl">
+    <div class="fluency-head"><button class="x" data-a="home" aria-label="العودة للرئيسية">←</button><div><small>LUGHAT GLOBAL · SKILL MAP</small><h1>خريطة مهاراتك</h1><p>رحلتك نحو الطلاقة، خطوة واضحة في كل مرة.</p></div></div>
+    <section class="fluency-overview"><div class="fluency-orbit"><strong>${overall}%</strong><small>منهج مكتمل</small></div><div><b>${completed.length} من ${ALL.length} درساً</b><p>تعرض الخريطة ما أنجزته فعلياً في المنهج الحالي، ولا تعتبر إكمال الدرس وحده دليلاً على إتقان المهارة.</p></div></section>
+    <div class="fluency-grid">${metrics.map(m=>{const pct=m.total?Math.round(m.done/m.total*100):0;return `<article class="fluency-skill"><div class="fluency-skill-head"><span>${m.icon}</span><b>${m.name}</b><strong>${pct}%</strong></div><p>${m.desc}</p><div class="fluency-track"><i style="width:${pct}%"></i></div><small>${m.done} من ${m.total} تدريباً ضمن الدروس المكتملة</small></article>`}).join('')}
+      <article class="fluency-skill fluency-speaking"><div class="fluency-skill-head"><span>🎙️</span><b>التحدث والنطق</b><strong>${pronunciation}</strong></div><p>محاولات نطق اجتازت مطابقة الكلمات في التدريبات.</p><div class="fluency-speaking-note">هذا عدّاد للمحاولات المسجلة، وليس حكماً شاملاً على جودة النطق أو المحادثة.</div></article>
+    </div>
+    <section class="fluency-next"><span>✨ خطوتك المقترحة</span><h3>${weakest?'امنح '+weakest.name+' وقتاً إضافياً':'ابدأ ببناء خريطتك'}</h3><p>${weakest?'هذه المهارة لديها أقل تغطية تدريبية ضمن دروسك المكتملة. أكمل المزيد من الدروس لتوسيع خبرتك.':'أكمل درساً واحداً على الأقل لتبدأ الخريطة بعرض تقدمك.'}</p><button class="go" data-a="${weakest?'randomLesson':'place'}">${weakest?'واصل التعلّم':'ابدأ الآن'} ←</button></section>
+    <p class="fluency-disclaimer">تُحسب مؤشرات القراءة والاستماع والكتابة والمفردات من أنواع التدريبات الموجودة في الدروس المكتملة. سنضيف لاحقاً قياساً أدق للأداء من نتائج المحاولات، لا من إكمال الدرس فقط.</p>
+  </div>`;
+}
+
 function vLesson(){
   const s=steps[idx];
   const pct=Math.round((idx+(checked?1:0))/steps.length*100);
