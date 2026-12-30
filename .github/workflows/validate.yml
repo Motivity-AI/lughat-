@@ -112,6 +112,8 @@ jobs:
         run: node scripts/validate-browser-entry.mjs
       - name: Audit multilingual Conversation Lab scenario coverage
         run: node scripts/audit-conversation-scenarios.mjs
+      - name: Audit detailed skippable first-run guide
+        run: node scripts/audit-first-run-guide.mjs
       - name: Validate multilingual runtime integration
         run: node scripts/validate-runtime-integration.mjs
       - name: Validate all published language course switches

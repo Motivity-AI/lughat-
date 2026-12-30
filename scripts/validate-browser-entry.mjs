@@ -50,10 +50,10 @@ assert.match(html, /function showWelcome\(\)[\s\S]*?hasLearnerHistory[\s\S]*?S\.
 assert.match(html, /لغات منصة تفاعلية تساعدك على تعلّم لغات العالم/, 'welcome must explain what LUGHAT is');
 assert.match(html, /على iPhone \/ iPad:[\s\S]*?Safari[\s\S]*?إضافة إلى الشاشة الرئيسية/, 'welcome must explain iOS home-screen installation');
 assert.match(html, /على Android:[\s\S]*?Chrome[\s\S]*?إضافة إلى الشاشة الرئيسية/, 'welcome must explain Android installation');
-assert.match(html, /على الكمبيوتر:[\s\S]*?Chrome أو Edge[\s\S]*?تثبيت LUGHAT/, 'welcome must explain desktop installation');
-assert.match(html, /data-a="dismissWelcome">✨ ابدأ رحلتي/, 'welcome must provide a clear start action');
+assert.match(html, /على الكمبيوتر:[\s\S]*?تثبيت LUGHAT[\s\S]*?Chrome أو Edge/, 'welcome must explain desktop installation');
+assert.match(html, /guide-actions[\s\S]*?data-a="\$\{final\?'dismissWelcome':'guideNext'\}"[\s\S]*?ابدأ رحلتي/, 'welcome must provide a clear start action');
 assert.match(html, /data-a="installWelcome"/, 'welcome must expose native installation when the browser offers it');
-assert.match(html, /welcome-actions \[data-a="dismissWelcome"\]/, 'welcome must move keyboard focus to the primary action');
+assert.match(html, /guide-actions \.go/, 'welcome guide must move keyboard focus to its primary action');
 
 assert.match(html, /function vResult\(\)[\s\S]*?const lessonMisses=steps\.filter/, 'lesson results must derive unresolved mistakes from the current lesson');
 assert.match(html, /lesson-review-list[\s\S]*?راجع أخطاء هذا الدرس/, 'lesson results must show a focused list and a targeted retry action');

@@ -867,6 +867,27 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .home-panel-heading h2{font-size:18px;margin:0}
 .home-panel-heading p{font-size:12px;color:var(--mute);margin:3px 0 0}
 @media(prefers-reduced-motion:reduce){.home-panel{animation:none}.home-nav-btn{transition:none}}
+
+/* Guided first-run tutorial */
+.guide-panel{width:min(100%,680px)}
+.guide-progress-head{display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:12px;font-weight:800;margin:8px 0}
+.guide-progress{height:7px;border-radius:20px;background:var(--line);overflow:hidden}
+.guide-progress i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--pri),#14b8a6);transition:width .25s ease}
+.guide-hero-icon{width:64px;height:64px;display:grid;place-items:center;margin:18px auto 8px;border-radius:22px;background:var(--prit);font-size:34px}
+.guide-panel .welcome-title{text-align:center;font-size:clamp(22px,4.8vw,30px)}
+.guide-panel .welcome-lead{text-align:center;margin-bottom:16px}
+.guide-points{display:grid;gap:9px}
+.guide-point{display:flex;align-items:flex-start;gap:12px;padding:12px;border:1px solid var(--line);background:var(--bg);border-radius:15px}
+.guide-point>span{font-size:23px;flex:0 0 30px;text-align:center}
+.guide-point b{display:block;font-size:13px;margin:0 0 3px}
+.guide-point p{margin:0;color:var(--mute);font-size:12px;line-height:1.75}
+.guide-dots{display:flex;justify-content:center;gap:7px;margin:17px 0 4px}
+.guide-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--line);cursor:pointer}
+.guide-dots button[aria-current="step"]{width:23px;border-radius:8px;background:var(--pri)}
+.guide-actions{align-items:center}
+.guide-actions .go{min-width:130px}
+@media(max-width:430px){.guide-point{padding:10px}.guide-point p{font-size:11px}.guide-hero-icon{width:56px;height:56px}.guide-actions{gap:7px}.guide-actions .go{min-width:110px}}
+@media(prefers-reduced-motion:reduce){.guide-progress i{transition:none}}
 </style>
 </head>
 <body>
@@ -1947,7 +1968,7 @@ function vHome(){
     <div class="row"><span>${esc(LV[S.activeLv])}</span><span>${lvDone}/${lvl.length}</span></div>
     <div class="mbar"><i style="width:${lp}%"></i></div>
     <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
-      <button class="mini" data-a="welcome">✨ دليل البداية</button>
+      <button class="mini" data-a="welcome">📘 دليل الاستخدام</button>
       <button class="mini" data-a="export">💾 حفظ</button>
       <label class="mini" style="cursor:pointer">📥 استيراد<input type="file" id="imp" accept=".json,application/json" hidden></label>
       ${S.certs[S.activeLv]?`<button class="mini sun" data-a="viewcert" data-v="${esc(S.activeLv)}">🎓 شهادة ${esc(LV[S.activeLv])}</button>`:''}
@@ -2327,18 +2348,26 @@ function render(){
    ============================================================ */
 let _prevXP=null;
 
+let guideStep=0;
 function closeWelcome(){
   welcomeOpen=false;
   try{localStorage.setItem(WELCOME_KEY,'1')}catch(e){}
   document.getElementById('lughat-welcome')?.remove();
 }
+const WELCOME_GUIDE=[
+  {icon:'🌍',tag:'مرحباً بك',title:'LUGHAT… رحلتك إلى لغات العالم',lead:'لغات منصة تفاعلية تساعدك على تعلّم لغات العالم، وتجمع المنهج المنظم والتدريب العملي. تتعلم بالتدرج، وتسمع اللغة وتستخدمها، ثم تراجع ما تعلمته حتى يثبت.',points:[['📚','تعلم منظم','مناهج متدرجة من A1 إلى C1 بحسب اللغة والمحتوى المنشور.'],['🎙️','استخدام حقيقي','استماع ونطق ومحادثات تحاكي مواقف الحياة.'],['📈','تقدم تراكمي','تابع دروسك ومراجعاتك وإنجازاتك دون استعجال.']]},
+  {icon:'🧭',tag:'الخطوة 1 من 7',title:'اختر اللغة… ثم حدد نقطة البداية',lead:'ابدأ باللغة التي تريد تعلمها من قائمة المناهج. اختر مستواك إن كنت تعرفه، أو أجرِ اختبار تحديد المستوى للحصول على نقطة بداية مقترحة.',points:[['🌐','اللغة','يمكنك الانتقال بين اللغات المنشورة، ويُحفظ تقدم كل لغة بصورة مستقلة.'],['🎯','تحديد المستوى','الاختبار يساعدك على اختيار بداية مناسبة؛ نتيجته تقدير إرشادي وليست شهادة إتقان.'],['🌱','ابدأ من A1','إذا كنت مبتدئاً تماماً، ابدأ بالأساسيات ولا تتجاوز ما تحتاج إلى ترسيخه.']]},
+  {icon:'📚',tag:'الخطوة 2 من 7',title:'المناهج: تعلم خطوة بخطوة',lead:'كل درس يقدم مجموعة من الكلمات والتراكيب والأنشطة. اقرأ التعليمات، استمع إلى المثال، أجب بنفسك، ثم راجع التفسير قبل الانتقال.',points:[['1️⃣','افهم','اقرأ السؤال والمعنى ولا تتسرع في اختيار الإجابة.'],['2️⃣','جرّب','أكمل التمرين بنفسك؛ الخطأ فرصة لمعرفة ما يحتاج إلى مراجعة.'],['3️⃣','ثبّت','أعد استخدام الكلمة في جملة من إنشائك، ثم تابع الدرس التالي.']]},
+  {icon:'🎧',tag:'الخطوة 3 من 7',title:'درّب أذنك ولسانك',lead:'لا تجعل التعلم قراءة فقط. استمع إلى الكلمات والجمل، كررها بصوت واضح، واستخدم أدوات النطق المتاحة في الدرس والتدريب.',points:[['🔊','استمع أولاً','انتبه إلى نبرة الصوت ومخارج الحروف وإيقاع الجملة.'],['🗣️','تحدث بصوتك','كرر العبارة كاملة، لا الكلمة وحدها، وحاول تقليد الإيقاع.'],['🎙️','راجع النطق','إذا ظهر خيار التسجيل أو التعرف الصوتي، استخدمه كتغذية راجعة مساعدة؛ قد تختلف الدقة باختلاف الجهاز والصوت.']]},
+  {icon:'💬',tag:'الخطوة 4 من 7',title:'مختبر المحادثة: استخدم اللغة في الحياة',lead:'اختر موقفاً مثل المقهى أو المطار أو الفندق أو العمل أو التسوق. اقرأ طرفي الحوار، ثم تدرب على الرد بصوتك وكرر الموقف حتى تصبح العبارة طبيعية.',points:[['🎭','اختر موقفاً','ابدأ بمحادثة قريبة من احتياجك اليومي.'],['🔁','بدّل الأدوار','تدرب على السؤال والرد، ولا تكتفِ بقراءة الحوار.'],['✨','وسّع إجابتك','أضف تفصيلاً أو سؤال متابعة من عندك لتتعلم كيف يستمر الحوار.']]},
+  {icon:'☀️',tag:'الخطوة 5 من 7',title:'استديو اليوم والمراجعة الذكية',lead:'اجعل التعلم عادة قصيرة مستمرة. استديو إنجاز اليوم يساعدك على اختيار خطوة جديدة، وتطبيق ما تعلمته، ثم مراجعة المفردات.',points:[['🚀','تقدم خطوة','تابع الدرس التالي أو أكمل ما بدأته.'],['🧠','استرجع من الذاكرة','حاول تذكر المعنى قبل إظهار الإجابة؛ الاسترجاع النشط يقوي التعلم.'],['🔄','راجع في موعدها','المراجعة الذكية ترتب الكلمات التي حان وقت العودة إليها وفق سجل التدريب.']]},
+  {icon:'🏆',tag:'الخطوة 6 من 7',title:'افهم تقدمك واحتفل بإنجازك',lead:'تعرض صفحات التقدم الدروس المنجزة وسجل التدريب والنقاط والإنجازات. استخدمها لمعرفة ما تدربت عليه وما يستحق اهتمامك بعد ذلك.',points:[['⭐','XP والاستمرارية','النقاط وسلسلة الأيام تشجعك على الاستمرار، لكنها لا تقيس وحدها مستوى إتقان اللغة.'],['🗺️','خريطة الطلاقة','توضح تغطية مهارات التدريب وما أنجزته في المنهج، وليست اختباراً مستقلاً لإثبات الطلاقة.'],['🎓','الشهادات','تعرف على متطلبات الشهادة داخل البرنامج، واحتفظ بإنجازاتك.']]},
+  {icon:'⚙️',tag:'الخطوة 7 من 7',title:'أدواتك… واجعل لغات معك دائماً',lead:'من قسم «أدواتي» يمكنك العودة إلى هذا الدليل، وإدارة إعداداتك ونسخك الاحتياطية. ويمكنك تثبيت الموقع على جهازك للوصول السريع.',points:[['💾','احفظ تقدمك','صدّر نسخة احتياطية بانتظام، خاصة قبل تغيير الجهاز أو المتصفح.'],['📱','على iPhone','افتح الموقع في Safari، اضغط مشاركة، ثم «إضافة إلى الشاشة الرئيسية».'],['🤖','على Android','افتح الموقع في Chrome واستخدم «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية» إذا ظهر الخيار.']] ,install:true}
+];
 function showWelcome(){
   if(view!=='home')return;
   let seen=false;
   try{seen=localStorage.getItem(WELCOME_KEY)==='1'}catch(e){}
-  // A returning learner may arrive after this welcome screen was introduced.
-  // Never interrupt an established journey just because the new welcome key
-  // does not exist yet; infer history from the existing progress model.
   const hasLearnerHistory=!!(
     Number(S.xp)>0 ||
     (Array.isArray(S.done)&&S.done.length) ||
@@ -2347,44 +2376,36 @@ function showWelcome(){
     (S.srs&&Object.keys(S.srs).length) ||
     (S.certs&&Object.keys(S.certs).length)
   );
-  if(!seen&&hasLearnerHistory){
-    try{localStorage.setItem(WELCOME_KEY,'1')}catch(e){}
-    seen=true;
-  }
+  if(!seen&&hasLearnerHistory){try{localStorage.setItem(WELCOME_KEY,'1')}catch(e){}seen=true;}
   if(seen&&!welcomeOpen)return;
-  if(document.getElementById('lughat-welcome'))return;
-  const layer=document.createElement('div');
-  layer.id='lughat-welcome';layer.className='welcome-layer';
-  layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');
-  layer.setAttribute('aria-labelledby','welcomeTitle');
+  let layer=document.getElementById('lughat-welcome');
+  if(!layer){
+    layer=document.createElement('div');layer.id='lughat-welcome';layer.className='welcome-layer';
+    layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-labelledby','welcomeTitle');
+    document.body.appendChild(layer);
+  }
+  const step=WELCOME_GUIDE[Math.max(0,Math.min(guideStep,WELCOME_GUIDE.length-1))];
+  const final=guideStep===WELCOME_GUIDE.length-1;
   layer.innerHTML=`
-    <button class="welcome-backdrop" data-a="dismissWelcome" aria-label="إغلاق نافذة الترحيب"></button>
-    <section class="welcome-panel" dir="rtl">
-      <div class="welcome-brand"><span class="logo-mark">${LOGO_SVG}</span><div><div class="welcome-kicker">LUGHAT GLOBAL</div><strong style="font-size:18px">العالم يبدأ بكلمة</strong></div></div>
-      <div class="welcome-kicker">أهلاً بك في رحلتك الجديدة</div>
-      <h2 class="welcome-title" id="welcomeTitle">لغة جديدة…<br><span style="color:var(--pri)">وعالم كامل ينتظرك.</span></h2>
-      <p class="welcome-lead">لغات منصة تفاعلية تساعدك على تعلّم لغات العالم خطوةً خطوة، من أول كلمة إلى مستوى متقدم. تعلّم بوقتك، تابع تقدمك، واحتفل بكل إنجاز تحققه.</p>
-      <div class="welcome-journey">
-        <div class="welcome-step"><span>🌍</span><b>اختر لغتك</b><small>انتقِ المنهج المتاح والمرحلة المناسبة.</small></div>
-        <div class="welcome-step"><span>🎯</span><b>اكتشف مستواك</b><small>ابدأ باختبار تحديد المستوى أو من A1.</small></div>
-        <div class="welcome-step"><span>🚀</span><b>تعلّم وتقدّم</b><small>دروس ونطق ومراجعة وإنجازات.</small></div>
+    <button class="welcome-backdrop" data-a="dismissWelcome" aria-label="تخطي الدليل وإغلاقه"></button>
+    <section class="welcome-panel guide-panel" dir="rtl">
+      <div class="welcome-brand"><span class="logo-mark">${LOGO_SVG}</span><div><div class="welcome-kicker">LUGHAT GLOBAL · دليل الاستخدام</div><strong style="font-size:18px">العالم يبدأ بكلمة</strong></div></div>
+      <div class="guide-progress-head"><span>${step.tag}</span><b>${guideStep+1} / ${WELCOME_GUIDE.length}</b></div>
+      <div class="guide-progress" role="progressbar" aria-label="تقدم الدليل" aria-valuemin="1" aria-valuemax="${WELCOME_GUIDE.length}" aria-valuenow="${guideStep+1}"><i style="width:${(guideStep+1)/WELCOME_GUIDE.length*100}%"></i></div>
+      <div class="guide-hero-icon" aria-hidden="true">${step.icon}</div>
+      <h2 class="welcome-title" id="welcomeTitle">${step.title}</h2>
+      <p class="welcome-lead">${step.lead}</p>
+      <div class="guide-points">${step.points.map(p=>`<article class="guide-point"><span>${p[0]}</span><div><b>${p[1]}</b><p>${p[2]}</p></div></article>`).join('')}</div>
+      ${step.install?`<div class="welcome-install"><h3>📲 تثبيت LUGHAT على جهازك</h3><p><b>على iPhone / iPad:</b> افتح الرابط في Safari، اضغط «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية» واضغط «إضافة».</p><p><b>على Android:</b> افتح الموقع في Chrome، ثم القائمة ⋮ واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية» إذا ظهر الخيار.</p><p><b>على الكمبيوتر:</b> استخدم خيار «تثبيت LUGHAT» في Chrome أو Edge إن كان متاحاً. قد يتطلب وضع عدم الاتصال تحميل الملفات أول مرة.</p>${installPrompt?'<button class="mini pri" style="margin-top:8px" data-a="installWelcome">⬇️ تثبيت الآن</button>':''}</div>`:''}
+      <div class="guide-dots" aria-label="صفحات الدليل">${WELCOME_GUIDE.map((_,i)=>`<button type="button" data-a="guideGo" data-v="${i}" aria-label="الانتقال إلى الخطوة ${i+1}" aria-current="${i===guideStep?'step':'false'}"></button>`).join('')}</div>
+      <div class="welcome-actions guide-actions">
+        <button class="go" data-a="${final?'dismissWelcome':'guideNext'}">${final?'✨ ابدأ رحلتي':'التالي ←'}</button>
+        ${guideStep>0?'<button class="welcome-secondary" data-a="guidePrev">السابق</button>':''}
+        <button class="welcome-secondary" data-a="dismissWelcome">${final?'إغلاق':'تخطي الدليل'}</button>
       </div>
-      <div class="welcome-install">
-        <h3>📲 اجعل «لغات» على شاشتك الرئيسية</h3>
-        <p><b>على iPhone / iPad:</b> افتح الرابط في Safari، اضغط زر المشاركة، اختر «إضافة إلى الشاشة الرئيسية»، ثم اضغط «إضافة». قد يختلف موضع الخيار حسب إصدار iOS.</p>
-        <p><b>على Android:</b> افتح الموقع في Chrome، ثم افتح القائمة ⋮ واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية» إذا ظهر الخيار.</p>
-        <p><b>على الكمبيوتر:</b> في Chrome أو Edge استخدم رمز التثبيت في شريط العنوان أو خيار «تثبيت LUGHAT». يعمل وضع عدم الاتصال بعد تحميل ملفات المنهج أول مرة وتفعيل التخزين المحلي.</p>
-        <p><a href="./ANDROID_FREE_INSTALL.md" target="_blank" rel="noopener" style="color:var(--pri);font-weight:800;text-decoration:underline">📘 دليل تثبيت LUGHAT على Android مجاناً</a></p>
-        ${installPrompt?'<button class="mini pri" style="margin-top:8px" data-a="installWelcome">⬇️ تثبيت الآن</button>':''}
-      </div>
-      <div class="welcome-actions">
-        <button class="go" data-a="dismissWelcome">✨ ابدأ رحلتي</button>
-        <button class="welcome-secondary" data-a="dismissWelcome">استكشف بنفسي</button>
-      </div>
-      <p class="welcome-foot">لا تحتاج إلى إنشاء حساب. يُحفظ تقدمك على هذا الجهاز؛ استخدم «حفظ» لتصدير نسخة احتياطية عند الحاجة.</p>
+      <p class="welcome-foot">يمكنك فتح «أدواتي ← دليل الاستخدام» في أي وقت. لا تحتاج إلى إنشاء حساب؛ احفظ نسخة احتياطية من تقدمك بانتظام.</p>
     </section>`;
-  document.body.appendChild(layer);
-  layer.querySelector('.welcome-actions [data-a="dismissWelcome"]')?.focus();
+  layer.querySelector('.guide-actions .go')?.focus();
 }
 
 function afterRender(){
@@ -2656,7 +2677,10 @@ const A={
       if(view==='home')render();
     }
   },
-  welcome(){welcomeOpen=true;showWelcome()},
+  welcome(){guideStep=0;welcomeOpen=true;document.getElementById('lughat-welcome')?.remove();showWelcome()},
+  guideNext(){if(guideStep<WELCOME_GUIDE.length-1){guideStep++;showWelcome()}else closeWelcome()},
+  guidePrev(){guideStep=Math.max(0,guideStep-1);showWelcome()},
+  guideGo(v){const n=Number(v);if(Number.isInteger(n)&&n>=0&&n<WELCOME_GUIDE.length){guideStep=n;showWelcome()}},
   dismissWelcome(){closeWelcome()},
   installWelcome(){if(installPrompt){closeWelcome();A.install()}},
   install(){
