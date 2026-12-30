@@ -49,21 +49,21 @@ for (const language of catalogue.languages || []) {
       let exampleCount = 0;
       for (const lesson of lessons) {
         const title = normalize(lesson.t);
-        if (title) { if (!titles.has(title)) titles.set(title, []); titles.get(title).push({ lesson: lesson.id, text: lesson.t }); }
+        if (title) { if (!titles.has(title)) titles.set(title, []); titles.get(title).push({ lesson: lesson.id, title: lesson.t }); }
         const review = /review|revision|repaso|ripasso|révision|مراجعة|اختبار/i.test(lesson.t || '');
         for (const question of lesson.c || []) {
           const prompt = normalize(question && question[0]);
           if (!prompt) continue;
           questionCount++;
           if (!prompts.has(prompt)) prompts.set(prompt, []);
-          prompts.get(prompt).push({ lesson: lesson.id, review });
+          prompts.get(prompt).push({ lesson: lesson.id, title: lesson.t, review });
         }
         for (const pair of lesson.s || []) {
           const example = normalize(Array.isArray(pair) ? pair[1] : '');
           if (!example) continue;
           exampleCount++;
           if (!examples.has(example)) examples.set(example, []);
-          examples.get(example).push({ lesson: lesson.id, text: String(pair[1]) });
+          examples.get(example).push({ lesson: lesson.id, title: lesson.t, text: String(pair[1]) });
         }
       }
       const repeatedGroups = [...prompts.entries()].filter(([, items]) => items.filter(item => !item.review).length > 1);
@@ -79,19 +79,22 @@ for (const language of catalogue.languages || []) {
       for (const [example, items] of repeatedExampleGroups) {
         reports.push({
           duplicateExample: language.code + ' ' + level + ': ' + example,
-          lessons: items.map(item => item.lesson).join(', ')
+          count: items.length,
+          lessons: items.map(item => item.lesson + ' (' + item.title + ')').join('; ')
         });
       }
       for (const [title, items] of repeatedTitleGroups) {
         reports.push({
           duplicateTitle: language.code + ' ' + level + ': ' + title,
-          lessons: items.map(item => item.lesson).join(', ')
+          count: items.length,
+          lessons: items.map(item => item.lesson + ' (' + item.title + ')').join('; ')
         });
       }
       for (const [prompt, items] of repeatedGroups) {
         reports.push({
           duplicatePrompt: language.code + ' ' + level + ': ' + prompt,
-          lessons: items.filter(item => !item.review).map(item => item.lesson).join(', ')
+          count: items.filter(item => !item.review).length,
+          lessons: items.filter(item => !item.review).map(item => item.lesson + ' (' + item.title + ')').join('; ')
         });
       }
       reports.push({
