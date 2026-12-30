@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','scripts/validate-android-target-api.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
   pull_request:
-    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
+    paths: ['index.html','verify.html','*.js','*.json','manifest.webmanifest','icon.svg','certificates/**','assets/**','mobile/**','scripts/prepare-mobile.mjs','scripts/patch-ios-permissions.mjs','scripts/validate-mobile-package.mjs','scripts/validate-android-target-api.mjs','package.json','capacitor.config.json','.github/workflows/mobile-android.yml']
   workflow_dispatch:
 concurrency:
   group: lughat-android-${{ github.ref }}
