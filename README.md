@@ -59,7 +59,7 @@ node scripts/validate-courses.mjs
 
 يتحقق سير GitHub Actions من صياغة الملفات، وبنية الدروس، ومعرّفاتها، والمفردات والأمثلة والأسئلة والإجابات، وسجل اللغات، وعزل تقدم المتعلم، ومعايرة اختبار تحديد المستوى، وتكامل الصوت واختيار locale، ومناهج اللغات المعلنة. كما توجد فحوص تكرار للمحتوى.
 
-آخر تشغيل ناجح للفرع الرئيسي: [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52149394413)، كما نجح نشر GitHub Pages على نفس النسخة في [Pages build and deployment](https://github.com/Motivity-AI/lughat-/actions/runs/52149393023). بُني أيضاً APK تجريبي لأندرويد في [Android preview](https://github.com/Motivity-AI/lughat-/actions/runs/52149394394)، وتطبيق iOS للمحاكي في [iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52149394373). هذه ملفات اختبار وليست إصدارات متجر موقّعة، ونجاح الاختبارات الآلية لا يغني عن اختبار الاستخدام الفعلي على أجهزة ومتصفحات متعددة.
+آخر تشغيل ناجح للفرع الرئيسي (بعد تحديث واجهة Living Language Universe في 30 ديسمبر 2026): [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52711899946) — نجاح. نُشر الموقع بنجاح عبر [GitHub Pages](https://github.com/Motivity-AI/lughat-/actions/runs/52711897766) على commit الدمج `bbd4c58783073467b12edf9dfce2b7d4617bd9e9`. فحصا Android وiOS للمحاكي كانا قيد التنفيذ عند آخر تحديث لهذه الوثيقة؛ راجع [Android preview](https://github.com/Motivity-AI/lughat-/actions/runs/52711900063) و[iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52711899884). هذه ملفات اختبار وليست إصدارات متجر موقّعة، ونجاح الاختبارات الآلية لا يغني عن اختبار الاستخدام الفعلي على أجهزة ومتصفحات متعددة.
 
 ## التشغيل المحلي
 
