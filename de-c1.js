@@ -209,7 +209,7 @@ L(13, 'Erweiterte Partizipialkonstruktionen', [
   ['das in der Nähe gelegene Restaurant', 'المطعم الموجود قريباً'],
   ['die aus allen Ländern kommenden Teilnehmer', 'المشاركون القادمون من كل البلدان']
 ], [
-  ['المبنى المصمم من مهندس شهير جميل.', 'Das von einem berufenen Architekten entworfene Gebäude ist schön.'],
+  ['المبنى المصمم من مهندس شهير جميل.', 'Das von einem berühmten Architekten entworfene Gebäude ist schön.'],
   ['الإجراءات المعلنة من الحكومة مهمة.', 'Die von der Regierung angekündigten Maßnahmen sind wichtig.'],
   ['الرواية المترجمة إلى لغات عديدة شهيرة.', 'Der in vielen Sprachen übersetzte Roman ist berühmt.'],
   ['الخبرات المكتسبة في الخارج قيّمة.', 'Die im Ausland gemachten Erfahrungen sind wertvoll.']
@@ -803,7 +803,7 @@ L(51, 'Medizin und Gesundheit (C1)', [
   ['die Medizin', 'الطب'], ['die Diagnose', 'التشخيص'], ['die Therapie', 'العلاج'], ['die Krankheit', 'المرض'],
   ['die Prävention', 'الوقاية'], ['die Impfung', 'التلقيح'], ['die Epidemie', 'الوباء'], ['die Prognose', 'الإنذار']
 ], [
-  ['التشخيص مبكر.', 'Die Diagnose ist früh.'],
+  ['التشخيص مبكر.', 'Die Ärztin stellte früh die Diagnose.'],
   ['العلاج فعال.', 'Die Therapie ist wirksam.'],
   ['الوقاية مهمة.', 'Die Prävention ist wichtig.'],
   ['الوباء انتشر.', 'Die Epidemie hat sich ausgebreitet.']
