@@ -2194,7 +2194,7 @@ function conversationReplyAssessment(item,text){
  };
  const id=item&&item.id||'';
  const group=id==='introduce'?'social':['cafe','hotel','shopping'].includes(id)?'service':['airport','directions'].includes(id)?'travel':['work','work-meeting','phone-call'].includes(id)?'work':'support';
- const hits=(groups[group]||[]).filter(term=>{const key=term.normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase();return normalized.includes(key)});
+ const hits=(groups[group]||[]).filter(term=>{const key=term.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();return normalized.includes(key)});
  const complete=words.length>=4;
  const meaningful=hits.length>0;
  return {
