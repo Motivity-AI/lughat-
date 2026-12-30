@@ -5,7 +5,7 @@ This document is the shared release gate for Google Play and Apple App Store. A 
 ## 1. Product and learning acceptance
 
 - [ ] Complete the in-app first-run guide and verify Skip / reopen.
-- [ ] Test all nine learner-facing languages and every published CEFR level in the live interface.
+- [ ] Test all eight published course languages and every available CEFR level in the live interface, plus Arabic interface and translation coverage.
 - [ ] Test placement calibration, course switching, lesson progress, SRS, mistakes, certificates, and learner backup export/import.
 - [ ] Test the Conversation Lab opening choice, free-form replies, adaptive multi-turn reactions, retry, dictation, and typed fallback.
 - [ ] Verify adaptive reactions do not shift dialogue steps, repeat recursively, or disappear unexpectedly after retry.
