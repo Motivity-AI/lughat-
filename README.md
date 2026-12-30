@@ -59,7 +59,7 @@ node scripts/validate-courses.mjs
 
 يتحقق سير GitHub Actions من صياغة الملفات، وبنية الدروس، ومعرّفاتها، والمفردات والأمثلة والأسئلة والإجابات، وسجل اللغات، وعزل تقدم المتعلم، ومعايرة اختبار تحديد المستوى، وتكامل الصوت واختيار locale، ومناهج اللغات المعلنة. كما توجد فحوص تكرار للمحتوى.
 
-آخر تشغيل ناجح للفرع الرئيسي (بعد تحديث واجهة Living Language Universe في 30 ديسمبر 2026): [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52711899946) — نجاح. نُشر الموقع بنجاح عبر [GitHub Pages](https://github.com/Motivity-AI/lughat-/actions/runs/52711897766) على commit الدمج `bbd4c58783073467b12edf9dfce2b7d4617bd9e9`. فحصا Android وiOS للمحاكي كانا قيد التنفيذ عند آخر تحديث لهذه الوثيقة؛ راجع [Android preview](https://github.com/Motivity-AI/lughat-/actions/runs/52711900063) و[iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52711899884). هذه ملفات اختبار وليست إصدارات متجر موقّعة، ونجاح الاختبارات الآلية لا يغني عن اختبار الاستخدام الفعلي على أجهزة ومتصفحات متعددة.
+آخر تشغيل موثق للفرع الرئيسي بعد دمج الإملاء الصوتي في 30 ديسمبر 2026: [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52839552030) — نجاح. نُشر الموقع عبر [GitHub Pages](https://github.com/Motivity-AI/lughat-/actions/runs/52839550067) بنجاح. اكتمل بناء [Android Debug APK](https://github.com/Motivity-AI/lughat-/actions/runs/52839551643) و[حزمة iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52839551735) بنجاح؛ المخرجات تجريبية وليست إصدارات متجر موقّعة. تتضمن محادثات LUGHAT الآن اختيارات وردوداً حرة وتفاعلات نية متعددة الأدوار مع فحوص آلية مخصصة. يجب إعادة تحديث أرقام التشغيل عند كل إصدار جديد، ولا يغني نجاح CI عن اختبار أجهزة فعلية.
 
 ## التشغيل المحلي
 
@@ -148,6 +148,10 @@ A signed App Store IPA can be built manually from Actions after adding these rep
 ### Signed Android release
 
 A signed Play Store App Bundle can be built manually from Actions after adding these repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`. The workflow also asks for the next unused Play Console `versionCode` and a release version. It never stores the upload key or passwords in Git. The signed AAB is uploaded as a short-lived build artifact; Play Console submission remains a deliberate release action after device QA.
+
+## بوابة إطلاق المتاجر
+
+راجع [قائمة الجاهزية الكاملة لـ Google Play وApp Store](RELEASE_CHECKLIST.md) قبل أي إصدار. تشمل القائمة قبول تجربة التعلم، والخصوصية، والتوقيع، ومتطلبات API 36، واختبارات الأجهزة الفعلية، والمواد التسويقية.
 
 ## أمان إصدار Android في Google Play
 

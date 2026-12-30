@@ -55,6 +55,8 @@ jobs:
         run: |
           npm run mobile:add:android
           npx cap sync android
+      - name: Verify Google Play target API compliance
+        run: node scripts/validate-android-target-api.mjs
       - name: Configure signing without exposing credentials
         env:
           ANDROID_KEYSTORE_PATH: ${{ github.workspace }}/android/app/lughat-upload-key.jks
