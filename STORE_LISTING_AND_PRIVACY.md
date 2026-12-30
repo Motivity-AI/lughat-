@@ -28,6 +28,8 @@ This is a publication draft, not a declaration that the app has been approved by
 - انتقل عبر مستويات CEFR من A1 إلى C1 بحسب المنهج المتاح لكل لغة.
 - تدرب على المفردات والجمل والاستيعاب والأسئلة التفاعلية.
 - راجع أخطاءك وعد إلى الكلمات والمهارات التي تحتاج إلى تدريب إضافي.
+- شارك في محادثات واقعية متعددة الخطوات، واختر ردوداً أو اكتب إجاباتك الحرة لتتغير متابعة الحوار بحسب مقصدك.
+- أمْلِ ردودك صوتياً على الأجهزة واللغات المدعومة، ثم راجع النص وعدّله قبل الإرسال.
 
 **تابع رحلتك**
 - احتفظ بتقدمك وإنجازاتك لكل لغة بصورة مستقلة على جهازك.
@@ -92,6 +94,15 @@ The current app source inspected for this draft indicates:
 3. Verify backup export/import on both platforms and document that files are controlled by the learner.
 4. Publish and review the public privacy policy at https://motivity-ai.github.io/lughat-/privacy.html; support contact: iaraby309@gmail.com.
 5. Complete Google Play Data safety and Apple App Privacy disclosures based on the final release binary and SDK behaviour — do not infer answers from the absence of analytics code alone.
+
+## Current policy gates — reviewed 31 December 2026
+
+- Google Play requires new apps and app updates submitted from 31 August 2026 to target Android 16 (API level 36) or higher. Verify the generated Android release target before the first upload and again before every later update: https://support.google.com/googleplay/android-developer/answer/11926878
+- Complete the Play Console Data safety form from the final dependency, native-plugin and release-binary audit. The microphone/speech-recognition flow and any system speech provider must be disclosed accurately; do not infer declarations only from source-code inspection: https://support.google.com/googleplay/android-developer/answer/10144311
+- Keep the privacy policy accessible both from the store listing and inside the app. The app footer now links directly to the public policy and support page.
+- Complete Apple App Privacy details from the final binary, SDK and speech-service behaviour; keep the answers aligned with the public policy: https://developer.apple.com/support/user-privacy-and-data-use/
+- Complete age rating, target-audience and content declarations in each console. The general educational positioning does not replace the platform questionnaires.
+- TestFlight distribution and App Store submission are separate steps; a simulator build is not an IPA and is not a TestFlight build: https://developer.apple.com/testflight/ and https://developer.apple.com/app-store/review/guidelines/
 
 ## Store assets still required
 
