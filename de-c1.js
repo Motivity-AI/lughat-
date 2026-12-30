@@ -780,7 +780,7 @@ L(49, 'Geschichte und Vergangenheit (C1)', [
 ]),
 
 L(50, 'Pädagogik und Bildung (C1)', [
-  ['die Bildung', 'التعليم'], ['die Erziehung', 'التربية'], ['der Lehrplan', 'المنهج'], ['die Didaktik', 'التربية العامة'],
+  ['die Bildung', 'التعليم'], ['die Erziehung', 'التربية'], ['der Lehrplan', 'المنهج'], ['die Didaktik', 'علم التدريس'],
   ['die Prüfung', 'الاختبار'], ['der Abschluss', 'الشهادة'], ['die Universität', 'الجامعة'], ['die Forschung', 'البحث']
 ], [
   ['التعليم مهم.', 'Die Bildung ist wichtig.'],
@@ -790,7 +790,7 @@ L(50, 'Pädagogik und Bildung (C1)', [
 ], [
   ['Die ___ ist wichtig.', ['Bildung', 'Erziehung', 'Prüfung'], 'Bildung', 'التعليم.'],
   ['Die ___ ist notwendig.', ['Erziehung', 'Bildung', 'Universität'], 'Erziehung', 'التربية.'],
-  ['« die Didaktik » bedeutet:', ['التربية العامة', 'التعليم', 'المنهج'], 'التربية العامة', 'التربية العامة.'],
+  ['« die Didaktik » bedeutet:', ['علم التدريس', 'التعليم', 'المنهج'], 'علم التدريس', 'علم التدريس.'],
   ['« der Abschluss » bedeutet:', ['الشهادة', 'الاختبار', 'المنهج'], 'الشهادة', 'الشهادة.']
 ])
 
@@ -801,7 +801,7 @@ window.LESSONS_C1.push(
 
 L(51, 'Medizin und Gesundheit (C1)', [
   ['die Medizin', 'الطب'], ['die Diagnose', 'التشخيص'], ['die Therapie', 'العلاج'], ['die Krankheit', 'المرض'],
-  ['die Prävention', 'الوقاية'], ['die Impfung', 'التلقيح'], ['die Epidemic', 'الوباء'], ['die Prognose', 'الإنذار']
+  ['die Prävention', 'الوقاية'], ['die Impfung', 'التلقيح'], ['die Epidemie', 'الوباء'], ['die Prognose', 'الإنذار']
 ], [
   ['التشخيص مبكر.', 'Die Diagnose ist früh.'],
   ['العلاج فعال.', 'Die Therapie ist wirksam.'],
@@ -1090,15 +1090,15 @@ L(69, 'Fachsprache Informatik', [
 ]),
 
 L(70, 'Fachsprache Pädagogik', [
-  ['die Didaktik', 'التربية العامة'], ['die Methodik', 'المنهجية'], ['der Lehrplan', 'المنهج'], ['die Kompetenz', 'الكفاءة'],
+  ['die Didaktik', 'علم التدريس'], ['die Methodik', 'المنهجية'], ['der Lehrplan', 'المنهج'], ['die Kompetenz', 'الكفاءة'],
   ['die Evaluation', 'التقييم'], ['die Motivation', 'التحفيز'], ['das Curriculum', 'المقرر'], ['die Prüfung', 'الاختبار']
 ], [
-  ['التربية العامة مهمة.', 'Die Didaktik untersucht, wie Lerninhalte verständlich vermittelt werden.'],
+  ['علم التدريس مهمة.', 'Die Didaktik untersucht, wie Lerninhalte verständlich vermittelt werden.'],
   ['المنهج صعب.', 'Der Lehrplan verbindet theoretische Grundlagen mit praktischen Projekten.'],
   ['التقييم ضروري.', 'Die Evaluation ist notwendig.'],
   ['التحفيز مهم.', 'Die Motivation ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Didaktik', 'Methodik', 'Evaluation'], 'Didaktik', 'التربية العامة.'],
+  ['Die ___ ist wichtig.', ['Didaktik', 'Methodik', 'Evaluation'], 'Didaktik', 'علم التدريس.'],
   ['Der ___ ist schwierig.', ['Lehrplan', 'Curriculum', 'Prüfung'], 'Lehrplan', 'المنهج.'],
   ['« die Kompetenz » bedeutet:', ['الكفاءة', 'التحفيز', 'الاختبار'], 'الكفاءة', 'الكفاءة.'],
   ['« die Evaluation » bedeutet:', ['التقييم', 'التحفيز', 'المقرر'], 'التقييم', 'التقييم.']
