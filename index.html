@@ -1814,20 +1814,20 @@ function vHome(){
   </section>
   <section class="card" aria-labelledby="dailyStudioTitle" style="margin:16px 0;border:1px solid var(--line);background:linear-gradient(135deg,var(--s),var(--prit));overflow:hidden">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-      <div><span class="language-kicker">YOUR DAILY LEARNING STUDIO</span><h2 id="dailyStudioTitle" style="margin:3px 0 2px;font-size:20px">🎯 استوديو إنجاز اليوم</h2><p style="margin:0;color:var(--mute);font-size:13px">ثلاث محطات قصيرة تصنع فرقاً حقيقياً في رحلتك.</p></div>
+      <div><span class="language-kicker">YOUR DAILY LEARNING STUDIO</span><h2 id="dailyStudioTitle" style="margin:3px 0 2px;font-size:20px">🎯 استوديو إنجاز اليوم</h2><p style="margin:0;color:var(--mute);font-size:13px;line-height:1.8;max-width:520px">مساحة يومية تجمع بين تعلّم شيء جديد، واستخدام ما تعرفه في تدريب عملي، ثم تثبيت الكلمات في ذاكرتك. اختر محطة واحدة إن كان وقتك ضيقاً، أو أكمل المحطات الثلاث لتصنع عادة تعلم متوازنة.</p></div>
       <span class="pill">3 محطات · على وتيرتك</span>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin-top:14px">
       <article style="background:var(--s);border:1px solid var(--line);border-radius:14px;padding:13px">
-        <div style="font-size:24px">🚀</div><b>تقدّم خطوة</b><p style="font-size:12px;color:var(--mute);margin:5px 0 10px">${firstLesson?'أكمل الدرس التالي في مسارك.':'راجع مسارك أو اختر مستوى جديداً.'}</p>
+        <div style="font-size:24px">🚀</div><b>تقدّم خطوة</b><p style="font-size:12px;color:var(--mute);line-height:1.75;margin:6px 0 12px">${firstLesson?'تابع من النقطة التي وصلت إليها؛ ستتعلم فكرة أو تعبيراً جديداً، ثم تطبّقه في تمارين الدرس حتى يتحول من معلومة تقرؤها إلى لغة تستطيع استخدامها.':'عد إلى مسارك لمراجعة ما أنجزته، أو اكتشف المستوى الأنسب لك لتبدأ بخطوات واضحة تناسب معرفتك الحالية.'}</p>
         <button class="mini pri" style="width:100%" ${firstLesson?`data-a="start" data-v="${esc(firstLesson.id)}"`:'data-a="place"'}>${firstLesson?'ابدأ الدرس':'اكتشف مستواك'} ←</button>
       </article>
       <article style="background:var(--s);border:1px solid var(--line);border-radius:14px;padding:13px">
-        <div style="font-size:24px">⚡</div><b>جلسة تركيز سريعة</b><p style="font-size:12px;color:var(--mute);margin:5px 0 10px">خمسة تدريبات متنوعة من منهجك، في جلسة قصيرة بلا ضغط.</p>
+        <div style="font-size:24px">⚡</div><b>جلسة تركيز سريعة</b><p style="font-size:12px;color:var(--mute);line-height:1.75;margin:6px 0 12px">تدرّب على خمس خطوات قصيرة ومتنوعة؛ استدعِ كلمة من ذاكرتك، وافهم عبارة في سياقها، ثم جرّب الاستماع والقراءة أو بناء جملة. تنقّل بين المهارات لتنشّط ما تعلمته دون أن تتحول الجلسة إلى اختبار مرهق.</p>
         <button class="mini pri" style="width:100%" data-a="quickPractice">ابدأ 5 تدريبات ←</button>
       </article>
       <article style="background:var(--s);border:1px solid var(--line);border-radius:14px;padding:13px">
-        <div style="font-size:24px">🧠</div><b>ثبّت ما تعلّمته</b><p style="font-size:12px;color:var(--mute);margin:5px 0 10px">${due?due+' مفردة تنتظر المراجعة.':'راجع مفرداتك لتبقى حاضرة في ذاكرتك.'}</p>
+        <div style="font-size:24px">🧠</div><b>ثبّت ما تعلّمته</b><p style="font-size:12px;color:var(--mute);line-height:1.75;margin:6px 0 12px">${due?due+' مفردة حان وقت استرجاعها. حاول تذكّر المعنى قبل إظهاره، ثم راجع الكلمة داخل عبارة مفيدة؛ فالتكرار المتباعد يساعدك على الاحتفاظ بها واستدعائها عندما تحتاج إليها.':'ارجع إلى الكلمات التي تعلمتها، واختبر ذاكرتك قبل كشف الإجابة. مراجعة قصيرة ومتكررة أفضل من حفظ قائمة طويلة مرة واحدة، وستساعدك على استخدام المفردات بثقة في جملك.'}</p>
         <button class="mini pri" style="width:100%" data-a="srs">${due?'راجع الآن':'افتح مركز المراجعة'} ←</button>
       </article>
     </div>
