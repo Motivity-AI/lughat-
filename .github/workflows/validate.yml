@@ -114,6 +114,8 @@ jobs:
         run: node scripts/audit-conversation-scenarios.mjs
       - name: Audit detailed skippable first-run guide
         run: node scripts/audit-first-run-guide.mjs
+      - name: Audit daily phrase speaking studio
+        run: node scripts/audit-daily-phrase-speaking.mjs
       - name: Validate multilingual runtime integration
         run: node scripts/validate-runtime-integration.mjs
       - name: Validate all published language course switches
