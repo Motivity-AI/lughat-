@@ -1414,7 +1414,7 @@ let homeSection='start';
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
-let conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};
+let conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};
 let welcomeOpen=false;
 const WELCOME_KEY='lughat_welcome_seen_v1';
 
@@ -2183,7 +2183,8 @@ const CONVERSATION_SCENARIOS=[
 ];
 function conversationText(item){return item[ACTIVE_LANGUAGE]||item.en;}
 function conversationReplyAssessment(item,text){
- const normalized=String(text||'').normalize('NFKD').toLocaleLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[\p{P}\p{S}]/gu,' ');
+ const original=String(text||'').trim();
+ const normalized=original.normalize('NFKD').toLocaleLowerCase().replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g,'').replace(/[\p{P}\p{S}]/gu,' ');
  const words=normalized.split(/\s+/).filter(Boolean);
  const groups={
   social:['name','llamo','chiamo','appelle','heisse','зовут','adim','adım','اسمي','ninaitwa','from','soy','sono','viens','komme','работаю','lavoro','انا','أعمل'],
@@ -2195,13 +2196,16 @@ function conversationReplyAssessment(item,text){
  const id=item&&item.id||'';
  const group=id==='introduce'?'social':['cafe','hotel','shopping'].includes(id)?'service':['airport','directions'].includes(id)?'travel':['work','work-meeting','phone-call'].includes(id)?'work':'support';
  const hits=(groups[group]||[]).filter(term=>{const key=term.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();return normalized.includes(key)});
+ const has=(list)=>list.some(term=>{const key=term.normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g,'').toLocaleLowerCase();return key.includes(' ')?(' '+normalized+' ').includes(' '+key+' '):words.includes(key)});
+ const intent=has(['thank','thanks','thankyou','gracias','grazie','merci','danke','спасибо','tesekkurler','teşekkürler','شكرا','شكراً','asante'])?'thanks'
+  :has(['no','not','dont','cannot','cant','never','nunca','non','nein','нет','hayir','hayır','لا','ليس','sio','hapana'])?'negative'
+  :has(['please','favor','bitte','пожалуйста','lutfen','lütfen','tafadhali','من فضلك','could','would','can','puede','potrebbe','pouvez','können','можете','yardim','ساعدني','help'])?'request'
+  :has(['what','how','where','when','why','que','qué','como','cómo','dove','ou','donde','dónde','cuando','cuándo','perche','perché','pourquoi','comment','wo','wann','warum','was','что','как','где','когда','почему','ne','nasil','nasıl','nerede','neden','ماذا','كيف','أين','اين','متى','لماذا','هل','nini','wapi','lini','kwa nini'])||/[?؟]/.test(original)?'question':'statement';
  const complete=words.length>=4;
  const meaningful=hits.length>0;
- return {
-  accepted:meaningful||complete,
-  feedback:meaningful?'رائع، استخدمت كلمات مرتبطة بهذا الموقف. سيواصل الطرف الآخر الحديث بناءً على مسار الحوار.':complete?'كتبت جملة كاملة، وهذه بداية جيدة. جرّب في المرة القادمة إضافة كلمة أو تفصيل يرتبط بالموقف.':'ردّك قصير جداً حتى نبني عليه حواراً طبيعياً. أضف تفصيلاً أو سبباً أو طلباً واضحاً ثم أرسله مجدداً.',
-  group,wordCount:words.length,matched:meaningful
- };
+ const accepted=meaningful||complete||intent!=='statement';
+ const feedback=meaningful?'رائع، استخدمت كلمات مرتبطة بهذا الموقف.':intent==='thanks'?'تعبير مهذب عن الامتنان؛ أحسنت اختيار نبرة اجتماعية مناسبة.':intent==='question'?'أحسنت، صغت سؤالاً. متابعة الحوار ستتعامل مع فضولك أو طلبك للتوضيح.':intent==='request'?'طلبك واضح ومهذب؛ هذه مهارة مهمة في المواقف اليومية.':intent==='negative'?'عبّرت عن عدم الموافقة أو الرفض. تذكّر أن تضيف سبباً أو بديلاً عندما يناسب الموقف.':complete?'كتبت جملة كاملة، وهذه بداية جيدة. جرّب إضافة تفصيل مرتبط بالموقف.':'ردّك قصير جداً حتى نبني عليه حواراً طبيعياً. أضف تفصيلاً أو سبباً أو طلباً واضحاً ثم أرسله مجدداً.';
+ return {accepted,feedback,group,wordCount:words.length,matched:meaningful,intent};
 }
 function conversationChoices(chosen){
  const at=CONVERSATION_SCENARIOS.findIndex(item=>item.id===chosen.id);
@@ -2218,7 +2222,58 @@ function conversationChoices(chosen){
  const shift=at%options.length;
  return options.map((_,i)=>options[(i+shift)%options.length]);
 }
-function conversationBranchTurn(item,accepted){
+function conversationIntentTurn(intent){
+ const lines={
+  thanks:{
+   en:["You’re very welcome. Is there anything else I can help with?","No, thank you. You’ve been very helpful."],
+   es:["De nada. ¿Hay algo más en lo que pueda ayudarle?","No, gracias. Me ha ayudado mucho."],
+   it:["Prego. C’è qualcos’altro in cui posso aiutarla?","No, grazie. Mi è stato molto utile."],
+   fr:["Je vous en prie. Puis-je vous aider pour autre chose ?","Non merci. Vous m’avez beaucoup aidé."],
+   de:["Sehr gern. Kann ich Ihnen sonst noch helfen?","Nein, danke. Sie haben mir sehr geholfen."],
+   ru:["Пожалуйста. Могу ли я ещё чем-нибудь помочь?","Нет, спасибо. Вы мне очень помогли."],
+   tr:["Rica ederim. Başka yardımcı olabileceğim bir şey var mı?","Hayır, teşekkürler. Çok yardımcı oldunuz."],
+   ar:["على الرحب والسعة. هل يمكنني مساعدتك في شيء آخر؟","لا شكراً، لقد ساعدتني كثيراً."],
+   sw:["Karibu. Je, kuna jambo lingine ninaloweza kusaidia?","Hapana, asante. Umenisaidia sana."]
+  },
+  question:{
+   en:["That’s a good question. Let me explain what I can.","Thank you. That makes things much clearer."],
+   es:["Es una buena pregunta. Permítame explicárselo.","Gracias. Ahora está mucho más claro."],
+   it:["È una bella domanda. Lasci che le spieghi.","Grazie. Ora è tutto molto più chiaro."],
+   fr:["C’est une bonne question. Laissez-moi vous expliquer.","Merci. Tout est beaucoup plus clair maintenant."],
+   de:["Das ist eine gute Frage. Ich erkläre es Ihnen gern.","Danke. Jetzt ist alles viel klarer."],
+   ru:["Хороший вопрос. Позвольте мне объяснить.","Спасибо. Теперь всё гораздо понятнее."],
+   tr:["Güzel bir soru. Size açıklayayım.","Teşekkürler. Şimdi çok daha net."],
+   ar:["سؤال جيد. دعني أوضح لك الأمر.","شكراً لك، أصبحت الصورة أوضح بكثير."],
+   sw:["Hilo ni swali zuri. Ngoja nieleze.","Asante. Sasa nimeelewa vizuri zaidi."]
+  },
+  request:{
+   en:["Of course. I’ll be happy to help you with that.","Thank you. I appreciate your help."],
+   es:["Por supuesto. Estaré encantado de ayudarle.","Gracias. Agradezco mucho su ayuda."],
+   it:["Certamente. Sarò felice di aiutarla.","Grazie. Apprezzo molto il suo aiuto."],
+   fr:["Bien sûr. Je serai ravi de vous aider.","Merci. J’apprécie beaucoup votre aide."],
+   de:["Natürlich. Ich helfe Ihnen gern dabei.","Vielen Dank. Ich weiß Ihre Hilfe zu schätzen."],
+   ru:["Конечно. Я с радостью вам помогу.","Спасибо. Я очень ценю вашу помощь."],
+   tr:["Elbette. Size memnuniyetle yardımcı olurum.","Teşekkür ederim. Yardımınızı takdir ediyorum."],
+   ar:["بالتأكيد، يسعدني أن أساعدك في ذلك.","شكراً لك، أقدّر مساعدتك."],
+   sw:["Bila shaka. Nitafurahi kukusaidia.","Asante. Nashukuru kwa msaada wako."]
+  },
+  negative:{
+   en:["That’s completely fine. We can try another approach.","That sounds better. Let’s do it that way."],
+   es:["No hay problema. Podemos probar otra opción.","Eso suena mejor. Hagámoslo así."],
+   it:["Nessun problema. Possiamo provare un’altra soluzione.","Mi sembra meglio. Facciamo così."],
+   fr:["Aucun problème. Nous pouvons essayer autrement.","Cela me convient mieux. Faisons ainsi."],
+   de:["Kein Problem. Wir können es anders versuchen.","Das klingt besser. Machen wir es so."],
+   ru:["Ничего страшного. Мы можем попробовать другой вариант.","Так лучше. Давайте сделаем именно так."],
+   tr:["Hiç sorun değil. Başka bir yol deneyebiliriz.","Bu daha iyi. Öyle yapalım."],
+   ar:["لا مشكلة. يمكننا تجربة طريقة أخرى.","هذا أفضل. لنفعل ذلك بهذه الطريقة."],
+   sw:["Hakuna shida. Tunaweza kujaribu njia nyingine.","Hilo ni bora zaidi. Tufanye hivyo."]
+  }
+ };
+ const entry=lines[intent];if(!entry)return null;
+ const ask={},say={};Object.entries(entry).forEach(([lang,pair])=>{ask[lang]=pair[0];say[lang]=pair[1]});
+ return {ask,say,ar:say.ar,branchKind:'surprise'};
+}
+function conversationBranchTurn(item,accepted,intent){
  const languageSets={
   social:{
    ask:{en:"Oh, that is interesting! What brought you here?",es:"¡Qué interesante! ¿Qué te ha traído por aquí?",it:"Che interessante! Cosa l’ha portata qui?",fr:"C’est intéressant ! Qu’est-ce qui vous amène ici ?",de:"Wie interessant! Was führt Sie hierher?",ru:"Как интересно! Что привело вас сюда?",tr:"Ne ilginç! Sizi buraya ne getirdi?",ar:"هذا مثير للاهتمام! ما الذي أتى بك إلى هنا؟",sw:"Hilo linavutia! Ni nini kimekuleta hapa?"},
@@ -2242,14 +2297,14 @@ function conversationBranchTurn(item,accepted){
   }
  };
  const group=item.id==='introduce'?'social':['cafe','hotel','shopping'].includes(item.id)?'service':['airport','directions'].includes(item.id)?'travel':['work','work-meeting','phone-call'].includes(item.id)?'work':'support';
- if(accepted)return {...languageSets[group],ar:languageSets[group].say.ar,branchKind:'surprise'};
+ if(accepted){const tailored=conversationIntentTurn(intent);return tailored||{...languageSets[group],ar:languageSets[group].say.ar,branchKind:'surprise'}};
  const ask={en:"Just to make sure I understood, could you say that another way?",es:"Para asegurarme de haber entendido, ¿podría decirlo de otra manera?",it:"Per essere sicuro di aver capito, potrebbe dirlo in un altro modo?",fr:"Pour être sûr d’avoir compris, pourriez-vous le dire autrement ?",de:"Damit ich Sie richtig verstehe: Können Sie es anders formulieren?",ru:"Чтобы я правильно понял, не могли бы вы сказать это иначе?",tr:"Doğru anladığımdan emin olmak için başka şekilde söyler misiniz?",ar:"لأتأكد أنني فهمت، هل يمكنك قول ذلك بطريقة أخرى؟",sw:"Ili nihakikishe nimeelewa, unaweza kusema kwa njia nyingine?"};
  const say={en:"Of course. Let me explain it more clearly.",es:"Por supuesto. Déjame explicarlo con más claridad.",it:"Certamente. Lasci che lo spieghi più chiaramente.",fr:"Bien sûr. Permettez-moi de l’expliquer plus clairement.",de:"Natürlich. Ich erkläre es gern deutlicher.",ru:"Конечно. Позвольте объяснить понятнее.",tr:"Elbette. Daha açık anlatayım.",ar:"بالتأكيد، دعني أوضح الأمر بصورة أفضل.",sw:"Bila shaka. Ngoja nieleze kwa uwazi zaidi."};
  return {ask,say,ar:say.ar,branchKind:'recovery'}
 }
 function conversationPath(item){
  if(conversation.branch===null||conversation.branch===undefined||!item.turns[1])return item.turns;
- return [item.turns[0],conversationBranchTurn(item,conversation.branch),...item.turns.slice(1)]
+ return [item.turns[0],conversationBranchTurn(item,conversation.branch,conversation.responseIntent),...item.turns.slice(1)]
 }
 function vConversation(){
  const chosen=CONVERSATION_SCENARIOS.find(item=>item.id===conversation.scenario);
@@ -2676,13 +2731,13 @@ const A={
     msg='';save();view='lucky';render();
   },
 
-  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};view='conversation';render()},
-  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};pr=null;view='conversation';render()},
+  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};view='conversation';render()},
+  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};pr=null;view='conversation';render()},
   conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;conversation.response='';conversation.replyFeedback='';conversation.branch=!!options[choice].correct;pr=null;render()},
-  conversationSubmit(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);const field=document.getElementById('conversationReply');const value=String(field&&field.value||'').trim();if(!item||value.length<2){msg='اكتب ردّك أولاً حتى نتمكن من متابعته.';render();return}const result=conversationReplyAssessment(item,value);conversation.response=value;conversation.responseTurn=conversation.index;conversation.replyFeedback=result.feedback;if(conversation.index===0){conversation.branch=result.accepted;conversation.choice=null}pr=null;render()},
-  conversationRetry(){conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.replyFeedback='';if(conversation.index===0)conversation.branch=null;pr=null;render()},
+  conversationSubmit(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);const field=document.getElementById('conversationReply');const value=String(field&&field.value||'').trim();if(!item||value.length<2){msg='اكتب ردّك أولاً حتى نتمكن من متابعته.';render();return}const result=conversationReplyAssessment(item,value);conversation.response=value;conversation.responseTurn=conversation.index;conversation.replyFeedback=result.feedback;conversation.responseIntent=result.intent;if(conversation.index===0){conversation.branch=result.accepted;conversation.choice=null}pr=null;render()},
+  conversationRetry(){conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.responseIntent='statement';conversation.replyFeedback='';if(conversation.index===0)conversation.branch=null;pr=null;render()},
   conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=conversationPath(item)[conversation.index];if(turn)speak(conversation.responseTurn===conversation.index&&conversation.response?conversation.response:conversationText(turn.say))}},
-  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null&&conversation.responseTurn!==0)return;if(conversation.index>0&&conversation.responseTurn!==conversation.index)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.replyFeedback='';pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,replyFeedback:''};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
+  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null&&conversation.responseTurn!==0)return;if(conversation.index>0&&conversation.responseTurn!==conversation.index)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;conversation.response='';conversation.responseTurn=-1;conversation.responseIntent='statement';conversation.replyFeedback='';pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null,response:'',responseTurn:-1,responseIntent:'statement',replyFeedback:''};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
     let questions=[];
