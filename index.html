@@ -1677,6 +1677,36 @@ function languagePicker(){
       '</button>';
     }).join('')+'</div><p class="language-no-results" id="languageNoResults" hidden>لم نعثر على لغة تطابق بحثك. جرّب اسماً آخر أو غيّر التصفية.</p><p class="language-footnote">المناهج المعتمدة اجتازت فحوصات النشر الأساسية. المناهج التجريبية متاحة للتعلم مع توضيح حالتها، وتخضع لمراجعة لغوية ونطقية إضافية. التقدم محفوظ بصورة مستقلة لكل لغة على هذا الجهاز؛ ولا تنتقل بياناتك بين اللغات.</p></section>';
 }
+function adaptiveCoachCard(){
+  const mistakes=Array.isArray(S.mistakes)?S.mistakes:[];
+  const due=Object.entries(S.srs||{}).filter(([,r])=>r&&Number(r.due)<=today());
+  const nextLesson=ALL.find(l=>!S.done.includes(l.id));
+  let title='خطوتك التالية جاهزة',detail='ابدأ درساً جديداً لبناء مهارة إضافية.',action='adaptiveStart',label='ابدأ خطوتي التالية',kind='lesson';
+  if(mistakes.length){
+    title='لنثبت ما تعلّمته أولاً';
+    detail='رصدنا '+mistakes.length+' نقطة تحتاج إلى تدريب. سنبدأ بها قبل إضافة معلومات جديدة.';
+    kind='mistakes';
+  }else if(due.length){
+    title='ذاكرتك تطلب مراجعة ذكية';
+    detail='لديك '+due.length+' مفردة حان وقت استرجاعها حتى تبقى في الذاكرة.';
+    kind='srs';
+  }else if(!nextLesson){
+    title='أكملت كل الدروس المتاحة!';
+    detail='أعد تنشيط المفردات أو استكشف لغة جديدة لمواصلة رحلتك.';
+    kind='complete';
+  }else{
+    title='استمر بخطوة ثابتة';
+    detail='لا توجد أخطاء معلّقة أو مراجعات مستحقة. الدرس التالي هو أفضل تحدٍّ الآن.';
+    kind='lesson';
+  }
+  return '<section class="card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
+    '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>يتغير مع تقدمك</small></div>'+
+    '<h3 style="margin:8px 0">'+title+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+detail+'</p>'+
+    '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء تحتاج تثبيتاً: '+mistakes.length+'</span><span class="mini">🧠 مراجعات مستحقة: '+due.length+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
+    '<button class="go" data-a="adaptiveStart" data-v="'+kind+'">'+(kind==='mistakes'?'راجع نقاط التعثر ←':kind==='srs'?'ابدأ مراجعة المفردات ←':kind==='complete'?'افتح مركز المراجعة ←':'ابدأ الدرس التالي ←')+'</button>'+
+    '</section>';
+}
+
 function vHome(){
   regen();
   const lvl=ALL.filter(l=>l.lv===S.activeLv),done=S.done.length;
@@ -1776,6 +1806,7 @@ function vHome(){
       <span>🔥 ${streakNow()} يوم متواصل</span>
     </div>
   </section>
+  ${adaptiveCoachCard()}
   <section class="home-insights" aria-label="ملخص تقدمك السريع">
     <div class="insight-card">
       <span class="insight-icon">📚</span><div><small>إنجازك الكلي</small><b>${done} / ${ALL.length}</b><i><span style="width:${pct}%"></span></i><em>${pct}% من الدروس</em></div>
@@ -2286,6 +2317,21 @@ const A={
   },
   lv(v){S.activeLv=v;save();render()},
   start(v){const L=ALL.find(l=>l.id===v);if(L)begin(L,buildSteps(L))},
+  adaptiveStart(v){
+    const kind=v||'';
+    if(kind==='mistakes'&&S.mistakes.length){
+      const items=S.mistakes.slice(-12).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)}));
+      begin({id:'adaptive-review-'+today(),t:'جلسة تثبيت مخصصة'},items);return;
+    }
+    const due=Object.entries(S.srs||{}).filter(([,r])=>r&&Number(r.due)<=today())
+      .sort((a,b)=>Number(a[1].due)-Number(b[1].due)||Number(a[1].box||0)-Number(b[1].box||0)).slice(0,10);
+    if((kind==='srs'||!kind)&&due.length){
+      begin({id:'adaptive-srs-'+today(),t:'مراجعة ذكية مخصصة'},due.map(([word,r])=>vocabStep(word,r.ar)));return;
+    }
+    const nextLesson=ALL.find(l=>!S.done.includes(l.id));
+    if(nextLesson){begin(nextLesson,buildSteps(nextLesson));return}
+    view='srs';render();
+  },
   review(){
     begin({id:'review-m',t:'مراجعة الأخطاء'},
       S.mistakes.slice(-10).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)})));
