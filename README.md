@@ -59,7 +59,7 @@ node scripts/validate-courses.mjs
 
 يتحقق سير GitHub Actions من صياغة الملفات، وبنية الدروس، ومعرّفاتها، والمفردات والأمثلة والأسئلة والإجابات، وسجل اللغات، وعزل تقدم المتعلم، ومعايرة اختبار تحديد المستوى، وتكامل الصوت واختيار locale، ومناهج اللغات المعلنة. كما توجد فحوص تكرار للمحتوى.
 
-آخر تشغيل موثق للفرع الرئيسي بعد دمج الإملاء الصوتي في 30 ديسمبر 2026: [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52839552030) — نجاح. نُشر الموقع عبر [GitHub Pages](https://github.com/Motivity-AI/lughat-/actions/runs/52839550067) بنجاح. اكتمل بناء [Android Debug APK](https://github.com/Motivity-AI/lughat-/actions/runs/52839551643) و[حزمة iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52839551735) بنجاح؛ المخرجات تجريبية وليست إصدارات متجر موقّعة. تتضمن محادثات LUGHAT الآن اختيارات وردوداً حرة وتفاعلات نية متعددة الأدوار مع فحوص آلية مخصصة. يجب إعادة تحديث أرقام التشغيل عند كل إصدار جديد، ولا يغني نجاح CI عن اختبار أجهزة فعلية.
+آخر تشغيل ناجح للفرع الرئيسي بعد إضافة التفاعلات التكيفية متعددة الأدوار في 31 ديسمبر 2026: [Validate LUGHAT GLOBAL](https://github.com/Motivity-AI/lughat-/actions/runs/52855519066) — نجاح، و[نشر GitHub Pages](https://github.com/Motivity-AI/lughat-/actions/runs/52855517128) — نجاح. بناء [Android preview](https://github.com/Motivity-AI/lughat-/actions/runs/52855519122) قيد التنفيذ، و[حزمة iOS Simulator QA](https://github.com/Motivity-AI/lughat-/actions/runs/52855519157) في قائمة الانتظار عند تحديث هذه الوثيقة. يتحقق سير Android أيضاً من أن target API يفي بحد Google Play API 36 على الأقل. ملفات المعاينة ليست إصدارات متجر موقّعة؛ ولا يغني نجاح CI عن اختبار أجهزة فعلية.
 
 ## التشغيل المحلي
 
