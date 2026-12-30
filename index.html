@@ -2610,12 +2610,12 @@ const A={
     msg='';save();view='lucky';render();
   },
 
-  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null};view='conversation';render()},
-  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null};pr=null;view='conversation';render()},
-  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;pr=null;render()},
-  conversationRetry(){conversation.choice=null;pr=null;render()},
-  conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=item.turns[conversation.index];speak(conversation.index===0?conversationText(turn.say):conversationText(turn.say))}},
-  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null)return;if(conversation.index+1<item.turns.length){conversation.index++;conversation.choice=null;pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
+  conversationHome(){if(rec)try{rec.stop()}catch(e){}rec=null;pr=null;conversation={scenario:null,index:0,choice:null,branch:null};view='conversation';render()},
+  conversationStart(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===v);if(!item)return;conversation={scenario:item.id,index:0,choice:null,branch:null};pr=null;view='conversation';render()},
+  conversationChoose(v){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item||conversation.index!==0)return;const options=conversationChoices(item);const choice=Number(v);if(!Number.isInteger(choice)||!options[choice])return;conversation.choice=choice;conversation.branch=!!options[choice].correct;pr=null;render()},
+  conversationRetry(){conversation.choice=null;conversation.branch=null;pr=null;render()},
+  conversationRepeat(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(item){const turn=conversationPath(item)[conversation.index];if(turn)speak(conversationText(turn.say))}},
+  conversationNext(){const item=CONVERSATION_SCENARIOS.find(x=>x.id===conversation.scenario);if(!item)return;if(conversation.index===0&&conversation.choice===null)return;const turns=conversationPath(item);if(conversation.index+1<turns.length){conversation.index++;conversation.choice=null;pr=null;render()}else{const completed=item.title;conversation={scenario:null,index:0,choice:null,branch:null};pr=null;view='conversation';msg='أكملت موقف '+completed+'! أحسنت، اختر تحدياً جديداً.';render()}},
   wotdsay(){const w=wordOfDay();if(w&&w[0]&&w[0]!=='—')speak(w[0])},
   place(){
     let questions=[];
