@@ -854,6 +854,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .fluency-overview{display:flex;align-items:center;gap:17px;padding:19px;border-radius:20px;background:linear-gradient(125deg,#172554,#4338a8 60%,#0e7490);color:#fff;margin-bottom:14px}.fluency-orbit{width:92px;height:92px;flex:none;border:5px solid rgba(255,255,255,.3);border-top-color:#fbbf24;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}.fluency-orbit strong{font-size:25px}.fluency-orbit small{font-size:9px;color:#e0e7ff}.fluency-overview b{font-size:15px}.fluency-overview p{font-size:11px;line-height:1.8;color:#e0e7ff;margin:5px 0 0}
 .fluency-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fluency-skill{padding:14px;border:1px solid var(--line);border-radius:17px;background:var(--s);min-width:0}.fluency-skill-head{display:flex;align-items:center;gap:7px}.fluency-skill-head span{font-size:21px}.fluency-skill-head b{font-size:13px;flex:1}.fluency-skill-head strong{font-size:15px;color:var(--pri)}.fluency-skill p{font-size:11px;line-height:1.7;color:var(--mute);min-height:38px;margin:8px 0}.fluency-track{height:7px;border-radius:9px;background:var(--line);overflow:hidden}.fluency-track i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4f46e5,#14b8a6)}.fluency-skill>small{display:block;color:var(--mute);font-size:9px;margin-top:7px}.fluency-speaking{grid-column:1/-1}.fluency-speaking-note{padding:9px;border-radius:10px;background:var(--prit);font-size:10px;color:var(--mute)}.fluency-next{margin-top:14px;padding:17px;border:1px solid color-mix(in srgb,var(--pri) 25%,var(--line));border-radius:18px;background:var(--prit)}.fluency-next>span{font-size:10px;color:var(--pri);font-weight:900}.fluency-next h3{margin:5px 0;font-size:17px}.fluency-next p{font-size:12px;color:var(--mute);line-height:1.8}.fluency-next .go{width:100%}.fluency-disclaimer{text-align:center;color:var(--mute);font-size:10px;line-height:1.8;margin:14px 6px}
 @media(max-width:390px){.fluency-grid{grid-template-columns:1fr}.fluency-skill p{min-height:0}.fluency-overview{gap:12px;padding:14px}.fluency-orbit{width:78px;height:78px}}
+
+/* Clean home navigation */
+.home-section-nav{display:flex;gap:8px;overflow-x:auto;padding:8px 2px 12px;margin:10px 0 14px;scrollbar-width:thin;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.home-nav-btn{flex:0 0 auto;border:1px solid var(--line);background:var(--s);color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit;font-size:13px;font-weight:800;white-space:nowrap;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.home-nav-btn[aria-pressed="true"]{background:var(--pri);color:#fff;border-color:var(--pri);box-shadow:0 5px 16px color-mix(in srgb,var(--pri) 22%,transparent)}
+.home-nav-btn:active{transform:scale(.97)}
+.home-panel[hidden]{display:none!important}
+.home-panel{min-width:0;animation:homePanelIn .22s ease}
+@keyframes homePanelIn{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.home-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 2px 12px}
+.home-panel-heading h2{font-size:18px;margin:0}
+.home-panel-heading p{font-size:12px;color:var(--mute);margin:3px 0 0}
+@media(prefers-reduced-motion:reduce){.home-panel{animation:none}.home-nav-btn{transition:none}}
 </style>
 </head>
 <body>
@@ -1357,6 +1370,7 @@ const AUDIO_CTX={
    محرك الدروس
    ============================================================ */
 let stepStartedAt=Date.now();
+let homeSection='start';
 let view='home',lesson=null,steps=[],idx=0,sel=null,checked=false,right=false,fb='',
     chips=[],typed='',place={i:0,score:0,done:false},pr=null,rec=null,msg='';
 let certLv=null,certJustEarned=null;
@@ -1812,6 +1826,15 @@ function vHome(){
       <span>🔥 ${streakNow()} يوم متواصل</span>
     </div>
   </section>
+  <nav class="home-section-nav" id="homeSectionNav" aria-label="أقسام LUGHAT">
+    <button class="home-nav-btn" data-a="homeSection" data-v="start" aria-pressed="${homeSection==='start'?'true':'false'}">🏠 ابدأ</button>
+    <button class="home-nav-btn" data-a="homeSection" data-v="courses" aria-pressed="${homeSection==='courses'?'true':'false'}">📚 المناهج</button>
+    <button class="home-nav-btn" data-a="homeSection" data-v="practice" aria-pressed="${homeSection==='practice'?'true':'false'}">🎙️ التدريب</button>
+    <button class="home-nav-btn" data-a="homeSection" data-v="progress" aria-pressed="${homeSection==='progress'?'true':'false'}">🏆 إنجازاتي</button>
+    <button class="home-nav-btn" data-a="homeSection" data-v="tools" aria-pressed="${homeSection==='tools'?'true':'false'}">⚙️ أدواتي</button>
+  </nav>
+  <section class="home-panel" data-home-panel="start" ${homeSection==='start'?'':'hidden'}>
+  <div class="home-panel-heading"><div><h2>🏠 مساحتك اليومية</h2><p>خطوتك التالية وتدريبك اليومي في مكان واحد.</p></div></div>
   <section class="card" aria-labelledby="dailyStudioTitle" style="margin:16px 0;border:1px solid var(--line);background:linear-gradient(135deg,var(--s),var(--prit));overflow:hidden">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
       <div><span class="language-kicker">YOUR DAILY LEARNING STUDIO</span><h2 id="dailyStudioTitle" style="margin:3px 0 2px;font-size:20px">🎯 استوديو إنجاز اليوم</h2><p style="margin:0;color:var(--mute);font-size:13px;line-height:1.8;max-width:520px">مساحة يومية تجمع بين تعلّم شيء جديد، واستخدام ما تعرفه في تدريب عملي، ثم تثبيت الكلمات في ذاكرتك. اختر محطة واحدة إن كان وقتك ضيقاً، أو أكمل المحطات الثلاث لتصنع عادة تعلم متوازنة.</p></div>
@@ -1839,6 +1862,9 @@ function vHome(){
     </article>`:''}
   </section>
   ${adaptiveCoachCard()}
+  </section>
+  <section class="home-panel" data-home-panel="progress" ${homeSection==='progress'?'':'hidden'}>
+  <div class="home-panel-heading"><div><h2>📈 نظرة على تقدمك</h2><p>تابع إنجازك اليومي والأسبوعي ومهاراتك.</p></div></div>
   <section class="home-insights" aria-label="ملخص تقدمك السريع">
     <div class="insight-card">
       <span class="insight-icon">📚</span><div><small>إنجازك الكلي</small><b>${done} / ${ALL.length}</b><i><span style="width:${pct}%"></span></i><em>${pct}% من الدروس</em></div>
@@ -1850,6 +1876,9 @@ function vHome(){
       <span class="insight-icon">🧠</span><div><small>مراجعات مستحقة</small><b>${due}</b><em>افتح مركز المراجعة ←</em></div>
     </button>
   </section>
+  </section>
+  <section class="home-panel" data-home-panel="courses" ${homeSection==='courses'?'':'hidden'}>
+  <div class="home-panel-heading"><div><h2>📚 مناهجك ومسارك</h2><p>اختر اللغة والمستوى والدرس الذي تريد متابعته.</p></div></div>
   <div class="journey-section-title"><h3>🌐 اختر اللغة التي تريد إتقانها</h3><small>مناهج متاحة ومتدرجة</small></div>
   ${languagePicker()}
   <div class="toolbar">
@@ -1870,6 +1899,9 @@ function vHome(){
     <div class="journey-section-title"><h3 id="cefrRoadmapTitle">🧭 خريطة رحلتك · CEFR</h3><small>اختر أي مستوى للانتقال إليه</small></div>
     <div class="cefr-roadmap">${levelRoadmap}</div>
   </section>
+  </section>
+  <section class="home-panel" data-home-panel="progress" ${homeSection==='progress'?'':'hidden'}>
+  <div class="home-panel-heading"><div><h2>🏆 إنجازاتك</h2><p>كل خطوة صغيرة تقرّبك من هدفك.</p></div></div>
   <div class="banner">
     <svg class="ring" viewBox="0 0 44 44" aria-hidden="true">
       <circle cx="22" cy="22" r="18" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="5"/>
@@ -1908,6 +1940,9 @@ function vHome(){
     </div>
     <div class="certificate-shelf"><div class="weekly-top"><span>🎓 شهاداتي</span><b>${earnedCerts.length} / ${ORD.length}</b></div><div class="certificate-list">${certShelf}</div></div>
   </section>
+  </section>
+  <section class="home-panel" data-home-panel="tools" ${homeSection==='tools'?'':'hidden'}>
+  <div class="home-panel-heading"><div><h2>⚙️ أدواتك وإعداداتك</h2><p>إدارة بياناتك وتخصيص تجربة التعلّم.</p></div></div>
   <div class="card">
     <div class="row"><span>${esc(LV[S.activeLv])}</span><span>${lvDone}/${lvl.length}</span></div>
     <div class="mbar"><i style="width:${lp}%"></i></div>
@@ -1921,7 +1956,13 @@ function vHome(){
       <button class="mini" data-a="reset" style="color:var(--bad)">🗑 إعادة تعيين</button>
     </div>
   </div>
+  </section>
+  <section class="home-panel" data-home-panel="progress" ${homeSection==='progress'?'':'hidden'}>
   <div class="card"><h3>📊 آخر 7 أيام</h3><div class="chart">${chart}</div></div>
+  </section>
+  </section>
+  <section class="home-panel" data-home-panel="practice" ${homeSection==='practice'?'':'hidden'}>
+  <div class="home-panel-heading"><div><h2>🎙️ مساحة التدريب</h2><p>طبّق ما تتعلمه عبر المفردات والنطق وبناء الجمل.</p></div></div>
   <div class="card">
     <h3>🔍 قاموس الكلمات (${WORDS.length})</h3>
     <input class="ti" id="wordSearch" placeholder="اكتب كلمة إنجليزية أو عربية...">
@@ -1942,7 +1983,8 @@ function vHome(){
     <h3>محلل الجمل</h3>
     ${S.chat.slice(-6).map(m=>`<div class="msg ${m.r}">${esc(m.t)}</div>`).join('')}
     <form id="tf" style="margin-top:8px"><input class="ti" id="ti" placeholder="اكتب جملة لمراجعتها..." maxlength="300"></form>
-  </div>`;
+  </div>
+  </section>`;
 }
 
 function vFluencyMap(){
@@ -2364,6 +2406,7 @@ function analyze(t){
    الإجراءات
    ============================================================ */
 const A={
+  homeSection(v){if(!['start','courses','practice','progress','tools'].includes(v))return;homeSection=v;render()},
   fluencyMap(){view='fluency';render()},
 
   say:(v,t)=>speak(v,+t.dataset.r||.95),
