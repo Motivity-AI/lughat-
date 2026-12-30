@@ -1301,9 +1301,9 @@ L(81, 'Hochschulstudium', [
   ['الجامعة كبيرة.', 'Die Universität ist groß.']
 ], [
   ['Ich studiere an der ___', ['Universität', 'Stipendium', 'Fakultät'], 'Universität', 'الجامعة.'],
-  ['Ich habe ein ___ bekommen.', ['Stipendium', 'Bachelor', 'Fakultät'], 'Stipendium', 'المنحة.'],
+  ['Für mein Studium erhielt ich ein ___, das meine Kosten teilweise deckt.', ['Stipendium', 'Semester', 'Campus'], 'Stipendium', 'المنحة الدراسية قد تساعد في تغطية تكاليف الدراسة.'],
   ['« Bachelor » bedeutet:', ['بكالوريوس', 'ماجستير', 'دكتوراه'], 'بكالوريوس', 'البكالوريوس.'],
-  ['« Studiengebühren » bedeutet:', ['رسوم دراسية', 'منحة', 'كلية'], 'رسوم دراسية', 'الرسوم.']
+  ['Welche Kosten zahlt man direkt an die Hochschule?', ['Studiengebühren', 'Stipendium', 'Wohnheim'], 'Studiengebühren', 'Studiengebühren هي الرسوم التي تُدفع للمؤسسة التعليمية.']
 ]),
 
 L(82, 'Weiterbildung', [
