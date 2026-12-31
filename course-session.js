@@ -24,7 +24,7 @@
               const firstArabic = /[\u0600-\u06FF]/.test(pair[0]);
               const secondArabic = /[\u0600-\u06FF]/.test(pair[1]);
               if (firstArabic === secondArabic) {
-                throw new Error('Sentence pair direction is ambiguous; review the source lesson');
+                throw new Error('Sentence pair direction is ambiguous in ' + String(lesson.id || 'unknown lesson') + ': ' + String(pair[0]) + ' | ' + String(pair[1]));
               }
               return firstArabic ? [pair[0], pair[1]] : [pair[1], pair[0]];
             }
