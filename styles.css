@@ -876,3 +876,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .guide-actions .go{min-width:130px}
 @media(max-width:430px){.guide-point{padding:10px}.guide-point p{font-size:11px}.guide-hero-icon{width:56px;height:56px}.guide-actions{gap:7px}.guide-actions .go{min-width:110px}}
 @media(prefers-reduced-motion:reduce){.guide-progress i{transition:none}}
+
+/* Selective backup restore picker */
+.restore-picker-backdrop{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:18px;background:rgba(5,12,28,.72);backdrop-filter:blur(8px)}
+.restore-picker{width:min(100%,520px);max-height:min(86dvh,720px);overflow:auto;padding:22px;border:1px solid var(--line,rgba(130,150,190,.25));border-radius:24px;background:var(--panel,#fff);color:var(--ink,#17233b);box-shadow:0 24px 80px rgba(0,0,0,.3)}
+.restore-picker h2{margin:0 0 8px;font-size:1.25rem}.restore-picker p{margin:0 0 18px;color:var(--muted,#64748b);line-height:1.8;font-size:.92rem}
+.restore-picker-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.restore-picker-option{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-height:76px;padding:13px;border:1px solid var(--line,#dbe3ef);border-radius:15px;background:var(--card,#f7f9fc);color:inherit;text-align:start;cursor:pointer}
+.restore-picker-option strong{font-size:1rem}.restore-picker-option small{color:var(--muted,#64748b);font-size:.78rem}
+.restore-picker-option:focus-visible,.restore-picker-all:focus-visible,.restore-picker-cancel:focus-visible{outline:3px solid var(--accent,#4c8df6);outline-offset:3px}
+.restore-picker-option:hover{border-color:var(--accent,#4c8df6);transform:translateY(-1px)}
+.restore-picker-all,.restore-picker-cancel{width:100%;min-height:46px;margin-top:12px;border:0;border-radius:13px;font:inherit;font-weight:800;cursor:pointer}
+.restore-picker-all{background:var(--accent,#2868c7);color:#fff}.restore-picker-cancel{margin-top:8px;background:transparent;color:var(--muted,#64748b)}
+@media(max-width:380px){.restore-picker{padding:16px}.restore-picker-grid{gap:8px}.restore-picker-option{padding:10px}}
