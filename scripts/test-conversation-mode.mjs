@@ -18,5 +18,5 @@ assert.equal(mode.persona('unknown').id,'friend');
 assert.equal(mode.difficulty('unknown').id,'balanced');
 assert.match(mode.coachingNote('manager','immersive'),/مدير عمل/);
 assert.match(mode.coachingNote('manager','immersive'),/دون خيارات جاهزة/);
-assert.match(mode.coachingNote('support','guided'),/حل المشكلة/);
+assert.match(mode.coachingNote('support','guided'),/موظف خدمة عملاء/);
 console.log('Conversation roleplay modes: persona safety, difficulty modes and contextual coaching passed.');
