@@ -437,7 +437,7 @@ assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'de-DE' }, { lang:
 
 const germanLanguage = {
   code: 'de', name: 'German', nativeName: 'Deutsch', direction: 'ltr',
-  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  sentencePairOrder: 'support-target', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const germanRegistry = {
   language: (_catalogue, code) => code === 'de' ? germanLanguage : null,
@@ -521,7 +521,7 @@ assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'ru-RU' }, { lang:
 
 const russianLanguage = {
   code: 'ru', name: 'Russian', nativeName: 'Русский', direction: 'ltr',
-  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  sentencePairOrder: 'support-target', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const russianRegistry = {
   language: (_catalogue, code) => code === 'ru' ? russianLanguage : null,
