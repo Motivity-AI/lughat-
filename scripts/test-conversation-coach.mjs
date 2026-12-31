@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import {readFile} from 'node:fs/promises';
+const source=await readFile(new URL('../conversation-coach.js',import.meta.url),'utf8');
+const sandbox={window:{},Object,Number};
+vm.runInNewContext(source,sandbox);
+const next=sandbox.window.LUGHAT_CONVERSATION_COACH.nextStep;
+assert.match(next({wordCount:2,intent:'request'}),/إضافة تفصيل واحد/);
+assert.match(next({wordCount:5,intent:'thanks'}),/أضف سؤالاً قصيراً/);
+assert.match(next({wordCount:6,intent:'question'}),/سبب السؤال/);
+assert.match(next({wordCount:6,intent:'request'}),/وضّح ما تحتاجه/);
+assert.match(next({wordCount:6,intent:'negative'}),/سبب الرفض/);
+assert.match(next({wordCount:5,intent:'statement',matched:true}),/تفصيلاً عملياً/);
+assert.match(next({wordCount:5,intent:'statement',matched:false}),/وسّع الجملة/);
+assert.match(next(null),/إضافة تفصيل واحد/);
+console.log('Conversation Lab contextual micro-coaching: all intent and detail guidance cases passed.');
