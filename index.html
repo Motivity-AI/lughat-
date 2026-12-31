@@ -68,6 +68,7 @@
 <script src="speech-engine.js"></script>
 <script src="course-registry.js"></script>
 <script src="learner-store.js"></script>
+<script src="backup-integrity.js"></script>
 <script src="course-session.js"></script>
 <script src="language-runtime.js"></script>
 <script src="placement-engine.js"></script>
@@ -1958,14 +1959,14 @@ const A={
       }
     }catch(error){console.warn('Full learner backup catalogue scan skipped:',error)}
     states[ACTIVE_LANGUAGE]=S;
-    const backup={
+    const backup=await window.LUGHAT_BACKUP_INTEGRITY.seal({
       app:'LUGHAT_GLOBAL',
-      backupVersion:1,
+      backupVersion:2,
       exportedAt:new Date().toISOString(),
       stateVersion:VER,
       state:S,
       states
-    };
+    });
     const blob=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
     const filename='lughat-global-backup-'+new Date().toISOString().slice(0,10)+'.json';
     if(window.Capacitor?.isNativePlatform?.()&&typeof navigator.share==='function'){
@@ -2045,7 +2046,14 @@ document.addEventListener('change',e=>{
     r.onload=async()=>{
       try{
         const payload=JSON.parse(String(r.result||''));
-        const isMultiBackup=payload&&payload.app==='LUGHAT_GLOBAL'&&payload.backupVersion===1&&payload.states&&typeof payload.states==='object'&&!Array.isArray(payload.states);
+        const isLughatEnvelope=payload&&payload.app==='LUGHAT_GLOBAL';
+        let backupLegacy=false;
+        if(isLughatEnvelope){
+          const integrity=await window.LUGHAT_BACKUP_INTEGRITY.verify(payload);
+          if(!integrity.valid)throw new Error('backup integrity check failed');
+          backupLegacy=integrity.legacy;
+        }
+        const isMultiBackup=isLughatEnvelope&&[1,2].includes(payload.backupVersion)&&payload.states&&typeof payload.states==='object'&&!Array.isArray(payload.states);
         if(isMultiBackup){
           const entries=Object.entries(payload.states);
           const store=window.LUGHAT_LEARNER_STORE;
@@ -2076,6 +2084,7 @@ document.addEventListener('change',e=>{
             'الدروس المسجلة: '+totalLessons+'\\n\\n' +
             'سيتم استبدال تقدم هذه اللغات بالتقدم الموجود في الملف. يُنصح بحفظ نسخة من تقدمك الحالي أولاً.' +
             (storeConflicts.length?'\\n\\n⚠️ تنبيه: يبدو أن تقدمك الحالي أحدث أو أكثر تقدماً في: '+storeConflicts.map(([code])=>code.toUpperCase()).join('، ')+'. راجع هذا التعارض قبل الموافقة.':'') +
+            (backupLegacy?'\\n\\nملاحظة: هذه نسخة قديمة لا تتضمن بصمة تحقق؛ تم قبولها للتوافق مع الإصدارات السابقة.':'') +
             '\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
           store.restoreMany(entries,localStorage);
@@ -2084,7 +2093,7 @@ document.addEventListener('change',e=>{
           }
           msg='تم استيراد تقدم '+entries.length+' لغة بنجاح، مع الحفاظ على بيانات كل لغة بصورة مستقلة.';
         }else{
-          const incoming=payload&&payload.app==='LUGHAT_GLOBAL'&&payload.backupVersion===1?payload.state:payload;
+          const incoming=isLughatEnvelope&&[1,2].includes(payload.backupVersion)?payload.state:payload;
           if(!incoming||typeof incoming!=='object'||Array.isArray(incoming)||
             !Number.isFinite(Number(incoming.xp))||!Array.isArray(incoming.done)||
             !incoming.done.every(id=>typeof id==='string')||
@@ -2102,6 +2111,7 @@ document.addEventListener('change',e=>{
             'الدروس المسجلة: '+incoming.done.length+'\\n\\n' +
             'سيتم استبدال تقدم هذه اللغة الحالي. احفظ نسخة من تقدمك الحالي إذا أردت الاحتفاظ به.' +
             (singleConflict?'\\n\\n⚠️ تنبيه: تقدمك الحالي يحتوي على نقاط أو دروس أكثر من النسخة المستوردة. قد يؤدي الاستبدال إلى فقدان تقدم أحدث.':'') +
+            (backupLegacy?'\\n\\nملاحظة: هذه نسخة قديمة لا تتضمن بصمة تحقق؛ تم قبولها للتوافق مع الإصدارات السابقة.':'') +
             '\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
           const restored=sanitize(incoming);
