@@ -69,6 +69,7 @@
 <script src="course-registry.js"></script>
 <script src="learner-store.js"></script>
 <script src="adaptive-coach.js"></script>
+<script src="adaptive-outcomes.js"></script>
 <script src="backup-integrity.js"></script>
 <script src="course-session.js"></script>
 <script src="language-runtime.js"></script>
@@ -626,6 +627,7 @@ function begin(L,st){
   regen();
   if(S.hearts<=0){msg='نفدت قلوبك. يعود قلب جديد كل 20 دقيقة.';return render()}
   msg='';lesson=L;steps=st;idx=0;view='lesson';certJustEarned=null;
+  if(String(L?.id||'').startsWith('adaptive-'))window.LUGHAT_ADAPTIVE_OUTCOMES.begin(st,S,localStorage);
   resetStep();speakStep();save();saveSession();render();
 }
 function speakStep(){const s=steps[idx];if(s&&!(s.type==='type'&&s.displayAr)&&!s.dictate)speak(s.word||s.en||s.expected)}
@@ -704,6 +706,7 @@ function next(){
       certJustEarned=lesson.lv;addXP(100);
     }
   }
+  if(String(lesson?.id||'').startsWith('adaptive-'))window.LUGHAT_ADAPTIVE_OUTCOMES.finish(S,localStorage);
   save();
   checkNewBadges(before);
   try{localStorage.removeItem(SESSION_KEY)}catch(e){}
@@ -869,13 +872,15 @@ function adaptiveCoachCard(){
   const plan=window.LUGHAT_ADAPTIVE_COACH.analyze({state:S,lessons:ALL,today:today()});
   const focus=plan.focus;
   const accuracy=plan.accuracy===null?'لا توجد بيانات كافية':plan.accuracy+'%';
+  const previous=window.LUGHAT_ADAPTIVE_OUTCOMES.latest(localStorage);
+  const outcomeLine=previous?'<p class="adaptive-outcome" style="font-size:12px;line-height:1.7;margin:0 0 12px;padding:9px 11px;border-radius:10px;background:var(--soft)">📈 آخر جلسة: '+previous.correct+'/'+previous.attempts+' إجابات صحيحة ('+previous.sessionAccuracy+'%)'+(previous.baselineAccuracy===null?' · لا توجد مقارنة سابقة كافية':' · '+(previous.changePoints>0?'تحسن ':previous.changePoints<0?'تراجع ':'ثبات ')+Math.abs(previous.changePoints)+' نقطة مئوية')+'</p>':'';
   const focusLine=focus?'<p class="adaptive-focus" style="margin:0 0 12px;color:var(--mute);font-size:12px">🎯 كلمة تحتاج اهتماماً: <b dir="auto">'+esc(focus.word)+'</b>'+(focus.ar?' · '+esc(focus.ar):'')+' · دقة الاسترجاع '+Math.round(focus.accuracy*100)+'%</p>':'';
   const action=plan.kind==='mistakes'?'راجع نقاط التعثر ←':plan.kind==='weak'?'درّب المفردات الأضعف ←':plan.kind==='srs'?'ابدأ مراجعة المفردات ←':plan.kind==='complete'?'افتح مركز المراجعة ←':'ابدأ الدرس التالي ←';
   const sessionLine=plan.sessionSize?'جلسة مركزة · '+plan.sessionSize+' تدريبات قصيرة':'مسار درس كامل';
   return '<section class="card adaptive-coach-card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
     '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>تحليل محلي لتقدمك</small></div>'+
     '<h3 style="margin:8px 0">'+esc(plan.title)+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+esc(plan.detail)+'</p>'+
-    focusLine+
+    focusLine+outcomeLine+
     '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء: '+plan.mistakeCount+'</span><span class="mini">🧠 مراجعات مستحقة: '+plan.dueCount+'</span><span class="mini">🎯 دقة المفردات: '+accuracy+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
     '<p class="adaptive-session-size" style="font-size:12px;color:var(--pri);font-weight:700;margin:0 0 10px">⏱ '+sessionLine+'</p>'+
     '<button class="go" data-a="adaptiveStart" data-v="'+plan.kind+'">'+action+'</button>'+
