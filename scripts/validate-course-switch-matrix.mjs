@@ -70,7 +70,7 @@ for (const language of published) {
     const actual = await registry.loadCourse(language.code, level);
     assert.ok(Array.isArray(actual), language.code + ' ' + level + ' must load an array');
     assert.equal(actual.length, 100, language.code + ' ' + level + ' must contain 100 lessons');
-    const normalized = normalizeSentencePairs(actual.slice(0, 5), language.sentencePairOrder);
+    const normalized = normalizeSentencePairs(actual, language.sentencePairOrder);
     for (const lesson of normalized) {
       assert.ok(Array.isArray(lesson.s) && lesson.s.length >= 3,
         language.code + ' ' + level + ' must retain sentence practice');
