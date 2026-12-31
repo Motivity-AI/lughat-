@@ -180,3 +180,5 @@ jobs:
         run: npm run test:learner-store
       - name: Test learner backup integrity and legacy compatibility
         run: npm run test:backup-integrity
+      - name: Test adaptive learner coaching priorities and evidence
+        run: node scripts/test-adaptive-coach.mjs
