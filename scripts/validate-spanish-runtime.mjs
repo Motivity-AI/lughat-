@@ -44,7 +44,7 @@ const store = {
 };
 const spanishLanguage = {
   code: 'es', name: 'Spanish', nativeName: 'Español',
-  direction: 'ltr', status: 'available', levels: ['A1','A2','B1','B2','C1']
+  direction: 'ltr', sentencePairOrder: 'target-support', status: 'available', levels: ['A1','A2','B1','B2','C1']
 };
 const adapter = sessionWindow.LUGHAT_COURSE_SESSION.create({
   registry: {
