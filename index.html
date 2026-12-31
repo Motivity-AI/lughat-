@@ -873,6 +873,10 @@ function adaptiveCoachCard(){
   const focus=plan.focus;
   const accuracy=plan.accuracy===null?'لا توجد بيانات كافية':plan.accuracy+'%';
   const previous=window.LUGHAT_ADAPTIVE_OUTCOMES.latest(localStorage);
+  const history=window.LUGHAT_ADAPTIVE_OUTCOMES.history(localStorage);
+  const recent=history.slice(-5);
+  const historyLine=history.length?'<p class="adaptive-history" style="font-size:11px;line-height:1.8;margin:0 0 12px;color:var(--mute)">📚 سجل الجلسات ('+history.length+'): '+recent.map(item=>item.sessionAccuracy+'%').join(' ← ')+' · آخر خمس جلسات كحد أقصى في العرض</p>':'';
+
   const outcomeLine=previous?'<p class="adaptive-outcome" style="font-size:12px;line-height:1.7;margin:0 0 12px;padding:9px 11px;border-radius:10px;background:var(--soft)">📈 آخر جلسة: '+previous.correct+'/'+previous.attempts+' إجابات صحيحة ('+previous.sessionAccuracy+'%)'+(previous.baselineAccuracy===null?' · لا توجد مقارنة سابقة كافية':' · '+(previous.changePoints>0?'تحسن ':previous.changePoints<0?'تراجع ':'ثبات ')+Math.abs(previous.changePoints)+' نقطة مئوية')+'</p>':'';
   const focusLine=focus?'<p class="adaptive-focus" style="margin:0 0 12px;color:var(--mute);font-size:12px">🎯 كلمة تحتاج اهتماماً: <b dir="auto">'+esc(focus.word)+'</b>'+(focus.ar?' · '+esc(focus.ar):'')+' · دقة الاسترجاع '+Math.round(focus.accuracy*100)+'%</p>':'';
   const action=plan.kind==='mistakes'?'راجع نقاط التعثر ←':plan.kind==='weak'?'درّب المفردات الأضعف ←':plan.kind==='srs'?'ابدأ مراجعة المفردات ←':plan.kind==='complete'?'افتح مركز المراجعة ←':'ابدأ الدرس التالي ←';
@@ -880,7 +884,7 @@ function adaptiveCoachCard(){
   return '<section class="card adaptive-coach-card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
     '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>تحليل محلي لتقدمك</small></div>'+
     '<h3 style="margin:8px 0">'+esc(plan.title)+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+esc(plan.detail)+'</p>'+
-    focusLine+outcomeLine+
+    focusLine+outcomeLine+historyLine+
     '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء: '+plan.mistakeCount+'</span><span class="mini">🧠 مراجعات مستحقة: '+plan.dueCount+'</span><span class="mini">🎯 دقة المفردات: '+accuracy+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
     '<p class="adaptive-session-size" style="font-size:12px;color:var(--pri);font-weight:700;margin:0 0 10px">⏱ '+sessionLine+'</p>'+
     '<button class="go" data-a="adaptiveStart" data-v="'+plan.kind+'">'+action+'</button>'+

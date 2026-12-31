@@ -20,7 +20,20 @@ assert.equal(result.baselineAccuracy,50);
 assert.equal(result.changePoints,50);
 assert.equal(result.trackedWords,2);
 assert.equal(api.latest(storage).attempts,3);
+assert.equal(api.history(storage).length,1);
+assert.equal(api.history(storage)[0].baselineAccuracy,50);
 assert.equal(api.finish(state,storage),null,'a completed session cannot be counted twice');
 api.begin([{type:'mcq',word:'x'}],state,storage);
 assert.equal(api.finish(state,storage),null,'sessions without tracked vocabulary have no invented score');
-console.log('Adaptive session outcomes: isolated baseline, delta accuracy, storage and duplicate-finish checks passed.');
+for(let i=0;i<34;i++){
+  api.begin([{type:'vocab',word:'hello'}],state,storage);
+  state.srs.hello.stats={attempts:state.srs.hello.stats.attempts+1,correct:state.srs.hello.stats.correct+1};
+  api.finish(state,storage);
+}
+assert.equal(api.history(storage).length,30,'history is bounded to the latest 30 sessions');
+data.set('lughat_adaptive_history_v1','{broken');
+assert.deepEqual(Array.from(api.history(storage)),[],'corrupt history must be ignored safely');
+const unavailable={getItem(){throw new Error('blocked')},setItem(){throw new Error('blocked')}};
+assert.deepEqual(Array.from(api.history(unavailable)),[]);
+assert.equal(api.begin(steps,state,null),null,'unavailable storage must not block learning');
+console.log('Adaptive session outcomes: accuracy, history retention, corruption, unavailable storage and duplicate-finish checks passed.');
