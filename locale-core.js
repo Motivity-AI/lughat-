@@ -26,15 +26,21 @@
     );
   }
 
+  // Compile Unicode-property regex dynamically: older JS engines can reject
+  // /\p{...}/u while parsing the whole file, before a try/catch can run.
+  function createTokenPattern() {
+    try { return new RegExp("[^\\p{L}\\p{N}'’\\s]", 'gu'); }
+    catch (_) {
+      // Preserve every script currently supported by LUGHAT when Unicode
+      // property escapes are unavailable (Latin, Cyrillic and Arabic).
+      return /[^A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF\u0300-\u036F\u0400-\u052F\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF'’\s]/g;
+    }
+  }
+  const TOKEN_PATTERN = createTokenPattern();
+
   function tokenize(value) {
     const input = String(value == null ? '' : value).toLocaleLowerCase();
-    try {
-      return input.replace(/[^\p{L}\p{N}'’\s]/gu, ' ')
-        .split(/\s+/).filter(Boolean);
-    } catch (_) {
-      return input.replace(/[^a-z0-9'\s]/g, ' ')
-        .split(/\s+/).filter(Boolean);
-    }
+    return input.replace(TOKEN_PATTERN, ' ').split(/\s+/).filter(Boolean);
   }
 
   function createRecognition(Recognition, code) {
