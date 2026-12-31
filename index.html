@@ -1838,15 +1838,15 @@ const A={
   },
   async shareFriend(){
     const url='https://motivity-ai.github.io/lughat-/';
-    const message='🌍 تعلّم لغة جديدة وافتح لنفسك أبواباً جديدة مع LUGHAT GLOBAL!\nدروس ومناهج متدرجة وتمارين تفاعلية من A1 إلى C1.\nجرّب المنصة مجاناً: '+url;
+    const message='🌍 تعلّم لغة جديدة وافتح لنفسك أبواباً جديدة مع لغات!\nدروس ومناهج متدرجة وتمارين تفاعلية من A1 إلى C1.\nجرّب المنصة مجاناً: '+url;
     if(navigator.share){
-      try{await navigator.share({title:'LUGHAT GLOBAL — ادعُ صديقاً',text:message,url});return}
+      try{await navigator.share({title:'لغات — ادعُ صديقاً',text:message,url});return}
       catch(error){if(error&&error.name==='AbortError')return;console.warn('Native sharing unavailable; using clipboard fallback.',error)}
     }
     try{
       if(navigator.clipboard&&window.isSecureContext){
         await navigator.clipboard.writeText(message);
-        msg='تم نسخ دعوة LUGHAT ورابط المنصة. أرسلها إلى صديقك!';render();return;
+        msg='تم نسخ دعوة لغات ورابط المنصة. أرسلها إلى صديقك!';render();return;
       }
     }catch(error){console.warn('Clipboard sharing unavailable:',error)}
     window.prompt('انسخ رسالة الدعوة وأرسلها إلى صديقك:',message);
