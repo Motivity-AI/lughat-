@@ -31,10 +31,11 @@
     else if(!nextLesson){kind='complete';title='أكملت كل الدروس المتاحة';detail='حافظ على المفردات أو اختر لغة أخرى لمواصلة التعلّم.';}
     const attempts=measured.reduce((sum,item)=>sum+item.attempts,0);
     const correct=measured.reduce((sum,item)=>sum+item.correct,0);
+    const sessionSize=kind==='mistakes'?Math.min(6,mistakes.length):kind==='weak'?Math.min(5,weak.length):kind==='srs'?Math.min(8,due.length):0;
     return Object.freeze({kind,title,detail,mistakeCount:mistakes.length,dueCount:due.length,weakCount:weak.length,
       attempts,accuracy:attempts?Math.round(correct/attempts*100):null,
       focus:weak[0]||null,dueItems:due.slice(0,10),weakItems:weak.slice(0,10),nextLesson,
-      totalTracked:measured.length});
+      sessionSize,totalTracked:measured.length});
   }
   root.LUGHAT_ADAPTIVE_COACH=Object.freeze({analyze});
 })(window);
