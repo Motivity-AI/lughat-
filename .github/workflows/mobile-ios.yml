@@ -41,8 +41,8 @@ permissions:
 
 jobs:
   ios-simulator:
-    # Pin the supported macOS 15 ARM64 image to use its explicit runner pool instead of the macos-latest alias.
-    runs-on: macos-15
+    # Use the supported macOS 15 Intel pool as an alternate route if the ARM64 runner pool is saturated.
+    runs-on: macos-15-intel
     timeout-minutes: 45
     steps:
       - name: Check out repository
