@@ -202,5 +202,5 @@ jobs:
         run: node scripts/test-conversation-flow.mjs
       - name: Test Conversation Lab mission outcome indicators
         run: node scripts/test-conversation-outcomes.mjs
-      - name: Test targeted Conversation Lab practice drills
+      - name: Test targeted Conversation Lab practice drills and learner reflection
         run: node scripts/test-conversation-practice.mjs
