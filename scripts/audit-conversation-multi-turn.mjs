@@ -10,7 +10,9 @@ assert.match(pathBody,/sourceIndex>0&&reaction/,'only ordinary learner turns aft
 const submit=html.match(/conversationSubmit\(\)\{([\s\S]*?)\},\n  conversationRetry/);
 assert.ok(submit,'conversation submit handler must exist');
 assert.match(submit[1],/const activeTurn=conversationPath\(item\)\[conversation\.index\]/,'submit must identify the active turn after prior insertions');
-assert.match(submit[1],/conversationIntentTurn\(result\.intent\)/,'later learner replies must generate an intent-specific reaction');
+assert.match(submit[1],/LUGHAT_CONVERSATION_FLOW\.resolve\(/,'later learner replies must resolve a scenario- and persona-aware route');
+assert.match(submit[1],/conversationIntentTurn\(flow\.promptIntent\)/,'later learner replies must generate a route-specific reaction');
+assert.match(submit[1],/reactionPrompt\(conversationSettings\.persona,flow\.promptIntent,ACTIVE_LANGUAGE\)/,'the selected persona must shape the route-specific follow-up');
 assert.match(submit[1],/conversation\.reactions\[sourceIndex\]=reaction/,'reaction must be stored against the original scenario turn');
 assert.match(submit[1],/else if\(activeTurn&&!activeTurn\.branchKind\)/,'a generated reaction must not recursively generate another reaction');
 const retry=html.match(/conversationRetry\(\)\{([\s\S]*?)\},\n  conversationRepeat/);
