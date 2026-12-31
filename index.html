@@ -2102,7 +2102,7 @@ document.addEventListener('change',e=>{
             '\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
           store.restoreMany(entries,localStorage);
-          if(payload.states[ACTIVE_LANGUAGE]){
+          if(entries.some(([code])=>code===ACTIVE_LANGUAGE)&&payload.states[ACTIVE_LANGUAGE]){
             S=sanitize(payload.states[ACTIVE_LANGUAGE]);save();
           }
           msg=restoreScope==='single'?'تمت استعادة تقدم اللغة المختارة فقط، وبقية اللغات لم تتغير.':'تم استيراد تقدم '+entries.length+' لغة بنجاح، مع الحفاظ على بيانات كل لغة بصورة مستقلة.';
