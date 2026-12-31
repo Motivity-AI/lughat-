@@ -3,6 +3,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
 const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+const css = fs.readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
 const match = html.match(/const\s+CONVERSATION_SCENARIOS\s*=\s*(\[[\s\S]*?\n\]);\s*function\s+conversationText/u);
 assert.ok(match, 'Conversation Lab scenario array was not found');
 
@@ -35,10 +36,15 @@ for (const marker of [
   'conversationRetry()',
   'conversation.choice===null',
   'pronBox(\'conv\',conversationText(turn.say))',
+  'conversation.choice===null',
+  "pronBox('conv',conversationText(turn.say))"
+]) assert.ok(html.includes(marker), 'Missing response challenge feature: ' + marker);
+
+for (const marker of [
   '.conversation-choice-btn',
   '.conversation-choice.is-correct',
   '.conversation-choice.is-correction'
-]) assert.ok(html.includes(marker), 'Missing response challenge feature: ' + marker);
+]) assert.ok(css.includes(marker), 'Missing response challenge style: ' + marker);
 
 console.log('Conversation response challenge audit passed');
 console.log(JSON.stringify({ scenarios: scenarios.length, languages: languages.length, responseChoicesPerScenario: 3, validatedDistractors: scenarios.length * languages.length * 2 }, null, 2));
