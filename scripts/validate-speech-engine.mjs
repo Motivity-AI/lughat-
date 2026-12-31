@@ -30,7 +30,6 @@ assert.deepEqual(Array.from(engine.listVoices('es'), v => v.lang), ['es-ES', 'es
 assert.equal(engine.selectVoice('es').lang, 'es-ES', 'Spanish (Spain) is the default exact match');
 assert.equal(engine.selectVoice('es', 'Spanish Mexico').lang, 'es-MX', 'a saved Spanish voice remains selectable');
 assert.equal(engine.selectVoice('es', 'English Voice').lang, 'es-ES', 'a saved voice from another language is rejected');
-assert.equal(engine.selectVoice('es', 'English Voice').lang, 'es-ES', 'a saved voice from another language is rejected');
 
 // Prefer an explicitly high-quality voice within the requested native locale,
 // while keeping every voice restricted to the learner's language.
