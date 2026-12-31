@@ -15,10 +15,10 @@
       codes.add(language.code);
       if (!['available', 'planned'].includes(language.status)) throw new Error('Invalid language status');
       if (!['ltr', 'rtl'].includes(language.direction)) throw new Error('Invalid text direction');
-      if (!['support-target', 'target-support'].includes(language.sentencePairOrder)) throw new Error('Invalid sentence pair direction');
       if (!Array.isArray(language.levels)) throw new Error('Language levels must be an array');
       if (language.status === 'planned' && (language.levels.length || language.courseFiles)) throw new Error('Planned languages cannot expose course files');
       if (language.status === 'available') {
+      if (!['support-target', 'target-support'].includes(language.sentencePairOrder)) throw new Error('Invalid sentence pair direction');
         if (!language.courseFiles || !language.levels.length) throw new Error('Available language is missing course files');
         language.levels.forEach(level => {
           const file = language.courseFiles[level];
