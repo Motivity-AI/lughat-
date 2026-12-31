@@ -1,7 +1,10 @@
 (function () {
 'use strict';
-/* LUGHAT GLOBAL — Italiano B1. Structured intermediate curriculum.
-   Not published until all B1 lessons and full language acceptance pass. */
+/*
+ * LUGHAT GLOBAL — Italiano B1
+ * Complete B1 course: 100 lessons, registered in languages.json and runtime validation.
+ * Intermediate progression across grammar, communication and independent narration.
+ */
 window.LESSONS_B1 = [];
 const L = (n, t, w, s, c) => ({
   id: 'it-b1-' + String(n).padStart(3, '0'), t, w, s, c
