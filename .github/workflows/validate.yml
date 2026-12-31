@@ -186,3 +186,5 @@ jobs:
         run: node scripts/test-adaptive-outcomes.mjs
       - name: Test evidence-based adaptive progress trends
         run: node scripts/test-adaptive-trends.mjs
+      - name: Test rolling weekly adaptive practice goal
+        run: node scripts/test-adaptive-weekly.mjs
