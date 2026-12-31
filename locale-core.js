@@ -33,7 +33,7 @@
     catch (_) {
       // Preserve every script currently supported by LUGHAT when Unicode
       // property escapes are unavailable (Latin, Cyrillic and Arabic).
-      return /[^A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF\u0300-\u036F\u0400-\u052F\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF'’\s]/g;
+      return /[^A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF\u0300-\u036F\u0400-\u052F\u0620-\u063F\u0641-\u064A\u064B-\u065F\u0660-\u0669\u066E-\u066F\u0670-\u06D3\u06D5\u06E5-\u06E6\u06EE-\u06EF\u06FA-\u06FC\u06FF\u06F0-\u06F9\u0750-\u077F\u08A0-\u08C9\u08D3-\u08FF'’\s]/g;
     }
   }
   const TOKEN_PATTERN = createTokenPattern();
