@@ -112,7 +112,7 @@ assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'C1'), 'it-c1.js');
 
 const italianLanguage = {
   code: 'it', name: 'Italian', nativeName: 'Italiano',
-  direction: 'ltr', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  direction: 'ltr', sentencePairOrder: 'target-support', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const italianRegistry = {
   language: (_catalogue, code) => code === 'it' ? italianLanguage : null,
