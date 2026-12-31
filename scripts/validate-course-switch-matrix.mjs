@@ -11,6 +11,16 @@ const catalogue = JSON.parse(fs.readFileSync(new URL('../languages.json', import
 const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const published = catalogue.languages.filter(item => item && item.status === 'available');
 assert.ok(published.length >= 2, 'the matrix must exercise multiple published languages');
+const expectedSentencePairOrder = {
+  en: 'support-target', es: 'target-support', it: 'target-support',
+  de: 'support-target', fr: 'target-support', tr: 'support-target',
+  ru: 'support-target', sw: 'support-target'
+};
+for (const language of published) {
+  assert.equal(language.sentencePairOrder, expectedSentencePairOrder[language.code],
+    language.code + ' must explicitly declare its sentence pair direction');
+}
+
 
 const dynamicWindow = {};
 const dynamicDocument = {
