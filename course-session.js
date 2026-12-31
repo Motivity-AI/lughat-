@@ -10,7 +10,7 @@
   }
 
   function normalizeSentencePairs(lessons, order) {
-    if (!Array.isArray(lessons) || !['support-target', 'target-support'].includes(order)) {
+    if (!Array.isArray(lessons) || !['support-target', 'target-support', 'auto-arabic'].includes(order)) {
       throw new Error('Lessons and a valid sentence pair direction are required');
     }
     return lessons.map(lesson => {
@@ -20,9 +20,15 @@
         ? lesson.s.map(pair => [String(pair.ar || '').trim(), String(pair.en || '').trim()])
         : lesson.s.map(pair => {
             if (!Array.isArray(pair) || pair.length < 2) return pair;
-            return order === 'target-support'
-              ? [pair[1], pair[0]]
-              : [pair[0], pair[1]];
+            if (order === 'auto-arabic') {
+              const firstArabic = /[\\u0600-\\u06FF]/.test(pair[0]);
+              const secondArabic = /[\\u0600-\\u06FF]/.test(pair[1]);
+              if (firstArabic === secondArabic) {
+                throw new Error('Sentence pair direction is ambiguous; review the source lesson');
+              }
+              return firstArabic ? [pair[0], pair[1]] : [pair[1], pair[0]];
+            }
+            return order === 'target-support' ? [pair[1], pair[0]] : [pair[0], pair[1]];
           });
       return { ...lesson, s: sentences };
     });
