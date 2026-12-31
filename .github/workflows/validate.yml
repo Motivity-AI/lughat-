@@ -184,3 +184,5 @@ jobs:
         run: node scripts/test-adaptive-coach.mjs
       - name: Test adaptive session outcome measurement
         run: node scripts/test-adaptive-outcomes.mjs
+      - name: Test evidence-based adaptive progress trends
+        run: node scripts/test-adaptive-trends.mjs
