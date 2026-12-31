@@ -15,8 +15,8 @@
         version:1,finishedAt:Number(item.finishedAt),trackedWords:Math.max(0,Number(item.trackedWords)||0),
         attempts:Math.max(0,Number(item.attempts)||0),correct:Math.max(0,Number(item.correct)||0),
         sessionAccuracy:Math.round(Number(item.correct)/Number(item.attempts)*100),
-        baselineAccuracy:Number.isFinite(Number(item.baselineAccuracy))?Number(item.baselineAccuracy):null,
-        changePoints:Number.isFinite(Number(item.changePoints))?Number(item.changePoints):null
+        baselineAccuracy:item.baselineAccuracy!==null&&item.baselineAccuracy!==undefined&&Number.isFinite(Number(item.baselineAccuracy))?Number(item.baselineAccuracy):null,
+        changePoints:item.changePoints!==null&&item.changePoints!==undefined&&Number.isFinite(Number(item.changePoints))?Number(item.changePoints):null
       }));
   }
   function begin(steps,state,storage){
