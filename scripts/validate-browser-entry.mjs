@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const html = read('index.html');
+const css = read('styles.css');
 const sw = read('sw.js');
 
 assert.match(html, /<!doctype html>/i, 'index.html must declare HTML5');
@@ -35,8 +36,8 @@ assert.match(html, /saveProfileName\(\)[\s\S]*?S\.name=name;save\(\)/, 'learner 
 assert.match(html, /اسم اختياري يُحفظ مع تقدمك الحالي/, 'learner identity must explain local-only optional storage');
 assert.ok(html.includes("<details class=\"learner-settings\" ${S.name?'':'open'}>"), 'profile editor must stay compact for returning learners and open for unnamed learners');
 assert.ok(html.includes('<summary><span>✏️ تخصيص اسمك</span><small>اختياري · يظهر على شهاداتك</small></summary>'), 'profile editor must have an accessible disclosure summary');
-assert.match(html, /\.learner-settings>summary:focus-visible/, 'profile disclosure must expose a visible keyboard focus state');
-assert.match(html, /\.learner-profile:after/, 'learner identity card must use the refined visual treatment');
+assert.match(css, /\.learner-settings>summary:focus-visible/, 'profile disclosure must expose a visible keyboard focus state');
+assert.match(css, /\.learner-profile:after/, 'learner identity card must use the refined visual treatment');
 
 assert.match(html, /class="cefr-step"[\s\S]*?aria-pressed=/, 'CEFR roadmap level controls must expose their selected state');
 assert.match(html, /cefr-step-track"[\s\S]*?role="progressbar"/, 'CEFR roadmap progress must be accessible to assistive technology');
@@ -53,7 +54,7 @@ assert.match(html, /على Android:[\s\S]*?Chrome[\s\S]*?إضافة إلى ال�
 assert.match(html, /على الكمبيوتر:[\s\S]*?تثبيت LUGHAT[\s\S]*?Chrome أو Edge/, 'welcome must explain desktop installation');
 assert.match(html, /guide-actions[\s\S]*?data-a="\$\{final\?'dismissWelcome':'guideNext'\}"[\s\S]*?ابدأ رحلتي/, 'welcome must provide a clear start action');
 assert.match(html, /data-a="installWelcome"/, 'welcome must expose native installation when the browser offers it');
-assert.match(html, /guide-actions \.go/, 'welcome guide must move keyboard focus to its primary action');
+assert.match(css, /guide-actions \.go/, 'welcome guide must move keyboard focus to its primary action');
 
 assert.match(html, /function vResult\(\)[\s\S]*?const lessonMisses=steps\.filter/, 'lesson results must derive unresolved mistakes from the current lesson');
 assert.match(html, /lesson-review-list[\s\S]*?راجع أخطاء هذا الدرس/, 'lesson results must show a focused list and a targeted retry action');
