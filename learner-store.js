@@ -79,11 +79,66 @@
     return { state: legacy, migrated: true };
   }
 
+  // Restore several language states as one best-effort transaction. If a write
+  // fails, every touched key is rolled back to its exact previous raw value.
+  function restoreMany(entries, customStorage) {
+    if (!Array.isArray(entries) || entries.length === 0) {
+      throw new Error('At least one language state is required');
+    }
+    const storage = storageOf(customStorage);
+    const seen = new Set();
+    const prepared = entries.map((entry) => {
+      if (!Array.isArray(entry) || entry.length !== 2) {
+        throw new Error('Invalid language restore entry');
+      }
+      const code = languageCode(entry[0]);
+      const state = entry[1];
+      if (seen.has(code)) throw new Error('Duplicate language in restore: ' + code);
+      seen.add(code);
+      if (!state || typeof state !== 'object' || Array.isArray(state)) {
+        throw new Error('Learner state must be an object');
+      }
+      const serialized = JSON.stringify(state);
+      if (typeof serialized !== 'string') throw new Error('Learner state cannot be serialized');
+      return { code, state: JSON.parse(serialized), key: key(code) };
+    });
+    const snapshots = prepared.map((item) => ({
+      key: item.key,
+      raw: storage.getItem(item.key)
+    }));
+    try {
+      for (const item of prepared) write(item.code, item.state, storage);
+    } catch (error) {
+      const rollbackErrors = [];
+      for (let i = snapshots.length - 1; i >= 0; i--) {
+        const snapshot = snapshots[i];
+        try {
+          if (snapshot.raw === null) {
+            if (typeof storage.removeItem !== 'function') {
+              throw new Error('Storage cannot remove a newly created progress record');
+            }
+            storage.removeItem(snapshot.key);
+          } else {
+            storage.setItem(snapshot.key, snapshot.raw);
+          }
+        } catch (rollbackError) {
+          rollbackErrors.push(rollbackError);
+        }
+      }
+      if (rollbackErrors.length) {
+        try { error.rollbackErrors = rollbackErrors; } catch (_) {}
+      }
+      throw error;
+    }
+    return { restored: prepared.length, languages: prepared.map((item) => item.code) };
+  }
+
   root.LUGHAT_LEARNER_STORE = Object.freeze({
     version: VERSION,
     key,
     read,
     write,
+    restoreMany,
     migrate
   });
 })(window);
