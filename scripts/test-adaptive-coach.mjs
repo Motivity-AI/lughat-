@@ -18,7 +18,7 @@ assert.equal(plan.sessionSize,1,'weak-vocabulary sessions must be short and boun
 const mistakePlan=analyze({today:100,lessons,state:{mistakes:Array.from({length:10},(_,id)=>({id})),srs:{}}});
 assert.equal(mistakePlan.kind,'mistakes');
 assert.equal(mistakePlan.sessionSize,6,'mistake sessions must cap the first practice block at six');
-const duePlan=analyze({today:100,lessons:[{id:'done'}],state:{done:['done'],srs:Object.fromEntries(Array.from({length:12},(_,i)=>['word'+i,{due:100+i,stats:{attempts:1,correct:1}}]))}});
+const duePlan=analyze({today:100,lessons:[{id:'done'}],state:{done:['done'],srs:Object.fromEntries(Array.from({length:12},(_,i)=>['word'+i,{due:99-i,stats:{attempts:1,correct:1}}]))}});
 assert.equal(duePlan.kind,'srs');
 assert.equal(duePlan.sessionSize,8,'due-review sessions must cap the first block at eight');
 const completePlan=analyze({today:100,lessons:[{id:'done'}],state:{done:['done']}});
