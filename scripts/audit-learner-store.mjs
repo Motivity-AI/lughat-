@@ -98,6 +98,50 @@ assert.equal(rejectedLegacy.state, null);
 assert.equal(rejectedLegacy.migrated, false);
 assert.equal(store.read('fr', malformedLegacy), null);
 
+// Multi-language restore is atomic: a failed later write rolls back prior writes.
+const atomicKeyEn = store.key('en');
+const atomicKeyFr = store.key('fr');
+const atomicKeyDe = store.key('de');
+const atomicValues = new Map([
+  [atomicKeyEn, JSON.stringify({ previous: 'english' })],
+  [atomicKeyFr, JSON.stringify({ previous: 'french' })]
+]);
+let atomicWrites = 0;
+const atomicStorage = {
+  getItem(key) { return atomicValues.has(key) ? atomicValues.get(key) : null; },
+  setItem(key, value) {
+    atomicWrites++;
+    if (atomicWrites === 2) throw new Error('simulated quota failure');
+    atomicValues.set(key, String(value));
+  },
+  removeItem(key) { atomicValues.delete(key); }
+};
+assert.throws(() => store.restoreMany([
+  ['en', { xp: 10, done: ['a1-01'] }],
+  ['fr', { xp: 20, done: ['fr-a1-01'] }],
+  ['de', { xp: 30, done: ['de-a1-01'] }]
+], atomicStorage), /simulated quota failure/);
+assert.equal(atomicValues.get(atomicKeyEn), JSON.stringify({ previous: 'english' }));
+assert.equal(atomicValues.get(atomicKeyFr), JSON.stringify({ previous: 'french' }));
+assert.equal(atomicValues.has(atomicKeyDe), false);
+
+// All entries are validated before the first storage write; duplicates are rejected.
+const untouched = memoryStorage();
+assert.throws(() => store.restoreMany([
+  ['en', { xp: 1 }],
+  ['EN', { xp: 2 }]
+], untouched), /Duplicate language/);
+assert.equal(untouched.inspect(atomicKeyEn), undefined);
+assert.deepEqual(
+  JSON.parse(JSON.stringify(store.restoreMany([
+    ['en', { xp: 55, done: ['a1-01'] }],
+    ['fr', { xp: 75, done: ['fr-a1-01'] }]
+  ], untouched))),
+  { restored: 2, languages: ['en', 'fr'] }
+);
+assert.equal(store.read('en', untouched).xp, 55);
+assert.equal(store.read('fr', untouched).xp, 75);
+
 // Storage failures are surfaced by writes and safely contained by reads.
 const blockedStorage = {
   getItem() { throw new Error('blocked'); },

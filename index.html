@@ -2049,7 +2049,7 @@ document.addEventListener('change',e=>{
         if(isMultiBackup){
           const entries=Object.entries(payload.states);
           const store=window.LUGHAT_LEARNER_STORE;
-          if(!entries.length||!store||typeof store.write!=='function'||typeof store.key!=='function')throw new Error('empty or unsupported multi-language backup');
+          if(!entries.length||!store||typeof store.restoreMany!=='function')throw new Error('empty or unsupported multi-language backup');
           for(const [code,state] of entries){
             if(!/^[a-z]{2,3}$/.test(code)||!state||typeof state!=='object'||Array.isArray(state)||
               !Number.isFinite(Number(state.xp))||!Array.isArray(state.done)||
@@ -2071,13 +2071,7 @@ document.addEventListener('change',e=>{
             'الدروس المسجلة: '+totalLessons+'\\n\\n' +
             'سيتم استبدال تقدم هذه اللغات بالتقدم الموجود في الملف. يُنصح بحفظ نسخة من تقدمك الحالي أولاً.\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
-          const snapshots=entries.map(([code])=>{const key=store.key(code);return {key,raw:localStorage.getItem(key)}});
-          try{
-            for(const [code,state] of entries)store.write(code,state);
-          }catch(writeError){
-            for(const item of snapshots){if(item.raw===null)localStorage.removeItem(item.key);else localStorage.setItem(item.key,item.raw)}
-            throw writeError;
-          }
+          store.restoreMany(entries,localStorage);
           if(payload.states[ACTIVE_LANGUAGE]){
             S=sanitize(payload.states[ACTIVE_LANGUAGE]);save();
           }

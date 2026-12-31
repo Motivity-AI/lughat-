@@ -28,8 +28,10 @@ assert.ok(html.includes('printer.printWebView()'),'Certificate printing must use
 assert.ok((await stat('www/native-speech.js')).isFile(),'Native speech plugin bundle must be included.');
 assert.ok(html.includes("e.target.id==='imp'"),'Learner backup import control must remain available.');
 assert.ok(html.includes('f.size>10*1024*1024'),'Multi-language learner backups up to 10 MB must be importable.');
-assert.ok(html.includes('const snapshots=entries.map'),'Multi-language restore must snapshot existing learner states before writing.');
-assert.ok(html.includes('catch(writeError)'),'Multi-language restore must roll back previous learner states after a failed write.');
+assert.ok(html.includes('store.restoreMany(entries,localStorage)'),'Multi-language restore must use the transactional learner store.');
+const learnerStore=await readFile('www/learner-store.js','utf8');
+assert.ok(learnerStore.includes('const snapshots = prepared.map'),'Transactional restore must snapshot every existing learner state before writing.');
+assert.ok(learnerStore.includes('for (let i = snapshots.length - 1; i >= 0; i--)'),'Transactional restore must roll back touched learner states after a failed write.');
 assert.ok(html.includes('readAsText(f)'),'Learner backup JSON file reader must remain available.');
 assert.ok(html.includes('LUGHAT_LEARNER_STORE'),'Per-language learner storage must remain available.');
 let count=0;
