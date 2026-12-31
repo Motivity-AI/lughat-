@@ -194,3 +194,5 @@ jobs:
         run: node scripts/test-conversation-coach.mjs
       - name: Test Conversation Lab session continuity
         run: node scripts/test-conversation-session.mjs
+      - name: Test Conversation Lab session debrief
+        run: node scripts/test-conversation-review.mjs
