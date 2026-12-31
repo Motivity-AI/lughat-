@@ -2059,7 +2059,18 @@ document.addEventListener('change',e=>{
               throw new Error('invalid language backup: '+code);
             }
           }
-          if(!confirm('سيتم استعادة تقدم جميع اللغات الموجودة في النسخة الاحتياطية. هل تريد المتابعة؟'))return;
+          const totalXp=entries.reduce((sum,[,state])=>sum+Math.max(0,Number(state.xp)||0),0);
+          const totalLessons=entries.reduce((sum,[,state])=>sum+(Array.isArray(state.done)?state.done.length:0),0);
+          const backupDate=payload.exportedAt&&Number.isFinite(Date.parse(payload.exportedAt))
+            ?new Date(payload.exportedAt).toLocaleString():'تاريخ غير محدد';
+          const languageNames=entries.map(([code])=>code.toUpperCase()).join('، ');
+          const preview='معاينة النسخة الاحتياطية\\n' +
+            'تاريخ الحفظ: '+backupDate+'\\n' +
+            'اللغات: '+languageNames+'\\n' +
+            'إجمالي النقاط: '+totalXp.toLocaleString()+' XP\\n' +
+            'الدروس المسجلة: '+totalLessons+'\\n\\n' +
+            'سيتم استبدال تقدم هذه اللغات بالتقدم الموجود في الملف. يُنصح بحفظ نسخة من تقدمك الحالي أولاً.\\nهل تريد المتابعة؟';
+          if(!confirm(preview))return;
           const snapshots=entries.map(([code])=>{const key=store.key(code);return {key,raw:localStorage.getItem(key)}});
           try{
             for(const [code,state] of entries)store.write(code,state);
@@ -2080,7 +2091,14 @@ document.addEventListener('change',e=>{
             (incoming.srs!==undefined&&(!incoming.srs||typeof incoming.srs!=='object'||Array.isArray(incoming.srs)))){
             throw new Error('invalid backup structure');
           }
-          if(!confirm('سيتم استبدال تقدم هذه اللغة بالتقدم الموجود في النسخة الاحتياطية. هل تريد المتابعة؟'))return;
+          const backupDate=payload&&payload.exportedAt&&Number.isFinite(Date.parse(payload.exportedAt))
+            ?new Date(payload.exportedAt).toLocaleString():'تاريخ غير محدد';
+          const preview='معاينة النسخة الاحتياطية\\n' +
+            'تاريخ الحفظ: '+backupDate+'\\n' +
+            'النقاط: '+Math.max(0,Number(incoming.xp)||0).toLocaleString()+' XP\\n' +
+            'الدروس المسجلة: '+incoming.done.length+'\\n\\n' +
+            'سيتم استبدال تقدم هذه اللغة الحالي. احفظ نسخة من تقدمك الحالي إذا أردت الاحتفاظ به.\\nهل تريد المتابعة؟';
+          if(!confirm(preview))return;
           const restored=sanitize(incoming);
           S=restored;save();msg='تم استيراد تقدم هذه اللغة والتحقق من سلامة البيانات بنجاح.';
         }
