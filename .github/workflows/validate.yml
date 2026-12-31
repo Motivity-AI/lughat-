@@ -188,3 +188,5 @@ jobs:
         run: node scripts/test-adaptive-trends.mjs
       - name: Test rolling weekly adaptive practice goal
         run: node scripts/test-adaptive-weekly.mjs
+      - name: Test weekly goal-aware adaptive session recommendation
+        run: node scripts/test-adaptive-session-plan.mjs
