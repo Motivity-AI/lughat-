@@ -93,9 +93,9 @@ assert.equal(JSON.stringify(preferred.state), JSON.stringify(currentState));
 
 // Malformed legacy data is ignored without writing a new progress record.
 const malformedLegacy = memoryStorage({ [legacyKey]: 'null' });
-assert.deepEqual(store.migrate('fr', legacyKey, malformedLegacy), {
-  state: null, migrated: false
-});
+const rejectedLegacy = store.migrate('fr', legacyKey, malformedLegacy);
+assert.equal(rejectedLegacy.state, null);
+assert.equal(rejectedLegacy.migrated, false);
 assert.equal(store.read('fr', malformedLegacy), null);
 
 // Storage failures are surfaced by writes and safely contained by reads.
