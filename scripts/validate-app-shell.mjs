@@ -83,12 +83,16 @@ assert.match(html, /<script src="adaptive-session-plan\.js"><\/script>/, 'Goal-a
 assert.match(html, /<script src="conversation-coach\.js"><\/script>/, 'Contextual Conversation Lab coach must be loaded');
 assert.match(html, /<script src="conversation-session\.js"><\/script>/, 'Session continuity module must be loaded');
 assert.match(html, /<script src="conversation-review\.js"><\/script>/, 'Conversation debrief module must be loaded');
+assert.match(html, /<script src="conversation-mode\.js"><\/script>/, 'Conversation roleplay module must be loaded');
+assert.match(html, /data-a="conversationPersona"/, 'Conversation persona selector must be available');
+assert.match(html, /data-a="conversationDifficulty"/, 'Conversation difficulty selector must be available');
+assert.match(html, /LUGHAT_CONVERSATION_MODE\.coachingNote/, 'Persona and difficulty must shape coaching');
 
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
 assert.match(sw, /const CACHE_NAME = 'lughat-app-v\d+';/, 'Cache version must be explicit');
-for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'adaptive-weekly.js', 'adaptive-session-plan.js', 'conversation-coach.js', 'conversation-session.js', 'conversation-review.js', 'manifest.webmanifest', 'icon.svg']) {
+for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'adaptive-weekly.js', 'adaptive-session-plan.js', 'conversation-coach.js', 'conversation-session.js', 'conversation-review.js', 'conversation-mode.js', 'manifest.webmanifest', 'icon.svg']) {
   assert.ok(cached.has(shared), `Offline shell is missing shared asset: ${shared}`);
 }
 for (const language of catalogue.languages.filter(item => item.status === 'available')) {
