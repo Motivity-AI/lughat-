@@ -196,3 +196,5 @@ jobs:
         run: node scripts/test-conversation-session.mjs
       - name: Test Conversation Lab session debrief
         run: node scripts/test-conversation-review.mjs
+      - name: Test Conversation Lab roleplay personas and difficulty
+        run: node scripts/test-conversation-mode.mjs
