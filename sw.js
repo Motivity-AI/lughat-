@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'lughat-app-v33';
+const CACHE_NAME = 'lughat-app-v34';
 const APP_SHELL = [
   './',
   './index.html',
@@ -62,6 +62,7 @@ const APP_SHELL = [
   './adaptive-weekly.js',
   './adaptive-session-plan.js',
   './conversation-coach.js',
+  './conversation-session.js',
   './manifest.webmanifest',
   './icon.svg',
   './icon-maskable.svg'
