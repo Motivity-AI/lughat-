@@ -3,10 +3,14 @@
 
   function transcriptTokens(value, code) {
     let tokens;
+    const source = String(value == null ? '' : value);
+    const prepared = String(code || '').toLowerCase() === 'ar'
+      ? source.replace(/[\u064B-\u065F\u0670]/g, '')
+      : source;
     if (root.LUGHAT_LOCALE_CORE && typeof root.LUGHAT_LOCALE_CORE.tokenize === 'function') {
-      tokens = root.LUGHAT_LOCALE_CORE.tokenize(value);
+      tokens = root.LUGHAT_LOCALE_CORE.tokenize(prepared);
     } else {
-      const input = String(value == null ? '' : value).toLocaleLowerCase().normalize('NFKC');
+      const input = prepared.toLocaleLowerCase().normalize('NFKC');
       try { tokens = input.replace(/[^\p{L}\p{N}'’\s]/gu, ' ').split(/\s+/).filter(Boolean); }
       catch (_) { tokens = input.replace(/[^a-z0-9'\s]/g, ' ').split(/\s+/).filter(Boolean); }
     }
@@ -109,6 +113,7 @@
     locale: browserEngine.locale,
     listVoices: browserEngine.listVoices,
     selectVoice: browserEngine.selectVoice,
-    createUtterance: browserEngine.createUtterance
+    createUtterance: browserEngine.createUtterance,
+    compareTranscript: browserEngine.compareTranscript
   });
 })(window);
