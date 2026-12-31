@@ -1,7 +1,10 @@
 (function () {
 'use strict';
-/* LUGHAT GLOBAL — Italiano C1. Advanced proficiency curriculum.
-   Not published until the complete C1 course and full language acceptance pass. */
+/*
+ * LUGHAT GLOBAL — Italiano C1
+ * Complete C1 course: 100 lessons, registered in languages.json and runtime validation.
+ * Advanced progression across discourse, pragmatics, argumentation and stylistic control.
+ */
 window.LESSONS_C1 = [];
 const L = (n, t, w, s, c) => ({
   id: 'it-c1-' + String(n).padStart(3, '0'), t, w, s, c
