@@ -198,3 +198,5 @@ jobs:
         run: node scripts/test-conversation-review.mjs
       - name: Test Conversation Lab roleplay personas and difficulty
         run: node scripts/test-conversation-mode.mjs
+      - name: Test adaptive Conversation Lab scenario paths
+        run: node scripts/test-conversation-flow.mjs
