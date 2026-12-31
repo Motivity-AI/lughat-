@@ -19,4 +19,13 @@ assert.equal(mode.difficulty('unknown').id,'balanced');
 assert.match(mode.coachingNote('manager','immersive'),/مدير عمل/);
 assert.match(mode.coachingNote('manager','immersive'),/دون خيارات جاهزة/);
 assert.match(mode.coachingNote('support','guided'),/موظف خدمة عملاء/);
+for (const language of ['en','es','it','fr','de','ru','tr','ar','sw']) {
+  for (const role of ['friend','receptionist','manager','support']) {
+    const voice=mode.dialogue(role,language);
+    assert.ok(voice.label.length>1, role+' label missing in '+language);
+    assert.ok(voice.opening.length>8, role+' opening missing in '+language);
+  }
+}
+assert.equal(mode.dialogue('manager','unknown').label,'Manager');
+assert.match(mode.dialogue('support','ar').opening,/مساعدتك/);
 console.log('Conversation roleplay modes: persona safety, difficulty modes and contextual coaching passed.');
