@@ -14,7 +14,8 @@
     "mobile:sync": "npm run mobile:prepare && cap sync && node scripts/patch-ios-permissions.mjs && capacitor-assets generate",
     "mobile:open:android": "cap open android",
     "mobile:open:ios": "cap open ios",
-    "mobile:assets": "capacitor-assets generate"
+    "mobile:assets": "capacitor-assets generate",
+    "test:learner-store": "node scripts/audit-learner-store.mjs"
   },
   "dependencies": {
     "@capacitor/android": "9.0.0",
