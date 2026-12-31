@@ -41,8 +41,8 @@ permissions:
 
 jobs:
   ios-simulator:
-    # Use GitHub's current standard macOS image to avoid a queue tied to a pinned image pool.
-    runs-on: macos-latest
+    # Pin the supported macOS 15 ARM64 image to use its explicit runner pool instead of the macos-latest alias.
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - name: Check out repository
