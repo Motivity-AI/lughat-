@@ -21,6 +21,7 @@ assert.equal(result.changePoints,50);
 assert.equal(result.trackedWords,2);
 assert.equal(api.latest(storage).attempts,3);
 assert.equal(api.history(storage).length,1);
+assert.equal(api.history(storage)[0].baselineAccuracy,50);
 assert.equal(api.finish(state,storage),null,'a completed session cannot be counted twice');
 api.begin([{type:'mcq',word:'x'}],state,storage);
 assert.equal(api.finish(state,storage),null,'sessions without tracked vocabulary have no invented score');
