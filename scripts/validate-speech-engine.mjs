@@ -98,10 +98,37 @@ assert.equal(noVoice.voice, null);
 
 assert.equal(engine.createUtterance('', 'es', null, 1), null);
 
+const repeatedWord = engine.compareTranscript('very very good', 'very good', 'en');
+assert.equal(repeatedWord.score, 67, 'one recognized token must not satisfy two repeated target words');
+assert.deepEqual(Array.from(repeatedWord.miss), ['very']);
+assert.equal(repeatedWord.matched, 2);
+assert.equal(repeatedWord.total, 3);
+
+const insertedWords = engine.compareTranscript('I like green apples', 'I really like green apples', 'en');
+assert.equal(insertedWords.score, 100, 'inserted speech tokens must not shift later word alignment');
+assert.equal(insertedWords.miss.length, 0);
+
+const fuzzyWord = engine.compareTranscript('I like apples', 'I like appls', 'en');
+assert.equal(fuzzyWord.score, 100, 'one-edit recognition variation remains tolerant');
+
+const reorderedWords = engine.compareTranscript('I really like apples', 'I apples really like', 'en');
+assert.ok(reorderedWords.score < 100, 'word order must be respected during transcript alignment');
+
+const emptyTarget = engine.compareTranscript('   ', 'hello', 'en');
+assert.equal(emptyTarget.score, 0);
+assert.equal(emptyTarget.ok, false);
+assert.equal(emptyTarget.total, 0);
+
+const arabicDiacritics = engine.compareTranscript('مَرْحَبًا بِكَ', 'مرحبا بك', 'ar');
+assert.equal(arabicDiacritics.score, 100, 'Arabic diacritics should not create false transcript mismatches');
+
+
 const browserEngine = window.LUGHAT_SPEECH_ENGINE;
 assert.equal(typeof browserEngine.selectVoice, 'function', 'browser facade must expose selectVoice');
 assert.equal(typeof browserEngine.listVoices, 'function', 'browser facade must expose listVoices');
 assert.equal(typeof browserEngine.createUtterance, 'function', 'browser facade must expose createUtterance');
+assert.equal(typeof browserEngine.compareTranscript, 'function', 'browser facade must expose transcript alignment');
+assert.equal(browserEngine.compareTranscript('very very good', 'very good', 'en').score, 67, 'browser facade must use one-to-one matching');
 assert.equal(typeof browserEngine.create, 'function', 'factory API must remain available');
 
 
