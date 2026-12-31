@@ -176,3 +176,5 @@ jobs:
         run: node scripts/audit-curriculum.mjs
       - name: Audit repetition across every published language and level
         run: node scripts/audit-published-curricula.mjs
+      - name: Test learner progress storage integrity and migration
+        run: npm run test:learner-store
