@@ -52,6 +52,7 @@ function loadExpected(file, level) {
 }
 
 let count = 0;
+let ambiguousPairsSkipped = 0;
 for (const language of published) {
   for (const level of levels) {
     if (!language.levels.includes(level)) continue;
@@ -71,6 +72,9 @@ for (const language of published) {
     assert.ok(Array.isArray(actual), language.code + ' ' + level + ' must load an array');
     assert.equal(actual.length, 100, language.code + ' ' + level + ' must contain 100 lessons');
     const normalized = normalizeSentencePairs(actual, language.sentencePairOrder);
+    for (let lessonIndex = 0; lessonIndex < actual.length; lessonIndex++) {
+      ambiguousPairsSkipped += actual[lessonIndex].s.length - normalized[lessonIndex].s.length;
+    }
     for (const lesson of normalized) {
       assert.ok(Array.isArray(lesson.s) && lesson.s.length >= 3,
         language.code + ' ' + level + ' must retain sentence practice');
@@ -100,4 +104,4 @@ for (const language of published) {
 }
 
 console.log('PASS — ' + count + ' published language-level bundles loaded sequentially with isolated lesson IDs and restored globals (' +
-  published.map(item => item.code).join(', ') + ').');
+  published.map(item => item.code).join(', ') + '). Ambiguous bilingual examples safely excluded: ' + ambiguousPairsSkipped + '.');
