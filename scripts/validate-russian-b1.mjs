@@ -16,6 +16,17 @@ for(const [i,lesson] of lessons.entries()){
  for(const q of lesson.c){assert.ok(q[0]&&q[0].trim());assert.equal(q[1].length,3);assert.equal(new Set(q[1].map(x=>x.normalize('NFKC').trim().toLocaleLowerCase('ru-RU'))).size,3);assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());}
 }
 
+const negotiationLesson = lessons.find(item => item.id === "ru-b1-003");
+assert.ok(negotiationLesson, "Russian B1 negotiation lesson must exist");
+assert.ok(
+ negotiationLesson.s.some(pair => pair[0] === "يمكننا التنازل عن هذا الشرط." && pair[1] === "Мы можем пойти на уступку по этому пункту."),
+ "B1 negotiation example must use a natural Russian collocation while preserving the Arabic meaning"
+);
+assert.ok(
+ !negotiationLesson.s.some(pair => pair[1] === "Мы можем уступить в этом условии."),
+ "B1 negotiation example must not regress to the unnatural collocation"
+);
+
 const reviewedExamples = [
   ["ru-b1-042", "В чрезвычайной ситуации мне нужно действовать быстро."],
   ["ru-b1-044", "Мне нужно расставить приоритеты, чтобы выполнить эту задачу."],
