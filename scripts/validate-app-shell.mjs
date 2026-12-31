@@ -82,7 +82,7 @@ const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
 assert.match(sw, /const CACHE_NAME = 'lughat-app-v\d+';/, 'Cache version must be explicit');
-for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'manifest.webmanifest', 'icon.svg']) {
+for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'manifest.webmanifest', 'icon.svg']) {
   assert.ok(cached.has(shared), `Offline shell is missing shared asset: ${shared}`);
 }
 for (const language of catalogue.languages.filter(item => item.status === 'available')) {
