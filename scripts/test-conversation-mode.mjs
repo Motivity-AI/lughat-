@@ -19,6 +19,15 @@ assert.equal(mode.difficulty('unknown').id,'balanced');
 assert.match(mode.coachingNote('manager','immersive'),/مدير عمل/);
 assert.match(mode.coachingNote('manager','immersive'),/دون خيارات جاهزة/);
 assert.match(mode.coachingNote('support','guided'),/موظف خدمة عملاء/);
+for (const role of ['friend','receptionist','manager','support']) {
+  const task=mode.mission(role,'balanced');
+  assert.ok(task.title.length>4, role+' mission title missing');
+  assert.ok(task.text.length>30, role+' mission detail missing');
+  assert.ok(task.approach.length>10, role+' approach missing');
+}
+assert.match(mode.mission('manager','immersive').approach,/دون خيارات جاهزة/);
+assert.match(mode.mission('friend','guided').approach,/استعن بالتلميح/);
+assert.equal(Object.isFrozen(mode.mission('support','balanced')),true);
 for (const language of ['en','es','it','fr','de','ru','tr','ar','sw']) {
   for (const role of ['friend','receptionist','manager','support']) {
     const voice=mode.dialogue(role,language);
