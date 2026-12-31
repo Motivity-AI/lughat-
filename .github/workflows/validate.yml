@@ -182,3 +182,5 @@ jobs:
         run: npm run test:backup-integrity
       - name: Test adaptive learner coaching priorities and evidence
         run: node scripts/test-adaptive-coach.mjs
+      - name: Test adaptive session outcome measurement
+        run: node scripts/test-adaptive-outcomes.mjs
