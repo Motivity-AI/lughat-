@@ -31,6 +31,30 @@ assert.equal(engine.selectVoice('es').lang, 'es-ES', 'Spanish (Spain) is the def
 assert.equal(engine.selectVoice('es', 'Spanish Mexico').lang, 'es-MX', 'a saved Spanish voice remains selectable');
 assert.equal(engine.selectVoice('es', 'English Voice').lang, 'es-ES', 'a saved voice from another language is rejected');
 
+// Prefer an explicitly high-quality voice within the requested native locale,
+// while keeping every voice restricted to the learner's language.
+const qualityVoices = [
+  { name: 'Spanish Basic', lang: 'es-ES', localService: true },
+  { name: 'Spanish Natural Neural', lang: 'es-ES', localService: false },
+  { name: 'Spanish Mexico Natural', lang: 'es-MX', localService: true },
+  { name: 'English Natural', lang: 'en-US', localService: true }
+];
+const qualityEngine = window.LUGHAT_SPEECH_ENGINE.create({
+  localeFor: code => ({ es: 'es-ES', it: 'it-IT' })[code] || 'en-US',
+  voicesFor: () => qualityVoices,
+  Utterance: MockUtterance
+});
+assert.deepEqual(Array.from(qualityEngine.listVoices('es'), voice => voice.name),
+  ['Spanish Natural Neural', 'Spanish Basic', 'Spanish Mexico Natural'],
+  'same-locale natural voices should rank first, with regional variants available after them');
+assert.equal(qualityEngine.selectVoice('es').name, 'Spanish Natural Neural',
+  'automatic selection should prefer the highest-quality voice for the requested language');
+assert.equal(qualityEngine.selectVoice('es', 'Spanish Basic').name, 'Spanish Basic',
+  'a learner-selected voice must remain respected');
+assert.equal(qualityEngine.listVoices('it').length, 0,
+  'voice discovery must never borrow a voice from another language');
+
+
 const spanish = engine.createUtterance('El perro corre.', 'es', engine.selectVoice('es'), 0.68);
 assert.equal(spanish.lang, 'es-ES');
 assert.equal(spanish.voice.lang, 'es-ES');
