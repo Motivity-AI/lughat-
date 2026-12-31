@@ -2047,7 +2047,7 @@ document.addEventListener('change',e=>{
       try{
         const payload=JSON.parse(String(r.result||''));
         const isLughatEnvelope=payload&&payload.app==='LUGHAT_GLOBAL';
-        let backupLegacy=false;
+        let backupLegacy=!isLughatEnvelope;
         if(isLughatEnvelope){
           const integrity=await window.LUGHAT_BACKUP_INTEGRITY.verify(payload);
           if(!integrity.valid)throw new Error('backup integrity check failed');
@@ -2079,6 +2079,7 @@ document.addEventListener('change',e=>{
           const languageNames=entries.map(([code])=>code.toUpperCase()).join('، ');
           const preview='معاينة النسخة الاحتياطية\\n' +
             'تاريخ الحفظ: '+backupDate+'\\n' +
+            'سلامة الملف: '+(backupLegacy?'نسخة قديمة بلا بصمة تحقق':'بصمة SHA-256 سليمة')+'\\n' +
             'اللغات: '+languageNames+'\\n' +
             'إجمالي النقاط: '+totalXp.toLocaleString()+' XP\\n' +
             'الدروس المسجلة: '+totalLessons+'\\n\\n' +
@@ -2107,6 +2108,7 @@ document.addEventListener('change',e=>{
             (Array.isArray(S.done)&&incoming.done.length<S.done.length);
           const preview='معاينة النسخة الاحتياطية\\n' +
             'تاريخ الحفظ: '+backupDate+'\\n' +
+            'سلامة الملف: '+(backupLegacy?'نسخة قديمة بلا بصمة تحقق':'بصمة SHA-256 سليمة')+'\\n' +
             'النقاط: '+Math.max(0,Number(incoming.xp)||0).toLocaleString()+' XP\\n' +
             'الدروس المسجلة: '+incoming.done.length+'\\n\\n' +
             'سيتم استبدال تقدم هذه اللغة الحالي. احفظ نسخة من تقدمك الحالي إذا أردت الاحتفاظ به.' +
