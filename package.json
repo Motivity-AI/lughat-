@@ -15,7 +15,8 @@
     "mobile:open:android": "cap open android",
     "mobile:open:ios": "cap open ios",
     "mobile:assets": "capacitor-assets generate",
-    "test:learner-store": "node scripts/audit-learner-store.mjs"
+    "test:learner-store": "node scripts/audit-learner-store.mjs",
+    "test:backup-integrity": "node scripts/test-backup-integrity.mjs"
   },
   "dependencies": {
     "@capacitor/android": "9.0.0",

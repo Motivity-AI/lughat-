@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const output=path.join(root,'www');
 const readJson=async file=>JSON.parse(await readFile(path.join(root,file),'utf8'));
-const required=['index.html','styles.css','verify.html','manifest.webmanifest','sw.js','icon.svg','languages.json','course-registry.js','course-session.js','learner-store.js','locale-core.js','language-runtime.js','placement-engine.js','speech-engine.js','certificates/registry.json'];
+const required=['index.html','styles.css','verify.html','manifest.webmanifest','sw.js','icon.svg','languages.json','course-registry.js','course-session.js','learner-store.js','backup-integrity.js','locale-core.js','language-runtime.js','placement-engine.js','speech-engine.js','certificates/registry.json'];
 const catalogue=await readJson('languages.json');
 if(!Array.isArray(catalogue.languages)||!catalogue.languages.length)throw new Error('languages.json has no language catalogue');
 for(const language of catalogue.languages){

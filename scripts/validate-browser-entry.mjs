@@ -113,7 +113,7 @@ assert.match(sw, /const CACHE_NAME = 'lughat-app-v\d+';/, 'service worker cache 
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(item => item[1]));
-for (const file of ['index.html', 'languages.json', 'manifest.webmanifest', 'icon.svg', 'speech-engine.js', 'course-registry.js', 'learner-store.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js']) {
+for (const file of ['index.html', 'languages.json', 'manifest.webmanifest', 'icon.svg', 'speech-engine.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js']) {
   assert.ok(cached.has(file), 'service worker app shell missing ' + file);
   assert.ok(fs.existsSync(path.join(root, file)), 'app shell asset does not exist: ' + file);
 }
