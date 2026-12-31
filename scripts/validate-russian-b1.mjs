@@ -69,5 +69,33 @@ for (const [id, expected] of reviewedExamples) {
 }
 
 
+
+const contextualQualityLessons = lessons.filter(item => {
+ const number = Number(item.id.slice(-3));
+ return number >= 41 && number <= 60;
+});
+assert.equal(contextualQualityLessons.length, 20, "The reviewed B1 block must contain 20 lessons");
+for (const lesson of contextualQualityLessons) {
+ for (const pair of lesson.s) {
+  assert.ok(/^[А-ЯЁ]/u.test(pair[1]), lesson.id + ": Russian examples must begin with a capital letter");
+  assert.ok(!/(?:помогает улучшить результат|может помочь решить проблему|Я проверяю [а-яё ]+ перед принятием решения|Важно понимать [а-яё ]+ в этом контексте|Я всегда сохраняю копию [а-яё ]+|Я уточню [а-яё ]+ в следующем отчёте)/u.test(pair[1]), lesson.id + ": templated or grammatically incomplete example must not return");
+ }
+}
+const contextualRegressionExamples = [
+ ["ru-b1-041", "Перед тем как поставить подпись, я проверяю все условия договора."],
+ ["ru-b1-043", "Развитая инфраструктура облегчает доступ к школам и больницам."],
+ ["ru-b1-047", "Инфляция влияет на покупательную способность семей."],
+ ["ru-b1-049", "Перед поездкой я проверяю продолжительность пересадки."],
+ ["ru-b1-052", "Работодатель объяснил кандидату условия труда."],
+ ["ru-b1-055", "Если темп речи слишком быстрый, слушателю трудно распознать отдельные слова."],
+ ["ru-b1-057", "Обоснованный вывод должен опираться на достоверные доказательства."],
+ ["ru-b1-059", "Несмотря на задержку, поезд прибыл почти вовремя."],
+ ["ru-b1-060", "В конце доклада я обобщаю основные выводы."]
+];
+for (const [id, expected] of contextualRegressionExamples) {
+ const lesson = lessons.find(item => item.id === id);
+ assert.ok(lesson && lesson.s.some(pair => pair[1] === expected), id + ": reviewed contextual example must remain");
+}
+
 console.log('PASS — Russian B1 batch: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained questions.');
 console.log('DRAFT — This is a 100/100 lesson foundation batch; native-speaker review and runtime integration remain required.');
