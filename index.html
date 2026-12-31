@@ -2028,6 +2028,66 @@ const A={
   }
 };
 
+/* Accessible language picker for selective backup restoration. */
+function chooseBackupRestoreScope(entries){
+  return new Promise(resolve=>{
+    const overlay=document.createElement('div');
+    overlay.className='restore-picker-backdrop';
+    overlay.setAttribute('role','presentation');
+    const dialog=document.createElement('section');
+    dialog.className='restore-picker';
+    dialog.setAttribute('role','dialog');
+    dialog.setAttribute('aria-modal','true');
+    dialog.setAttribute('aria-labelledby','restore-picker-title');
+    const title=document.createElement('h2');
+    title.id='restore-picker-title';
+    title.textContent='ماذا تريد استعادته؟';
+    const intro=document.createElement('p');
+    intro.textContent='اختر لغة واحدة فقط للحفاظ على تقدم بقية اللغات، أو استعد جميع اللغات.';
+    const grid=document.createElement('div');
+    grid.className='restore-picker-grid';
+    let settled=false;
+    const finish=value=>{
+      if(settled)return;
+      settled=true;
+      document.removeEventListener('keydown',onKey);
+      overlay.remove();
+      resolve(value);
+    };
+    const onKey=e=>{if(e.key==='Escape'){e.preventDefault();finish(null)}};
+    const addChoice=(label,value,detail)=>{
+      const button=document.createElement('button');
+      button.type='button';
+      button.className='restore-picker-option';
+      button.dataset.restoreScope=value;
+      const name=document.createElement('strong');name.textContent=label;
+      const hint=document.createElement('small');hint.textContent=detail;
+      button.append(name,hint);
+      button.addEventListener('click',()=>finish(value));
+      grid.appendChild(button);
+    };
+    entries.forEach(([code,state])=>{
+      const lessons=Array.isArray(state.done)?state.done.length:0;
+      const xp=Math.max(0,Number(state.xp)||0);
+      addChoice(code.toUpperCase(),code,lessons+' درس · '+xp.toLocaleString()+' XP');
+    });
+    const all=document.createElement('button');
+    all.type='button';all.className='restore-picker-all';
+    all.textContent='استعادة جميع اللغات ('+entries.length+')';
+    all.addEventListener('click',()=>finish('all'));
+    const cancel=document.createElement('button');
+    cancel.type='button';cancel.className='restore-picker-cancel';
+    cancel.textContent='إلغاء';
+    cancel.addEventListener('click',()=>finish(null));
+    dialog.append(title,intro,grid,all,cancel);
+    overlay.appendChild(dialog);
+    overlay.addEventListener('click',e=>{if(e.target===overlay)finish(null)});
+    document.body.appendChild(overlay);
+    document.addEventListener('keydown',onKey);
+    grid.querySelector('button')?.focus();
+  });
+}
+
 /* ============================================================
    الأحداث
    ============================================================ */
@@ -2071,8 +2131,7 @@ document.addEventListener('change',e=>{
           }
           let restoreScope='all';
           if(entries.length>1){
-            const available=entries.map(([code])=>code.toUpperCase()).join('، ');
-            const requested=window.prompt('استعادة انتقائية للغات\\nاللغات الموجودة: '+available+'\\nاكتب رمز لغة واحدة لاستعادتها فقط، أو ALL لاستعادة جميع اللغات.\\nلن تتغير اللغات الأخرى.', 'ALL');
+            const requested=await chooseBackupRestoreScope(entries);
             if(requested===null)return;
             const choice=requested.trim().toLowerCase();
             if(choice!=='all'){
