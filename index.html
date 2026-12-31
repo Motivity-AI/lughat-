@@ -871,11 +871,13 @@ function adaptiveCoachCard(){
   const accuracy=plan.accuracy===null?'لا توجد بيانات كافية':plan.accuracy+'%';
   const focusLine=focus?'<p class="adaptive-focus" style="margin:0 0 12px;color:var(--mute);font-size:12px">🎯 كلمة تحتاج اهتماماً: <b dir="auto">'+esc(focus.word)+'</b>'+(focus.ar?' · '+esc(focus.ar):'')+' · دقة الاسترجاع '+Math.round(focus.accuracy*100)+'%</p>':'';
   const action=plan.kind==='mistakes'?'راجع نقاط التعثر ←':plan.kind==='weak'?'درّب المفردات الأضعف ←':plan.kind==='srs'?'ابدأ مراجعة المفردات ←':plan.kind==='complete'?'افتح مركز المراجعة ←':'ابدأ الدرس التالي ←';
+  const sessionLine=plan.sessionSize?'جلسة مركزة · '+plan.sessionSize+' تدريبات قصيرة':'مسار درس كامل';
   return '<section class="card adaptive-coach-card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
     '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>تحليل محلي لتقدمك</small></div>'+
     '<h3 style="margin:8px 0">'+esc(plan.title)+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+esc(plan.detail)+'</p>'+
     focusLine+
     '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء: '+plan.mistakeCount+'</span><span class="mini">🧠 مراجعات مستحقة: '+plan.dueCount+'</span><span class="mini">🎯 دقة المفردات: '+accuracy+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
+    '<p class="adaptive-session-size" style="font-size:12px;color:var(--pri);font-weight:700;margin:0 0 10px">⏱ '+sessionLine+'</p>'+
     '<button class="go" data-a="adaptiveStart" data-v="'+plan.kind+'">'+action+'</button>'+
     '<p style="font-size:10px;color:var(--mute);margin:9px 0 0">تُحسب الدقة من محاولات المفردات المسجلة فقط، ولا تمثل تقييماً عاماً لمستواك.</p>'+
     '</section>';
@@ -1799,17 +1801,17 @@ const A={
   start(v){const L=ALL.find(l=>l.id===v);if(L)begin(L,buildSteps(L))},
   adaptiveStart(v){
     const kind=v||'';
+    const plan=window.LUGHAT_ADAPTIVE_COACH.analyze({state:S,lessons:ALL,today:today()});
     if(kind==='mistakes'&&S.mistakes.length){
-      const items=S.mistakes.slice(-12).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)}));
+      const items=S.mistakes.slice(-Math.max(1,plan.sessionSize||6)).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)}));
       begin({id:'adaptive-review-'+today(),t:'جلسة تثبيت مخصصة'},items);return;
     }
-    const plan=window.LUGHAT_ADAPTIVE_COACH.analyze({state:S,lessons:ALL,today:today()});
     if(kind==='weak'&&plan.weakItems.length){
-      begin({id:'adaptive-weak-'+today(),t:'تقوية المفردات الأضعف'},plan.weakItems.map(item=>vocabStep(item.word,item.ar)));return;
+      begin({id:'adaptive-weak-'+today(),t:'تقوية المفردات الأضعف'},plan.weakItems.slice(0,plan.sessionSize||5).map(item=>vocabStep(item.word,item.ar)));return;
     }
     const due=plan.dueItems;
     if((kind==='srs'||!kind)&&due.length){
-      begin({id:'adaptive-srs-'+today(),t:'مراجعة ذكية مخصصة'},due.map(item=>vocabStep(item.word,item.ar)));return;
+      begin({id:'adaptive-srs-'+today(),t:'مراجعة ذكية مخصصة'},due.slice(0,plan.sessionSize||8).map(item=>vocabStep(item.word,item.ar)));return;
     }
     if(plan.nextLesson){begin(plan.nextLesson,buildSteps(plan.nextLesson));return}
     view='srs';render();
