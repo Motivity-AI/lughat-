@@ -2061,6 +2061,11 @@ document.addEventListener('change',e=>{
           }
           const totalXp=entries.reduce((sum,[,state])=>sum+Math.max(0,Number(state.xp)||0),0);
           const totalLessons=entries.reduce((sum,[,state])=>sum+(Array.isArray(state.done)?state.done.length:0),0);
+          const storeConflicts=entries.filter(([code,incoming])=>{
+            const current=code===ACTIVE_LANGUAGE?S:store.read(code,localStorage);
+            return current && (Number(incoming.xp||0)<Number(current.xp||0) ||
+              (Array.isArray(current.done)&&incoming.done.length<current.done.length));
+          });
           const backupDate=payload.exportedAt&&Number.isFinite(Date.parse(payload.exportedAt))
             ?new Date(payload.exportedAt).toLocaleString():'تاريخ غير محدد';
           const languageNames=entries.map(([code])=>code.toUpperCase()).join('، ');
@@ -2069,7 +2074,9 @@ document.addEventListener('change',e=>{
             'اللغات: '+languageNames+'\\n' +
             'إجمالي النقاط: '+totalXp.toLocaleString()+' XP\\n' +
             'الدروس المسجلة: '+totalLessons+'\\n\\n' +
-            'سيتم استبدال تقدم هذه اللغات بالتقدم الموجود في الملف. يُنصح بحفظ نسخة من تقدمك الحالي أولاً.\\nهل تريد المتابعة؟';
+            'سيتم استبدال تقدم هذه اللغات بالتقدم الموجود في الملف. يُنصح بحفظ نسخة من تقدمك الحالي أولاً.' +
+            (storeConflicts.length?'\\n\\n⚠️ تنبيه: يبدو أن تقدمك الحالي أحدث أو أكثر تقدماً في: '+storeConflicts.map(([code])=>code.toUpperCase()).join('، ')+'. راجع هذا التعارض قبل الموافقة.':'') +
+            '\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
           store.restoreMany(entries,localStorage);
           if(payload.states[ACTIVE_LANGUAGE]){
@@ -2087,11 +2094,15 @@ document.addEventListener('change',e=>{
           }
           const backupDate=payload&&payload.exportedAt&&Number.isFinite(Date.parse(payload.exportedAt))
             ?new Date(payload.exportedAt).toLocaleString():'تاريخ غير محدد';
+          const singleConflict=Number(incoming.xp||0)<Number(S.xp||0) ||
+            (Array.isArray(S.done)&&incoming.done.length<S.done.length);
           const preview='معاينة النسخة الاحتياطية\\n' +
             'تاريخ الحفظ: '+backupDate+'\\n' +
             'النقاط: '+Math.max(0,Number(incoming.xp)||0).toLocaleString()+' XP\\n' +
             'الدروس المسجلة: '+incoming.done.length+'\\n\\n' +
-            'سيتم استبدال تقدم هذه اللغة الحالي. احفظ نسخة من تقدمك الحالي إذا أردت الاحتفاظ به.\\nهل تريد المتابعة؟';
+            'سيتم استبدال تقدم هذه اللغة الحالي. احفظ نسخة من تقدمك الحالي إذا أردت الاحتفاظ به.' +
+            (singleConflict?'\\n\\n⚠️ تنبيه: تقدمك الحالي يحتوي على نقاط أو دروس أكثر من النسخة المستوردة. قد يؤدي الاستبدال إلى فقدان تقدم أحدث.':'') +
+            '\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
           const restored=sanitize(incoming);
           S=restored;save();msg='تم استيراد تقدم هذه اللغة والتحقق من سلامة البيانات بنجاح.';
