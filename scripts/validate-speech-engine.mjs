@@ -40,7 +40,7 @@ const qualityVoices = [
   { name: 'English Natural', lang: 'en-US', localService: true }
 ];
 const qualityEngine = window.LUGHAT_SPEECH_ENGINE.create({
-  localeFor: code => code === 'es' ? 'es-ES' : 'en-US',
+  localeFor: code => ({ es: 'es-ES', it: 'it-IT' })[code] || 'en-US',
   voicesFor: () => qualityVoices,
   Utterance: MockUtterance
 });
