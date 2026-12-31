@@ -7,9 +7,9 @@
     Object.freeze({id:'support',icon:'🎧',label:'موظف خدمة عملاء',focus:'اللباقة وحل المشكلة',hint:'اشرح المشكلة بهدوء، واذكر ما تتوقعه من حل أو ما المعلومات التي تحتاجها.'})
   ]);
   const DIFFICULTIES=Object.freeze([
-    Object.freeze({id:'guided',icon:'🧭',label:'موجّه',description:'خيارات مساعدة مع كتابة ردك',showChoices:true}),
-    Object.freeze({id:'balanced',icon:'⚖️',label:'متوازن',description:'خيارات مساعدة متاحة، والكتابة الحرة مفتوحة',showChoices:true}),
-    Object.freeze({id:'immersive',icon:'🎙️',label:'انغماس كامل',description:'اكتب ردك بنفسك دون خيارات جاهزة',showChoices:false})
+    Object.freeze({id:'guided',icon:'🧭',label:'موجّه',description:'خيارات مساعدة مع كتابة ردك',showChoices:true,helper:'تلميح: ابدأ بتحية أو أجب عن السؤال مباشرة، ثم أضف تفصيلاً واحداً.'}),
+    Object.freeze({id:'balanced',icon:'⚖️',label:'متوازن',description:'خيارات مساعدة متاحة، والكتابة الحرة مفتوحة',showChoices:true,helper:''}),
+    Object.freeze({id:'immersive',icon:'🎙️',label:'انغماس كامل',description:'اكتب ردك بنفسك دون خيارات جاهزة',showChoices:false,helper:'تحدٍّ: كوّن ردك دون الاستعانة بخيارات جاهزة.'})
   ]);
   const persona=id=>PERSONAS.find(item=>item.id===id)||PERSONAS[0];
   const difficulty=id=>DIFFICULTIES.find(item=>item.id===id)||DIFFICULTIES[1];
