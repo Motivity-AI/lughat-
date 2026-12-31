@@ -2055,16 +2055,32 @@ document.addEventListener('change',e=>{
         }
         const isMultiBackup=isLughatEnvelope&&[1,2].includes(payload.backupVersion)&&payload.states&&typeof payload.states==='object'&&!Array.isArray(payload.states);
         if(isMultiBackup){
-          const entries=Object.entries(payload.states);
+          let entries=Object.entries(payload.states);
           const store=window.LUGHAT_LEARNER_STORE;
           if(!entries.length||!store||typeof store.restoreMany!=='function')throw new Error('empty or unsupported multi-language backup');
+          const seenBackupLanguages=new Set();
           for(const [code,state] of entries){
-            if(!/^[a-z]{2,3}$/.test(code)||!state||typeof state!=='object'||Array.isArray(state)||
+            if(!/^[a-z]{2,3}$/.test(code)||seenBackupLanguages.has(code)||!state||typeof state!=='object'||Array.isArray(state)||
               !Number.isFinite(Number(state.xp))||!Array.isArray(state.done)||
               !state.done.every(id=>typeof id==='string')||
               (state.mistakes!==undefined&&!Array.isArray(state.mistakes))||
               (state.srs!==undefined&&(!state.srs||typeof state.srs!=='object'||Array.isArray(state.srs)))){
               throw new Error('invalid language backup: '+code);
+            }
+            seenBackupLanguages.add(code);
+          }
+          let restoreScope='all';
+          if(entries.length>1){
+            const available=entries.map(([code])=>code.toUpperCase()).join('، ');
+            const requested=window.prompt('استعادة انتقائية للغات\\nاللغات الموجودة: '+available+'\\nاكتب رمز لغة واحدة لاستعادتها فقط، أو ALL لاستعادة جميع اللغات.\\nلن تتغير اللغات الأخرى.', 'ALL');
+            if(requested===null)return;
+            const choice=requested.trim().toLowerCase();
+            if(choice!=='all'){
+              if(!entries.some(([code])=>code===choice)){
+                msg='رمز اللغة غير موجود في هذه النسخة الاحتياطية. لم يتم تغيير أي تقدم.';render();e.target.value='';return;
+              }
+              entries=store.selectEntries(entries,choice);
+              restoreScope='single';
             }
           }
           const totalXp=entries.reduce((sum,[,state])=>sum+Math.max(0,Number(state.xp)||0),0);
@@ -2080,7 +2096,8 @@ document.addEventListener('change',e=>{
           const preview='معاينة النسخة الاحتياطية\\n' +
             'تاريخ الحفظ: '+backupDate+'\\n' +
             'سلامة الملف: '+(backupLegacy?'نسخة قديمة بلا بصمة تحقق':'بصمة SHA-256 سليمة')+'\\n' +
-            'اللغات: '+languageNames+'\\n' +
+            'نطاق الاستعادة: '+(restoreScope==='single'?'لغة واحدة':'جميع اللغات')+'\\n' +
+            'اللغة/اللغات: '+languageNames+'\\n' +
             'إجمالي النقاط: '+totalXp.toLocaleString()+' XP\\n' +
             'الدروس المسجلة: '+totalLessons+'\\n\\n' +
             'سيتم استبدال تقدم هذه اللغات بالتقدم الموجود في الملف. يُنصح بحفظ نسخة من تقدمك الحالي أولاً.' +
@@ -2089,10 +2106,10 @@ document.addEventListener('change',e=>{
             '\\nهل تريد المتابعة؟';
           if(!confirm(preview))return;
           store.restoreMany(entries,localStorage);
-          if(payload.states[ACTIVE_LANGUAGE]){
+          if(entries.some(([code])=>code===ACTIVE_LANGUAGE)&&payload.states[ACTIVE_LANGUAGE]){
             S=sanitize(payload.states[ACTIVE_LANGUAGE]);save();
           }
-          msg='تم استيراد تقدم '+entries.length+' لغة بنجاح، مع الحفاظ على بيانات كل لغة بصورة مستقلة.';
+          msg=restoreScope==='single'?'تمت استعادة تقدم اللغة المختارة فقط، وبقية اللغات لم تتغير.':'تم استيراد تقدم '+entries.length+' لغة بنجاح، مع الحفاظ على بيانات كل لغة بصورة مستقلة.';
         }else{
           const incoming=isLughatEnvelope&&[1,2].includes(payload.backupVersion)?payload.state:payload;
           if(!incoming||typeof incoming!=='object'||Array.isArray(incoming)||
