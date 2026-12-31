@@ -127,6 +127,8 @@ const browserEngine = window.LUGHAT_SPEECH_ENGINE;
 assert.equal(typeof browserEngine.selectVoice, 'function', 'browser facade must expose selectVoice');
 assert.equal(typeof browserEngine.listVoices, 'function', 'browser facade must expose listVoices');
 assert.equal(typeof browserEngine.createUtterance, 'function', 'browser facade must expose createUtterance');
+assert.equal(typeof browserEngine.compareTranscript, 'function', 'browser facade must expose transcript alignment');
+assert.equal(browserEngine.compareTranscript('very very good', 'very good', 'en').score, 67, 'browser facade must use one-to-one matching');
 assert.equal(typeof browserEngine.create, 'function', 'factory API must remain available');
 
 
