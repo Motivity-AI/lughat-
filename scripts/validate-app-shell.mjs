@@ -6,6 +6,7 @@ const read = path => fs.readFileSync(new URL(path, root), 'utf8');
 const html = read('index.html');
 const catalogue = JSON.parse(read('languages.json'));
 const sw = read('sw.js');
+const mode = read('conversation-mode.js');
 
 for (const [label, pattern] of [
   ['Arabic document language and direction', /<html lang="ar" dir="rtl">/],
