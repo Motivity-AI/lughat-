@@ -87,6 +87,8 @@ assert.match(html, /<script src="conversation-mode\.js"><\/script>/, 'Conversati
 assert.match(html, /data-a="conversationPersona"/, 'Conversation persona selector must be available');
 assert.match(html, /data-a="conversationDifficulty"/, 'Conversation difficulty selector must be available');
 assert.match(html, /LUGHAT_CONVERSATION_MODE\.coachingNote/, 'Persona and difficulty must shape coaching');
+assert.match(html, /mode\.dialogue\(conversationSettings\.persona,ACTIVE_LANGUAGE\)/, 'Persona must shape the spoken conversation partner introduction');
+assert.match(html, /persona-intro/, 'Conversation partner introduction must be rendered');
 
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
