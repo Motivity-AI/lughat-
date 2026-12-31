@@ -28,6 +28,7 @@
   function unsignedPayload(payload) {
     if (!payload || typeof payload !== 'object' || Array.isArray(payload) ||
         payload.app !== APP) throw new Error('Invalid LUGHAT backup envelope');
+    canonicalize(payload);
     const copy = JSON.parse(JSON.stringify(payload));
     delete copy.integrity;
     return copy;
