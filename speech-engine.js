@@ -22,6 +22,11 @@
       tokens = input.replace(TOKEN_PATTERN, ' ').split(/\s+/).filter(Boolean);
     }
     return tokens.map(token => {
+      let normalized = String(token).normalize('NFKC');
+      if (String(code || '').toLowerCase() === 'ar') normalized = normalized.replace(/[\\u064B-\\u065F\\u0670]/g, '');
+      return normalized;
+    });
+  }
 
   function withinOneEdit(a, b) {
     if (a === b) return true;
