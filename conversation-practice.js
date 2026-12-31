@@ -9,7 +9,7 @@
   }
   function assessAttempt(value,reflection){
     const text=String(value||'').trim();
-    const words=(text.match(/[\\p{L}\\p{N}]+/gu)||[]);
+    const words=(text.match(/[\p{L}\p{N}]+/gu)||[]);
     const ready=words.length>=3;
     const choice=['unsure','partly','confident'].includes(reflection)?reflection:'partly';
     const reflectionFeedback={
