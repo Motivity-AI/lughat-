@@ -142,6 +142,26 @@ assert.deepEqual(
 assert.equal(store.read('en', untouched).xp, 55);
 assert.equal(store.read('fr', untouched).xp, 75);
 
+// Selective restore returns exactly one requested language and leaves other entries out.
+const backupEntries = [
+  ['en', { xp: 10, done: ['a1-01'] }],
+  ['fr', { xp: 20, done: ['fr-a1-01'] }],
+  ['de', { xp: 30, done: ['de-a1-01'] }]
+];
+assert.deepEqual(JSON.parse(JSON.stringify(store.selectEntries(backupEntries, 'FR'))), [
+  ['fr', { xp: 20, done: ['fr-a1-01'] }]
+]);
+assert.equal(store.selectEntries(backupEntries, 'ALL').length, 3);
+assert.throws(() => store.selectEntries(backupEntries, 'es'), /missing or duplicated/);
+assert.throws(() => store.selectEntries([['fr', {}], ['FR', {}]], 'fr'), /missing or duplicated/);
+const selectiveStorage = memoryStorage();
+store.write('en', { xp: 900, done: ['a1-01'] }, selectiveStorage);
+store.write('de', { xp: 800, done: ['de-a1-01'] }, selectiveStorage);
+store.restoreMany(store.selectEntries(backupEntries, 'fr'), selectiveStorage);
+assert.equal(store.read('en', selectiveStorage).xp, 900);
+assert.equal(store.read('de', selectiveStorage).xp, 800);
+assert.equal(store.read('fr', selectiveStorage).xp, 20);
+
 // Storage failures are surfaced by writes and safely contained by reads.
 const blockedStorage = {
   getItem() { throw new Error('blocked'); },
