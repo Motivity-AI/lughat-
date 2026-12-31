@@ -70,6 +70,7 @@
         name: language.name,
         nativeName: language.nativeName,
         direction: language.direction,
+        sentencePairOrder: language.sentencePairOrder,
         speech: locale.get(language.code).speech,
         levels: language.levels.slice(),
         courses: Object.freeze(courses),
