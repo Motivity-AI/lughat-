@@ -1837,7 +1837,7 @@ const A={
     }catch(error){console.error('Language switch failed:',error);msg='تعذر تحميل المنهج. بقيت بياناتك ولغتك السابقة كما هي.';render();}
   },
   async shareFriend(){
-    const url='https://motivity-ai.github.io/lughat-/';
+    const url=window.location.origin+window.location.pathname.replace(/\/$/,'')+'/';
     const message='🌍 تعلّم لغة جديدة وافتح لنفسك أبواباً جديدة مع لغات!\nدروس ومناهج متدرجة وتمارين تفاعلية من A1 إلى C1.\nجرّب المنصة مجاناً: '+url;
     if(navigator.share){
       try{await navigator.share({title:'لغات — ادعُ صديقاً',text:message,url});return}
