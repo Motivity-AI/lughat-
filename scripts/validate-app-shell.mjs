@@ -95,6 +95,8 @@ assert.ok(html.includes('LUGHAT_CONVERSATION_OUTCOMES.evaluateMission'), 'Comple
 assert.ok(html.includes('<script src="conversation-practice.js"></script>'), 'Targeted conversation practice module must be loaded');
 assert.ok(html.includes('LUGHAT_CONVERSATION_PRACTICE.buildDrills'), 'Unmet mission goals must produce targeted practice drills');
 assert.ok(html.includes('data-a="conversationPractice"'), 'Learners must be able to submit a targeted practice attempt');
+assert.ok(html.includes('conversation-reflection-'), 'Targeted practice must include a learner self-reflection choice');
+assert.ok(html.includes('practiceReflection'), 'Learner self-reflection must remain in the active debrief session only');
 assert.ok(html.includes('LUGHAT_CONVERSATION_FLOW.resolve'), 'Conversation replies must select a contextual next path');
 assert.match(mode, /missionTitle:/, 'Each persona must define a roleplay mission');
 assert.match(mode, /function mission\(/, 'Roleplay mission must adapt to selected difficulty');
