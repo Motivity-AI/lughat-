@@ -90,6 +90,8 @@ assert.match(html, /data-a="conversationDifficulty"/, 'Conversation difficulty s
 assert.match(html, /LUGHAT_CONVERSATION_MODE\.coachingNote/, 'Persona and difficulty must shape coaching');
 assert.match(html, /conversation-mission/, 'Roleplay mission must be displayed during an active scenario');
 assert.ok(html.includes('<script src="conversation-flow.js"></script>'), 'Adaptive scenario flow module must be loaded');
+assert.ok(html.includes('<script src="conversation-outcomes.js"></script>'), 'Conversation mission outcome module must be loaded');
+assert.ok(html.includes('LUGHAT_CONVERSATION_OUTCOMES.evaluateMission'), 'Completed scenarios must evaluate practical mission indicators');
 assert.ok(html.includes('LUGHAT_CONVERSATION_FLOW.resolve'), 'Conversation replies must select a contextual next path');
 assert.match(mode, /missionTitle:/, 'Each persona must define a roleplay mission');
 assert.match(mode, /function mission\(/, 'Roleplay mission must adapt to selected difficulty');
@@ -100,7 +102,7 @@ const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
 assert.match(sw, /const CACHE_NAME = 'lughat-app-v\d+';/, 'Cache version must be explicit');
-for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'adaptive-weekly.js', 'adaptive-session-plan.js', 'conversation-coach.js', 'conversation-session.js', 'conversation-review.js', 'conversation-mode.js', 'conversation-flow.js', 'manifest.webmanifest', 'icon.svg']) {
+for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'adaptive-weekly.js', 'adaptive-session-plan.js', 'conversation-coach.js', 'conversation-session.js', 'conversation-review.js', 'conversation-mode.js', 'conversation-flow.js', 'conversation-outcomes.js', 'manifest.webmanifest', 'icon.svg']) {
   assert.ok(cached.has(shared), `Offline shell is missing shared asset: ${shared}`);
 }
 for (const language of catalogue.languages.filter(item => item.status === 'available')) {

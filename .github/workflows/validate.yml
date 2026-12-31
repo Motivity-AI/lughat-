@@ -200,3 +200,5 @@ jobs:
         run: node scripts/test-conversation-mode.mjs
       - name: Test adaptive Conversation Lab scenario paths
         run: node scripts/test-conversation-flow.mjs
+      - name: Test Conversation Lab mission outcome indicators
+        run: node scripts/test-conversation-outcomes.mjs
