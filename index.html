@@ -429,10 +429,16 @@ function lev(a,b){
   return m[a.length][b.length];
 }
 function compare(target,said){
-  const T=words(target),W=words(said),miss=[];let hit=0;
-  T.forEach(t=>{(W.some(w=>w===t||(t.length>3&&lev(w,t)<=1))?hit++:miss.push(t))});
-  const score=T.length?Math.round(hit/T.length*100):0;
-  return {score,ok:score>=75,said,miss};
+  const engine=window.LUGHAT_SPEECH_ENGINE;
+  if(engine&&typeof engine.compareTranscript==='function')return engine.compareTranscript(target,said,ACTIVE_LANGUAGE);
+  const expected=words(target),spoken=words(said),used=new Set(),miss=[];
+  let hit=0;
+  expected.forEach(token=>{
+    const found=spoken.findIndex((word,index)=>!used.has(index)&&(word===token||(token.length>3&&lev(word,token)<=1)));
+    if(found<0)miss.push(token);else{used.add(found);hit++}
+  });
+  const score=expected.length?Math.round(hit/expected.length*100):0;
+  return {score,ok:score>=75,said,miss,matched:hit,total:expected.length};
 }
 const normEn=x=>x.toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim();
 const normAr=x=>String(x||'').replace(/[،.,!?؟;:]/g,'').replace(/\s+/g,' ').trim();
@@ -803,7 +809,7 @@ function pronBox(scope,target){
   let c='';
   if(p&&p.err)c=`<div class="pron bad">⚠️ ${esc(p.err)}</div>`;
   else if(p&&p.wait)c=`<div class="pron">🎙️ جارٍ الاستماع...${wave}</div>`;
-  else if(p)c=`<div class="pron ${p.ok?'ok':'bad'}"><b>${p.ok?'✅ نطق ممتاز':'🔍 يحتاج تحسيناً'} · ${p.score}%</b><div class="ltr">You said: "${esc(p.said||'—')}"</div>${p.miss.length?`<div class="ltr">Unclear: ${esc(p.miss.join(', '))}</div>`:''}</div>`;
+  else if(p)c=`<div class="pron ${p.ok?'ok':'bad'}" role="status" aria-live="polite"><b>${p.ok?'✅ تطابق الكلمات جيد':'🔍 كلمات تحتاج مراجعة'} · ${p.score}%</b><div class="ltr">النص الملتقط: "${esc(p.said||'—')}"</div>${p.miss.length?`<div>كلمات لم تظهر بوضوح: <span class="ltr">${esc(p.miss.join(', '))}</span></div>`:''}<small>هذه نسبة تطابق النص الذي التقطه التعرّف الصوتي، وليست قياساً صوتياً دقيقاً لمخارج الحروف.</small></div>`;
   return `<div style="text-align:center"><button class="mic ${live?'live':''}" data-a="mic" data-v="${esc(scope)}" data-t="${esc(target)}">${live?'⏹️ إيقاف':'🎤 درّب نطقك'}</button></div>${c}`;
 }
 
