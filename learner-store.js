@@ -79,6 +79,21 @@
     return { state: legacy, migrated: true };
   }
 
+  // Select one language from a multi-language backup without touching the others.
+  // The caller still passes the selected entry through restoreMany for transactional writes.
+  function selectEntries(entries, selection) {
+    if (!Array.isArray(entries) || entries.length === 0) {
+      throw new Error('A non-empty language backup is required');
+    }
+    const requested = String(selection || '').trim().toLowerCase();
+    if (requested === 'all') return entries.slice();
+    const code = languageCode(requested);
+    const matches = entries.filter((entry) => Array.isArray(entry) &&
+      entry.length === 2 && languageCode(entry[0]) === code);
+    if (matches.length !== 1) throw new Error('Selected language is missing or duplicated: ' + code);
+    return [matches[0]];
+  }
+
   // Restore several language states as one best-effort transaction. If a write
   // fails, every touched key is rolled back to its exact previous raw value.
   function restoreMany(entries, customStorage) {
@@ -139,6 +154,7 @@
     read,
     write,
     restoreMany,
+    selectEntries,
     migrate
   });
 })(window);
