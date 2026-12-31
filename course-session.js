@@ -21,8 +21,8 @@
         : lesson.s.map(pair => {
             if (!Array.isArray(pair) || pair.length < 2) return pair;
             if (order === 'auto-arabic') {
-              const firstArabic = /[\\u0600-\\u06FF]/.test(pair[0]);
-              const secondArabic = /[\\u0600-\\u06FF]/.test(pair[1]);
+              const firstArabic = /[\u0600-\u06FF]/.test(pair[0]);
+              const secondArabic = /[\u0600-\u06FF]/.test(pair[1]);
               if (firstArabic === secondArabic) {
                 throw new Error('Sentence pair direction is ambiguous; review the source lesson');
               }
