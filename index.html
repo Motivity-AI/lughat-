@@ -71,6 +71,7 @@
 <script src="adaptive-coach.js"></script>
 <script src="adaptive-outcomes.js"></script>
 <script src="adaptive-trends.js"></script>
+<script src="adaptive-weekly.js"></script>
 <script src="backup-integrity.js"></script>
 <script src="course-session.js"></script>
 <script src="language-runtime.js"></script>
@@ -878,6 +879,9 @@ function adaptiveCoachCard(){
   const recent=history.slice(-5);
   const historyLine=history.length?'<p class="adaptive-history" style="font-size:11px;line-height:1.8;margin:0 0 12px;color:var(--mute)">📚 سجل الجلسات ('+history.length+'): '+recent.map(item=>item.sessionAccuracy+'%').join(' ← ')+' · آخر خمس جلسات كحد أقصى في العرض</p>':'';
   const trend=window.LUGHAT_ADAPTIVE_TRENDS.summarize(history);
+  const weekly=window.LUGHAT_ADAPTIVE_WEEKLY.summarize(history);
+  const weeklyLine='<section class="adaptive-weekly" aria-label="هدف التدريب خلال آخر سبعة أيام" style="margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px"><b>🌱 هدفك الأسبوعي</b><span>'+weekly.sessions+'/'+weekly.goal+' جلسات</span></div><div role="progressbar" aria-label="إنجاز هدف التدريب لآخر سبعة أيام" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+weekly.progressPercent+'" style="height:7px;background:var(--soft);border-radius:99px;overflow:hidden;margin:9px 0"><span style="display:block;height:100%;width:'+weekly.progressPercent+'%;background:var(--pri);border-radius:99px"></span></div><p style="font-size:11px;color:var(--mute);margin:0;line-height:1.8">'+(weekly.complete?'أحسنت! حققت هدفك بثلاث جلسات أو أكثر.':'بقيت '+weekly.remaining+' جلسات لإكمال هدفك.')+' · '+weekly.attempts+' إجابة تدريبية'+(weekly.accuracy===null?'':' · دقة '+weekly.accuracy+'%')+' · آخر 7 أيام</p></section>';
+
   const trendBars=trend.recent.map((item,i)=>'<span title="الجلسة '+(i+1)+': '+item.accuracy+'%" aria-label="الجلسة '+(i+1)+': '+item.accuracy+'%" style="display:block;flex:1;min-width:8px;height:'+Math.max(4,item.accuracy)+'%;border-radius:5px 5px 2px 2px;background:var(--pri);opacity:'+(0.48+i*0.07)+'"></span>').join('');
   const trendLabel=trend.ready?(trend.changePoints>=5?'اتجاه صاعد':trend.changePoints<=-5?'اتجاه يحتاج مراجعة':'أداء مستقر'):'نحتاج إلى 4 جلسات و10 إجابات على الأقل لقراءة الاتجاه';
   const trendLine=history.length?'<section class="adaptive-trend" aria-label="ملخص تطور جلسات التدريب" style="margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:12px">📊 تطور التدريب</b><span style="font-size:11px;color:var(--mute)">'+trend.sessionCount+' جلسات · '+trend.totalAttempts+' إجابة</span></div><div style="display:flex;align-items:end;gap:4px;height:42px;margin:9px 0" role="img" aria-label="أعمدة دقة آخر الجلسات: '+trend.recent.map(x=>x.accuracy+'%').join('، ')+'">'+trendBars+'</div><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px"><span>المتوسط: <b>'+trend.overallAccuracy+'%</b></span><span>'+trendLabel+'</span></div>'+(trend.ready?'<p style="font-size:11px;color:var(--mute);margin:6px 0 0">مقارنة النصف الأحدث بالسابق: '+(trend.changePoints>0?'+':'')+trend.changePoints+' نقطة مئوية. هذا مؤشر أداء الجلسات وليس حكماً نهائياً على مستوى اللغة.</p>':'<p style="font-size:11px;color:var(--mute);margin:6px 0 0">ستظهر مقارنة الاتجاه بعد توافر عينة كافية؛ لا نستنتج التحسن من جلسة واحدة.</p>')+'</section>':'';
@@ -888,7 +892,7 @@ function adaptiveCoachCard(){
   return '<section class="card adaptive-coach-card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
     '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>تحليل محلي لتقدمك</small></div>'+
     '<h3 style="margin:8px 0">'+esc(plan.title)+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+esc(plan.detail)+'</p>'+
-    focusLine+outcomeLine+historyLine+trendLine+
+    weeklyLine+focusLine+outcomeLine+historyLine+trendLine+
     '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء: '+plan.mistakeCount+'</span><span class="mini">🧠 مراجعات مستحقة: '+plan.dueCount+'</span><span class="mini">🎯 دقة المفردات: '+accuracy+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
     '<p class="adaptive-session-size" style="font-size:12px;color:var(--pri);font-weight:700;margin:0 0 10px">⏱ '+sessionLine+'</p>'+
     '<button class="go" data-a="adaptiveStart" data-v="'+plan.kind+'">'+action+'</button>'+

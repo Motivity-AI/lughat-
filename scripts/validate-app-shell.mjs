@@ -78,11 +78,13 @@ assert.match(issuerWorkflow, /git push origin HEAD:main/, 'Issuer registry chang
 assert.match(html, /if\(scoped\)\{[\s\S]*?write\('en',migrated\)/, 'Migrated certificate IDs must be persisted to the language learner store');
 assert.match(html, /localStorage\.setItem\(KEY,JSON\.stringify\(migrated\)\)/, 'Migrated certificate IDs must persist in local storage too');
 
+assert.match(html, /<script src="adaptive-weekly\.js"><\/script>/, 'Weekly practice goal module must be loaded');
+
 const appShell = sw.match(/const APP_SHELL = \[([\s\S]*?)\];/)?.[1];
 assert.ok(appShell, 'Service worker app shell must be declared');
 const cached = new Set([...appShell.matchAll(/'\.\/([^']+)'/g)].map(match => match[1]));
 assert.match(sw, /const CACHE_NAME = 'lughat-app-v\d+';/, 'Cache version must be explicit');
-for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'manifest.webmanifest', 'icon.svg']) {
+for (const shared of ['index.html', 'languages.json', 'speech-engine.js', 'locale-core.js', 'course-registry.js', 'learner-store.js', 'backup-integrity.js', 'course-session.js', 'language-runtime.js', 'placement-engine.js', 'adaptive-trends.js', 'adaptive-weekly.js', 'manifest.webmanifest', 'icon.svg']) {
   assert.ok(cached.has(shared), `Offline shell is missing shared asset: ${shared}`);
 }
 for (const language of catalogue.languages.filter(item => item.status === 'available')) {
