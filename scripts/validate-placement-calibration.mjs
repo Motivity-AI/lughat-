@@ -7,6 +7,10 @@ const sandbox = { window: {} };
 vm.runInNewContext(source, sandbox, { timeout: 3000 });
 const engine = sandbox.window.LUGHAT_PLACEMENT_ENGINE;
 assert.equal(engine.minQuestionsPerLevel, 8);
+assert.deepEqual(Array.from(engine.skills, skill => skill.id),
+  ['lesson_knowledge', 'reading', 'listening', 'writing', 'speaking'],
+  'placement must expose the five-skill CEFR framework');
+
 
 function groupsFor(perLevel = 10) {
   return Object.fromEntries(['A1', 'A2', 'B1', 'B2', 'C1'].map(level => [
@@ -28,7 +32,17 @@ const repeated = engine.create(groups, { perLevel: 10, seed: 20261222 });
 assert.deepEqual(questions.map(q => q.lessonId + q.q), repeated.map(q => q.lessonId + q.q), 'seeded sampling must be deterministic');
 
 const allCorrect = questions.map(q => q.answer);
-assert.equal(engine.grade(questions, allCorrect).recommendation, 'C1');
+const allCorrectResult = engine.grade(questions, allCorrect);
+assert.equal(allCorrectResult.recommendation, 'C1');
+assert.equal(allCorrectResult.confidence, 'preliminary',
+  'multiple-choice-only evidence must remain a preliminary placement result');
+assert.equal(allCorrectResult.skillAssessment[0].status, 'assessed');
+assert.equal(allCorrectResult.skillAssessment[0].total, 50);
+assert.equal(allCorrectResult.skillAssessment[0].percentage, 100);
+assert.deepEqual(Array.from(allCorrectResult.skillAssessment.slice(1), item => item.status),
+  ['not_assessed', 'not_assessed', 'not_assessed', 'not_assessed'],
+  'unmeasured productive and receptive skills must never be inferred from MCQs');
+
 
 const fiveWrongAcrossBands = questions.map((q, i) => i % 10 === 0 ? '__wrong__' : q.answer);
 const fiveWrongResult = engine.grade(questions, fiveWrongAcrossBands);

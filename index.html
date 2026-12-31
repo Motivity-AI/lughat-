@@ -1522,6 +1522,13 @@ function vPlace(){
         <b>${item.level}</b><span>${item.correct}/${item.total} (${item.percentage}%)</span>
         <small style="color:${color}">${status}</small></div>`;
     }).join('');
+    const skillAssessment=place.levelResult&&place.levelResult.skillAssessment||[];
+    const skillDetails=skillAssessment.map(skill=>{
+      const status=skill.status==='assessed'
+        ? `تم القياس عبر أسئلة اختيار من متعدد · ${skill.correct}/${skill.total} (${skill.percentage}%)`
+        : 'لم تُقَس بعد — لا نستنتج نتيجتها من أسئلة الاختيار من متعدد';
+      return `<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)"><b>${esc(skill.label)}</b><small style="color:var(--mute);text-align:end;max-width:62%">${status}</small></div>`;
+    }).join('');
     const boundary=place.levelResult&&place.levelResult.firstNotPassed;
     const advice=boundary==='A1'
       ? 'لم تجتز معيار A1 بعد. ابدأ من المستوى التأسيسي A1، وراجع الأساسيات قبل الانتقال إلى A2.'
@@ -1538,6 +1545,11 @@ function vPlace(){
         <p style="font-size:12px;color:var(--mute);margin:10px 0 0">معيار اجتياز كل مستوى: 8 إجابات صحيحة من 10 (80%).</p>
       </section>
       <p style="font-size:13px;color:var(--mute);line-height:1.8">${advice}</p>
+      <section style="text-align:start;margin:16px 0;padding:12px;border:1px solid var(--line);border-radius:12px">
+        <b>ملف مهاراتك — ما قِيس وما لم يُقَس</b>
+        ${skillDetails}
+        <p style="font-size:12px;color:var(--mute);line-height:1.8;margin:10px 0 0">هذه نتيجة تحديد أولية مبنية على أسئلة معرفة محتوى الدروس. القراءة والاستماع والكتابة والمحادثة تحتاج إلى مهام مستقلة قبل إصدار مستوى موثوق لكل مهارة.</p>
+      </section>
       <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button>
       <button class="go secondary" style="margin-top:8px" data-a="place">أعد الاختبار بأسئلة مختلفة</button>
     </div>`;
