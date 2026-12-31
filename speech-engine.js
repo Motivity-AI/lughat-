@@ -23,7 +23,7 @@
     }
     return tokens.map(token => {
       let normalized = String(token).normalize('NFKC');
-      if (String(code || '').toLowerCase() === 'ar') normalized = normalized.replace(/[\\u064B-\\u065F\\u0670]/g, '');
+      if (String(code || '').toLowerCase() === 'ar') normalized = normalized.replace(/[\u064B-\u065F\u0670]/g, '');
       return normalized;
     });
   }
