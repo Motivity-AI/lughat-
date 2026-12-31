@@ -122,6 +122,27 @@ assert.equal(emptyTarget.total, 0);
 const arabicDiacritics = engine.compareTranscript('مَرْحَبًا بِكَ', 'مرحبا بك', 'ar');
 assert.equal(arabicDiacritics.score, 100, 'Arabic diacritics should not create false transcript mismatches');
 
+// Transcript alignment must handle the Unicode words used by every core
+// dialogue language, not only English and Arabic.
+const multilingualCases = [
+  ['es', 'El niño come rápido', 'El niño come rápido'],
+  ['it', 'Perché parli lentamente', 'Perché parli lentamente'],
+  ['fr', 'Élève français très calme', 'Élève français très calme'],
+  ['de', 'Größe und Straße', 'Größe und Straße'],
+  ['ru', 'Здравствуйте, добро пожаловать', 'Здравствуйте, добро пожаловать'],
+  ['sw', 'Habari za asubuhi rafiki', 'Habari za asubuhi rafiki']
+];
+for (const [code, target, said] of multilingualCases) {
+  const result = engine.compareTranscript(target, said, code);
+  assert.equal(result.score, 100, code + ' Unicode transcript should match exactly');
+  assert.equal(result.miss.length, 0, code + ' should not report matched words as missing');
+}
+const italianReordered = engine.compareTranscript('Parlo italiano molto bene', 'Bene italiano molto parlo', 'it');
+assert.ok(italianReordered.score < 100, 'Italian word order must be respected');
+const russianRepeated = engine.compareTranscript('да да хорошо', 'да хорошо', 'ru');
+assert.equal(russianRepeated.score, 67, 'Russian repeated words must be matched one-to-one');
+
+
 
 const browserEngine = window.LUGHAT_SPEECH_ENGINE;
 assert.equal(typeof browserEngine.selectVoice, 'function', 'browser facade must expose selectVoice');
