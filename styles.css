@@ -889,3 +889,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .restore-picker-all,.restore-picker-cancel{width:100%;min-height:46px;margin-top:12px;border:0;border-radius:13px;font:inherit;font-weight:800;cursor:pointer}
 .restore-picker-all{background:var(--accent,#2868c7);color:#fff}.restore-picker-cancel{margin-top:8px;background:transparent;color:var(--muted,#64748b)}
 @media(max-width:380px){.restore-picker{padding:16px}.restore-picker-grid{gap:8px}.restore-picker-option{padding:10px}}
+
+/* Conversation roleplay mission */
+.conversation-mission{margin:12px 0;padding:14px 16px;border:1px solid color-mix(in srgb,var(--pri) 28%,var(--line));border-radius:16px;background:var(--prit);color:var(--ink)}
+.conversation-mission .language-kicker{font-size:9px;font-weight:900;letter-spacing:.06em;color:var(--pri);margin-bottom:6px}
+.conversation-mission>b{display:block;font-size:14px;margin-bottom:5px}
+.conversation-mission>p{font-size:12px;line-height:1.8;margin:0 0 5px}
+.conversation-mission>small{display:block;font-size:10px;line-height:1.7;color:var(--mute)}
