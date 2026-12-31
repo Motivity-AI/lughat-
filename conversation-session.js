@@ -10,7 +10,8 @@
       const intent=VALID_INTENTS.has(item.intent)?item.intent:'statement';
       const wordCount=Math.max(0,Math.min(100,Number(item.wordCount)||0));
       const turn=Number.isInteger(item.turn)&&item.turn>=0?item.turn:0;
-      return text.length>=2?{text,intent,wordCount,turn,matched:item.matched===true}:null;
+      const promptIntent=VALID_INTENTS.has(item.promptIntent)?item.promptIntent:'';
+      return text.length>=2?{text,intent,wordCount,turn,matched:item.matched===true,promptIntent}:null;
     }).filter(Boolean);
   }
   function record(history,entry){
