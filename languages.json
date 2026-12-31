@@ -25,7 +25,7 @@
         "B2": "b2.js",
         "C1": "c1.js"
       },
-      "sentencePairOrder": "support-target"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "es",
@@ -48,7 +48,7 @@
         "B2": "es-b2.js",
         "C1": "es-c1.js"
       },
-      "sentencePairOrder": "target-support"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "it",
@@ -71,7 +71,7 @@
         "B2": "it-b2.js",
         "C1": "it-c1.js"
       },
-      "sentencePairOrder": "target-support"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "de",
@@ -94,7 +94,7 @@
         "B2": "de-b2.js",
         "C1": "de-c1.js"
       },
-      "sentencePairOrder": "support-target"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "fr",
@@ -117,7 +117,7 @@
         "B2": "fr-b2.js",
         "C1": "fr-c1.js"
       },
-      "sentencePairOrder": "target-support"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "tr",
@@ -142,7 +142,7 @@
       },
       "releaseStage": "beta",
       "editorialNote": "Structural and runtime validation completed; native-speaker editorial review remains recommended.",
-      "sentencePairOrder": "support-target"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "ru",
@@ -167,7 +167,7 @@
       },
       "releaseStage": "beta",
       "editorialNote": "All five CEFR levels have 100-lesson structural validation and runtime catalogue integration; native-speaker editorial and pronunciation review remain required before a full release.",
-      "sentencePairOrder": "support-target"
+      "sentencePairOrder": "auto-arabic"
     },
     {
       "code": "sw",
@@ -192,7 +192,7 @@
       },
       "releaseStage": "beta",
       "editorialNote": "All five CEFR levels have 100-lesson runtime bundles and structural, placement and speech-locale integration checks. Native-speaker editorial and device pronunciation review remain recommended; speech voice availability depends on the device.",
-      "sentencePairOrder": "support-target"
+      "sentencePairOrder": "auto-arabic"
     }
   ],
   "courseContract": {
