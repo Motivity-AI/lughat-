@@ -83,15 +83,29 @@
     if (typeof opts.localeFor !== 'function' || typeof opts.voicesFor !== 'function') throw new Error('Speech locale and voice providers are required');
     const Utterance = opts.Utterance;
     function locale(code) { return String(opts.localeFor(String(code || 'en')) || 'en-US'); }
+    function voiceScore(voice, target) {
+      const lang = String(voice && voice.lang || '').toLowerCase();
+      const name = String(voice && voice.name || '');
+      let score = lang === target ? 1000 : 0;
+      // Prefer voices explicitly advertised by the OS as natural/high-quality.
+      if (/natural|neural|enhanced|premium|high.?quality/i.test(name)) score += 120;
+      // Device-provided voices are free to use and are generally the most reliable
+      // choice for offline playback in a PWA or installed WebView.
+      if (voice && voice.localService === true) score += 25;
+      if (voice && voice.default === true) score += 10;
+      return score;
+    }
     function listVoices(code) {
       const target = locale(code).toLowerCase(), prefix = target.split('-')[0];
-      const voices = (opts.voicesFor(code) || []).filter(voice => voice && typeof voice.lang === 'string' && voice.lang.toLowerCase().split('-')[0] === prefix);
-      return voices.sort((a,b) => (b.lang.toLowerCase() === target ? 1 : 0) - (a.lang.toLowerCase() === target ? 1 : 0));
+      return (opts.voicesFor(code) || [])
+        .filter(voice => voice && typeof voice.lang === 'string' && voice.lang.toLowerCase().split('-')[0] === prefix)
+        .slice()
+        .sort((a,b) => voiceScore(b, target) - voiceScore(a, target) || String(a.name || '').localeCompare(String(b.name || '')));
     }
     function selectVoice(code, preferredName) {
       const voices = listVoices(code);
       if (!voices.length) return null;
-      return voices.find(voice => voice.name === preferredName) || voices.find(voice => voice.lang.toLowerCase() === locale(code).toLowerCase()) || voices.find(voice => /natural|neural|enhanced|premium/i.test(voice.name || '')) || voices[0];
+      return voices.find(voice => voice.name === preferredName) || voices[0];
     }
     function createUtterance(text, code, voice, rate) {
       if (typeof Utterance !== 'function' || !String(text || '')) return null;
