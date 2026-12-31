@@ -337,7 +337,7 @@ assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'fr-FR' }, { lang:
 
 const frenchLanguage = {
   code: 'fr', name: 'French', nativeName: 'Français', direction: 'ltr',
-  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  sentencePairOrder: 'target-support', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const frenchRegistry = {
   language: (_catalogue, code) => code === 'fr' ? frenchLanguage : null,
