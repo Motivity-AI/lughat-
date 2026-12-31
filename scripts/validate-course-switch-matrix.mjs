@@ -39,6 +39,11 @@ const registrySource = fs.readFileSync(new URL('../course-registry.js', import.m
 vm.runInNewContext(registrySource, { window: dynamicWindow }, { timeout: 3000 });
 const registry = dynamicWindow.LUGHAT_COURSE_REGISTRY;
 await registry.loadCatalogue({ fetch: async () => ({ ok: true, json: async () => catalogue }) });
+const sessionWindow = {};
+const sessionSource = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
+vm.runInNewContext(sessionSource, { window: sessionWindow }, { timeout: 3000 });
+const normalizeSentencePairs = sessionWindow.LUGHAT_COURSE_SESSION.normalizeSentencePairs;
+assert.equal(typeof normalizeSentencePairs, 'function');
 
 function loadExpected(file, level) {
   const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -69,6 +74,17 @@ for (const language of published) {
     const actual = await registry.loadCourse(language.code, level);
     assert.ok(Array.isArray(actual), language.code + ' ' + level + ' must load an array');
     assert.equal(actual.length, 100, language.code + ' ' + level + ' must contain 100 lessons');
+    const normalized = normalizeSentencePairs(actual.slice(0, 5), language.sentencePairOrder);
+    for (const lesson of normalized) {
+      assert.ok(Array.isArray(lesson.s) && lesson.s.length >= 3,
+        language.code + ' ' + level + ' must retain sentence practice');
+      for (const pair of lesson.s) {
+        assert.ok(/[\\u0600-\\u06FF]/.test(pair[0]),
+          language.code + ' ' + level + ' support sentence must normalize to Arabic-first');
+        assert.ok(pair[1] && !/[\\u0600-\\u06FF]/.test(pair[1]),
+          language.code + ' ' + level + ' target sentence must normalize to target-language-second');
+      }
+    }
     assert.equal(
       JSON.stringify(actual.map(lesson => lesson && lesson.id)),
       JSON.stringify(expected.map(lesson => lesson && lesson.id)),
