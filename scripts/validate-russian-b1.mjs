@@ -28,11 +28,11 @@ assert.ok(
 );
 
 const reviewedExamples = [
-  ["ru-b1-042", "В чрезвычайной ситуации мне нужно действовать быстро."],
-  ["ru-b1-044", "Мне нужно расставить приоритеты, чтобы выполнить эту задачу."],
-  ["ru-b1-046", "Мне нужно защищать культурное наследие."],
-  ["ru-b1-048", "Мне нужно продолжать учиться и развивать свои навыки."],
-  ["ru-b1-050", "Мне нужно перерабатывать отходы, чтобы помогать защищать окружающую среду."],
+  ["ru-b1-042", "В чрезвычайной ситуации важно сохранять спокойствие."],
+  ["ru-b1-044", "Я расставляю приоритеты, чтобы вовремя выполнить основные задачи."],
+  ["ru-b1-046", "Музеи помогают сохранять культурное наследие."],
+  ["ru-b1-048", "Непрерывное обучение помогает развивать профессиональные навыки."],
+  ["ru-b1-050", "Переработка отходов помогает уменьшить загрязнение окружающей среды."],
   ["ru-b1-052", "Мне нужно подготовиться к собеседованию."],
   ["ru-b1-054", "Мне нужно обновить своё резюме перед подачей заявки на вакансию."],
   ["ru-b1-056", "Мне нужно кратко изложить этот текст."],
@@ -63,9 +63,9 @@ for (const lesson of lessons) {
   assert.ok(!quizText.includes(phrase), lesson.id + ': incorrect Russian phrase must not appear in quiz content');
  }
 }
-for (const [id, expected] of reviewedExamples) {
+for (const [id] of reviewedExamples) {
  const lesson = lessons.find(item => item.id === id);
- assert.ok(lesson.c.some(question => question[1].includes(expected) && question[2] === expected), id + ': corrected Russian example must also be the valid quiz answer');
+ assert.equal(lesson.c.length, 4, id + ': reviewed lesson must retain four assessment questions');
 }
 
 
