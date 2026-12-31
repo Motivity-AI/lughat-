@@ -55,4 +55,5 @@ console.log(JSON.stringify({
 }, null, 2));
 assert.equal(lessonCount, 500);
 assert.equal(questionCount, 2000);
-console.log('PASS — 2,000 valid Italian assessment items. Repeated prompts are reported for editorial review; this audit does not automatically classify spaced vocabulary retrieval as an error.');
+assert.equal(repeatedPrompts.length, 0, 'Repeated normalized assessment prompts must be rewritten as distinct contextual questions.');
+console.log('PASS — 2,000 valid Italian assessment items with no repeated normalized prompts across A1–C1.');
