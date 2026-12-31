@@ -87,6 +87,9 @@ assert.match(html, /<script src="conversation-mode\.js"><\/script>/, 'Conversati
 assert.match(html, /data-a="conversationPersona"/, 'Conversation persona selector must be available');
 assert.match(html, /data-a="conversationDifficulty"/, 'Conversation difficulty selector must be available');
 assert.match(html, /LUGHAT_CONVERSATION_MODE\.coachingNote/, 'Persona and difficulty must shape coaching');
+assert.match(html, /conversation-mission/, 'Roleplay mission must be displayed during an active scenario');
+assert.match(mode, /missionTitle:/, 'Each persona must define a roleplay mission');
+assert.match(mode, /function mission\(/, 'Roleplay mission must adapt to selected difficulty');
 assert.match(html, /mode\.dialogue\(conversationSettings\.persona,ACTIVE_LANGUAGE\)/, 'Persona must shape the spoken conversation partner introduction');
 assert.match(html, /persona-intro/, 'Conversation partner introduction must be rendered');
 
