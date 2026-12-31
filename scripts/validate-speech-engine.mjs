@@ -173,6 +173,11 @@ assert.deepEqual(
   ['élève', 'français', 'büyüğüm', 'straße', 'привет', 'مرحبا', 'habari'],
   'legacy locale tokenizer must preserve all supported scripts'
 );
+assert.deepEqual(
+  Array.from(legacyLocaleWindow.LUGHAT_LOCALE_CORE.tokenize('مَرْحَباً، كيفَ حالُكَ؟')),
+  ['مَرْحَباً', 'كيفَ', 'حالُكَ'],
+  'legacy Arabic tokenizer must split punctuation without discarding letters or marks'
+);
 const legacySpeechWindow = {};
 vm.runInNewContext(source, { window: legacySpeechWindow, RegExp: LegacyRegExp }, { timeout: 3000 });
 for (const [code, phrase] of [
@@ -191,6 +196,11 @@ for (const [code, phrase] of [
     code + ' legacy transcript tokenizer must preserve Unicode words'
   );
 }
+assert.equal(
+  legacySpeechWindow.LUGHAT_SPEECH_ENGINE.compareTranscript('مَرْحَباً، كيفَ حالُكَ؟', 'مرحبا كيف حالك', 'ar').score,
+  100,
+  'legacy Arabic speech matching must ignore diacritics and punctuation'
+);
 class MockRecognition { constructor() { this.lang = ''; this.interimResults = true; } }
 for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], ['fr','fr-FR'], ['de','de-DE'], ['tr','tr-TR'], ['ru','ru-RU'], ['sw','sw-KE']]) {
   const recognition = localeCore.createRecognition(MockRecognition, code);
