@@ -23,13 +23,11 @@
             if (order === 'auto-arabic') {
               const firstArabic = /[\u0600-\u06FF]/.test(pair[0]);
               const secondArabic = /[\u0600-\u06FF]/.test(pair[1]);
-              if (firstArabic === secondArabic) {
-                throw new Error('Sentence pair direction is ambiguous in ' + String(lesson.id || 'unknown lesson') + ': ' + String(pair[0]) + ' | ' + String(pair[1]));
-              }
+              if (firstArabic === secondArabic) return null;
               return firstArabic ? [pair[0], pair[1]] : [pair[1], pair[0]];
             }
             return order === 'target-support' ? [pair[1], pair[0]] : [pair[0], pair[1]];
-          });
+          }).filter(pair => Array.isArray(pair) && pair.length >= 2 && pair.every(value => typeof value === 'string' && value.trim()));
       return { ...lesson, s: sentences };
     });
   }
