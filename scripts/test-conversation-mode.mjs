@@ -46,4 +46,17 @@ for (const language of ['en','es','it','fr','de','ru','tr','ar','sw']) {
 }
 assert.equal(mode.dialogue('manager','unknown').label,'Manager');
 assert.match(mode.dialogue('support','ar').opening,/مساعدتك/);
+
+for (const language of ['en','es','it','fr','de','ru','tr','ar','sw']) {
+  for (const role of ['friend','receptionist','manager','support']) {
+    for (const intent of ['thanks','question','request','negative']) {
+      const prompt=mode.reactionPrompt(role,intent,language);
+      assert.ok(prompt.length>12, role+' '+intent+' reaction missing in '+language);
+    }
+  }
+}
+assert.match(mode.reactionPrompt('manager','request','en'),/next step/);
+assert.match(mode.reactionPrompt('support','thanks','ar'),/المشكلة/);
+assert.equal(mode.reactionPrompt('unknown','unknown','xx'),'');
+
 console.log('Conversation roleplay modes: persona safety, difficulty modes and contextual coaching passed.');
