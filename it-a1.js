@@ -3,8 +3,7 @@
 
 /*
  * LUGHAT GLOBAL — Italiano A1
- * Editorial foundation batch: lessons 001–010.
- * This file is intentionally not published in languages.json yet.
+ * Complete A1 course: 100 lessons, registered in languages.json and runtime validation.
  * Each lesson contains vocabulary, contextual examples and four explained checks.
  */
 window.LESSONS_A1 = [];
