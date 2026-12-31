@@ -4,6 +4,15 @@
   const PASS_THRESHOLD = 0.8;
   // Eight responses per CEFR band are the minimum evidence for a level decision.
   const MIN_QUESTIONS_PER_LEVEL = 8;
+  // Keep the CEFR skill profile explicit: the current question bank contains
+  // multiple-choice lesson checks only. Never infer untested skills from them.
+  const SKILLS = Object.freeze([
+    Object.freeze({ id: 'lesson_knowledge', label: 'معرفة محتوى الدروس', method: 'multiple_choice' }),
+    Object.freeze({ id: 'reading', label: 'القراءة', method: null }),
+    Object.freeze({ id: 'listening', label: 'الاستماع', method: null }),
+    Object.freeze({ id: 'writing', label: 'الكتابة', method: null }),
+    Object.freeze({ id: 'speaking', label: 'المحادثة', method: null })
+  ]);
 
   function normalizeQuestion(raw, level, lessonId) {
     if (!Array.isArray(raw) || raw.length < 3) return null;
@@ -114,10 +123,23 @@
     });
     const firstNotPassed = levelAssessment.find(item => !item.passed);
     const passedLevels = levelAssessment.filter(item => item.passed).length;
+    const skillAssessment = SKILLS.map((skill, index) => {
+      if (index !== 0) return Object.freeze({
+        id: skill.id, label: skill.label, status: 'not_assessed',
+        method: null, correct: null, total: 0, percentage: null
+      });
+      return Object.freeze({
+        id: skill.id, label: skill.label, status: 'assessed',
+        method: skill.method, correct, total: questions.length,
+        percentage: Math.round(correct / questions.length * 100)
+      });
+    });
     return Object.freeze({
       correct, total: questions.length,
       percentage: Math.round(correct / questions.length * 100),
-      recommendation, byLevel, levelAssessment,
+      recommendation, byLevel, levelAssessment, skillAssessment,
+      confidence: 'preliminary',
+      confidenceReason: 'The current placement bank uses multiple-choice lesson questions; independent reading, listening, writing and speaking evidence is not yet collected.',
       passedLevels,
       firstNotPassed: firstNotPassed ? firstNotPassed.level : null,
       nextLevel: firstNotPassed ? firstNotPassed.level : null,
@@ -126,5 +148,8 @@
     });
   }
 
-  root.LUGHAT_PLACEMENT_ENGINE = Object.freeze({ levels: LEVELS, create, grade, minQuestionsPerLevel: MIN_QUESTIONS_PER_LEVEL });
+  root.LUGHAT_PLACEMENT_ENGINE = Object.freeze({
+    levels: LEVELS, skills: SKILLS, create, grade,
+    minQuestionsPerLevel: MIN_QUESTIONS_PER_LEVEL
+  });
 })(window);
