@@ -1,9 +1,11 @@
 (function () {
 'use strict';
 
-/* LUGHAT GLOBAL — Italiano A2, foundation batch 001–010.
-   Context-rich progression from A1: past narration, pronouns, prepositions,
-   comparison and future plans. Not published until full-course acceptance. */
+/*
+ * LUGHAT GLOBAL — Italiano A2
+ * Complete A2 course: 100 lessons, registered in languages.json and runtime validation.
+ * Progression includes past narration, pronouns, prepositions, comparison and future plans.
+ */
 window.LESSONS_A2 = [];
 const L = (n, t, w, s, c) => ({
   id: 'it-a2-' + String(n).padStart(3, '0'), t, w, s, c
