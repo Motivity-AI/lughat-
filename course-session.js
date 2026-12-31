@@ -9,6 +9,25 @@
     return { registry, store, locale };
   }
 
+  function normalizeSentencePairs(lessons, order) {
+    if (!Array.isArray(lessons) || !['support-target', 'target-support'].includes(order)) {
+      throw new Error('Lessons and a valid sentence pair direction are required');
+    }
+    return lessons.map(lesson => {
+      if (!lesson || !Array.isArray(lesson.s)) return lesson;
+      const richPairs = lesson.s.length > 0 && lesson.s[0] && typeof lesson.s[0] === 'object' && !Array.isArray(lesson.s[0]);
+      const sentences = richPairs
+        ? lesson.s.map(pair => [String(pair.ar || '').trim(), String(pair.en || '').trim()])
+        : lesson.s.map(pair => {
+            if (!Array.isArray(pair) || pair.length < 2) return pair;
+            return order === 'target-support'
+              ? [pair[1], pair[0]]
+              : [pair[0], pair[1]];
+          });
+      return { ...lesson, s: sentences };
+    });
+  }
+
   function create(options) {
     const opts = options || {};
     const registry = opts.registry || dependencies().registry;
@@ -62,7 +81,10 @@
       const courses = {};
       for (const level of language.levels) {
         const lessons = await registry.loadCourse(language.code, level);
-        courses[level] = validateCourse(lessons, language.code, level);
+        courses[level] = normalizeSentencePairs(
+          validateCourse(lessons, language.code, level),
+          language.sentencePairOrder
+        );
       }
       const saved = store.read(language.code);
       return Object.freeze({
@@ -86,5 +108,5 @@
     return Object.freeze({ prepare, persist, validateCourse });
   }
 
-  root.LUGHAT_COURSE_SESSION = Object.freeze({ create });
+  root.LUGHAT_COURSE_SESSION = Object.freeze({ create, normalizeSentencePairs });
 })(window);
