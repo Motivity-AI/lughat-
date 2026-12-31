@@ -18,7 +18,7 @@
     if(!entry||typeof entry!=='object')return safe;
     const next=cleanHistory([entry]);
     if(!next.length)return safe;
-    return safe.concat(next).slice(-LIMIT);
+    return safe.filter(item=>item.turn!==next[0].turn).concat(next).slice(-LIMIT);
   }
   function nextStep(result,history){
     const r=result&&typeof result==='object'?result:{};
