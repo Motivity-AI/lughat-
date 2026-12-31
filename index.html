@@ -68,6 +68,7 @@
 <script src="speech-engine.js"></script>
 <script src="course-registry.js"></script>
 <script src="learner-store.js"></script>
+<script src="adaptive-coach.js"></script>
 <script src="backup-integrity.js"></script>
 <script src="course-session.js"></script>
 <script src="language-runtime.js"></script>
@@ -865,28 +866,18 @@ function languagePicker(){
     }).join('')+'</div><p class="language-no-results" id="languageNoResults" hidden>لم نعثر على لغة تطابق بحثك. جرّب اسماً آخر أو غيّر التصفية.</p><p class="language-footnote">المناهج المعتمدة اجتازت فحوصات النشر الأساسية. المناهج التجريبية متاحة للتعلم مع توضيح حالتها، وتخضع لمراجعة لغوية ونطقية إضافية. التقدم محفوظ بصورة مستقلة لكل لغة على هذا الجهاز؛ ولا تنتقل بياناتك بين اللغات.</p></section>';
 }
 function adaptiveCoachCard(){
-  const mistakes=Array.isArray(S.mistakes)?S.mistakes:[];
-  const due=Object.entries(S.srs||{}).filter(([,r])=>r&&Number(r.due)<=today());
-  const nextLesson=ALL.find(l=>!S.done.includes(l.id));
-  let title='خطوتك التالية جاهزة',detail='ابدأ درساً جديداً لبناء مهارة إضافية.',kind='lesson';
-  if(mistakes.length){
-    title='لنثبت ما تعلّمته أولاً';
-    detail='رصدنا '+mistakes.length+' نقطة تحتاج إلى تدريب. سنبدأ بها قبل إضافة معلومات جديدة.';
-    kind='mistakes';
-  }else if(due.length){
-    title='ذاكرتك تطلب مراجعة ذكية';
-    detail='لديك '+due.length+' مفردة حان وقت استرجاعها حتى تبقى في الذاكرة.';
-    kind='srs';
-  }else if(!nextLesson){
-    title='أكملت كل الدروس المتاحة!';
-    detail='أعد تنشيط المفردات أو استكشف لغة جديدة لمواصلة رحلتك.';
-    kind='complete';
-  }
-  return '<section class="card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
-    '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>يتغير مع تقدمك</small></div>'+
-    '<h3 style="margin:8px 0">'+title+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+detail+'</p>'+
-    '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء تحتاج تثبيتاً: '+mistakes.length+'</span><span class="mini">🧠 مراجعات مستحقة: '+due.length+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
-    '<button class="go" data-a="adaptiveStart" data-v="'+kind+'">'+(kind==='mistakes'?'راجع نقاط التعثر ←':kind==='srs'?'ابدأ مراجعة المفردات ←':kind==='complete'?'افتح مركز المراجعة ←':'ابدأ الدرس التالي ←')+'</button>'+
+  const plan=window.LUGHAT_ADAPTIVE_COACH.analyze({state:S,lessons:ALL,today:today()});
+  const focus=plan.focus;
+  const accuracy=plan.accuracy===null?'لا توجد بيانات كافية':plan.accuracy+'%';
+  const focusLine=focus?'<p class="adaptive-focus" style="margin:0 0 12px;color:var(--mute);font-size:12px">🎯 كلمة تحتاج اهتماماً: <b dir="auto">'+esc(focus.word)+'</b>'+(focus.ar?' · '+esc(focus.ar):'')+' · دقة الاسترجاع '+Math.round(focus.accuracy*100)+'%</p>':'';
+  const action=plan.kind==='mistakes'?'راجع نقاط التعثر ←':plan.kind==='weak'?'درّب المفردات الأضعف ←':plan.kind==='srs'?'ابدأ مراجعة المفردات ←':plan.kind==='complete'?'افتح مركز المراجعة ←':'ابدأ الدرس التالي ←';
+  return '<section class="card adaptive-coach-card" aria-labelledby="adaptiveCoachTitle" style="margin:16px 0;border-color:var(--pri)">'+
+    '<div class="journey-section-title"><h3 id="adaptiveCoachTitle">🧭 مدرّبك الذكي · خطوتك التالية</h3><small>تحليل محلي لتقدمك</small></div>'+
+    '<h3 style="margin:8px 0">'+esc(plan.title)+'</h3><p style="color:var(--mute);line-height:1.7;margin:0 0 12px">'+esc(plan.detail)+'</p>'+
+    focusLine+
+    '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><span class="mini">🔁 أخطاء: '+plan.mistakeCount+'</span><span class="mini">🧠 مراجعات مستحقة: '+plan.dueCount+'</span><span class="mini">🎯 دقة المفردات: '+accuracy+'</span><span class="mini">📚 دروس مكتملة: '+S.done.length+'</span></div>'+
+    '<button class="go" data-a="adaptiveStart" data-v="'+plan.kind+'">'+action+'</button>'+
+    '<p style="font-size:10px;color:var(--mute);margin:9px 0 0">تُحسب الدقة من محاولات المفردات المسجلة فقط، ولا تمثل تقييماً عاماً لمستواك.</p>'+
     '</section>';
 }
 
@@ -1812,13 +1803,15 @@ const A={
       const items=S.mistakes.slice(-12).map(m=>({...m,opts:m.opts&&shuffle(m.opts),tokens:m.tokens&&shuffle(m.tokens)}));
       begin({id:'adaptive-review-'+today(),t:'جلسة تثبيت مخصصة'},items);return;
     }
-    const due=Object.entries(S.srs||{}).filter(([,r])=>r&&Number(r.due)<=today())
-      .sort((a,b)=>Number(a[1].due)-Number(b[1].due)||Number(a[1].box||0)-Number(b[1].box||0)).slice(0,10);
-    if((kind==='srs'||!kind)&&due.length){
-      begin({id:'adaptive-srs-'+today(),t:'مراجعة ذكية مخصصة'},due.map(([word,r])=>vocabStep(word,r.ar)));return;
+    const plan=window.LUGHAT_ADAPTIVE_COACH.analyze({state:S,lessons:ALL,today:today()});
+    if(kind==='weak'&&plan.weakItems.length){
+      begin({id:'adaptive-weak-'+today(),t:'تقوية المفردات الأضعف'},plan.weakItems.map(item=>vocabStep(item.word,item.ar)));return;
     }
-    const nextLesson=ALL.find(l=>!S.done.includes(l.id));
-    if(nextLesson){begin(nextLesson,buildSteps(nextLesson));return}
+    const due=plan.dueItems;
+    if((kind==='srs'||!kind)&&due.length){
+      begin({id:'adaptive-srs-'+today(),t:'مراجعة ذكية مخصصة'},due.map(item=>vocabStep(item.word,item.ar)));return;
+    }
+    if(plan.nextLesson){begin(plan.nextLesson,buildSteps(plan.nextLesson));return}
     view='srs';render();
   },
   review(){
