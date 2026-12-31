@@ -79,9 +79,9 @@ for (const language of published) {
       assert.ok(Array.isArray(lesson.s) && lesson.s.length >= 3,
         language.code + ' ' + level + ' must retain sentence practice');
       for (const pair of lesson.s) {
-        assert.ok(/[\\u0600-\\u06FF]/.test(pair[0]),
+        assert.ok(/[\u0600-\u06FF]/.test(pair[0]),
           language.code + ' ' + level + ' support sentence must normalize to Arabic-first');
-        assert.ok(pair[1] && !/[\\u0600-\\u06FF]/.test(pair[1]),
+        assert.ok(pair[1] && !/[\u0600-\u06FF]/.test(pair[1]),
           language.code + ' ' + level + ' target sentence must normalize to target-language-second');
       }
     }
