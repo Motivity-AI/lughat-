@@ -157,6 +157,40 @@ const localeSource = fs.readFileSync(new URL('../locale-core.js', import.meta.ur
 const localeWindow = {};
 vm.runInNewContext(localeSource, { window: localeWindow }, { timeout: 3000 });
 const localeCore = localeWindow.LUGHAT_LOCALE_CORE;
+
+// Simulate engines without Unicode property-escape support. The fallback
+// must retain accented Latin, Turkish, Cyrillic and Arabic words.
+const NativeRegExp = RegExp;
+function LegacyRegExp(pattern, flags) {
+  if (String(pattern).includes('\\p{')) throw new SyntaxError('Unicode property escapes unavailable');
+  return new NativeRegExp(pattern, flags);
+}
+LegacyRegExp.prototype = NativeRegExp.prototype;
+const legacyLocaleWindow = {};
+vm.runInNewContext(localeSource, { window: legacyLocaleWindow, RegExp: LegacyRegExp }, { timeout: 3000 });
+assert.deepEqual(
+  Array.from(legacyLocaleWindow.LUGHAT_LOCALE_CORE.tokenize('Élève français, büyüğüm Straße Привет مرحبا Habari')),
+  ['élève', 'français', 'büyüğüm', 'straße', 'привет', 'مرحبا', 'habari'],
+  'legacy locale tokenizer must preserve all supported scripts'
+);
+const legacySpeechWindow = {};
+vm.runInNewContext(source, { window: legacySpeechWindow, RegExp: LegacyRegExp }, { timeout: 3000 });
+for (const [code, phrase] of [
+  ['es', 'El niño come rápido'],
+  ['it', 'Perché l’amico è già qui'],
+  ['fr', 'Élève français très calme'],
+  ['de', 'Größe und Straße'],
+  ['tr', 'Büyüğüm bugün geliyor'],
+  ['ru', 'Здравствуйте, добро пожаловать'],
+  ['ar', 'مرحبا كيف حالك'],
+  ['sw', 'Habari za asubuhi rafiki']
+]) {
+  assert.equal(
+    legacySpeechWindow.LUGHAT_SPEECH_ENGINE.compareTranscript(phrase, phrase, code).score,
+    100,
+    code + ' legacy transcript tokenizer must preserve Unicode words'
+  );
+}
 class MockRecognition { constructor() { this.lang = ''; this.interimResults = true; } }
 for (const [code, expected] of [['en','en-US'], ['es','es-ES'], ['it','it-IT'], ['fr','fr-FR'], ['de','de-DE'], ['tr','tr-TR'], ['ru','ru-RU'], ['sw','sw-KE']]) {
   const recognition = localeCore.createRecognition(MockRecognition, code);

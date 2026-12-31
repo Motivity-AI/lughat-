@@ -1,6 +1,14 @@
 (function (root) {
   'use strict';
 
+  function createTokenPattern() {
+    try { return new RegExp("[^\\p{L}\\p{N}'’\\s]", 'gu'); }
+    catch (_) {
+      return /[^A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF\u0300-\u036F\u0400-\u052F\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF'’\s]/g;
+    }
+  }
+  const TOKEN_PATTERN = createTokenPattern();
+
   function transcriptTokens(value, code) {
     let tokens;
     const source = String(value == null ? '' : value);
@@ -11,8 +19,7 @@
       tokens = root.LUGHAT_LOCALE_CORE.tokenize(prepared);
     } else {
       const input = prepared.toLocaleLowerCase().normalize('NFKC');
-      try { tokens = input.replace(/[^\p{L}\p{N}'’\s]/gu, ' ').split(/\s+/).filter(Boolean); }
-      catch (_) { tokens = input.replace(/[^a-z0-9'\s]/g, ' ').split(/\s+/).filter(Boolean); }
+      tokens = input.replace(TOKEN_PATTERN, ' ').split(/\s+/).filter(Boolean);
     }
     return tokens.map(token => {
       let normalized = String(token).normalize('NFKC');
