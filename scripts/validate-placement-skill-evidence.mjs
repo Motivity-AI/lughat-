@@ -26,6 +26,14 @@ assert.equal(result[2].recommendedLevel, 'B1');
 assert.equal(result[3].status, 'not_assessed');
 assert.equal(result[3].confidence, 'insufficient');
 
+const gap = engine.summarize([
+  { skill: 'reading', level: 'B1', taskId: 'gap-1', score: 4, maxScore: 4, method: 'objective' },
+  { skill: 'reading', level: 'B1', taskId: 'gap-2', score: 4, maxScore: 4, method: 'objective' }
+])[0];
+assert.equal(gap.recommendedLevel, null, 'higher-band evidence cannot skip untested lower bands');
+assert.equal(gap.firstNotPassed, 'A1');
+assert.equal(gap.confidence, 'insufficient');
+
 const oneTask = engine.summarize(records.slice(0, 1))[0];
 assert.equal(oneTask.status, 'assessed');
 assert.equal(oneTask.confidence, 'insufficient');
