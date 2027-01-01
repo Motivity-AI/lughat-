@@ -55,7 +55,7 @@ assert.equal(checkCount, 400);
 console.log('PASS — Kiswahili B1 combined draft: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained checks.');
 
 const assessmentPromptOccurrences = new Map();
-const normalizeB1Editorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+const normalizeB1Editorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\s\p{P}]+/gu, ' ').trim();
 for (const lesson of lessons) {
   for (const question of lesson.c) {
     const key = normalizeB1Editorial(question[0]);
