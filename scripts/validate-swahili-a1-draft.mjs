@@ -68,6 +68,7 @@ for (const lesson of auditLessons) {
 }
 const repeatedVocab = [...vocabOccurrences].filter(([, locations]) => locations.length > 1);
 const repeatedExamples = [...exampleOccurrences].filter(([, locations]) => locations.length > 1);
+assert.equal(repeatedExamples.length, 0, 'A1 must not contain exact repeated Kiswahili example sentences; spaced recycling must use a deliberately different contextual sentence');
 console.warn('EDITORIAL REVIEW — repeated vocabulary entries across A1: ' + repeatedVocab.length + ' terms.');
 console.warn('EDITORIAL REVIEW — repeated example sentences across A1: ' + repeatedExamples.length + ' sentences.');
 console.warn('Review intentional recycling versus accidental duplication before release.');
