@@ -305,9 +305,9 @@ try {
   const data = {
     baseLanguage: "en",
     languages: [
-      { code: "en", name: "English", nativeName: "English", speechLocale: "en-US", direction: "ltr", status: "available", levels: ["A1"], courseFiles: { A1: "en-a1.js" } },
-      { code: "es", name: "Spanish", nativeName: "Español", speechLocale: "es-ES", direction: "ltr", status: "available", levels: ["A1"], courseFiles: { A1: "es-a1.js" } },
-      { code: "it", name: "Italian", nativeName: "Italiano", speechLocale: "it-IT", direction: "ltr", status: "available", levels: ["A1"], courseFiles: { A1: "it-a1.js" } }
+      { code: "en", name: "English", nativeName: "English", speechLocale: "en-US", direction: "ltr", sentencePairOrder: "support-target", status: "available", levels: ["A1"], courseFiles: { A1: "en-a1.js" } },
+      { code: "es", name: "Spanish", nativeName: "Español", speechLocale: "es-ES", direction: "ltr", sentencePairOrder: "target-support", status: "available", levels: ["A1"], courseFiles: { A1: "es-a1.js" } },
+      { code: "it", name: "Italian", nativeName: "Italiano", speechLocale: "it-IT", direction: "ltr", sentencePairOrder: "target-support", status: "available", levels: ["A1"], courseFiles: { A1: "it-a1.js" } }
     ]
   };
   const rootWindow = {
@@ -518,7 +518,7 @@ if (!fs.existsSync(sessionPath)) {
     const saved = new Map([["es", { xp: 42, done: ["es-a1-001"] }]]);
     const registry = {
       language(catalogue, code) { return catalogue.languages.find(item => item.code === code) || null; },
-      async loadCourse(code, level) { loaded.push(code + ":" + level); return Array.from({ length: 100 }, (_, i) => ({ id: code + "-" + level.toLowerCase() + "-" + String(i + 1).padStart(3, "0"), t: "Lesson " + (i + 1), w: Array.from({ length: 5 }, (_, j) => ["word" + j, "meaning" + j]), s: Array.from({ length: 3 }, (_, j) => ["support" + j, "target" + j]), c: Array.from({ length: 3 }, (_, j) => ["question" + j, ["yes", "no"], "yes", "reason"]) })); }
+      async loadCourse(code, level) { loaded.push(code + ":" + level); return Array.from({ length: 100 }, (_, i) => ({ id: code + "-" + level.toLowerCase() + "-" + String(i + 1).padStart(3, "0"), t: "Lesson " + (i + 1), w: Array.from({ length: 5 }, (_, j) => ["word" + j, "meaning" + j]), s: Array.from({ length: 3 }, (_, j) => ["target" + j, "support" + j]), c: Array.from({ length: 3 }, (_, j) => ["question" + j, ["yes", "no"], "yes", "reason"]) })); }
     };
     const store = {
       read(code) { return saved.get(code) || null; },
@@ -529,14 +529,19 @@ if (!fs.existsSync(sessionPath)) {
     vm.runInNewContext(source, sandbox, { timeout: 2000, filename: sessionPath });
     const manager = sandbox.window.LUGHAT_COURSE_SESSION.create({ registry, store, locale });
     const catalogue = { languages: [
-      { code: "es", name: "Spanish", nativeName: "Español", status: "available", direction: "ltr", levels: ["A1", "A2"] },
-      { code: "it", name: "Italian", nativeName: "Italiano", status: "planned", direction: "ltr", levels: [] }
+      { code: "es", name: "Spanish", nativeName: "Español", status: "available", direction: "ltr", sentencePairOrder: "target-support", levels: ["A1", "A2"] },
+      { code: "it", name: "Italian", nativeName: "Italiano", status: "planned", direction: "ltr", sentencePairOrder: "target-support", levels: [] }
     ] };
     const session = await manager.prepare("es", catalogue);
     if (session.code !== "es" || session.speech !== "es-ES" ||
         session.progress?.xp !== 42 || session.levels.length !== 2 ||
         Object.keys(session.courses).length !== 2 || loaded.join("|") !== "es:A1|es:A2") {
       fail("Multilingual session did not load course, locale, and scoped progress correctly");
+    }
+    if (session.sentencePairOrder !== "target-support" ||
+        session.courses.A1[0].s[0][0] !== "support0" ||
+        session.courses.A1[0].s[0][1] !== "target0") {
+      fail("Multilingual session did not normalize target-first sentence pairs to support-first");
     }
     let malformedRejected = false;
     try { manager.validateCourse([{ id: 'es-a1-001', t: 'Incomplete', w: [], s: [], c: [] }], 'es', 'A1'); } catch (_) { malformedRejected = true; }

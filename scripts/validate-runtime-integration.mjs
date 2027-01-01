@@ -112,7 +112,7 @@ assert.equal(courseRegistry.resolve(stagedCatalogue, 'it', 'C1'), 'it-c1.js');
 
 const italianLanguage = {
   code: 'it', name: 'Italian', nativeName: 'Italiano',
-  direction: 'ltr', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  direction: 'ltr', sentencePairOrder: 'target-support', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const italianRegistry = {
   language: (_catalogue, code) => code === 'it' ? italianLanguage : null,
@@ -337,7 +337,7 @@ assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'fr-FR' }, { lang:
 
 const frenchLanguage = {
   code: 'fr', name: 'French', nativeName: 'Français', direction: 'ltr',
-  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  sentencePairOrder: 'target-support', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const frenchRegistry = {
   language: (_catalogue, code) => code === 'fr' ? frenchLanguage : null,
@@ -437,7 +437,7 @@ assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'de-DE' }, { lang:
 
 const germanLanguage = {
   code: 'de', name: 'German', nativeName: 'Deutsch', direction: 'ltr',
-  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  sentencePairOrder: 'support-target', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const germanRegistry = {
   language: (_catalogue, code) => code === 'de' ? germanLanguage : null,
@@ -521,7 +521,7 @@ assert.equal(localeCore.getVoices({ getVoices: () => [{ lang: 'ru-RU' }, { lang:
 
 const russianLanguage = {
   code: 'ru', name: 'Russian', nativeName: 'Русский', direction: 'ltr',
-  status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
+  sentencePairOrder: 'support-target', status: 'available', levels: ['A1', 'A2', 'B1', 'B2', 'C1']
 };
 const russianRegistry = {
   language: (_catalogue, code) => code === 'ru' ? russianLanguage : null,

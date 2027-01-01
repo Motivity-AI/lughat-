@@ -11,6 +11,12 @@ const catalogue = JSON.parse(fs.readFileSync(new URL('../languages.json', import
 const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const published = catalogue.languages.filter(item => item && item.status === 'available');
 assert.ok(published.length >= 2, 'the matrix must exercise multiple published languages');
+const expectedSentencePairOrder = Object.fromEntries(published.map(language => [language.code, 'auto-arabic']));
+for (const language of published) {
+  assert.equal(language.sentencePairOrder, expectedSentencePairOrder[language.code],
+    language.code + ' must explicitly declare its sentence pair direction');
+}
+
 
 const dynamicWindow = {};
 const dynamicDocument = {
@@ -29,6 +35,11 @@ const registrySource = fs.readFileSync(new URL('../course-registry.js', import.m
 vm.runInNewContext(registrySource, { window: dynamicWindow }, { timeout: 3000 });
 const registry = dynamicWindow.LUGHAT_COURSE_REGISTRY;
 await registry.loadCatalogue({ fetch: async () => ({ ok: true, json: async () => catalogue }) });
+const sessionWindow = {};
+const sessionSource = fs.readFileSync(new URL('../course-session.js', import.meta.url), 'utf8');
+vm.runInNewContext(sessionSource, { window: sessionWindow }, { timeout: 3000 });
+const normalizeSentencePairs = sessionWindow.LUGHAT_COURSE_SESSION.normalizeSentencePairs;
+assert.equal(typeof normalizeSentencePairs, 'function');
 
 function loadExpected(file, level) {
   const source = fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8');
@@ -41,6 +52,7 @@ function loadExpected(file, level) {
 }
 
 let count = 0;
+let ambiguousPairsSkipped = 0;
 for (const language of published) {
   for (const level of levels) {
     if (!language.levels.includes(level)) continue;
@@ -59,6 +71,20 @@ for (const language of published) {
     const actual = await registry.loadCourse(language.code, level);
     assert.ok(Array.isArray(actual), language.code + ' ' + level + ' must load an array');
     assert.equal(actual.length, 100, language.code + ' ' + level + ' must contain 100 lessons');
+    const normalized = normalizeSentencePairs(actual, language.sentencePairOrder);
+    for (let lessonIndex = 0; lessonIndex < actual.length; lessonIndex++) {
+      ambiguousPairsSkipped += actual[lessonIndex].s.length - normalized[lessonIndex].s.length;
+    }
+    for (const lesson of normalized) {
+      assert.ok(Array.isArray(lesson.s) && lesson.s.length >= 3,
+        language.code + ' ' + level + ' must retain sentence practice');
+      for (const pair of lesson.s) {
+        assert.ok(/[\u0600-\u06FF]/.test(pair[0]),
+          language.code + ' ' + level + ' support sentence must normalize to Arabic-first');
+        assert.ok(pair[1] && !/[\u0600-\u06FF]/.test(pair[1]),
+          language.code + ' ' + level + ' target sentence must normalize to target-language-second');
+      }
+    }
     assert.equal(
       JSON.stringify(actual.map(lesson => lesson && lesson.id)),
       JSON.stringify(expected.map(lesson => lesson && lesson.id)),
@@ -78,4 +104,4 @@ for (const language of published) {
 }
 
 console.log('PASS — ' + count + ' published language-level bundles loaded sequentially with isolated lesson IDs and restored globals (' +
-  published.map(item => item.code).join(', ') + ').');
+  published.map(item => item.code).join(', ') + '). Ambiguous bilingual examples safely excluded: ' + ambiguousPairsSkipped + '.');
