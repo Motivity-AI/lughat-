@@ -47,16 +47,27 @@
           passed: sufficient && percentage >= PASS_THRESHOLD * 100
         });
       }).filter(item => item.tasks > 0);
-      const highest = byLevel.filter(item => item.passed).at(-1) || null;
-      const firstNotPassed = byLevel.find(item => !item.passed) || null;
+      let highest = null;
+      let firstNotPassed = null;
+      let contiguous = true;
+      for (const level of LEVELS) {
+        const evidence = byLevel.find(item => item.level === level);
+        if (!evidence || !evidence.passed) {
+          if (!firstNotPassed) firstNotPassed = level;
+          contiguous = false;
+          break;
+        }
+        highest = evidence;
+      }
+      const allObservedSufficient = byLevel.length > 0 && byLevel.every(item => item.evidenceSufficient);
       return Object.freeze({
         skill,
         status: byLevel.length ? 'assessed' : 'not_assessed',
         method: skill === 'reading' || skill === 'listening' ? 'objective' : 'human_review',
         levels: Object.freeze(byLevel),
         recommendedLevel: highest ? highest.level : null,
-        firstNotPassed: firstNotPassed ? firstNotPassed.level : null,
-        confidence: byLevel.length && byLevel.every(item => item.evidenceSufficient) ? 'provisional' : 'insufficient'
+        firstNotPassed,
+        confidence: contiguous && allObservedSufficient ? 'provisional' : 'insufficient'
       });
     });
   }
