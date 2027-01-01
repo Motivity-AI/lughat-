@@ -1514,6 +1514,17 @@ function vPlace(){
     </div>`;
   }
   const total=place.questions.length;
+  if(place.phase==='receptive'&&!place.done){
+    const task=place.receptiveTasks[place.receptiveIndex];
+    const receptiveTotal=place.receptiveTasks.length;
+    const listening=task.skill==='listening';
+    return '<div class="lt"><button class="x" data-a="home" aria-label="خروج">✕</button><div class="bar"><i style="width:'+(place.receptiveIndex/receptiveTotal*100)+'%"></i></div><span class="pill">'+(place.receptiveIndex+1)+'/'+receptiveTotal+' · '+esc(task.level)+'</span></div>' +
+      '<h1>تقييم '+(listening?'فهم المسموع':'فهم المقروء')+'</h1><p style="color:var(--mute);line-height:1.8">'+(listening?'استمع إلى الجملة باللغة التي تتعلمها، ويمكنك إعادتها، ثم اختر معناها.':'اقرأ الجملة باللغة التي تتعلمها، ثم اختر معناها الأقرب.')+'</p>' +
+      (listening?'<button class="go secondary" data-a="preplay">🔊 استمع إلى الجملة</button>':'<div class="big sm ltr"><span>'+esc(task.prompt)+'</span></div>') +
+      '<div class="opts">'+task.options.map((option,i)=>'<button class="opt '+(sel===option?'sel':'')+'" data-a="pickp" data-v="'+i+'">'+esc(option)+'</button>').join('')+'</div>' +
+      '<div class="foot"><div class="in"><button class="go" '+(sel===null?'disabled':'')+' data-a="pnext">'+(place.receptiveIndex+1<receptiveTotal?'التالي':'إنهاء تقييم المهارات')+'</button></div></div>' +
+      '<p style="font-size:12px;color:var(--mute);line-height:1.8">هذا قياس أولي لفهم الجمل، وليس اختباراً كاملاً لمهارة القراءة أو الاستماع.</p>';
+  }
   if(place.done){
     const lv=S.recLv,pct=Math.round(place.score/total*100);
     const assessment=place.levelResult&&place.levelResult.levelAssessment||[];
@@ -1526,9 +1537,12 @@ function vPlace(){
     }).join('');
     const skillAssessment=place.levelResult&&place.levelResult.skillAssessment||[];
     const skillDetails=skillAssessment.map(skill=>{
-      const status=skill.status==='assessed'
-        ? `تم القياس عبر أسئلة اختيار من متعدد · ${skill.correct}/${skill.total} (${skill.percentage}%)`
-        : 'لم تُقَس بعد — لا نستنتج نتيجتها من أسئلة الاختيار من متعدد';
+      const receptive=place.receptiveSummary&&place.receptiveSummary.find(item=>item.skill===skill.id);
+      const status=receptive
+        ? 'قياس أولي لفهم الجمل — راجع التفصيل أدناه'
+        : skill.status==='assessed'
+          ? `تم القياس عبر أسئلة اختيار من متعدد · ${skill.correct}/${skill.total} (${skill.percentage}%)`
+          : 'لم تُقَس بعد — لا نستنتج نتيجتها من أسئلة الاختيار من متعدد';
       return `<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)"><b>${esc(skill.label)}</b><small style="color:var(--mute);text-align:end;max-width:62%">${status}</small></div>`;
     }).join('');
     const boundary=place.levelResult&&place.levelResult.firstNotPassed;
@@ -1550,7 +1564,9 @@ function vPlace(){
       <section style="text-align:start;margin:16px 0;padding:12px;border:1px solid var(--line);border-radius:12px">
         <b>ملف مهاراتك — ما قِيس وما لم يُقَس</b>
         ${skillDetails}
-        <p style="font-size:12px;color:var(--mute);line-height:1.8;margin:10px 0 0">هذه نتيجة تحديد أولية مبنية على أسئلة معرفة محتوى الدروس. القراءة والاستماع والكتابة والمحادثة تحتاج إلى مهام مستقلة قبل إصدار مستوى موثوق لكل مهارة.</p>
+        ${place.receptiveError?'<p style="color:var(--mute);font-size:12px">'+esc(place.receptiveError)+'</p>':''}
+        ${place.receptiveSummary?place.receptiveSummary.filter(skill=>skill.skill==='reading'||skill.skill==='listening').map(skill=>'<div style="padding:10px 0;border-bottom:1px solid var(--line)"><b>'+(skill.skill==='reading'?'القراءة':'الاستماع')+'</b><p style="font-size:13px;color:var(--mute);margin:5px 0">'+(skill.recommendedLevel?'المستوى المرشح مبدئياً: '+skill.recommendedLevel:'لا تتوفر أدلة كافية لترشيح مستوى')+' · الثقة: '+(skill.confidence==='provisional'?'أولية':'غير كافية')+'</p>'+skill.levels.map(item=>'<small style="display:block;color:var(--mute)">'+item.level+': '+item.score+'/'+item.maxScore+' · '+item.tasks+' مهمتين · '+(item.passed?'اجتاز العتبة':'لم يجتز العتبة أو الأدلة غير كافية')+'</small>').join('')+'</div>').join(''):''}
+        <p style="font-size:12px;color:var(--mute);line-height:1.8;margin:10px 0 0">القراءة والاستماع هنا قياس أولي لفهم الجمل فقط، بعينتين في كل مستوى؛ لا يمثل اختباراً كاملاً لمهارات CEFR. الكتابة والمحادثة لم تُقاسا بمراجعة بشرية.</p>
       </section>
       <button class="go" data-a="home">ابدأ دروس ${esc(LV[lv])}</button>
       <button class="go secondary" style="margin-top:8px" data-a="place">أعد الاختبار بأسئلة مختلفة</button>
@@ -1946,23 +1962,34 @@ const A={
       console.error('Placement assessment unavailable:',cause);
       error='تعذر إعداد اختبار موثوق لجميع المستويات. لم نحدد مستواك ولن نستخدم اختباراً مختصراً قد يعطي نتيجة مضللة. حاول مجدداً بعد تحديث المنهج.';
     }
-    place={i:0,score:0,done:false,answers:[],questions,error};
+    place={i:0,score:0,done:false,phase:'knowledge',answers:[],questions,error};
     sel=null;view='place';render();
   },
-  pickp(v){sel=place.questions[place.i].o[+v];render()},
+  pickp(v){const options=place.phase==='receptive'?place.receptiveTasks[place.receptiveIndex].options:place.questions[place.i].o;sel=options[+v];render()},
+  preplay(){const task=place.phase==='receptive'&&place.receptiveTasks[place.receptiveIndex];if(task&&task.skill==='listening')speak(task.targetText)},
   pnext(){
     if(sel===null)return;
+    if(place.phase==='receptive'){
+      place.receptiveAnswers.push(sel);sel=null;
+      if(place.receptiveIndex+1<place.receptiveTasks.length)place.receptiveIndex++;
+      else{const records=window.LUGHAT_RECEPTIVE_ASSESSMENT.grade(place.receptiveTasks,place.receptiveAnswers);place.receptiveSummary=window.LUGHAT_SKILL_EVIDENCE.summarize(records);place.done=true;}
+      save();render();return;
+    }
     place.answers.push(sel);
     if(sel===place.questions[place.i].a)place.score++;
     sel=null;
     if(place.i+1<place.questions.length)place.i++;
     else{
-      place.done=true;
       if(!window.LUGHAT_PLACEMENT_ENGINE)throw new Error('Placement engine unavailable');
       place.levelResult=window.LUGHAT_PLACEMENT_ENGINE.grade(place.questions,place.answers);
       S.recLv=place.levelResult.recommendation;
       S.activeLv=S.recLv;
       addXP(place.score*6);
+      try{
+        if(!window.LUGHAT_RECEPTIVE_ASSESSMENT||!window.LUGHAT_SKILL_EVIDENCE)throw new Error('محرك تقييم القراءة والاستماع غير متاح');
+        const groups=Object.fromEntries(ORD.map(level=>[level,ALL.filter(item=>item.lv===level)]));
+        place.receptiveTasks=window.LUGHAT_RECEPTIVE_ASSESSMENT.create(groups);place.receptiveAnswers=[];place.receptiveIndex=0;place.phase='receptive';
+      }catch(cause){console.error('Receptive placement unavailable:',cause);place.done=true;place.receptiveError='تعذر إكمال القياس المستقل للقراءة والاستماع. لم نستنتج نتيجتهما من أسئلة المعرفة.';}
     }
     save();render();
   },
