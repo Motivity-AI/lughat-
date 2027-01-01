@@ -72,7 +72,7 @@ for (const level of ['a1', 'a2']) {
 
 const a2PromptOccurrences = new Map();
 const a2TitleOccurrences = new Map();
-const normalizeA2Editorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+const normalizeA2Editorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\s\p{P}]+/gu, ' ').trim();
 for (const lesson of auditLessons.a2) {
   const title = normalizeA2Editorial(lesson.t);
   if (!a2TitleOccurrences.has(title)) a2TitleOccurrences.set(title, []);
