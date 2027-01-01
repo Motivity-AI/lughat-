@@ -1638,7 +1638,7 @@ L(100, 'Abschlussprüfung B2', [
     String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
   ));
   if (new Set(normalizedPrompts).size !== normalizedPrompts.length) {
-    errors.push('Repeated German B2 assessment question stems detected.');
+    throw new Error('Repeated German B2 assessment question stems detected.');
   }
 
   if (errors.length) {
