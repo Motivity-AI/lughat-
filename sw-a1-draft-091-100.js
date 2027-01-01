@@ -118,7 +118,7 @@ window.LESSONS_A1.push(
   ],[
     ['ما معنى maisha؟',['حياة','عمل','منزل'],'حياة','maisha تعني الحياة.'],
     ['كيف نقول «تعلّم»؟',['kujifunza','kazi','chakula'],'kujifunza','kujifunza تعني التعلّم.'],
-    ['ما معنى familia؟',['عائلة','صديق','طعام'],'عائلة','familia تعني عائلة.'],
+    ['اختر الترجمة الصحيحة للجملة «Familia yangu inaishi hapa».',['عائلة','صديق','طعام'],'عائلة','Familia yangu تعني عائلتي، وinaishi hapa تعني تعيش هنا.'],
     ['ماذا تعني Ninajifunza Kiswahili kila siku؟',['أتعلم السواحلية كل يوم','أعمل في المكتب','أشرب الماء فقط'],'أتعلم السواحلية كل يوم','ninajifunza أتعلم، وkila siku كل يوم.']
   ])
 );

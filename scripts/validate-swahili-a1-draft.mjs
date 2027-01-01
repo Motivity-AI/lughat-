@@ -68,10 +68,8 @@ for (const lesson of auditLessons) {
 }
 
 const promptOccurrences = new Map();
-const isReviewLesson = title => /review|revision|revisión|repaso|ripasso|ripetizione|revisione|révision|wiederholung|marudio|mapitio|مراجعة|اختبار/i.test(title || '');
-const normalizePrompt = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\s\p{P}]+/gu, ' ').trim();
+const normalizePrompt = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
 for (const lesson of auditLessons) {
-  if (isReviewLesson(lesson.t)) continue;
   for (const question of lesson.c) {
     const key = normalizePrompt(question[0]);
     if (!promptOccurrences.has(key)) promptOccurrences.set(key, []);
@@ -79,8 +77,8 @@ for (const lesson of auditLessons) {
   }
 }
 const repeatedPrompts = [...promptOccurrences].filter(([, locations]) => locations.length > 1);
-if (repeatedPrompts.length) console.error('DUPLICATE NON-REVIEW KISWAHILI A1 PROMPTS: ' + JSON.stringify(repeatedPrompts));
-assert.equal(repeatedPrompts.length, 0, 'A1 non-review assessment prompts must be contextually distinct; intentional review lessons are exempt.');
+if (repeatedPrompts.length) console.error('DUPLICATE KISWAHILI A1 PROMPTS: ' + JSON.stringify(repeatedPrompts));
+assert.equal(repeatedPrompts.length, 0, 'All A1 assessment prompts, including review lessons, must be contextually distinct after Unicode and punctuation normalization.');
 
 const repeatedVocab = [...vocabOccurrences].filter(([, locations]) => locations.length > 1);
 const repeatedExamples = [...exampleOccurrences].filter(([, locations]) => locations.length > 1);
