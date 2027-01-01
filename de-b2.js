@@ -826,7 +826,7 @@ L(52, 'Technologie und Innovation', [
 ], [
   ['هذه تقنية رائدة.', 'Das ist bahnbrechende Technologie.'],
   ['يحتاج الجهاز لتحديث.', 'Das Gerät braucht eine Aktualisierung.'],
-  ['الاختراع مذهل.', 'Die Erfindung ist erstaunlich.'],
+  ['غيّر الاختراع طريقة عمل الناس.', 'Die Erfindung hat die Arbeitsweise der Menschen verändert.'],
   ['الطرق التقليدية أصبحت متقادمة.', 'Traditionelle Methoden sind veraltet.']
 ], [
   ['Das ist ___ Technologie.', ['bahnbrechende', 'veraltete', 'fossile'], 'bahnbrechende', 'رائد.'],
@@ -1223,21 +1223,21 @@ L(75, 'Konfliktlösung und emotionale Selbstregulation', [
   ['« Biografie » bedeutet:', ['سيرة', 'رواية', 'شعر'], 'سيرة', 'السيرة.']
 ]),
 
-L(77, 'Kino und Theater', [
-  ['Film', 'فيلم'], ['Kino', 'سينما'], ['Schauspieler', 'ممثل'], ['Regisseur', 'مخرج'],
-  ['Handlung', 'حبكة'], ['Figur', 'شخصية'], ['Fortsetzung', 'جزء ثانٍ'], ['Trailer', 'إعلان']
+L(77, 'Filmanalyse und Erzählperspektive', [
+  ['Erzählperspektive', 'منظور السرد'], ['Dramaturgie', 'البناء الدرامي'], ['Nebenfigur', 'شخصية ثانوية'],
+  ['Charakterentwicklung', 'تطور الشخصية'], ['Wendepunkt', 'نقطة تحول'], ['Rückblende', 'استرجاع زمني'],
+  ['Spannungsbogen', 'تصاعد التشويق'], ['Inszenierung', 'الإخراج / التجسيد الفني'], ['Dialogführung', 'إدارة الحوار'], ['offenes Ende', 'نهاية مفتوحة']
 ], [
-  ['شاهدت فيلماً رائعاً أمس.', 'Ich habe gestern einen tollen Film gesehen.'],
-  ['المخرج مشهور.', 'Der Regisseur ist berühmt.'],
-  ['الحبكة مثيرة.', 'Die Handlung ist spannend.'],
-  ['شخصيتي المفضلة هي البطل.', 'Meine Lieblingsfigur ist der Held.']
+  ['يؤثر منظور السرد في كيفية إدراك الجمهور للأحداث.', 'Die Erzählperspektive beeinflusst, wie das Publikum die Handlung wahrnimmt.'],
+  ['تغيّر نقطة تحول غير متوقعة مسار تطور الشخصية الرئيسية.', 'Ein unerwarteter Wendepunkt verändert die Entwicklung der Hauptfigur.'],
+  ['توضح تقنية الاسترجاع الزمني أحداثاً وقعت في الماضي.', 'Durch eine Rückblende werden frühere Ereignisse erklärt.'],
+  ['تترك النهاية المفتوحة مجالاً لعدة تفسيرات.', 'Das offene Ende lässt mehrere Deutungen zu.']
 ], [
-  ['Wer leitet die künstlerische Umsetzung eines Films?', ['Regisseur', 'Schauspieler', 'Figur'], 'Regisseur', 'المخرج هو من يقود التنفيذ الفني للفيلم.'],
-  ['Die ___ ist spannend.', ['Handlung', 'Trailer', 'Fortsetzung'], 'Handlung', 'الحبكة.'],
-  ['« Trailer » bedeutet:', ['إعلان', 'فيلم', 'مخرج'], 'إعلان', 'الإعلان.'],
-  ['« Fortsetzung » bedeutet:', ['جزء ثانٍ', 'إعلان', 'فيلم أول'], 'جزء ثانٍ', 'الجزء الثاني.']
+  ['Was beeinflusst, aus wessen Sicht das Publikum die Handlung erlebt?', ['Die Erzählperspektive', 'Die Ausstattung', 'Der Abspann'], 'Die Erzählperspektive', 'Erzählperspektive bezeichnet den Blickwinkel, aus dem eine Geschichte erzählt wird.'],
+  ['Ein entscheidendes Ereignis, das den Verlauf der Handlung verändert, ist ein ___.', ['Wendepunkt', 'Nebenfigur', 'Dialog'], 'Wendepunkt', 'Ein Wendepunkt verändert die Richtung oder Entwicklung der Handlung.'],
+  ['« Rückblende » bedeutet:', ['استرجاع زمني', 'نهاية مفتوحة', 'شخصية ثانوية'], 'استرجاع زمني', 'Eine Rückblende zeigt ein Ereignis aus der Vergangenheit.'],
+  ['Welche Aussage beschreibt ein offenes Ende?', ['Mehrere Deutungen bleiben möglich.', 'Alle Konflikte werden eindeutig gelöst.', 'Die Vorgeschichte wird vollständig erzählt.'], 'Mehrere Deutungen bleiben möglich.', 'Ein offenes Ende überlässt einen Teil der Interpretation dem Publikum.']
 ]),
-
 L(78, 'Kunst und Kultur', [
   ['Kunst', 'فن'], ['Malerei', 'رسم'], ['Skulptur', 'نحت'], ['Ausstellung', 'معرض'],
   ['Galerie', 'صالة عرض'], ['Meisterwerk', 'تحفة فنية'], ['Museum', 'متحف'], ['Künstler', 'فنان']
@@ -1268,26 +1268,21 @@ L(79, 'Musik', [
   ['« Instrument » bedeutet:', ['آلة موسيقية', 'أغنية', 'ألبوم'], 'آلة موسيقية', 'الآلة.']
 ]),
 
-L(80, 'Erbe und Traditionen', [
-  ['Erbe', 'تراث'], ['Tradition', 'تقليد'], ['Brauch', 'عرف'], ['Kultur', 'ثقافة'],
-  ['Folklore', 'فلكلور'], ['Generation', 'جيل'], ['Fest', 'عيد'], ['Ritual', 'طقس']
+L(80, 'Kulturelles Erbe und gesellschaftlicher Wandel', [
+  ['immaterielles Kulturerbe', 'تراث ثقافي غير مادي'], ['Brauchtum', 'عادات وتقاليد شعبية'], ['überliefern', 'ينقل عبر الأجيال'],
+  ['bewahren', 'يصون / يحافظ على'], ['Denkmalpflege', 'صيانة المعالم التراثية'], ['kulturelle Vielfalt', 'تنوع ثقافي'],
+  ['Zugehörigkeit', 'انتماء'], ['Generationenkonflikt', 'صراع الأجيال'], ['Identität', 'هوية'], ['gesellschaftlicher Wandel', 'تحول اجتماعي']
 ], [
-  ['الثقافة العربية غنية.', 'Die arabische Kultur ist reich.'],
-  ['هذا تقليد قديم.', 'Das ist eine alte Tradition.'],
-  ['التراث مهم.', 'Das Erbe ist wichtig.'],
-  ['نحتفل بالمهرجان.', 'Wir feiern das Fest.']
+  ['لا يقتصر التراث الثقافي غير المادي على الأشياء، بل يشمل المعارف والممارسات.', 'Das immaterielle Kulturerbe umfasst nicht nur Gegenstände, sondern auch Wissen und Praktiken.'],
+  ['تُنقل بعض العادات الشعبية من جيل إلى آخر.', 'Bestimmte Bräuche werden von einer Generation an die nächste überliefert.'],
+  ['تسعى صيانة المعالم التراثية إلى الحفاظ على المباني التاريخية.', 'Die Denkmalpflege bemüht sich darum, historische Bauwerke zu bewahren.'],
+  ['قد يؤثر التحول الاجتماعي في شعور الأفراد بالانتماء.', 'Der gesellschaftliche Wandel kann das Zugehörigkeitsgefühl der Menschen beeinflussen.']
 ], [
-  ['Die ___ ist reich.', ['Kultur', 'Brauch', 'Ritual'], 'Kultur', 'الثقافة.'],
-  ['Das ist eine alte ___', ['Tradition', 'Erbe', 'Fest'], 'Tradition', 'التقليد.'],
-  ['« Erbe » bedeutet:', ['تراث', 'ثقافة', 'تقليد'], 'تراث', 'التراث.'],
-  ['« Ritual » bedeutet:', ['طقس', 'مهرجان', 'عرف'], 'طقس', 'الطقس.']
-])
-
-);
-
-/* ===== الدروس 81 - 90 ===== */
-window.LESSONS_B2.push(
-
+  ['Was gehört zum immateriellen Kulturerbe?', ['Wissen, Bräuche und überlieferte Praktiken', 'Nur moderne Gebäude', 'Ausschließlich technische Geräte'], 'Wissen, Bräuche und überlieferte Praktiken', 'Zum immateriellen Kulturerbe zählen unter anderem mündliche Überlieferungen, Bräuche und gemeinschaftliche Praktiken.'],
+  ['« überliefern » bedeutet:', ['ينقل عبر الأجيال', 'يهدم بالكامل', 'يستورد تجارياً'], 'ينقل عبر الأجيال', 'Überliefern heißt, Wissen oder Traditionen an spätere Generationen weiterzugeben.'],
+  ['Wie kann Denkmalpflege zum Erhalt der Identität beitragen?', ['Sie schützt historisch bedeutsame Orte und Zeugnisse.', 'Sie beseitigt alle historischen Spuren.', 'Sie verhindert jede kulturelle Veränderung.'], 'Sie schützt historisch bedeutsame Orte und Zeugnisse.', 'Denkmalpflege bewahrt materielle Zeugnisse der Geschichte und unterstützt damit kulturelle Erinnerung.'],
+  ['« Generationenkonflikt » bedeutet:', ['صراع الأجيال', 'تنوع لغوي', 'تبادل تجاري'], 'صراع الأجيال', 'Ein Generationenkonflikt entsteht, wenn unterschiedliche Generationen gegensätzliche Werte oder Erwartungen haben.']
+]),
 L(81, 'Forschungsprojekte und wissenschaftliche Zusammenarbeit', [
   ['der Forschungsantrag', 'طلب تمويل بحثي'], ['die Datenerhebung', 'جمع البيانات'], ['die Stichprobe', 'عينة الدراسة'], ['die Auswertung', 'تحليل النتائج'], ['die Hypothese', 'فرضية'], ['die Fachzeitschrift', 'مجلة متخصصة'], ['die Begutachtung', 'مراجعة علمية'], ['die Kooperation', 'تعاون']
 ], [
@@ -1315,21 +1310,21 @@ L(81, 'Forschungsprojekte und wissenschaftliche Zusammenarbeit', [
   ['« Kompetenz » bedeutet:', ['كفاءة', 'شهادة', 'تدريب'], 'كفاءة', 'الكفاءة.']
 ]),
 
-L(83, 'Reiseplanung und Unterkunft', [
-  ['Reiseziel', 'وجهة'], ['Reiseroute', 'مسار'], ['Unterkunft', 'إقامة'], ['Souvenir', 'تذكار'],
-  ['Sehenswürdigkeit', 'معلم سياحي'], ['Pauschalreise', 'رحلة منظمة'], ['lokale Küche', 'مأكولات محلية'], ['Reiseversicherung', 'تأمين سفر']
+L(83, 'Geschäftsreisen und Reiseorganisation', [
+  ['Geschäftsreise', 'رحلة عمل'], ['Dienstreisegenehmigung', 'موافقة على مهمة عمل'], ['Reisekostenabrechnung', 'تسوية نفقات السفر'],
+  ['Anschlussverbindung', 'رحلة ربط'], ['Umbuchung', 'تغيير الحجز'], ['Erstattung', 'استرداد المبلغ'],
+  ['Verspätungsbescheinigung', 'إفادة تأخير'], ['Übernachtungspauschale', 'بدل المبيت'], ['Reisebudget', 'ميزانية السفر'], ['Reiseunterlagen', 'وثائق السفر']
 ], [
-  ['Welche Stadt möchtest du während deiner Geschäftsreise besuchen?', 'Welche Stadt möchten Sie während Ihrer Geschäftsreise besuchen?'],
-  ['أحتاج مساراً.', 'Ich brauche eine Reiseroute.'],
-  ['الفندق قريب من مركز المدينة.', 'Das Hotel liegt in der Nähe des Stadtzentrums.'],
-  ['أرغب في تجربة الأطباق التقليدية في المنطقة.', 'Ich möchte die regionalen Spezialitäten probieren.']
+  ['يجب اعتماد رحلة العمل قبل حجز التذاكر.', 'Die Geschäftsreise muss genehmigt werden, bevor die Tickets gebucht werden.'],
+  ['احتفظت بإيصالات الفندق لتسوية نفقات السفر.', 'Ich habe die Hotelbelege für die Reisekostenabrechnung aufbewahrt.'],
+  ['بسبب التأخير، فاتتني رحلة الربط.', 'Wegen der Verspätung habe ich meine Anschlussverbindung verpasst.'],
+  ['طلبنا استرداد المبلغ بعد إلغاء الحجز.', 'Nach der Stornierung haben wir eine Erstattung beantragt.']
 ], [
-  ['Was ist dein ___?', ['Reiseziel', 'Souvenir', 'Reiseroute'], 'Reiseziel', 'الوجهة.'],
-  ['Ich brauche eine ___', ['Reiseroute', 'Unterkunft', 'Souvenir'], 'Reiseroute', 'المسار.'],
-  ['« Unterkunft » bedeutet:', ['إقامة', 'وجهة', 'تذكار'], 'إقامة', 'الإقامة.'],
-  ['« Souvenir » bedeutet:', ['تذكار', 'رحلة', 'وجهة'], 'تذكار', 'التذكار.']
+  ['Was wird nach einer Dienstreise verwendet, um Ausgaben abzurechnen?', ['Die Reisekostenabrechnung', 'Das Reisebudget', 'Die Anschlussverbindung'], 'Die Reisekostenabrechnung', 'Mit der Reisekostenabrechnung werden beruflich bedingte Reisekosten dokumentiert und abgerechnet.'],
+  ['Eine weitere Verbindung nach dem ersten Verkehrsmittel heißt ___.', ['Anschlussverbindung', 'Umbuchung', 'Erstattung'], 'Anschlussverbindung', 'Eine Anschlussverbindung ermöglicht die Weiterreise nach einem Umstieg.'],
+  ['« Umbuchung » bedeutet:', ['تغيير الحجز', 'إفادة تأخير', 'بدل المبيت'], 'تغيير الحجز', 'Bei einer Umbuchung wird eine bestehende Buchung geändert.'],
+  ['Welche Unterlage bestätigt offiziell eine Verspätung?', ['Eine Verspätungsbescheinigung', 'Eine Speisekarte', 'Ein Reisebudget'], 'Eine Verspätungsbescheinigung', 'Die Verspätungsbescheinigung dient als Nachweis einer Verspätung.']
 ]),
-
 L(84, 'Mobilität und Verkehrsplanung', [
   ['Stau', 'زحام مروري'], ['Hauptverkehrszeit', 'ساعة الذروة'], ['öffentlicher Verkehr', 'نقل عام'],
   ['Fahrpreis', 'أجرة'], ['Fußgänger', 'مشاة'], ['Radfahrer', 'راكب دراجة'], ['Fahrspur', 'مسار'],
@@ -1394,38 +1389,36 @@ L(87, 'Verbraucherverhalten und Kaufentscheidungen', [
   ['« Kauf » bedeutet:', ['شراء', 'بيع', 'استرداد'], 'شراء', 'الشراء.']
 ]),
 
-L(88, 'Kochen und Gastronomie', [
-  ['Rezept', 'وصفة'], ['Zutat', 'مكوّن'], ['Küche', 'مطبخ / طعام'], ['grillen', 'يشوي'],
-  ['braten', 'يحمّر'], ['kochen', 'يغلي'], ['frittieren', 'يقلي'], ['backen', 'يخبز'],
-  ['Gewürz', 'توابل'], ['lecker', 'لذيذ']
+L(88, 'Küchentechniken und Lebensmittelqualität', [
+  ['Garmethode', 'طريقة طهي'], ['blanchieren', 'يسلق سريعاً'], ['abschmecken', 'يضبط النكهة بالتذوق'],
+  ['Konsistenz', 'قوام'], ['Haltbarkeit', 'مدة الصلاحية'], ['Frische', 'نضارة / طزاجة'],
+  ['saisonal', 'موسمي'], ['Lebensmittelverschwendung', 'هدر الطعام'], ['Nährstoff', 'عنصر غذائي'], ['Unverträglichkeit', 'عدم تحمّل غذائي']
 ], [
-  ['تتطلب هذه الوصفة تحضير المكونات مسبقاً.', 'Für dieses Rezept müssen die Zutaten vorher vorbereitet werden.'],
-  ['هل يمكنك كتابة مقادير الصلصة في قائمة التسوق؟', 'Könnten Sie die Zutaten für die Soße auf die Einkaufsliste schreiben?'],
-  ['أضافت الأعشاب الطازجة نكهة مميزة إلى الطبق.', 'Die frischen Kräuter haben dem Gericht eine besondere Note verliehen.'],
-  ['تشتهر مناطق إيطاليا بتنوع أطباقها التقليدية.', 'Die italienischen Regionen sind für ihre vielfältigen traditionellen Gerichte bekannt.']
+  ['يُسلق الخضار سريعاً للحفاظ على لونه وقوامه.', 'Das Gemüse wird kurz blanchiert, damit Farbe und Konsistenz erhalten bleiben.'],
+  ['ينبغي ضبط نكهة الصلصة بالتذوق قبل تقديمها.', 'Die Soße sollte vor dem Servieren sorgfältig abgeschmeckt werden.'],
+  ['تساعد المكونات الموسمية الطازجة على تقليل هدر الطعام.', 'Frische saisonale Zutaten helfen, Lebensmittelverschwendung zu vermeiden.'],
+  ['قد تؤثر بعض حالات عدم التحمل الغذائي في اختيار المكونات.', 'Bestimmte Unverträglichkeiten können die Auswahl der Zutaten beeinflussen.']
 ], [
-  ['Das ___ ist einfach.', ['Rezept', 'Küche', 'Gewürz'], 'Rezept', 'الوصفة.'],
-  ['Das Essen ist ___.', ['lecker', 'Küche', 'Zutat'], 'lecker', 'لذيذ.'],
-  ['« Küche » bedeutet:', ['مطبخ / طعام', 'وصفة', 'مكون'], 'مطبخ / طعام', 'المطبخ.'],
-  ['« Gewürz » bedeutet:', ['توابل', 'مكون', 'وصفة'], 'توابل', 'التوابل.']
+  ['Welche Garmethode bedeutet, Gemüse kurz in kochendes Wasser zu geben und danach abzukühlen?', ['Blanchieren', 'Frittieren', 'Grillen'], 'Blanchieren', 'Beim Blanchieren wird ein Lebensmittel nur kurz erhitzt und anschließend meist rasch abgekühlt.'],
+  ['Was macht man, wenn man eine Soße abschmeckt?', ['Man prüft und korrigiert den Geschmack.', 'Man misst nur das Gewicht.', 'Man friert die Soße ein.'], 'Man prüft und korrigiert den Geschmack.', 'Abschmecken bedeutet, durch Probieren Salz, Gewürze oder Säure anzupassen.'],
+  ['« Haltbarkeit » bedeutet:', ['مدة الصلاحية', 'طريقة التقطيع', 'درجة الحرارة'], 'مدة الصلاحية', 'Die Haltbarkeit gibt an, wie lange ein Lebensmittel bei geeigneter Lagerung verwendbar bleibt.'],
+  ['Welche Maßnahme kann Lebensmittelverschwendung verringern?', ['Mengen planen und Reste sinnvoll verwerten.', 'Essbare Lebensmittel vorsorglich wegwerfen.', 'Mehr einkaufen, als benötigt wird.'], 'Mengen planen und Reste sinnvoll verwerten.', 'Eine gute Planung und Resteverwertung helfen, unnötigen Abfall zu vermeiden.']
 ]),
-
-L(89, 'Freizeit und Hobbys', [
-  ['Hobby', 'هواية'], ['Freizeitbeschäftigung', 'تسلية'], ['sammeln', 'يجمع'], ['Fotografie', 'تصوير'],
-  ['Gartenarbeit', 'بستنة'], ['Stricken', 'حياكة'], ['Schach', 'شطرنج'], ['Angeln', 'صيد'],
-  ['Wandern', 'مشي طويل'], ['Malen', 'رسم']
+L(89, 'Ehrenamt und gemeinschaftliche Aktivitäten', [
+  ['ehrenamtlich', 'تطوعي'], ['sich engagieren', 'ينخرط / يشارك بفاعلية'], ['Verein', 'جمعية / نادٍ'],
+  ['Mitgliedschaft', 'عضوية'], ['Veranstaltung', 'فعالية'], ['organisieren', 'ينظم'],
+  ['unterstützen', 'يدعم'], ['Gemeinschaft', 'مجتمع / جماعة'], ['Ausgleich', 'توازن / متنفس'], ['teilnehmen', 'يشارك']
 ], [
-  ['هوايتي التصوير.', 'Mein Hobby ist Fotografie.'],
-  ['أحب جمع الطوابع.', 'Ich sammle gern Briefmarken.'],
-  ['البستنة مريحة.', 'Gartenarbeit ist entspannend.'],
-  ['ألعب الشطرنج.', 'Ich spiele Schach.']
+  ['تشارك في الجمعية المحلية بصفة تطوعية.', 'Sie engagiert sich ehrenamtlich in einem örtlichen Verein.'],
+  ['نظّم الأعضاء فعالية لجمع التبرعات.', 'Die Mitglieder haben eine Veranstaltung zur Spendensammlung organisiert.'],
+  ['تساعد المشاركة المنتظمة على تعزيز روح المجتمع.', 'Die regelmäßige Teilnahme stärkt das Gemeinschaftsgefühl.'],
+  ['أجد في العمل التطوعي متنفساً إلى جانب عملي.', 'Das Ehrenamt ist für mich ein Ausgleich zum Beruf.']
 ], [
-  ['Mein ___ ist Fotografie.', ['Hobby', 'Freizeitbeschäftigung', 'sammeln'], 'Hobby', 'الهواية.'],
-  ['Ich ___ gern Briefmarken.', ['sammle', 'sammeln', 'Sammlung'], 'sammle', 'جمع.'],
-  ['« Freizeitbeschäftigung » bedeutet:', ['تسلية', 'هواية', 'عمل'], 'تسلية', 'التسلية.'],
-  ['« Stricken » bedeutet:', ['حياكة', 'رسم', 'صيد'], 'حياكة', 'الحياكة.']
+  ['Wer ohne Bezahlung zum Wohl anderer arbeitet, handelt ___.', ['ehrenamtlich', 'geschäftlich', 'zufällig'], 'ehrenamtlich', 'Ehrenamtliche Tätigkeiten werden freiwillig und in der Regel unbezahlt ausgeübt.'],
+  ['Eine organisierte Gruppe mit gemeinsamen Zielen kann ein ___ sein.', ['Verein', 'Einzelzimmer', 'Vertrag'], 'Verein', 'Ein Verein ist ein Zusammenschluss von Menschen mit gemeinsamen Interessen oder Zielen.'],
+  ['« sich engagieren » bedeutet:', ['ينخرط / يشارك بفاعلية', 'ينسحب نهائياً', 'يتجاهل الآخرين'], 'ينخرط / يشارك بفاعلية', 'Sich engagieren bedeutet, sich aktiv für eine Sache oder Gruppe einzusetzen.'],
+  ['Welche Formulierung beschreibt einen Ausgleich zum Beruf?', ['Eine sinnvolle Tätigkeit neben der Arbeit', 'Eine zusätzliche Überstunde', 'Eine verspätete Rechnung'], 'Eine sinnvolle Tätigkeit neben der Arbeit', 'Ein Ausgleich bietet Abwechslung und hilft, verschiedene Lebensbereiche in Balance zu halten.']
 ]),
-
 L(90, 'Wettkampf und Sportorganisation', [
   ['Athlet', 'رياضي'], ['Meisterschaft', 'بطولة'], ['Turnier', 'دورة'], ['Schiedsrichter', 'حكم'],
   ['Zuschauer', 'متفرج'], ['Spielstand', 'نتيجة'], ['Trainer', 'مدرب'], ['Teamkollege', 'زميل فريق'],
