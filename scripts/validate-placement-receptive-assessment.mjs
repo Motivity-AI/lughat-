@@ -1,0 +1,47 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const sandbox = { window: {} };
+vm.runInNewContext(fs.readFileSync(new URL('../placement-receptive-assessment.js', import.meta.url), 'utf8'), sandbox);
+const engine = sandbox.window.LUGHAT_RECEPTIVE_ASSESSMENT;
+assert.deepEqual(Array.from(engine.levels), ['A1', 'A2', 'B1', 'B2', 'C1']);
+assert.deepEqual(Array.from(engine.skills), ['reading', 'listening']);
+assert.equal(engine.tasksPerSkillLevel, 2);
+
+function lesson(level, n) {
+  return {
+    id: level.toLowerCase() + '-lesson-' + n,
+    s: Array.from({ length: 4 }, (_, i) => [
+      'المعنى العربي الفريد ' + level + ' ' + n + ' ' + i,
+      'Unique target sentence ' + level + ' ' + n + ' ' + i
+    ])
+  };
+}
+const groups = Object.fromEntries(engine.levels.map(level => [
+  level, Array.from({ length: 8 }, (_, i) => lesson(level, i + 1))
+]));
+const tasks = engine.create(groups, { seed: 20270101 });
+assert.equal(tasks.length, 20);
+for (const level of engine.levels) {
+  const band = tasks.filter(task => task.level === level);
+  assert.equal(band.length, 4);
+  assert.equal(band.filter(task => task.skill === 'reading').length, 2);
+  assert.equal(band.filter(task => task.skill === 'listening').length, 2);
+  assert.ok(band.every(task => task.options.length === 4 && new Set(task.options).size === 4));
+  assert.ok(band.every(task => task.options.includes(task.answer)));
+}
+const repeat = engine.create(groups, { seed: 20270101 });
+assert.deepEqual(tasks.map(task => task.id + task.targetText + task.options.join('|')),
+  repeat.map(task => task.id + task.targetText + task.options.join('|')),
+  'seeded task selection must be deterministic');
+const evidence = engine.grade(tasks, tasks.map(task => task.answer));
+assert.equal(evidence.length, 20);
+assert.ok(evidence.every(item => item.score === 1 && item.maxScore === 1 && item.method === 'objective'));
+assert.equal(evidence.filter(item => item.skill === 'reading').length, 10);
+assert.equal(evidence.filter(item => item.skill === 'listening').length, 10);
+assert.throws(() => engine.create({ A1: [lesson('A1', 1)] }, { seed: 1 }),
+  /Insufficient unique bilingual sentence pairs for A1/);
+assert.throws(() => engine.grade(tasks, tasks.slice(1).map(task => task.answer)),
+  /Answers must match the receptive task count/);
+console.log('Receptive assessment task generation passed: 2 reading + 2 listening tasks per CEFR band, unique distractors, deterministic sampling, bilingual sentence integrity and objective evidence records.');
