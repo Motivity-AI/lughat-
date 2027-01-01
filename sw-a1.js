@@ -286,7 +286,7 @@ L(24,'Mwili na afya — الجسم والصحة',[
 L(25,'Nguo na vitu binafsi — الملابس والأغراض الشخصية',[
 ['nguo','ملابس'],['shati','قميص'],['suruali','بنطال'],['kiatu','حذاء'],['kofia','قبعة'],['mfuko','حقيبة'],['saa ya mkononi','ساعة يد'],['kuvaa','ارتداء']
 ],[
-['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['حذائي جديد.','Kiatu changu ni kipya.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
+['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['أرتدي حذاءً أسود.','Ninavaa kiatu cheusi.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
 ],[
 ['«Nguo» تعني…',['ملابس','طعام','أثاث'],'ملابس','Nguo كلمة عامة للملابس أو الثياب.'],
 ['«Kuvaa» تعني…',['ارتداء','شراء','غسل'],'ارتداء','Kuvaa هو فعل ارتداء الملابس أو الأشياء.'],
@@ -336,7 +336,7 @@ L(29,'Jana na kesho — الحديث البسيط عن الماضي والمست
 L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 ['mazungumzo','محادثة'],['marudio','مراجعة'],['kuelewa','الفهم'],['kuuliza','السؤال'],['kujibu','الإجابة'],['kuanza','البدء'],['kumaliza','الإنهاء'],['mazoezi','تمارين']
 ],[
-['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أريد تعلم السواحلية.','Ninataka kujifunza Kiswahili.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
+['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أمارس السواحلية كل يوم.','Ninazungumza Kiswahili kila siku.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
 ],[
 ['«Mazungumzo» تعني…',['محادثة','مفردات','ساعة'],'محادثة','Mazungumzo تعني محادثة أو حديثاً.'],
 ['«Kujibu» تعني…',['الإجابة','السؤال','الاستماع'],'الإجابة','Kujibu هو فعل الإجابة أو الرد.'],
@@ -358,7 +358,7 @@ window.LESSONS_A1.push(
 L(31,'Hali ya hewa — الطقس',[
 ['hali ya hewa','حالة الطقس'],['mvua','مطر'],['jua','شمس'],['upepo','رياح'],['mawingu','غيوم'],['baridi','برد'],['joto','حرارة'],['kunyesha','يهطل / تمطر']
 ],[
-['اليوم الجو حار.','Leo kuna joto.'],['المطر يهطل الآن.','Mvua inanyesha sasa.'],['الشمس مشرقة.','Jua linawaka.'],['الرياح قوية.','Upepo una nguvu.']
+['اليوم الجو حار.','Leo kuna joto.'],['المطر يهطل الآن.','Mvua inanyesha sasa.'],['الغيوم تغطي السماء.','Mawingu yanafunika anga.'],['الرياح قوية.','Upepo una nguvu.']
 ],[
 ['«Mvua» تعني…',['مطر','شمس','رياح'],'مطر','Mvua تعني المطر.'],
 ['«Baridi» تعني…',['برد','حرارة','غيوم'],'برد','Baridi تعني البرد أو البرودة.'],
@@ -924,7 +924,7 @@ window.LESSONS_A1.push(
   L(82,'Kununua sokoni — الشراء في السوق',[
     ['bei','سعر'],['pesa','مال'],['kilo','كيلوغرام'],['nusu','نصف'],
     ['nunua','اشترِ'],['uza','بِع'],['ghali','غالٍ'],['nafuu','رخيص/مناسب السعر']
-  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["هذا السعر غالٍ.","Bei hii ni ghali."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
+  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["سعر الموز مناسب اليوم.","Bei ya ndizi ni nafuu leo."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
     ['ما معنى bei؟',['سعر','مال','كيلوغرام'],'سعر','bei تعني السعر.'],
     ['كيف نقول «نصف»؟',['nusu','kilo','ghali'],'nusu','nusu تعني نصف.'],
     ['ما عكس ghali في هذا الدرس؟',['nafuu','pesa','nunua'],'nafuu','nafuu تعني مناسب السعر أو رخيص.'],
@@ -1063,7 +1063,7 @@ window.LESSONS_A1.push(
     ['tafadhali','من فضلك'],['asante','شكراً'],['samahani','عذراً'],['karibu','أهلاً/تفضل'],
     ['pole','آسف/سلامتك'],['hongera','تهانينا'],['naomba','أرجو/أطلب'],['radhi','عفو/مسامحة']
   ],[
-    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['شكراً لأنك ساعدتني.','Asante kwa kunisaidia.'],
+    ['من فضلك، أرشدني إلى المحطة.','Tafadhali, nionyeshe njia ya kwenda kituoni.'],['شكراً لأنك ساعدتني.','Asante kwa kunisaidia.'],
     ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
   ],[
     ['ما معنى tafadhali؟',['من فضلك','شكراً','عذراً'],'من فضلك','tafadhali تستخدم للطلب بأدب.'],
