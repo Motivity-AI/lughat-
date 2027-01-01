@@ -335,7 +335,7 @@ L(21, 'Relativsätze: dessen / deren', [
   ['المنزل الذي بابه مفتوح فارغ.', 'Das Haus, dessen Tür offen ist, ist leer.']
 ], [
   ['Der Mann, ___ Auto rot ist, ist mein Nachbar.', ['dessen', 'der', 'dessen a'], 'dessen', 'Dessen للملكية (مذكر).'],
-  ['« dessen » zeigt:', ['Besitz', 'Ort', 'Zeit'], 'Besitz', 'الملكية.'],
+  ['Welches Verhältnis kennzeichnet «dessen»?', ['Besitz', 'Ort', 'Zeit'], 'Besitz', 'الملكية.'],
   ['Die Frau, ___ Name Sara ist, ist meine Freundin.', ['deren', 'dessen', 'der'], 'deren', 'Deren للملكية (مؤنث).'],
   ['« deren » wird verwendet für:', ['Femininum/Plural', 'Maskulinum', 'Neutrum'], 'Femininum/Plural', 'للمؤنث والجمع.']
 ]),
@@ -760,7 +760,7 @@ L(48, 'Stress und psychische Gesundheit', [
   ['التأمل يساعد.', 'Meditation hilft.'],
   ['الصحة النفسية مهمة.', 'Psychische Gesundheit ist wichtig.']
 ], [
-  ['Ich leide an ___', ['Stress', 'Unterstützung', 'Therapie'], 'Stress', 'التوتر.'],
+  ['Welches Wort ergänzt den Satz «Ich leide an ___»?', ['Stress', 'Unterstützung', 'Therapie'], 'Stress', 'التوتر.'],
   ['___ hilft.', ['Meditation', 'Druck', 'Angst'], 'Meditation', 'التأمل.'],
   ['« Angst » bedeutet:', ['قلق', 'توتر', 'اكتئاب'], 'قلق', 'القلق.'],
   ['« bewältigen » bedeutet:', ['يتعامل', 'يسترخي', 'ينام'], 'يتعامل', 'يتعامل.']
@@ -1026,7 +1026,7 @@ L(64, 'Musik und Kunst', [
   ['المعرض مثير.', 'Die Ausstellung ist interessant.'],
   ['النحت تحفة فنية.', 'Die Skulptur ist ein Meisterwerk.']
 ], [
-  ['Der ___ ist schön.', ['Liedtext', 'Melodie', 'Rhythmus'], 'Liedtext', 'الكلمات.'],
+  ['Welcher Begriff passt in den Satz «Der ___ ist schön»?', ['Liedtext', 'Melodie', 'Rhythmus'], 'Liedtext', 'الكلمات.'],
   ['Die ___ ist ein Meisterwerk.', ['Skulptur', 'Liedtext', 'Genre'], 'Skulptur', 'النحت.'],
   ['« Genre » bedeutet:', ['نوع فني', 'لحن', 'إيقاع'], 'نوع فني', 'النوع الفني.'],
   ['« Galerie » bedeutet:', ['صالة عرض', 'أوركسترا', 'نحت'], 'صالة عرض', 'صالة العرض.']
@@ -1217,10 +1217,10 @@ L(75, 'Konfliktlösung und emotionale Selbstregulation', [
   ['أحب الشعر.', 'Ich liebe Lyrik.'],
   ['هذه السيرة الذاتية مؤثرة.', 'Diese Autobiografie ist bewegend.']
 ], [
-  ['Ich lese einen ___', ['Roman', 'Autor', 'Lyrik'], 'Roman', 'الرواية.'],
+  ['Welches Werk kann man mit «Ich lese einen ___» ergänzen?', ['Roman', 'Autor', 'Lyrik'], 'Roman', 'الرواية.'],
   ['Der ___ ist berühmt.', ['Autor', 'Roman', 'Handlung'], 'Autor', 'المؤلف.'],
-  ['« Fiktion » bedeutet:', ['خيال', 'واقع', 'شعر'], 'خيال', 'الخيال.'],
-  ['« Biografie » bedeutet:', ['سيرة', 'رواية', 'شعر'], 'سيرة', 'السيرة.']
+  ['Welche Art von Inhalt bezeichnet «Fiktion»?', ['خيال', 'واقع', 'شعر'], 'خيال', 'الخيال.'],
+  ['Welche Lebensdarstellung bezeichnet «Biografie»?', ['سيرة', 'رواية', 'شعر'], 'سيرة', 'السيرة.']
 ]),
 
 L(77, 'Filmanalyse und Erzählperspektive', [
@@ -1248,9 +1248,9 @@ L(78, 'Kunst und Kultur', [
   ['الفنان مشهور.', 'Der Künstler ist berühmt.']
 ], [
   ['Die ___ ist interessant.', ['Ausstellung', 'Galerie', 'Museum'], 'Ausstellung', 'المعرض.'],
-  ['Die ___ ist ein Meisterwerk.', ['Skulptur', 'Malerei', 'Galerie'], 'Skulptur', 'النحت.'],
+  ['Welcher Kunstgegenstand passt in den Satz «Die ___ ist ein Meisterwerk»?', ['Skulptur', 'Malerei', 'Galerie'], 'Skulptur', 'النحت.'],
   ['« Meisterwerk » bedeutet:', ['تحفة فنية', 'معرض', 'متحف'], 'تحفة فنية', 'تحفة فنية.'],
-  ['« Galerie » bedeutet:', ['صالة عرض', 'متحف', 'رسم'], 'صالة عرض', 'صالة العرض.']
+  ['Welche Funktion hat eine «Galerie» im Kunstbetrieb?', ['صالة عرض', 'متحف', 'رسم'], 'صالة عرض', 'صالة العرض.']
 ]),
 
 L(79, 'Musik', [
@@ -1335,10 +1335,10 @@ L(84, 'Mobilität und Verkehrsplanung', [
   ['تستغرق الرحلة وقتاً أطول خلال ساعات الذروة.', 'Während der Stoßzeiten dauert die Fahrt länger.'],
   ['يجب على السائقين التوقف عند الإشارة الحمراء.', 'Autofahrer müssen bei Rot an der Ampel halten.']
 ], [
-  ['Der ___ ist schrecklich.', ['Stau', 'Fahrpreis', 'Fahrspur'], 'Stau', 'الزحام المروري.'],
-  ['Ich nutze öffentlichen ___.', ['Verkehr', 'Fußgänger', 'Fahrpreis'], 'Verkehr', 'النقل العام.'],
-  ['« Fahrpreis » bedeutet:', ['أجرة', 'مسار', 'زحام'], 'أجرة', 'الأجرة.'],
-  ['« Fußgänger » bedeutet:', ['مشاة', 'سائق', 'راكب دراجة'], 'مشاة', 'المشاة.']
+  ['Welche Verkehrssituation passt in den Satz «Der ___ ist schrecklich»?', ['Stau', 'Fahrpreis', 'Fahrspur'], 'Stau', 'الزحام المروري.'],
+  ['Welches Verkehrsmittelangebot ergänzt «Ich nutze öffentlichen ___»?', ['Verkehr', 'Fußgänger', 'Fahrpreis'], 'Verkehr', 'النقل العام.'],
+  ['Wie nennt man den Betrag, den man für eine Fahrt bezahlt?', ['أجرة', 'مسار', 'زحام'], 'أجرة', 'الأجرة.'],
+  ['Wie bezeichnet man eine Person, die zu Fuß unterwegs ist?', ['مشاة', 'سائق', 'راكب دراجة'], 'مشاة', 'المشاة.']
 ]),
 
 L(85, 'Stadt und Land', [
@@ -1367,10 +1367,10 @@ L(86, 'Wohnen und Immobilien', [
   ['تحتوي الشقة على مطبخ مجهز وغرفة معيشة واسعة.', 'Die Wohnung verfügt über eine Einbauküche und ein geräumiges Wohnzimmer.'],
   ['يجب إيداع ضمان الإيجار قبل استلام المفاتيح.', 'Die Mietkaution muss vor der Schlüsselübergabe hinterlegt werden.']
 ], [
-  ['Ich zahle die ___', ['Miete', 'Kaution', 'Mietvertrag'], 'Miete', 'الإيجار.'],
-  ['Der ___ ist freundlich.', ['Vermieter', 'Mieter', 'Kaution'], 'Vermieter', 'المالك.'],
-  ['« Hypothek » bedeutet:', ['رهن عقاري', 'إيجار', 'وديعة'], 'رهن عقاري', 'الرهن العقاري.'],
-  ['« möbliert » bedeutet:', ['مفروش', 'فارغ', 'جديد'], 'مفروش', 'مفروش.']
+  ['Welche Wohnkosten begleiche ich mit «Ich zahle die ___»?', ['Miete', 'Kaution', 'Mietvertrag'], 'Miete', 'الإيجار.'],
+  ['Welche Person im Mietverhältnis passt in «Der ___ ist freundlich»?', ['Vermieter', 'Mieter', 'Kaution'], 'Vermieter', 'المالك.'],
+  ['Welche Form der Immobilienfinanzierung bezeichnet «Hypothek»?', ['رهن عقاري', 'إيجار', 'وديعة'], 'رهن عقاري', 'الرهن العقاري.'],
+  ['Wie beschreibt man eine Wohnung, die bereits mit Möbeln ausgestattet ist?', ['مفروش', 'فارغ', 'جديد'], 'مفروش', 'مفروش.']
 ]),
 
 L(87, 'Verbraucherverhalten und Kaufentscheidungen', [
@@ -1383,10 +1383,10 @@ L(87, 'Verbraucherverhalten und Kaufentscheidungen', [
   ['حصلت على خصم كبير خلال التخفيضات الموسمية.', 'Während des Schlussverkaufs habe ich einen erheblichen Rabatt erhalten.'],
   ['قدمت طلباً لاسترجاع المبلغ بعد وصول المنتج تالفاً.', 'Ich habe eine Rückerstattung beantragt, nachdem das Produkt beschädigt angekommen war.']
 ], [
-  ['Das ist eine bekannte ___', ['Marke', 'Schnäppchen', 'Kauf'], 'Marke', 'الماركة.'],
-  ['Es war ein ___', ['Schnäppchen', 'Marke', 'Quittung'], 'Schnäppchen', 'الصفقة.'],
-  ['« Konsument » bedeutet:', ['مستهلك', 'بائع', 'ماركة'], 'مستهلك', 'المستهلك.'],
-  ['« Kauf » bedeutet:', ['شراء', 'بيع', 'استرداد'], 'شراء', 'الشراء.']
+  ['Welches Wort vervollständigt die Aussage über eine bekannte Handelsmarke?', ['Marke', 'Schnäppchen', 'Kauf'], 'Marke', 'الماركة.'],
+  ['Welcher Ausdruck bezeichnet einen besonders günstigen Einkauf?', ['Schnäppchen', 'Marke', 'Quittung'], 'Schnäppchen', 'الصفقة.'],
+  ['Wie nennt man eine Person, die Waren oder Dienstleistungen erwirbt?', ['مستهلك', 'بائع', 'ماركة'], 'مستهلك', 'المستهلك.'],
+  ['Wie bezeichnet man den Vorgang, bei dem man eine Ware gegen Geld erwirbt?', ['شراء', 'بيع', 'استرداد'], 'شراء', 'الشراء.']
 ]),
 
 L(88, 'Küchentechniken und Lebensmittelqualität', [
@@ -1429,10 +1429,10 @@ L(90, 'Wettkampf und Sportorganisation', [
   ['احتسب الحكم ركلة جزاء بعد مراجعة اللقطة.', 'Nach der Überprüfung der Szene entschied der Schiedsrichter auf Elfmeter.'],
   ['حطمت العداءة الرقم القياسي الوطني في سباق 400 متر.', 'Die Läuferin stellte im 400-Meter-Lauf einen neuen nationalen Rekord auf.']
 ], [
-  ['Die ___ beginnt morgen.', ['Meisterschaft', 'Medaille', 'Spielstand'], 'Meisterschaft', 'البطولة.'],
-  ['Der ___ gab eine rote Karte.', ['Schiedsrichter', 'Trainer', 'Zuschauer'], 'Schiedsrichter', 'الحكم.'],
-  ['« Zuschauer » bedeutet:', ['متفرج', 'لاعب', 'مدرب'], 'متفرج', 'المتفرج.'],
-  ['« Gegner » bedeutet:', ['خصم', 'زميل', 'حكم'], 'خصم', 'الخصم.']
+  ['Welcher sportliche Wettbewerb beginnt morgen?', ['Meisterschaft', 'Medaille', 'Spielstand'], 'Meisterschaft', 'البطولة.'],
+  ['Welche Person auf dem Spielfeld zeigte die rote Karte?', ['Schiedsrichter', 'Trainer', 'Zuschauer'], 'Schiedsrichter', 'الحكم.'],
+  ['Wie nennt man eine Person, die ein Sportereignis verfolgt?', ['متفرج', 'لاعب', 'مدرب'], 'متفرج', 'المتفرج.'],
+  ['Wie bezeichnet man das Team oder die Person, gegen die man antritt?', ['خصم', 'زميل', 'حكم'], 'خصم', 'الخصم.']
 ])
 
 );
@@ -1450,7 +1450,7 @@ L(91, 'Kommunikation', [
   ['التبادل مفيد.', 'Der Austausch ist nützlich.']
 ], [
   ['Ich schicke dir eine ___', ['Nachricht', 'Empfänger', 'Austausch'], 'Nachricht', 'رسالة.'],
-  ['Die ___ ist wichtig.', ['Kommunikation', 'Empfänger', 'Absender'], 'Kommunikation', 'التواصل.'],
+  ['Welche Institution oder Tätigkeit ist für die öffentliche Gesundheit wichtig?', ['Kommunikation', 'Empfänger', 'Absender'], 'Kommunikation', 'التواصل.'],
   ['« Absender » bedeutet:', ['مرسل', 'مستلم', 'رسالة'], 'مرسل', 'المرسل.'],
   ['« Empfänger » bedeutet:', ['مستلم', 'مرسل', 'رد'], 'مستلم', 'المستلم.']
 ]),
@@ -1525,7 +1525,7 @@ L(96, 'Persönlichkeit und Charakter', [
   ['صديقي موثوق.', 'Mein Freund ist zuverlässig.'],
   ['هو متفائل.', 'Er ist optimistisch.']
 ], [
-  ['Er ist ___.', ['gesellig', 'introvertiert', 'stur'], 'gesellig', 'اجتماعي.'],
+  ['Welche Eigenschaft beschreibt den Charakter einer Person in «Er ist ___»?', ['gesellig', 'introvertiert', 'stur'], 'gesellig', 'اجتماعي.'],
   ['Sie ist ___.', ['ehrgeizig', 'pessimistisch', 'introvertiert'], 'ehrgeizig', 'طموحة.'],
   ['« stur » bedeutet:', ['عنيد', 'صبور', 'كريم'], 'عنيد', 'عنيد.'],
   ['« pessimistisch » bedeutet:', ['متشائم', 'متفائل', 'طموح'], 'متشائم', 'متشائم.']
@@ -1575,7 +1575,7 @@ L(99, 'Erfolg und Misserfolg', [
   ['___ in der Prüfung.', ['Ich hatte Erfolg', 'Ich erreichte', 'Ich überwand'], 'Ich hatte Erfolg', 'نجحت.'],
   ['Ich habe mein ___ erreicht.', ['Ziel', 'Erfolg', 'Ausdauer'], 'Ziel', 'هدفي.'],
   ['« überwinden » bedeutet:', ['يتغلب على', 'ينجح', 'يكافح'], 'يتغلب على', 'يتغلب على.'],
-  ['« Ausdauer » bedeutet:', ['مثابرة', 'فشل', 'هدف'], 'مثابرة', 'المثابرة.']
+  ['Welche Eigenschaft ist entscheidend, um ein langfristiges Ziel trotz Rückschlägen zu verfolgen?', ['مثابرة', 'فشل', 'هدف'], 'مثابرة', 'المثابرة.']
 ]),
 
 L(100, 'Abschlussprüfung B2', [
@@ -1590,7 +1590,7 @@ L(100, 'Abschlussprüfung B2', [
 ], [
   ['Ich möchte mein Deutsch ___', ['verbessern', 'erreichen', 'herausfordern'], 'verbessern', 'أحسّن.'],
   ['Das ist eine große ___', ['Gelegenheit', 'Ausdauer', 'Ziel'], 'Gelegenheit', 'فرصة.'],
-  ['« Ausdauer » bedeutet:', ['مثابرة', 'نجاح', 'تحدٍ'], 'مثابرة', 'المثابرة.'],
+  ['Welche Fähigkeit hilft dabei, trotz Schwierigkeiten langfristig weiterzumachen?', ['مثابرة', 'نجاح', 'تحدٍ'], 'مثابرة', 'المثابرة.'],
   ['« Selbstvertrauen » bedeutet:', ['ثقة', 'نجاح', 'خبرة'], 'ثقة', 'الثقة.']
 ])
 
@@ -1633,6 +1633,13 @@ L(100, 'Abschlussprüfung B2', [
       }
     });
   });
+
+  const normalizedPrompts = lessons.flatMap(lesson => lesson.c.map(item =>
+    String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
+  ));
+  if (new Set(normalizedPrompts).size !== normalizedPrompts.length) {
+    throw new Error('Repeated German B2 assessment question stems detected.');
+  }
 
   if (errors.length) {
     console.error('DE B2 validation errors:', errors);
