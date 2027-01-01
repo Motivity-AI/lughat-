@@ -138,6 +138,8 @@ jobs:
         run: node scripts/validate-placement-calibration.mjs
       - name: Validate receptive reading and listening task generation
         run: node scripts/validate-placement-receptive-assessment.mjs
+      - name: Validate learner-facing receptive placement integration
+        run: node scripts/validate-placement-receptive-integration.mjs
       - name: Validate independent CEFR skill evidence aggregation
         run: node scripts/validate-placement-skill-evidence.mjs
       - name: Validate every published language and CEFR level
