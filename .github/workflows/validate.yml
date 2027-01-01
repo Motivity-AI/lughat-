@@ -136,6 +136,8 @@ jobs:
         run: node scripts/validate-speech-engine.mjs
       - name: Validate placement calibration and evidence thresholds
         run: node scripts/validate-placement-calibration.mjs
+      - name: Validate independent CEFR skill evidence aggregation
+        run: node scripts/validate-placement-skill-evidence.mjs
       - name: Validate every published language and CEFR level
         run: node scripts/validate-published-courses.mjs
       - name: Validate Spanish runtime integration through C1
