@@ -69,6 +69,25 @@ for (const level of ['a1', 'a2']) {
     }
   }
 }
+
+const a2PromptOccurrences = new Map();
+const a2TitleOccurrences = new Map();
+const normalizeA2Editorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+for (const lesson of auditLessons.a2) {
+  const title = normalizeA2Editorial(lesson.t);
+  if (!a2TitleOccurrences.has(title)) a2TitleOccurrences.set(title, []);
+  a2TitleOccurrences.get(title).push(lesson.id);
+  for (const question of lesson.c) {
+    const key = normalizeA2Editorial(question[0]);
+    if (!a2PromptOccurrences.has(key)) a2PromptOccurrences.set(key, []);
+    a2PromptOccurrences.get(key).push({ lesson: lesson.id, prompt: question[0] });
+  }
+}
+const repeatedA2Prompts = [...a2PromptOccurrences].filter(([, locations]) => locations.length > 1);
+const repeatedA2Titles = [...a2TitleOccurrences].filter(([, locations]) => locations.length > 1);
+assert.equal(repeatedA2Prompts.length, 0, 'A2 assessment prompts must be contextually distinct.');
+assert.equal(repeatedA2Titles.length, 0, 'A2 lesson titles must be distinct.');
+
 const repeatedWords = [...wordOccurrences].filter(([, locations]) => locations.length > 1);
 const repeatedSentences = [...exampleOccurrences].filter(([, locations]) => locations.length > 1);
 console.warn('EDITORIAL REVIEW — repeated Kiswahili vocabulary across A1/A2: ' + repeatedWords.length + ' terms.');
