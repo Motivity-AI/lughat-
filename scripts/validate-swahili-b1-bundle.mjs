@@ -53,6 +53,19 @@ assert.equal(vocabularyCount, 800);
 assert.equal(exampleCount, 400);
 assert.equal(checkCount, 400);
 console.log('PASS — Kiswahili B1 combined draft: 100 lessons, 800 vocabulary items, 400 bilingual examples, 400 explained checks.');
+
+const assessmentPromptOccurrences = new Map();
+const normalizeB1Editorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+for (const lesson of lessons) {
+  for (const question of lesson.c) {
+    const key = normalizeB1Editorial(question[0]);
+    if (!assessmentPromptOccurrences.has(key)) assessmentPromptOccurrences.set(key, []);
+    assessmentPromptOccurrences.get(key).push({ lesson: lesson.id, prompt: question[0] });
+  }
+}
+const repeatedAssessmentPrompts = [...assessmentPromptOccurrences].filter(([, locations]) => locations.length > 1);
+assert.equal(repeatedAssessmentPrompts.length, 0, 'B1 assessment prompts must be contextually distinct.');
+
 assert.equal(repeatedExamples.length, 0, 'exact repeated Kiswahili examples across B1 lessons: ' + repeatedExamples.join('; '));
 console.log('PASS — no exact repeated Kiswahili example sentences across the 100 lessons.');
 console.log('DRAFT ONLY — not activated in the learner catalogue; qualified editorial review is still required.');
