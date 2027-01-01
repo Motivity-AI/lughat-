@@ -530,7 +530,7 @@ L(46,'Mwili na mavazi — الجسم والملابس في الاستخدام',[
 L(47,'Shughuli za burudani — أنشطة وقت الفراغ',[
 ['mchezo','لعبة / مباراة'],['muziki','موسيقى'],['kusoma','القراءة'],['kuimba','الغناء'],['kucheza','اللعب / الرقص'],['kutembea','المشي'],['kuogelea','السباحة'],['kupumzika','الراحة']
 ],[
-['أحب الموسيقى.','Ninapenda muziki.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['الأطفال يلعبون.','Watoto wanacheza.'],['أريد أن أرتاح.','Nataka kupumzika.']
+['أحب الموسيقى.','Ninapenda muziki.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['نلعب كرة القدم بعد المدرسة.','Tunacheza mpira baada ya shule.'],['أريد أن أرتاح.','Nataka kupumzika.']
 ],[
 ['«Kuimba» تعني…',['الغناء','القراءة','المشي'],'الغناء','Kuimba هو فعل الغناء.'],
 ['«Kutembea» تعني…',['المشي','السباحة','النوم'],'المشي','Kutembea تعني المشي أو التنزه.'],
@@ -886,7 +886,7 @@ L(78,'Safari: maandalizi — الاستعداد للسفر',[
 L(79,'Hisia na maoni — المشاعر والآراء',[
 ['furahi','افرح'],['huzuni','حزن'],['hasira','غضب'],['ogopa','خف'],['penda','أحب'],['chukia','أكره'],['fikiri','فكّر'],['amini','اعتقد / آمن']
 ],[
-['أنا سعيد اليوم.','Nina furaha leo.'],['لا تخف.','Usiogope.'],['أحب هذا الكتاب.','Ninapenda kitabu hiki.'],['أعتقد أن هذا جيد.','Nafikiri hii ni nzuri.']
+['أشعر بالسلام الداخلي اليوم.','Nina amani moyoni leo.'],['لا تخف.','Usiogope.'],['أحب هذا الكتاب.','Ninapenda kitabu hiki.'],['أعتقد أن هذا جيد.','Nafikiri hii ni nzuri.']
 ],[
 ['«Huzuni» تعني…',['حزن','فرح','غضب'],'حزن','Huzuni تعني الحزن.'],
 ['«Ogopa» تعني…',['خف','افرح','أحب'],'خف','Ogopa فعل بمعنى خف أو اشعر بالخوف.'],
@@ -951,7 +951,7 @@ window.LESSONS_A1.push(
   L(85,'Kazi za kila siku — العمل اليومي',[
     ['amka','استيقظ'],['oga','استحم'],['vaa','ارتدِ'],['anza','ابدأ'],
     ['maliza','أنه'],['pumzika','استرح'],['safiri','سافر'],['rudi','عُد']
-  ],[["أستيقظ صباحاً.","Ninaamka asubuhi."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أعود إلى المنزل مساءً.","Ninarudi nyumbani jioni."]],[
+  ],[["أستيقظ صباحاً.","Ninaamka asubuhi."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أرتاح بعد العمل.","Ninapumzika baada ya kazi."]],[
     ['ما معنى amka؟',['استيقظ','استرح','عُد'],'استيقظ','amka تعني استيقظ.'],
     ['كيف نقول «استرح»؟',['pumzika','maliza','anza'],'pumzika','pumzika تعني استرح.'],
     ['ما معنى rudi؟',['عُد','سافر','ارتدِ'],'عُد','rudi تعني عُد.'],
@@ -987,7 +987,7 @@ window.LESSONS_A1.push(
   L(89,'Shughuli za jamii — أنشطة المجتمع',[
     ['mkutano','اجتماع'],['sherehe','احتفال'],['muziki','موسيقى'],['wimbo','أغنية'],
     ['cheza','ارقص/العب'],['imba','غنِّ'],['karibu','أهلاً/مرحباً'],['pamoja','معاً']
-  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["الأطفال يلعبون.","Watoto wanacheza."]],[
+  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["يلتقي السكان في الملعب.","Wakazi wanakutana uwanjani."]],[
     ['ما معنى mkutano؟',['اجتماع','احتفال','أغنية'],'اجتماع','mkutano تعني اجتماع.'],
     ['كيف نقول «موسيقى»؟',['muziki','wimbo','cheza'],'muziki','muziki تعني موسيقى.'],
     ['ما معنى pamoja؟',['معاً','اليوم','أهلاً'],'معاً','pamoja تعني معاً.'],
@@ -1040,7 +1040,7 @@ window.LESSONS_A1.push(
     ['karatasi','ورقة'],['kalamu','قلم'],['andika','اكتب'],['soma','اقرأ']
   ],[
     ['أكتب رسالة إلكترونية.','Ninaandika barua pepe.'],['الحاسوب على المكتب.','Kompyuta iko ofisini.'],
-    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['هاتفي جديد.','Simu yangu ni mpya.']
+    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['حاسبي يعمل جيداً.','Kompyuta yangu inafanya kazi vizuri.']
   ],[
     ['ما معنى ofisi؟',['مكتب','هاتف','ورقة'],'مكتب','ofisi تعني مكتباً.'],
     ['كيف نقول «قلم»؟',['kalamu','karatasi','kompyuta'],'kalamu','kalamu تعني قلم.'],
@@ -1063,7 +1063,7 @@ window.LESSONS_A1.push(
     ['tafadhali','من فضلك'],['asante','شكراً'],['samahani','عذراً'],['karibu','أهلاً/تفضل'],
     ['pole','آسف/سلامتك'],['hongera','تهانينا'],['naomba','أرجو/أطلب'],['radhi','عفو/مسامحة']
   ],[
-    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['شكراً على المساعدة.','Asante kwa msaada.'],
+    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['شكراً لأنك ساعدتني.','Asante kwa kunisaidia.'],
     ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
   ],[
     ['ما معنى tafadhali؟',['من فضلك','شكراً','عذراً'],'من فضلك','tafadhali تستخدم للطلب بأدب.'],
