@@ -1410,7 +1410,7 @@ L(87, 'Sprachen und Kommunikation', [
   ['Ich brauche einen Dolmetscher.', 'أحتاج مترجماً.']
 ], [
   ['Ich spreche ___ Englisch.', ['fließend', 'zweisprachig', 'Muttersprachler'], 'fließend', 'طليق.'],
-  ['Which phrase can describe someone's language ability?', ['zweisprachig', 'fließend', 'Muttersprachler'], 'zweisprachig', 'ثنائي اللغة.'],
+  ['Which phrase can describe a learner’s language ability?', ['zweisprachig', 'fließend', 'Muttersprachler'], 'zweisprachig', 'ثنائي اللغة.'],
   ['"Akzent" means:', ['لكنة', 'لهجة', 'لغة'], 'لكنة', 'اللكنة.'],
   ['"Muttersprache" means:', ['لغة أم', 'لغة أجنبية', 'لهجة'], 'لغة أم', 'اللغة الأم.']
 ]),
@@ -1543,7 +1543,7 @@ L(95, 'Personen und Dinge beschreiben', [
   ['Das Haus ist geräumig.', 'المنزل واسع.']
 ], [
   ['Er ist groß und ___', ['schlank', 'lockig', 'modern'], 'schlank', 'نحيف.'],
-  ['Which adjective describes a person's friendly character?', ['freundlich', 'geräumig', 'modern'], 'freundlich', 'ودودة.'],
+  ['Which adjective describes the friendly character of a person?', ['freundlich', 'geräumig', 'modern'], 'freundlich', 'ودودة.'],
   ['"geräumig" means:', ['واسع', 'مريح', 'حديث'], 'واسع', 'واسع.'],
   ['"zuverlässig" means:', ['موثوق', 'ودود', 'كريم'], 'موثوق', 'موثوق.']
 ]),
