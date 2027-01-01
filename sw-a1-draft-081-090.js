@@ -58,7 +58,7 @@ window.LESSONS_A1.push(
   L(87,'Matengenezo ya nyumba — إصلاحات المنزل',[
     ['nyundo','مطرقة'],['msumari','مسمار'],['ufunguo','مفتاح'],['taa','مصباح'],
     ['mlango','باب'],['dirisha','نافذة'],['rekebisha','أصلح'],['fungua','افتح']
-  ],[["افتح الباب، من فضلك.","Fungua mlango, tafadhali."],["المصباح لا يعمل.","Taa haifanyi kazi."],["لدي مفتاح المنزل.","Nina ufunguo wa nyumba."],["نحن نصلح النافذة.","Tunarekebisha dirisha."]],[
+  ],[["افتح النافذة ليدخل الهواء.","Fungua dirisha ili hewa iingie."],["المصباح لا يعمل.","Taa haifanyi kazi."],["لدي مفتاح المنزل.","Nina ufunguo wa nyumba."],["نحن نصلح النافذة.","Tunarekebisha dirisha."]],[
     ['ما معنى nyundo؟',['مطرقة','مسمار','مصباح'],'مطرقة','nyundo تعني مطرقة.'],
     ['كيف نقول «نافذة»؟',['dirisha','mlango','ufunguo'],'dirisha','dirisha تعني نافذة.'],
     ['ما معنى fungua؟',['افتح','أصلح','أغلق'],'افتح','fungua تعني افتح.'],
