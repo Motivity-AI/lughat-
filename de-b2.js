@@ -1575,7 +1575,7 @@ L(99, 'Erfolg und Misserfolg', [
   ['___ in der Prüfung.', ['Ich hatte Erfolg', 'Ich erreichte', 'Ich überwand'], 'Ich hatte Erfolg', 'نجحت.'],
   ['Ich habe mein ___ erreicht.', ['Ziel', 'Erfolg', 'Ausdauer'], 'Ziel', 'هدفي.'],
   ['« überwinden » bedeutet:', ['يتغلب على', 'ينجح', 'يكافح'], 'يتغلب على', 'يتغلب على.'],
-  ['« Ausdauer » bedeutet:', ['مثابرة', 'فشل', 'هدف'], 'مثابرة', 'المثابرة.']
+  ['Welche Eigenschaft ist entscheidend, um ein langfristiges Ziel trotz Rückschlägen zu verfolgen?', ['مثابرة', 'فشل', 'هدف'], 'مثابرة', 'المثابرة.']
 ]),
 
 L(100, 'Abschlussprüfung B2', [
