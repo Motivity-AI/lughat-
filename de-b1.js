@@ -82,7 +82,7 @@ L(5, 'Plusquamperfekt vs. Präteritum', [
   ['Bis ich ankam, war es schon fertig.', 'بحلول الوقت الذي وصلت فيه، كان قد انتهى.']
 ], [
   ['Nachdem er gegessen ___, ging er.', ['hatte', 'hat', 'war'], 'hatte', 'Plusquamperfekt للحدث الأسبق.'],
-  ['Als ich ankam, ___ er schon gegangen.', ['war', 'hatte', 'ist'], 'war', 'حدث أسبق = Plusquamperfekt.'],
+  ['Which auxiliary completes the Plusquamperfekt for an action finished before my arrival?', ['war', 'hatte', 'ist'], 'war', 'حدث أسبق = Plusquamperfekt.'],
   ['Plusquamperfekt shows:', ['das frühere Ereignis', 'das spätere Ereignis', 'die Gegenwart'], 'das frühere Ereignis', 'الحدث الأسبق.'],
   ['Präteritum shows:', ['das spätere Ereignis', 'das frühere Ereignis', 'die Gegenwart'], 'das spätere Ereignis', 'الحدث اللاحق.']
 ]),
@@ -114,7 +114,7 @@ L(7, 'Futur II', [
 ], [
   ['Bis 5 Uhr ___ ich fertig sein.', ['werde', 'bin', 'war'], 'werde', 'Futur II: werde + Partizip II + haben/sein.'],
   ['Futur II structure:', ['werde + Partizip II + haben/sein', 'werde + Infinitiv', 'habe + Partizip II'], 'werde + Partizip II + haben/sein', 'التركيب الصحيح.'],
-  ['It describes:', ['abgeschlossene Handlung vor einem Zeitpunkt in der Zukunft', 'andauernde Handlung', 'Gewohnheit'], 'abgeschlossene Handlung vor einem Zeitpunkt in der Zukunft', 'مكتمل قبل مستقبل.'],
+  ['Which event is presented as already completed before a future point?', ['abgeschlossene Handlung vor einem Zeitpunkt in der Zukunft', 'andauernde Handlung', 'Gewohnheit'], 'abgeschlossene Handlung vor einem Zeitpunkt in der Zukunft', 'مكتمل قبل مستقبل.'],
   ['"Bis" in Futur II means:', ['بحلول', 'بعد', 'خلال'], 'بحلول', 'بحلول.']
 ]),
 
@@ -129,7 +129,7 @@ L(8, 'Futur II für andauernde Handlungen', [
 ], [
   ['Bis nächsten Monat ___ ich fünf Jahre hier gearbeitet haben.', ['werde', 'bin', 'war'], 'werde', 'Futur II.'],
   ['Futur II with duration:', ['werde + Partizip II + haben + Zeitangabe', 'werde + Infinitiv', 'habe + Partizip II'], 'werde + Partizip II + haben + Zeitangabe', 'التركيب الصحيح.'],
-  ['It emphasizes:', ['Dauer vor einem Zeitpunkt in der Zukunft', 'Vergangenheit', 'Gewohnheit'], 'Dauer vor einem Zeitpunkt in der Zukunft', 'المدة قبل المستقبل.'],
+  ['In a Plusquamperfekt construction with a duration, what aspect is emphasized?', ['Dauer vor einem Zeitpunkt in der Zukunft', 'Vergangenheit', 'Gewohnheit'], 'Dauer vor einem Zeitpunkt in der Zukunft', 'المدة قبل المستقبل.'],
   ['"für fünf Jahre" shows:', ['Dauer', 'Punkt', 'Ursache'], 'Dauer', 'المدة الزمنية.']
 ]),
 
@@ -145,7 +145,7 @@ L(9, 'Konditional III (Irrealis der Vergangenheit)', [
   ['Wenn ich mehr ___ hätte, hätte ich bestanden.', ['gelernt', 'lerne', 'lernen'], 'gelernt', 'Wenn + Partizip II + hätte.'],
   ['Wenn ich das gewusst hätte, ___ ich dir geholfen.', ['hätte', 'wäre', 'werde'], 'hätte', 'Ergebnis: hätte + Partizip II.'],
   ['Konditional III structure:', ['Wenn + Plusquamperfekt, hätte/wäre + Partizip II', 'Wenn + Präsens, Futur', 'Wenn + Präteritum, würde'], 'Wenn + Plusquamperfekt, hätte/wäre + Partizip II', 'التركيب الصحيح.'],
-  ['It describes:', ['irreale Vergangenheit', 'Gegenwart', 'Zukunft'], 'irreale Vergangenheit', 'ماضٍ افتراضي.']
+  ['Which unreal past situation does Konditional III express?', ['irreale Vergangenheit', 'Gegenwart', 'Zukunft'], 'irreale Vergangenheit', 'ماضٍ افتراضي.']
 ]),
 
 L(10, 'Gemischte Konditionalsätze', [
@@ -448,7 +448,7 @@ L(28, 'Infinitiv mit zu: Bedeutungswechsel', [
   ['Er hat angehalten, um zu rauchen.', 'توقف ليدخن سيجارة.']
 ], [
   ['Ich erinnere mich daran, die Tür ___ zu haben.', ['geschlossen', 'schließen', 'schloss'], 'geschlossen', 'Erinnern + Partizip II + zu haben = يتذكر حدثاً ماضياً.'],
-  ['Er hat aufgehört ___ rauchen.', ['zu', 'mit', 'von'], 'zu', 'Aufhören + zu + Infinitiv = يتوقف عن.'],
+  ['Which infinitive construction follows «aufhören» when describing the end of an activity?', ['zu', 'mit', 'von'], 'zu', 'Aufhören + zu + Infinitiv = يتوقف عن.'],
   ['Er hat angehalten, ___ rauchen.', ['um zu', 'zu', 'zu dem'], 'um zu', 'Um zu = لـ (هدف).'],
   ['"bedauern + zu + Infinitiv" means:', ['يندم على', 'يحاول', 'يتوقف'], 'يندم على', 'ندم على.']
 ]),
@@ -765,7 +765,7 @@ L(48, 'Stress und psychische Gesundheit', [
   ['Meditation hilft.', 'التأمل يساعد.'],
   ['Psychische Gesundheit ist wichtig.', 'الصحة النفسية مهمة.']
 ], [
-  ['Ich leide an ___', ['Stress', 'Unterstützung', 'Therapie'], 'Stress', 'التوتر.'],
+  ['Which noun completes this sentence about experiencing stress?', ['Stress', 'Unterstützung', 'Therapie'], 'Stress', 'التوتر.'],
   ['___ hilft.', ['Meditation', 'Druck', 'Angst'], 'Meditation', 'التأمل.'],
   ['"Angst" means:', ['قلق', 'توتر', 'اكتئاب'], 'قلق', 'القلق.'],
   ['"bewältigen" means:', ['يتعامل', 'يسترخي', 'ينام'], 'يتعامل', 'يتعامل.']
@@ -1031,7 +1031,7 @@ L(64, 'Musik und Kunst', [
   ['Die Ausstellung ist interessant.', 'المعرض مثير.'],
   ['Die Skulptur ist ein Meisterwerk.', 'النحت تحفة فنية.']
 ], [
-  ['Der ___ ist schön.', ['Liedtext', 'Melodie', 'Rhythmus'], 'Liedtext', 'الكلمات.'],
+  ['Which term completes this statement about a beautiful work of art?', ['Liedtext', 'Melodie', 'Rhythmus'], 'Liedtext', 'الكلمات.'],
   ['Die ___ ist ein Meisterwerk.', ['Skulptur', 'Liedtext', 'Genre'], 'Skulptur', 'النحت.'],
   ['"Genre" means:', ['نوع فني', 'لحن', 'إيقاع'], 'نوع فني', 'النوع الفني.'],
   ['"Galerie" means:', ['صالة عرض', 'أوركسترا', 'نحت'], 'صالة عرض', 'صالة العرض.']
@@ -1245,7 +1245,7 @@ L(77, 'Aussehen und Mode', [
   ['Mode ändert sich.', 'الموضة تتغير.']
 ], [
   ['Seine Kleidung ist ___.', ['elegant', 'lässig', 'modisch'], 'elegant', 'أنيقة.'],
-  ['Er ist ___.', ['gut angezogen', 'lässig', 'stilvoll'], 'gut angezogen', 'أنيق.'],
+  ['Which expression describes how a person is dressed?', ['gut angezogen', 'lässig', 'stilvoll'], 'gut angezogen', 'أنيق.'],
   ['"Accessoire" means:', ['إكسسوار', 'زي', 'موضة'], 'إكسسوار', 'الإكسسوار.'],
   ['"modisch" means:', ['عصري', 'رسمي', 'أنيق'], 'عصري', 'عصري.']
 ]),
@@ -1329,7 +1329,7 @@ L(82, 'Gesellschaft und soziale Fragen', [
   ['Diskriminierung ist inakzeptabel.', 'التمييز غير مقبول.'],
   ['Vielfalt ist eine Stärke.', 'التنوع قوة.']
 ], [
-  ['___ ist wichtig.', ['Gleichheit', 'Armut', 'Diskriminierung'], 'Gleichheit', 'المساواة.'],
+  ['Which social value completes the statement «___ ist wichtig»?', ['Gleichheit', 'Armut', 'Diskriminierung'], 'Gleichheit', 'المساواة.'],
   ['___ ist ein Problem.', ['Armut', 'Vielfalt', 'Gerechtigkeit'], 'Armut', 'الفقر.'],
   ['"Ungleichheit" means:', ['عدم مساواة', 'مساواة', 'تنوع'], 'عدم مساواة', 'عدم المساواة.'],
   ['"Menschenrechte" means:', ['حقوق الإنسان', 'عدالة', 'رفاهية'], 'حقوق الإنسان', 'حقوق الإنسان.']
@@ -1345,7 +1345,7 @@ L(83, 'Freiwilligenarbeit', [
   ['Wir organisieren eine Spendensammlung.', 'ننظم حملة لجمع التبرعات.'],
   ['Ich helfe in der Gemeinde.', 'أساعد في المجتمع.']
 ], [
-  ['Ich bin ___.', ['Freiwilliger', 'Spende', 'Wohltätigkeit'], 'Freiwilliger', 'متطوع.'],
+  ['Which noun describes a person who gives time to community service?', ['Freiwilliger', 'Spende', 'Wohltätigkeit'], 'Freiwilliger', 'متطوع.'],
   ['___ an die Wohltätigkeit.', ['Wir spendeten', 'Freiwilliger', 'Bewusstsein'], 'Wir spendeten', 'تبرعنا.'],
   ['"Wohltätigkeit" means:', ['عمل خيري', 'تبرع', 'قضية'], 'عمل خيري', 'العمل الخيري.'],
   ['"Bewusstsein" means:', ['وعي', 'تبرع', 'حملة'], 'وعي', 'الوعي.']
@@ -1410,7 +1410,7 @@ L(87, 'Sprachen und Kommunikation', [
   ['Ich brauche einen Dolmetscher.', 'أحتاج مترجماً.']
 ], [
   ['Ich spreche ___ Englisch.', ['fließend', 'zweisprachig', 'Muttersprachler'], 'fließend', 'طليق.'],
-  ['Er ist ___.', ['zweisprachig', 'fließend', 'Muttersprachler'], 'zweisprachig', 'ثنائي اللغة.'],
+  ['Which phrase can describe a learner’s language ability?', ['zweisprachig', 'fließend', 'Muttersprachler'], 'zweisprachig', 'ثنائي اللغة.'],
   ['"Akzent" means:', ['لكنة', 'لهجة', 'لغة'], 'لكنة', 'اللكنة.'],
   ['"Muttersprache" means:', ['لغة أم', 'لغة أجنبية', 'لهجة'], 'لغة أم', 'اللغة الأم.']
 ]),
@@ -1460,7 +1460,7 @@ L(90, 'Erfolg und Misserfolg', [
   ['___ in der Prüfung.', ['Ich hatte Erfolg', 'Ich erreichte', 'Ich überwand'], 'Ich hatte Erfolg', 'نجحت.'],
   ['Ich habe mein ___ erreicht.', ['Ziel', 'Erfolg', 'Ausdauer'], 'Ziel', 'هدفي.'],
   ['"überwinden" means:', ['يتغلب على', 'ينجح', 'يكافح'], 'يتغلب على', 'يتغلب على.'],
-  ['"Ausdauer" means:', ['مثابرة', 'فشل', 'هدف'], 'مثابرة', 'المثابرة.']
+  ['Which quality helps someone continue despite difficulties on the way to a goal?', ['مثابرة', 'فشل', 'هدف'], 'مثابرة', 'المثابرة.']
 ])
 
 );
@@ -1543,7 +1543,7 @@ L(95, 'Personen und Dinge beschreiben', [
   ['Das Haus ist geräumig.', 'المنزل واسع.']
 ], [
   ['Er ist groß und ___', ['schlank', 'lockig', 'modern'], 'schlank', 'نحيف.'],
-  ['Sie ist ___', ['freundlich', 'geräumig', 'modern'], 'freundlich', 'ودودة.'],
+  ['Which adjective describes the friendly character of a person?', ['freundlich', 'geräumig', 'modern'], 'freundlich', 'ودودة.'],
   ['"geräumig" means:', ['واسع', 'مريح', 'حديث'], 'واسع', 'واسع.'],
   ['"zuverlässig" means:', ['موثوق', 'ودود', 'كريم'], 'موثوق', 'موثوق.']
 ]),
@@ -1576,7 +1576,7 @@ L(97, 'Wünsche und Bedauern', [
 ], [
   ['Ich wünschte, ich ___ studiert.', ['hätte', 'habe', 'habe gehabt'], 'hätte', 'Ich wünschte + Plusquamperfekt.'],
   ['Ich ___ das.', ['bedauere', 'wünsche', 'wenn'], 'bedauere', 'أندم.'],
-  ['"wenn nur" means:', ['لو فقط', 'إذا', 'لأن'], 'لو فقط', 'لو فقط.'],
+  ['What does «wenn nur» express when introducing a wish?', ['لو فقط', 'إذا', 'لأن'], 'لو فقط', 'لو فقط.'],
   ['"hätte machen sollen" +', ['Partizip II', 'Infinitiv', 'Gerundium'], 'Partizip II', 'Hätte + Partizip II + sollen.']
 ]),
 
@@ -1624,7 +1624,7 @@ L(100, 'Abschlussprüfung B1', [
 ], [
   ['Ich möchte mein Deutsch ___', ['verbessern', 'erreichen', 'herausfordern'], 'verbessern', 'أحسّن.'],
   ['Das ist eine große ___', ['Gelegenheit', 'Ausdauer', 'Ziel'], 'Gelegenheit', 'فرصة.'],
-  ['"Ausdauer" means:', ['مثابرة', 'نجاح', 'تحدٍ'], 'مثابرة', 'المثابرة.'],
+  ['In long-term achievement, what does «Ausdauer» describe?', ['مثابرة', 'نجاح', 'تحدٍ'], 'مثابرة', 'المثابرة.'],
   ['"Selbstvertrauen" means:', ['ثقة', 'نجاح', 'خبرة'], 'ثقة', 'الثقة.']
 ])
 
@@ -1667,6 +1667,16 @@ L(100, 'Abschlussprüfung B1', [
       }
     });
   });
+
+  const normalizedNonReviewPrompts = lessons
+    .filter(lesson => !/review|revision|revisión|repaso|ripasso|ripetizione|revisione|révision|wiederholung|marudio|mapitio|مراجعة|اختبار/i.test(lesson.t || ''))
+    .flatMap(lesson => lesson.c.map(item =>
+      String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
+    ))
+    .filter(Boolean);
+  if (new Set(normalizedNonReviewPrompts).size !== normalizedNonReviewPrompts.length) {
+    throw new Error('Repeated German assessment stems detected in de-b1.js.');
+  }
 
   if (errors.length) {
     console.error('DE B1 validation errors:', errors);
