@@ -60,6 +60,24 @@ for (const level of levels) {
   console.log('PASS — Kiswahili ' + level + ': 100 learner-runtime lessons.');
 }
 
+
+const draftWindow = {};
+const draftFiles = Array.from({length:10}, (_, index) =>
+  'sw-a1-draft-' + String(index * 10 + 1).padStart(3, '0') + '-' +
+  String(index * 10 + 10).padStart(3, '0') + '.js'
+);
+for (const file of draftFiles) {
+  const source = read(file);
+  new vm.Script(source, { filename: file });
+  vm.runInNewContext(source, { window: draftWindow, console }, { timeout: 5000, filename: file });
+}
+assert.equal(
+  JSON.stringify(courses.A1),
+  JSON.stringify(draftWindow.LESSONS_A1),
+  'Kiswahili A1 learner runtime must exactly match all ten validated draft batches'
+);
+console.log('PASS — Kiswahili A1 runtime is synchronized with all ten validated draft batches.');
+
 vm.runInNewContext(read('locale-core.js'), { window, console }, { timeout: 5000 });
 assert.equal(window.LUGHAT_LOCALE_CORE.get('sw').speech, 'sw-KE');
 assert.ok(window.LUGHAT_LOCALE_CORE.supportedCodes.includes('sw'));
