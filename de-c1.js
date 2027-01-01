@@ -1144,7 +1144,7 @@ L(73, 'Fachsprache Politikwissenschaft', [
   ['die Demokratie', 'الديمقراطية'], ['die Verfassung', 'الدستور'], ['die Politik', 'السياسة'], ['der Bürger', 'المواطن']
 ], [
   ['الحكومة أعلنت.', 'Die Regierung hat angekündigt.'],
-  ['تناقش اللجنة حالياً عدة مشاريع قوانين.', 'Im Ausschuss werden derzeit mehrere Gesetzentwürfe beraten.'],
+  ['تخضع مشاريع القوانين لمداولات اللجان البرلمانية قبل التصويت عليها.', 'Gesetzentwürfe werden vor der Abstimmung in parlamentarischen Ausschüssen beraten.'],
   ['الانتخابات قريبة.', 'Die Wahl ist nah.'],
   ['الدستور مهم.', 'Die Verfassung ist wichtig.']
 ], [
@@ -1206,7 +1206,7 @@ L(77, 'Fachsprache Kunstwissenschaft', [
   ['يراعي التأريخ الفني سياق نشأة العمل وتاريخ تلقيه.', 'Die kunsthistorische Einordnung berücksichtigt Entstehungskontext und Rezeptionsgeschichte.'],
   ['العمل رائع.', 'Das Werk ist großartig.'],
   ['الأسلوب مميز.', 'Der Stil ist einzigartig.'],
-  ['تتيح المعروضة منظوراً جديداً إلى حقبة لم تحظَ بالاهتمام الكافي.', 'Die Ausstellung eröffnet einen neuen Blick auf eine bislang wenig beachtete Epoche.']
+  ['يتيح المعرض منظوراً جديداً إلى حقبة لم تحظَ بالاهتمام الكافي.', 'Die Ausstellung eröffnet einen neuen Blick auf eine bislang wenig beachtete Epoche.']
 ], [
   ['Die ___ ist wichtig.', ['Kunst', 'Epoche', 'Galerie'], 'Kunst', 'الفن.'],
   ['Das ___ ist großartig.', ['Werk', 'Stil', 'Künstler'], 'Werk', 'العمل.'],
@@ -1315,7 +1315,7 @@ L(84, 'Marketing und Marktforschung (C1)', [
 ], [
   ['بحوث السوق مهمة.', 'Die Marktforschung ist wichtig.'],
   ['الاستبيان مفيد.', 'Die Umfrage ist nützlich.'],
-  ['قيس انتشار العلامة التجارية عبر عينة تمثيلية.', 'Die Markenbekanntheit wurde anhand einer repräsentativen Stichprobe ermittelt.'],
+  ['قيس مدى انتشار العلامة التجارية بالاستناد إلى عينة تمثيلية.', 'Die Markenbekanntheit wurde anhand einer repräsentativen Stichprobe ermittelt.'],
   ['المنافسة قوية.', 'Der Wettbewerb ist stark.']
 ], [
   ['Die ___ ist wichtig.', ['Marktforschung', 'Umfrage', 'Marke'], 'Marktforschung', 'بحوث السوق.'],
