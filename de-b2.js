@@ -1635,7 +1635,7 @@ L(100, 'Abschlussprüfung B2', [
   });
 
   const normalizedPrompts = lessons.flatMap(lesson => lesson.c.map(item =>
-    String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\\s\\p{P}]+/gu, ' ').trim()
+    String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
   ));
   if (new Set(normalizedPrompts).size !== normalizedPrompts.length) {
     errors.push('Repeated German B2 assessment question stems detected.');
