@@ -1630,7 +1630,7 @@ L(100, 'Abschlussprüfung C1', [
     ))
     .filter(Boolean);
   if (new Set(nonReviewPrompts).size !== nonReviewPrompts.length) {
-    errors.push('Repeated German C1 non-review assessment stems detected.');
+    throw new Error('Repeated German C1 non-review assessment stems detected.');
   }
 
   if (errors.length) {
