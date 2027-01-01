@@ -14,8 +14,12 @@ const records = [
   { skill: 'reading', level: 'A1', taskId: 'read-2', score: 3, maxScore: 4, method: 'objective' },
   { skill: 'listening', level: 'A2', taskId: 'listen-1', score: 4, maxScore: 4, method: 'objective' },
   { skill: 'listening', level: 'A2', taskId: 'listen-2', score: 2, maxScore: 4, method: 'objective' },
-  { skill: 'writing', level: 'B1', taskId: 'write-1', score: 3, maxScore: 4, method: 'human_review' },
-  { skill: 'writing', level: 'B1', taskId: 'write-2', score: 3, maxScore: 4, method: 'human_review' }
+  { skill: 'writing', level: 'A1', taskId: 'write-a1-1', score: 4, maxScore: 4, method: 'human_review' },
+  { skill: 'writing', level: 'A1', taskId: 'write-a1-2', score: 3, maxScore: 4, method: 'human_review' },
+  { skill: 'writing', level: 'A2', taskId: 'write-a2-1', score: 4, maxScore: 4, method: 'human_review' },
+  { skill: 'writing', level: 'A2', taskId: 'write-a2-2', score: 3, maxScore: 4, method: 'human_review' },
+  { skill: 'writing', level: 'B1', taskId: 'write-b1-1', score: 3, maxScore: 4, method: 'human_review' },
+  { skill: 'writing', level: 'B1', taskId: 'write-b1-2', score: 3, maxScore: 4, method: 'human_review' }
 ];
 const result = engine.summarize(records);
 assert.equal(result[0].status, 'assessed');
