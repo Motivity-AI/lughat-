@@ -40,7 +40,7 @@ window.LESSONS_A1.push(
   L(85,'Kazi za kila siku — العمل اليومي',[
     ['amka','استيقظ'],['oga','استحم'],['vaa','ارتدِ'],['anza','ابدأ'],
     ['maliza','أنه'],['pumzika','استرح'],['safiri','سافر'],['rudi','عُد']
-  ],[["أرتدي ملابسي قبل الخروج.","Ninavaa nguo kabla ya kutoka."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أستريح بعد العمل.","Ninapumzika baada ya kazi."]],[
+  ],[["أرتدي ملابسي قبل الخروج.","Ninavaa nguo kabla ya kutoka."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أستريح قليلاً بعد الغداء.","Ninapumzika kidogo baada ya chakula cha mchana."]],[
     ['ما معنى amka؟',['استيقظ','استرح','عُد'],'استيقظ','amka تعني استيقظ.'],
     ['كيف نقول «استرح»؟',['pumzika','maliza','anza'],'pumzika','pumzika تعني استرح.'],
     ['ما معنى rudi؟',['عُد','سافر','ارتدِ'],'عُد','rudi تعني عُد.'],
