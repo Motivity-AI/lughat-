@@ -40,7 +40,11 @@ assert.equal(evidence.length, 20);
 assert.ok(evidence.every(item => item.score === 1 && item.maxScore === 1 && item.method === 'objective'));
 assert.equal(evidence.filter(item => item.skill === 'reading').length, 10);
 assert.equal(evidence.filter(item => item.skill === 'listening').length, 10);
-const insufficientGroups = Object.fromEntries(engine.levels.map(level => [level, [lesson(level, 1)]]));
+const insufficientGroups = Object.fromEntries(engine.levels.map(level => {
+  const sparse = lesson(level, 1);
+  sparse.s = sparse.s.slice(0, 1);
+  return [level, [sparse]];
+}));
 assert.throws(() => engine.create(insufficientGroups, { seed: 1 }),
   /Insufficient unique bilingual sentence pairs for A1/);
 assert.throws(() => engine.grade(tasks, tasks.slice(1).map(task => task.answer)),
