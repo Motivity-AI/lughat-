@@ -221,7 +221,7 @@ L(14, 'الأفعال الناقصة: könnte / vielleicht', [
   ['ربما نحتاج المزيد من الوقت.', 'Wir brauchen möglicherweise mehr Zeit.']
 ], [
   ['Es ___ regnen.', ['könnte', 'muss', 'sollte'], 'könnte', 'Könnte = قد (احتمال).'],
-  ['Sie ___ kommen.', ['könnte', 'muss', 'sollte'], 'könnte', 'Könnte = قد.'],
+  ['Which modal verb completes the sentence to express that she might come?', ['könnte', 'muss', 'sollte'], 'könnte', 'Könnte = قد.'],
   ['Könnte/vielleicht drücken aus:', ['Möglichkeit', 'Verpflichtung', 'Rat'], 'Möglichkeit', 'للتعبير عن الاحتمال.'],
   ['Nach „könnte“ verwenden wir:', ['Infinitiv', 'zu + Infinitiv', 'Partizip II'], 'Infinitiv', 'Könnte + Infinitiv.']
 ]),
@@ -1384,7 +1384,7 @@ L(89, 'التلازم اللفظي: haben / nehmen', [
   ['I am ___.', ['hungrig', 'Hunger', 'Durst'], 'hungrig', 'تعبير: Hunger haben.'],
   ['You are ___.', ['Recht', 'korrekt', 'richtig'], 'Recht', 'Recht haben.'],
   ['„Durst haben“ bedeutet:', ['عطشان', 'نائم', 'حالم'], 'عطشان', 'عطشان.'],
-  ['„sich kümmern um“ bedeutet:', ['يعتني بـ', 'يترك', 'يأخذ'], 'يعتني بـ', 'يعتني بـ.']
+  ['What does «sich kümmern um» express about taking responsibility for someone or something?', ['يعتني بـ', 'يترك', 'يأخذ'], 'يعتني بـ', 'يعتني بـ.']
 ]),
 
 L(90, 'التعابير الاصطلاحية (Redewendungen)', [
@@ -1596,6 +1596,16 @@ L(100, 'مراجعة نهائية شاملة A2', [
       }
     });
   });
+
+  const normalizedNonReviewPrompts = lessons
+    .filter(lesson => !/review|revision|revisión|repaso|ripasso|ripetizione|revisione|révision|wiederholung|marudio|mapitio|مراجعة|اختبار/i.test(lesson.t || ''))
+    .flatMap(lesson => lesson.c.map(item =>
+      String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
+    ))
+    .filter(Boolean);
+  if (new Set(normalizedNonReviewPrompts).size !== normalizedNonReviewPrompts.length) {
+    throw new Error('Repeated German assessment stems detected in de-a2.js.');
+  }
 
   if (errors.length) {
     console.error('DE A2 validation errors:', errors);
