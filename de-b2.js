@@ -1242,8 +1242,8 @@ L(78, 'Kunst und Kultur', [
   ['Kunst', 'فن'], ['Malerei', 'رسم'], ['Skulptur', 'نحت'], ['Ausstellung', 'معرض'],
   ['Galerie', 'صالة عرض'], ['Meisterwerk', 'تحفة فنية'], ['Museum', 'متحف'], ['Künstler', 'فنان']
 ], [
-  ['المعرض مثير.', 'Die Ausstellung ist interessant.'],
-  ['النحت تحفة فنية.', 'Die Skulptur ist ein Meisterwerk.'],
+  ['يجمع المعرض أعمالاً لفنانين من أجيال مختلفة.', 'Die Ausstellung vereint Werke von Künstlern verschiedener Generationen.'],
+  ['تُعرض المنحوتة في المتحف ضمن سياقها التاريخي.', 'Die Skulptur wird im Museum in ihrem historischen Kontext präsentiert.'],
   ['المتحف كبير.', 'Das Museum ist groß.'],
   ['الفنان مشهور.', 'Der Künstler ist berühmt.']
 ], [
