@@ -53,7 +53,7 @@ window.LESSONS_A1.push(
     ['tafadhali','من فضلك'],['asante','شكراً'],['samahani','عذراً'],['karibu','أهلاً/تفضل'],
     ['pole','آسف/سلامتك'],['hongera','تهانينا'],['naomba','أرجو/أطلب'],['radhi','عفو/مسامحة']
   ],[
-    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['أشكرك على مساعدتك.','Nashukuru kwa msaada wako.'],
+    ['من فضلك، ساعدني في حمل هذه الحقيبة.','Tafadhali, nisaidie kubeba begi hili.'],['أشكرك على مساعدتك.','Nashukuru kwa msaada wako.'],
     ['أرجو أن تدلني على موقع المحطة.','Naomba unielekeze mahali pa kituo.'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
   ],[
     ['ما معنى tafadhali؟',['من فضلك','شكراً','عذراً'],'من فضلك','tafadhali تستخدم للطلب بأدب.'],
