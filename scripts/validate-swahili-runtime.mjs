@@ -61,6 +61,31 @@ for (const level of levels) {
 }
 
 
+const normalizeEditorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+for (const level of ['A2', 'B1']) {
+  const lessons = courses[level];
+  const promptOccurrences = new Map();
+  const titleOccurrences = new Map();
+  for (const lesson of lessons) {
+    const titleKey = normalizeEditorial(lesson.t);
+    if (!titleOccurrences.has(titleKey)) titleOccurrences.set(titleKey, []);
+    titleOccurrences.get(titleKey).push(lesson.id);
+    const review = /review|marudio|mapitio|مراجعة|اختبار|تقييم/i.test(lesson.t || '');
+    if (review) continue;
+    for (const [prompt] of lesson.c) {
+      const key = normalizeEditorial(prompt);
+      if (!promptOccurrences.has(key)) promptOccurrences.set(key, []);
+      promptOccurrences.get(key).push(lesson.id);
+    }
+  }
+  const repeatedPrompts = [...promptOccurrences].filter(([, ids]) => ids.length > 1);
+  const repeatedTitles = [...titleOccurrences].filter(([, ids]) => ids.length > 1);
+  assert.equal(repeatedPrompts.length, 0, 'Kiswahili ' + level + ': repeated non-review assessment prompts: ' + JSON.stringify(repeatedPrompts));
+  assert.equal(repeatedTitles.length, 0, 'Kiswahili ' + level + ': repeated lesson titles: ' + JSON.stringify(repeatedTitles));
+  console.log('PASS — Kiswahili ' + level + ': cross-lesson prompt and title uniqueness.');
+}
+
+
 const draftWindow = {};
 const draftFiles = Array.from({length:10}, (_, index) =>
   'sw-a1-draft-' + String(index * 10 + 1).padStart(3, '0') + '-' +
