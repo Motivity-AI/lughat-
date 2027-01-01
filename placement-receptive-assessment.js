@@ -51,12 +51,17 @@
       const lessons = groups[level] || groups[level.toLowerCase()];
       if (!Array.isArray(lessons)) throw new Error('Missing lessons for ' + level);
       const pool = extract(lessons);
-      const unique = new Map();
-      for (const pair of pool) {
-        const key = pair.target.normalize('NFKC').toLocaleLowerCase();
-        if (!unique.has(key)) unique.set(key, pair);
+      const uniqueTargets = new Set();
+      const uniqueSupport = new Set();
+      const candidates = [];
+      for (const pair of shuffle(pool, random)) {
+        const targetKey = pair.target.normalize('NFKC').toLocaleLowerCase();
+        const supportKey = pair.support.normalize('NFKC').toLocaleLowerCase();
+        if (uniqueTargets.has(targetKey) || uniqueSupport.has(supportKey)) continue;
+        uniqueTargets.add(targetKey);
+        uniqueSupport.add(supportKey);
+        candidates.push(pair);
       }
-      const candidates = shuffle([...unique.values()], random);
       const required = TASKS_PER_SKILL_LEVEL * SKILLS.length;
       if (candidates.length < required) {
         throw new Error('Insufficient unique bilingual sentence pairs for ' + level +
