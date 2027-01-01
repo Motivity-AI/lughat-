@@ -878,7 +878,7 @@ L(56, 'Innovation und Forschung (C1)', [
   ['die Innovation', 'الابتكار'], ['die Erfindung', 'الاختراع'], ['der Fortschritt', 'التقدم'], ['der Durchbruch', 'الاختراق'],
   ['das Patent', 'براءة الاختراع'], ['der Prototyp', 'النموذج الأولي'], ['die Entwicklung', 'التطوير'], ['die Forschung', 'البحث']
 ], [
-  ['الابتكار مهم.', 'Die Innovation ist wichtig.'],
+  ['طوّر فريق البحث إجراءً جديداً لتحليل البيانات.', 'Die Forschungsgruppe entwickelte ein neuartiges Verfahren zur Datenauswertung.'],
   ['الاختراع مذهل.', 'Die Erfindung ist erstaunlich.'],
   ['التقدم سريع.', 'Der Fortschritt ist schnell.'],
   ['الاختراق مهم.', 'Der Durchbruch ist wichtig.']
@@ -939,7 +939,7 @@ L(60, 'Interkulturalität (C1)', [
   ['die Integration', 'الاندماج'], ['die Vielfalt', 'التنوع'], ['der Dialog', 'الحوار'], ['die Begegnung', 'اللقاء']
 ], [
   ['الثقافات تختلف.', 'Die Kulturen unterscheiden sich.'],
-  ['الهوية مهمة.', 'Die Identität ist wichtig.'],
+  ['قد تسهم التعددية اللغوية في تشكيل الهوية الثقافية على المدى البعيد.', 'Mehrsprachigkeit kann die kulturelle Identitätsbildung nachhaltig prägen.'],
   ['الحوار ضروري.', 'Der Dialog ist notwendig.'],
   ['اللقاء مهم.', 'Die Begegnung ist wichtig.']
 ], [
@@ -976,7 +976,7 @@ L(62, 'Argumentationstechniken (C1)', [
   ['الأطروحة واضحة.', 'Die These ist klar.'],
   ['الحجة قوية.', 'Das Argument ist stark.'],
   ['الدليل قاطع.', 'Der Beweis ist überzeugend.'],
-  ['الخلاصة مهمة.', 'Die Schlussfolgerung ist wichtig.']
+  ['تنبثق عن النتائج خلاصة دقيقة متعددة الجوانب.', 'Aus den Befunden ergibt sich eine differenzierte Schlussfolgerung.']
 ], [
   ['Die ___ ist klar.', ['These', 'Argument', 'Beweis'], 'These', 'الأطروحة.'],
   ['Das ___ ist stark.', ['Argument', 'These', 'Beispiel'], 'Argument', 'الحجة.'],
@@ -1115,7 +1115,7 @@ L(71, 'Fachsprache Psychologie', [
 ], [
   ['الإدراك مهم.', 'Die Kognition ist wichtig.'],
   ['العاطفة مهمة.', 'Die Emotion ist wichtig.'],
-  ['السلوك معقد.', 'Das Verhalten ist komplex.'],
+  ['يفسر تحليل السلوك الدوافع الفردية في ضوء الظروف الاجتماعية.', 'Die Verhaltensanalyse deutet individuelle Motive im Zusammenhang mit sozialen Rahmenbedingungen.'],
   ['الشخصية معقدة.', 'Die Persönlichkeit ist komplex.']
 ], [
   ['Die ___ ist wichtig.', ['Kognition', 'Emotion', 'Therapie'], 'Kognition', 'الإدراك.'],
@@ -1128,10 +1128,10 @@ L(72, 'Fachsprache Soziologie', [
   ['die Gesellschaft', 'المجتمع'], ['die Schicht', 'الطبقة'], ['die Gruppe', 'المجموعة'], ['die Norm', 'المعيار'],
   ['die Rolle', 'الدور'], ['die Institution', 'المؤسسة'], ['der Wandel', 'التحول'], ['die Ungleichheit', 'عدم المساواة']
 ], [
-  ['المجتمع يتغير.', 'Die Gesellschaft verändert sich.'],
-  ['الطبقة مهمة.', 'Die Schicht ist wichtig.'],
-  ['المعايير مهمة.', 'Die Normen sind wichtig.'],
-  ['المؤسسة قوية.', 'Die Institution ist stark.']
+  ['تتبدل البنى الاجتماعية بفعل التحولات الديموغرافية والاقتصادية.', 'Gesellschaftliche Strukturen wandeln sich infolge demografischer und wirtschaftlicher Entwicklungen.'],
+  ['تؤثر الخلفية الطبقية في فرص الوصول إلى التعليم والعمل.', 'Die soziale Herkunft beeinflusst den Zugang zu Bildungs- und Berufschancen.'],
+  ['تحدد المعايير الاجتماعية ما يُعد سلوكاً مقبولاً في جماعة معينة.', 'Soziale Normen prägen, welches Verhalten innerhalb einer Gemeinschaft als akzeptabel gilt.'],
+  ['تعتمد شرعية المؤسسة على الشفافية والمساءلة وثقة الجمهور.', 'Die Legitimität einer Institution beruht auf Transparenz, Rechenschaft und öffentlichem Vertrauen.']
 ], [
   ['Die ___ verändert sich.', ['Gesellschaft', 'Schicht', 'Rolle'], 'Gesellschaft', 'المجتمع.'],
   ['Die ___ sind wichtig.', ['Normen', 'Rolle', 'Institution'], 'Normen', 'المعايير.'],
@@ -1144,7 +1144,7 @@ L(73, 'Fachsprache Politikwissenschaft', [
   ['die Demokratie', 'الديمقراطية'], ['die Verfassung', 'الدستور'], ['die Politik', 'السياسة'], ['der Bürger', 'المواطن']
 ], [
   ['الحكومة أعلنت.', 'Die Regierung hat angekündigt.'],
-  ['البرلمان مناقش.', 'Das Parlament diskutiert.'],
+  ['تناقش اللجنة حالياً عدة مشاريع قوانين.', 'Im Ausschuss werden derzeit mehrere Gesetzentwürfe beraten.'],
   ['الانتخابات قريبة.', 'Die Wahl ist nah.'],
   ['الدستور مهم.', 'Die Verfassung ist wichtig.']
 ], [
@@ -1158,10 +1158,10 @@ L(74, 'Fachsprache Geschichtswissenschaft', [
   ['die Geschichte', 'التاريخ'], ['die Epoche', 'العصر'], ['das Ereignis', 'الحدث'], ['die Revolution', 'الثورة'],
   ['das Reich', 'الإمبراطورية'], ['die Zivilisation', 'الحضارة'], ['das Jahrhundert', 'القرن'], ['die Quelle', 'المصدر']
 ], [
-  ['التاريخ مهم.', 'Die Geschichte ist wichtig.'],
-  ['الثورة غيرت العالم.', 'Die Revolution veränderte die Welt.'],
-  ['الإمبراطورية كبيرة.', 'Das Reich war groß.'],
-  ['المصدر موثوق.', 'Die Quelle ist zuverlässig.']
+  ['تتطلب كتابة التاريخ مقارنة الروايات ومساءلة مصادرها.', 'Geschichtsschreibung verlangt, Überlieferungen zu vergleichen und ihre Quellen kritisch zu hinterfragen.'],
+  ['أعادت الثورة تشكيل مؤسسات الدولة والعلاقات الاجتماعية.', 'Die Revolution gestaltete staatliche Institutionen und gesellschaftliche Beziehungen neu.'],
+  ['امتدت الإمبراطورية عبر مناطق ذات نظم إدارية وثقافات متباينة.', 'Das Reich erstreckte sich über Regionen mit unterschiedlichen Verwaltungssystemen und Kulturen.'],
+  ['ينبغي فحص المصادر التاريخية نقدياً قبل تأويلها.', 'Die historische Quellenlage muss vor jeder Deutung kritisch geprüft werden.']
 ], [
   ['Die ___ ist wichtig.', ['Geschichte', 'Epoche', 'Revolution'], 'Geschichte', 'التاريخ.'],
   ['Die ___ veränderte die Welt.', ['Revolution', 'Geschichte', 'Zivilisation'], 'Revolution', 'الثورة.'],
@@ -1203,10 +1203,10 @@ L(77, 'Fachsprache Kunstwissenschaft', [
   ['die Kunst', 'الفن'], ['das Werk', 'العمل'], ['die Epoche', 'العصر'], ['der Stil', 'الأسلوب'],
   ['die Ausstellung', 'المعرض'], ['die Galerie', 'صالة العرض'], ['der Künstler', 'الفنان'], ['die Interpretation', 'التفسير']
 ], [
-  ['الفن مهم.', 'Die Kunst ist wichtig.'],
+  ['يراعي التأريخ الفني سياق نشأة العمل وتاريخ تلقيه.', 'Die kunsthistorische Einordnung berücksichtigt Entstehungskontext und Rezeptionsgeschichte.'],
   ['العمل رائع.', 'Das Werk ist großartig.'],
   ['الأسلوب مميز.', 'Der Stil ist einzigartig.'],
-  ['المعرض مثير.', 'Die Ausstellung ist interessant.']
+  ['تتيح المعروضة منظوراً جديداً إلى حقبة لم تحظَ بالاهتمام الكافي.', 'Die Ausstellung eröffnet einen neuen Blick auf eine bislang wenig beachtete Epoche.']
 ], [
   ['Die ___ ist wichtig.', ['Kunst', 'Epoche', 'Galerie'], 'Kunst', 'الفن.'],
   ['Das ___ ist großartig.', ['Werk', 'Stil', 'Künstler'], 'Werk', 'العمل.'],
@@ -1315,7 +1315,7 @@ L(84, 'Marketing und Marktforschung (C1)', [
 ], [
   ['بحوث السوق مهمة.', 'Die Marktforschung ist wichtig.'],
   ['الاستبيان مفيد.', 'Die Umfrage ist nützlich.'],
-  ['الماركة مشهورة.', 'Die Marke ist bekannt.'],
+  ['قيس انتشار العلامة التجارية عبر عينة تمثيلية.', 'Die Markenbekanntheit wurde anhand einer repräsentativen Stichprobe ermittelt.'],
   ['المنافسة قوية.', 'Der Wettbewerb ist stark.']
 ], [
   ['Die ___ ist wichtig.', ['Marktforschung', 'Umfrage', 'Marke'], 'Marktforschung', 'بحوث السوق.'],
@@ -1477,7 +1477,7 @@ L(94, 'Akademisches Schreiben (C1)', [
   ['das Zitat', 'الاقتباس'], ['die Bibliografie', 'الببليوغرافيا']
 ], [
   ['أكتب مقالاً.', 'Ich schreibe einen Aufsatz.'],
-  ['المقدمة مهمة.', 'Die Einleitung ist wichtig.'],
+  ['تحدد المقدمة الإطار النظري وسؤال البحث.', 'Die Einleitung skizziert den theoretischen Rahmen und die Forschungsfrage.'],
   ['الخلاصة واضحة.', 'Der Schluss ist klar.'],
   ['أضفت اقتباساً.', 'Ich habe ein Zitat hinzugefügt.']
 ], [
@@ -1493,7 +1493,7 @@ L(95, 'Präsentationen und Vorträge (C1)', [
   ['das Publikum', 'الجمهور'], ['die Frage', 'السؤال']
 ], [
   ['العرض جاهز.', 'Die Präsentation ist fertig.'],
-  ['المقدمة مهمة.', 'Die Einleitung ist wichtig.'],
+  ['أوضح في مستهل العرض سؤال البحث وبنية المحاضرة.', 'Zu Beginn des Vortrags erläutere ich die Fragestellung und den Aufbau.'],
   ['الجمهور يطرح أسئلة.', 'Das Publikum stellt Fragen.'],
   ['العرض واضح.', 'Die Präsentation ist klar.']
 ], [
@@ -1525,7 +1525,7 @@ L(97, 'Debatte und Diskussion (C1)', [
   ['verteidigen', 'يدافع'], ['widerlegen', 'يدحض']
 ], [
   ['النقاش مثير.', 'Die Debatte ist interessant.'],
-  ['حجتي قوية.', 'Mein Argument ist stark.'],
+  ['تستند حجتي إلى نتائج تجريبية قابلة للتحقق.', 'Mein Argument stützt sich auf überprüfbare empirische Befunde.'],
   ['لدينا خلاف.', 'Wir haben eine Meinungsverschiedenheit.'],
   ['أريد أن أدافع عن رأيي.', 'Ich möchte meine Meinung verteidigen.']
 ], [
@@ -1541,7 +1541,7 @@ L(98, 'Essay und Abhandlung (C1)', [
   ['die Struktur', 'الهيكل'], ['der Stil', 'الأسلوب']
 ], [
   ['المقال منظم.', 'Der Essay ist strukturiert.'],
-  ['الأطروحة واضحة.', 'Die These ist klar.'],
+  ['تُدعَم الأطروحة لاحقاً بمصادر متخصصة وأدلة مترابطة.', 'Die These wird im weiteren Verlauf durch einschlägige Quellen und schlüssige Belege gestützt.'],
   ['أضفت مثالاً.', 'Ich habe ein Beispiel hinzugefügt.'],
   ['الخلاصة قوية.', 'Der Schluss ist stark.']
 ], [
