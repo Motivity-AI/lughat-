@@ -8,157 +8,157 @@ const L = (n, t, w, s, c) => ({
   t, w, s, c
 });
 
-/* ===== الدروس 1 - 10 ===== */
+/* ===== الدروس 1 - 10: C1 advanced communicative competence ===== */
 window.LESSONS_C1.push(
 
-L(1, 'Konjunktiv II der Vergangenheit (Irrealis)', [
-  ['hätte gemacht', 'كنت سأفعل'], ['wäre gegangen', 'كنت سأذهب'], ['hätte gesehen', 'كنت سأرى'], ['wäre gekommen', 'كنت سآتي'],
-  ['hätte gesagt', 'كنت سأقول'], ['wäre geblieben', 'كنت سأبقى'], ['hätte gewusst', 'كنت سأعرف'], ['wäre geworden', 'كنت سأصبح']
+L(1, 'Epistemische Modalität und vorsichtige Schlussfolgerungen', [
+  ['mutmaßlich', 'على الأرجح / حسب الافتراض'], ['offenbar', 'على ما يبدو'], ['zweifellos', 'مما لا شك فيه'], ['nicht auszuschließen', 'لا يمكن استبعاده'],
+  ['naheliegend', 'مرجّح / منطقي'], ['Indiz', 'قرينة'], ['Schlussfolgerung', 'استنتاج'], ['Wahrscheinlichkeit', 'احتمال']
 ], [
-  ['لو عرفت، لقلت لك.', 'Wenn ich es gewusst hätte, hätte ich es dir gesagt.'],
-  ['لو كان عندي وقت، لكنت ذهبت.', 'Wenn ich Zeit gehabt hätte, wäre ich gegangen.'],
-  ['لو لم نتأخر، لما فاتنا القطار.', 'Wenn wir uns nicht verspätet hätten, hätten wir den Zug nicht verpasst.'],
-  ['لو جاء مبكراً، لرآه.', 'Wenn er früher gekommen wäre, hätte er ihn gesehen.']
+  ['تشير المعطيات إلى أن القرار اتُّخذ قبل الإعلان الرسمي.', 'Die vorliegenden Indizien legen nahe, dass die Entscheidung bereits vor der offiziellen Bekanntgabe getroffen wurde.'],
+  ['لا يمكن استبعاد أن تكون النتائج قد تأثرت بعوامل خارجية.', 'Es ist nicht auszuschließen, dass die Ergebnisse durch externe Faktoren beeinflusst wurden.'],
+  ['يبدو أن التقدير الأولي لم يأخذ جميع المتغيرات في الحسبان.', 'Offenbar hat die erste Einschätzung nicht alle Variablen berücksichtigt.'],
+  ['من السابق لأوانه استخلاص نتيجة نهائية من هذه البيانات.', 'Es wäre verfrüht, aus diesen Daten eine endgültige Schlussfolgerung zu ziehen.']
 ], [
-  ['Wenn ich es ___ hätte, hätte ich es dir gesagt.', ['gewusst', 'weiß', 'wusste'], 'gewusst', 'Konjunktiv II Vergangenheit.'],
-  ['Wenn ich Zeit gehabt hätte, ___ ich gegangen.', ['wäre', 'hätte', 'werde'], 'wäre', 'Ergebnis: wäre + Partizip II.'],
-  ['Konjunktiv II der Vergangenheit wird gebildet mit:', ['hätte/wäre + Partizip II', 'würde + Infinitiv', 'habe + Partizip II'], 'hätte/wäre + Partizip II', 'التركيب الصحيح.'],
-  ['Irrealis der Vergangenheit drückt aus:', ['eine nicht realisierte Vergangenheit', 'die Gegenwart', 'die Zukunft'], 'eine nicht realisierte Vergangenheit', 'ماضٍ غير محقق.']
+  ['Welche Formulierung kennzeichnet eine vorsichtige, evidenzbasierte Annahme?', ['Die Indizien legen nahe, dass …', 'Es steht außer Frage, dass …', 'Damit ist endgültig bewiesen, dass …'], 'Die Indizien legen nahe, dass …', 'Die Formulierung signalisiert eine begründete, aber nicht endgültige Schlussfolgerung.'],
+  ['«Es ist nicht auszuschließen, dass …» drückt aus, dass etwas …', ['weiterhin möglich ist', 'mit Sicherheit feststeht', 'grundsätzlich unmöglich ist'], 'weiterhin möglich ist', 'Die Möglichkeit wird offengehalten, ohne sie als Tatsache darzustellen.'],
+  ['Welche Aussage ist am stärksten und am wenigsten vorsichtig?', ['Die Daten beweisen zweifellos den Zusammenhang.', 'Die Daten könnten auf einen Zusammenhang hindeuten.', 'Ein Zusammenhang lässt sich derzeit nicht ausschließen.'], 'Die Daten beweisen zweifellos den Zusammenhang.', '«zweifellos» markiert hohe Gewissheit.'],
+  ['Warum ist «Es wäre verfrüht, …» in einer Analyse nützlich?', ['Es begrenzt die Aussagekraft der bisherigen Evidenz.', 'Es ersetzt jede Begründung.', 'Es behauptet, dass keine Daten existieren.'], 'Es begrenzt die Aussagekraft der bisherigen Evidenz.', 'Die Formulierung macht die methodische Zurückhaltung explizit.']
 ]),
 
-L(2, 'Gemischte Konditionalsätze', [
-  ['hätte gemacht', 'كان قد فعل'], ['wäre', 'سيكون'], ['hätte', 'سيكون لديه'], ['wäre gegangen', 'كان قد ذهب'],
-  ['hätte gesagt', 'كان قد قال'], ['wäre gekommen', 'كان قد جاء'], ['hätte gewusst', 'كان قد عرف'], ['wäre geblieben', 'كان قد بقي']
+L(2, 'Konzession und differenzierte Gegenargumentation', [
+  ['einräumen', 'يقرّ / يعترف'], ['gleichwohl', 'مع ذلك'], ['ungeachtet dessen', 'بصرف النظر عن ذلك'], ['dem steht entgegen', 'يقابل ذلك / يعارضه'],
+  ['berechtigter Einwand', 'اعتراض وجيه'], ['Abwägung', 'موازنة'], ['Vorbehalt', 'تحفّظ'], ['Tragweite', 'مدى الأثر']
 ], [
-  ['لو درست بجد، لكنت الآن في الجامعة.', 'Wenn ich studiert hätte, wäre ich jetzt an der Universität.'],
-  ['لو كنت غنياً، لسافرت العام الماضي.', 'Wenn ich reich wäre, hätte ich letztes Jahr reisen können.'],
-  ['لو لم تمطر أمس، لكنا ذهبنا.', 'Wenn es gestern nicht geregnet hätte, wären wir gegangen.'],
-  ['لو كنت مكانك، لما فعلت ذلك.', 'Wenn ich du wäre, hätte ich das nicht gemacht.']
+  ['على الرغم من وجاهة الاعتراض، فإنه لا ينقض الفرضية الأساسية.', 'So berechtigt der Einwand auch sein mag, widerlegt er die grundlegende These nicht.'],
+  ['ينبغي الإقرار بمزايا المقترح، مع مراعاة حدوده العملية.', 'Die Vorteile des Vorschlags sind durchaus einzuräumen, seine praktischen Grenzen jedoch ebenso zu berücksichtigen.'],
+  ['ومع ذلك، لا ينبغي التقليل من الآثار طويلة الأمد.', 'Gleichwohl sollten die langfristigen Auswirkungen nicht unterschätzt werden.'],
+  ['بصرف النظر عن التكلفة الأولية، تظل الجدوى محل نقاش.', 'Ungeachtet der anfänglichen Kosten bleibt die Tragfähigkeit diskussionswürdig.']
 ], [
-  ['Wenn ich studiert hätte, ___ ich jetzt an der Universität.', ['wäre', 'hätte', 'werde'], 'wäre', 'نتيجة حاضرة = wäre.'],
-  ['Gemischte Konditionalsätze verbinden:', ['Vergangenheit und Gegenwart', 'Gegenwart und Zukunft', 'Vergangenheit und Zukunft'], 'Vergangenheit und Gegenwart', 'يمزجون الأزمنة.'],
-  ['Wenn + Plusquamperfekt →', ['wäre/hätte (jetzt)', 'werde', 'bin'], 'wäre/hätte (jetzt)', 'نتيجة حاضرة.'],
-  ['Wenn + Konjunktiv II →', ['hätte + Partizip II', 'werde', 'bin'], 'hätte + Partizip II', 'نتيجة ماضية.']
+  ['Welche Wendung räumt einen Einwand ein, ohne die eigene Position aufzugeben?', ['So berechtigt der Einwand auch sein mag, …', 'Der Einwand ist völlig bedeutungslos.', 'Damit ist die Diskussion beendet.'], 'So berechtigt der Einwand auch sein mag, …', 'Die concessive Konstruktion erkennt den Einwand an und führt anschließend eine Einschränkung ein.'],
+  ['Welche Funktion hat «gleichwohl»?', ['Es leitet einen Gegensatz trotz des zuvor Gesagten ein.', 'Es nennt ausschließlich eine Ursache.', 'Es fasst eine Aufzählung ein.'], 'Es leitet einen Gegensatz trotz des zuvor Gesagten ein.', '«Gleichwohl» markiert einen fortbestehenden Gegenpunkt.'],
+  ['Welche Formulierung ist für eine ausgewogene Analyse am geeignetsten?', ['Die Vorteile sind anzuerkennen; zugleich müssen die Grenzen geprüft werden.', 'Der Vorschlag ist in jeder Hinsicht perfekt.', 'Alle Gegenargumente sind irrelevant.'], 'Die Vorteile sind anzuerkennen; zugleich müssen die Grenzen geprüft werden.', 'Die Aussage verbindet Anerkennung und kritische Prüfung.'],
+  ['«Die Tragweite einer Entscheidung» bezeichnet …', ['das Ausmaß ihrer möglichen Folgen', 'den Zeitpunkt ihrer Bekanntgabe', 'die Länge des Entscheidungstextes'], 'das Ausmaß ihrer möglichen Folgen', 'Tragweite meint die Reichweite beziehungsweise Bedeutung der Konsequenzen.']
 ]),
 
-L(3, 'Konjunktiv I in der indirekten Rede', [
-  ['er sei', 'أنه يكون'], ['er habe', 'أنه يملك'], ['er komme', 'أنه يأتي'], ['er gehe', 'أنه يذهب'],
-  ['er werde', 'أنه سيكون'], ['er könne', 'أنه يستطيع'], ['er müsse', 'أنه يجب'], ['er wolle', 'أنه يريد']
+L(3, 'Informationsstruktur: Fokus, Kontrast und Vorfeld', [
+  ['hervorheben', 'يبرز / يؤكد'], ['gegenüberstellen', 'يقارن / يضع في مقابل'], ['ausschlaggebend', 'حاسم'], ['im Vordergrund stehen', 'يكون في صدارة الاهتمام'],
+  ['Kontrastakzent', 'نبرة إبراز التضاد'], ['Bezugsgröße', 'مرجع المقارنة'], ['Umgewichtung', 'إعادة توزيع الأهمية'], ['Leserführung', 'توجيه القارئ']
 ], [
-  ['قال إنه متعب.', 'Er sagte, er sei müde.'],
-  ['قال إنه يعيش في القاهرة.', 'Er sagte, er wohne in Kairo.'],
-  ['قالوا إنهم سعداء.', 'Sie sagten, sie seien glücklich.'],
-  ['قالت إنها ستأتي.', 'Sie sagte, sie komme.']
+  ['ليس حجم الاستثمار هو الحاسم، بل طريقة توزيعه.', 'Ausschlaggebend ist nicht die Höhe der Investition, sondern die Art ihrer Verteilung.'],
+  ['في المقابل، تظل جودة التنفيذ في صدارة الاهتمام.', 'Demgegenüber steht die Qualität der Umsetzung weiterhin im Vordergrund.'],
+  ['ما ينبغي التأكيد عليه هنا هو اختلاف النتائج بين المجموعتين.', 'Hervorzuheben ist hier der Unterschied zwischen den Ergebnissen der beiden Gruppen.'],
+  ['أما من حيث الأثر الاجتماعي، فتبدو الصورة أكثر تعقيداً.', 'Was die gesellschaftlichen Auswirkungen betrifft, stellt sich die Lage komplexer dar.']
 ], [
-  ['Er sagte, er ___ müde.', ['sei', 'ist', 'war'], 'sei', 'Konjunktiv I: sei.'],
-  ['Er sagte, er ___ in Kairo.', ['wohne', 'wohnt', 'wohnte'], 'wohne', 'Konjunktiv I: wohne.'],
-  ['Konjunktiv I wird verwendet für:', ['indirekte Rede', 'direkte Rede', 'Befehle'], 'indirekte Rede', 'الكلام المنقول.'],
-  ['Konjunktiv I von « sein » (er):', ['er sei', 'er ist', 'er war'], 'er sei', 'Konjunktiv I من sein.']
+  ['Welche Satzstellung setzt den entscheidenden Kontrast besonders deutlich in den Fokus?', ['Ausschlaggebend ist nicht X, sondern Y.', 'X ist vielleicht auch irgendwie wichtig.', 'Es gibt X und Y.'], 'Ausschlaggebend ist nicht X, sondern Y.', 'Die Vorfeldbesetzung mit «Ausschlaggebend» lenkt die Aufmerksamkeit auf das Kriterium.'],
+  ['Welche Funktion hat «Demgegenüber»?', ['Es stellt einen Sachverhalt kontrastierend gegenüber.', 'Es kündigt eine zeitliche Reihenfolge an.', 'Es kennzeichnet ein wörtliches Zitat.'], 'Es stellt einen Sachverhalt kontrastierend gegenüber.', 'Die Wendung markiert einen Vergleichs- oder Gegensatzbezug.'],
+  ['Was bedeutet «Leserführung» im Zusammenhang mit Textgestaltung?', ['Die gezielte Lenkung der Aufmerksamkeit und Argumentationsverfolgung.', 'Die alphabetische Sortierung aller Wörter.', 'Die Übersetzung eines Textes in eine andere Sprache.'], 'Die gezielte Lenkung der Aufmerksamkeit und Argumentationsverfolgung.', 'Leserführung beschreibt, wie ein Text seine Rezipienten durch Inhalte leitet.'],
+  ['Welche Formulierung eignet sich, um einen Aspekt ausdrücklich zum Thema zu machen?', ['Was die gesellschaftlichen Auswirkungen betrifft, …', 'Irgendwie gibt es auch Auswirkungen.', 'Die Sache ist halt kompliziert.'], 'Was die gesellschaftlichen Auswirkungen betrifft, …', 'Die Themenrahmen-Konstruktion grenzt den folgenden Aussagebereich präzise ein.']
 ]),
 
-L(4, 'Konjunktiv I in der indirekten Rede (Fortsetzung)', [
-  ['er mache', 'أنه يفعل'], ['er sage', 'أنه يقول'], ['er lese', 'أنه يقرأ'], ['er spreche', 'أنه يتحدث'],
-  ['er komme', 'أنه يأتي'], ['er fahre', 'أنه يسافر'], ['er bleibe', 'أنه يبقى'], ['er nehme', 'أنه يأخذ']
+L(4, 'Nominalstil und sprachliche Verdichtung in Fachtexten', [
+  ['Inkrafttreten', 'دخول حيّز التنفيذ'], ['Durchführung', 'تنفيذ / إجراء'], ['Gewährleistung', 'ضمان'], ['Voraussetzung', 'شرط مسبق'],
+  ['Anpassungsbedarf', 'حاجة إلى التكيّف'], ['Zuständigkeit', 'اختصاص / مسؤولية'], ['Verhältnismäßigkeit', 'التناسب'], ['Folgenabschätzung', 'تقييم الآثار']
 ], [
-  ['قال إنه يفعل ذلك.', 'Er sagte, er mache das.'],
-  ['قال إنه يتحدث الألمانية.', 'Er sagte, er spreche Deutsch.'],
-  ['قال إنه يسافر غداً.', 'Er sagte, er fahre morgen.'],
-  ['قال إنه يبقى في المنزل.', 'Er sagte, er bleibe zu Hause.']
+  ['يتطلب تنفيذ الإجراء تنسيقاً مسبقاً بين الجهات المختصة.', 'Die Durchführung der Maßnahme setzt eine vorherige Abstimmung zwischen den zuständigen Stellen voraus.'],
+  ['يخضع دخول اللائحة حيّز التنفيذ لتقييم آثارها.', 'Das Inkrafttreten der Verordnung ist an eine Folgenabschätzung gebunden.'],
+  ['يجب ضمان التناسب عند تطبيق القيود الجديدة.', 'Bei der Anwendung der neuen Beschränkungen ist die Verhältnismäßigkeit zu gewährleisten.'],
+  ['أظهر التقييم حاجة واضحة إلى تعديل آليات التنفيذ.', 'Die Auswertung hat einen deutlichen Anpassungsbedarf bei den Umsetzungsverfahren erkennen lassen.']
 ], [
-  ['Er sagte, er ___ das.', ['mache', 'macht', 'machte'], 'mache', 'Konjunktiv I: mache.'],
-  ['Er sagte, er ___ Deutsch.', ['spreche', 'spricht', 'sprach'], 'spreche', 'Konjunktiv I: spreche.'],
-  ['Konjunktiv I wird gebildet aus:', ['Infinitivstamm + -e/-est/-e/-en/-et/-en', 'Präteritum + -e', 'Partizip II'], 'Infinitivstamm + -e/-est/-e/-en/-et/-en', 'القاعدة.'],
-  ['Konjunktiv I von « nehmen » (er):', ['er nehme', 'er nimmt', 'er nahm'], 'er nehme', 'Konjunktiv I من nehmen.']
+  ['Welche Nominalisierung bezeichnet die Einschätzung möglicher Konsequenzen?', ['Folgenabschätzung', 'Zuständigkeit', 'Inkrafttreten'], 'Folgenabschätzung', 'Eine Folgenabschätzung untersucht erwartbare Auswirkungen einer Maßnahme.'],
+  ['Was bedeutet «etwas setzt eine Abstimmung voraus»?', ['Etwas erfordert eine vorherige Koordination.', 'Etwas verbietet jede Zusammenarbeit.', 'Etwas geschieht ohne Bedingungen.'], 'Etwas erfordert eine vorherige Koordination.', '«Voraussetzen» bezeichnet eine notwendige Bedingung.'],
+  ['Welche Formulierung ist in einem sachlichen Fachtext präziser?', ['Die Verhältnismäßigkeit ist zu gewährleisten.', 'Man muss halt schauen, dass es nicht zu viel wird.', 'Das Ganze soll irgendwie passen.'], 'Die Verhältnismäßigkeit ist zu gewährleisten.', 'Die Formulierung ist fachsprachlich präzise und registergerecht.'],
+  ['«Anpassungsbedarf» bezeichnet …', ['die Notwendigkeit, etwas zu verändern', 'die bereits erfolgte Abschaffung', 'die Zuständigkeit einer Behörde'], 'die Notwendigkeit, etwas zu verändern', 'Das Kompositum benennt einen erkannten Änderungsbedarf.']
 ]),
 
-L(5, 'Ersatzform für Konjunktiv I: Konjunktiv II', [
-  ['wäre', 'سيكون'], ['hätte', 'سيكون لديه'], ['würde', 'سوف'], ['könnte', 'سيستطيع'],
-  ['müsste', 'سيجب'], ['sollte', 'سينبغي'], ['dürfte', 'سيُسمح'], ['wollte', 'سيريد']
+L(5, 'Indirekte Wiedergabe und journalistische Distanz', [
+  ['laut vorliegenden Angaben', 'وفقاً للمعلومات المتاحة'], ['zufolge', 'بحسب / وفقاً لـ'], ['dem Vernehmen nach', 'حسب ما يُتداول'], ['dementieren', 'ينفي'],
+  ['bestätigen', 'يؤكد'], ['Stellungnahme', 'بيان / إفادة'], ['Quellenlage', 'وضع المصادر'], ['unabhängig verifizieren', 'يتحقق بصورة مستقلة']
 ], [
-  ['قال إنهم سيكونون سعداء.', 'Sie sagten, sie würden glücklich sein.'],
-  ['قال إنه سيملك سيارة.', 'Er sagte, er hätte ein Auto.'],
-  ['قال إنه سيستطيع المساعدة.', 'Er sagte, er könnte helfen.'],
-  ['قال إنه سيجب أن يذهب.', 'Er sagte, er müsste gehen.']
+  ['بحسب الوثائق المتاحة، بدأت المفاوضات في الربيع.', 'Den vorliegenden Unterlagen zufolge sollen die Verhandlungen im Frühjahr begonnen haben.'],
+  ['لم يتسنَّ التحقق من هذه المعلومات بصورة مستقلة حتى الآن.', 'Diese Angaben konnten bislang nicht unabhängig verifiziert werden.'],
+  ['نفى المتحدث صحة التقرير، لكنه لم يقدم تفاصيل إضافية.', 'Der Sprecher dementierte den Bericht, machte jedoch keine weiteren Angaben.'],
+  ['ووفقاً لمصادر مطلعة، لا يزال البيان الرسمي قيد الإعداد.', 'Informierten Kreisen zufolge befindet sich die offizielle Stellungnahme noch in Vorbereitung.']
 ], [
-  ['Sie sagten, sie ___ glücklich sein.', ['würden', 'werden', 'wurden'], 'würden', 'Konjunktiv II als Ersatzform.'],
-  ['Er sagte, er ___ ein Auto.', ['hätte', 'hat', 'hatte'], 'hätte', 'Konjunktiv II als Ersatzform.'],
-  ['Konjunktiv II als Ersatzform wird verwendet, wenn:', ['Konjunktiv I mit Indikativ identisch ist', 'niemand versteht', 'offiziell'], 'Konjunktiv I mit Indikativ identisch ist', 'عندما يتطابق Konjunktiv I مع الإخباري.'],
-  ['Er sagte, er ___ helfen.', ['könnte', 'kann', 'konnte'], 'könnte', 'Konjunktiv II als Ersatzform.']
+  ['Welche Formulierung signalisiert ausdrücklich, dass eine Information noch nicht unabhängig bestätigt ist?', ['Die Angaben konnten nicht unabhängig verifiziert werden.', 'Die Angaben sind zweifelsfrei bewiesen.', 'Die Angaben gelten als unumstößliche Tatsache.'], 'Die Angaben konnten nicht unabhängig verifiziert werden.', 'Die Formulierung kennzeichnet eine offene Quellenlage.'],
+  ['Welche Funktion hat «zufolge» in «den Unterlagen zufolge»?', ['Es kennzeichnet die Quelle einer Information.', 'Es drückt einen Zweck aus.', 'Es leitet eine direkte Aufforderung ein.'], 'Es kennzeichnet die Quelle einer Information.', '«Zufolge» ordnet eine Aussage einer Quelle zu.'],
+  ['Was bedeutet «dementieren»?', ['Eine Behauptung ausdrücklich zurückweisen.', 'Eine Behauptung erstmals veröffentlichen.', 'Eine Behauptung indirekt bestätigen.'], 'Eine Behauptung ausdrücklich zurückweisen.', 'Dementieren heißt, eine Meldung oder Behauptung zu bestreiten.'],
+  ['Warum ist «sollen … begonnen haben» in journalistischen Texten relevant?', ['Es kann eine zugeschriebene, noch nicht abschließend gesicherte Information markieren.', 'Es beweist automatisch die Wahrheit der Aussage.', 'Es bezeichnet ausschließlich eine zukünftige Absicht.'], 'Es kann eine zugeschriebene, noch nicht abschließend gesicherte Information markieren.', 'Der Konjunktiv kann Distanz zur Quelle und zur Aussage herstellen.']
 ]),
 
-L(6, 'Das Passiv mit Modalverben', [
-  ['kann gemacht werden', 'يمكن فعله'], ['muss gemacht werden', 'يجب فعله'], ['sollte gemacht werden', 'ينبغي فعله'], ['dürfte gemacht werden', 'يُسمح بفعله'],
-  ['wird gemacht werden', 'سيُفعل'], ['könnte gemacht werden', 'يمكن فعله'], ['müsste gemacht werden', 'يجب فعله'], ['will gemacht werden', 'يريد أن يُفعل']
+L(6, 'Argumentative Kohärenz und gedankliche Übergänge', [
+  ['daraus folgt', 'ينتج عن ذلك'], ['insofern', 'من هذه الناحية'], ['folglich', 'وبالتالي'], ['demnach', 'وعليه'],
+  ['im Umkehrschluss', 'وبالاستدلال العكسي'], ['Schlusskette', 'سلسلة استدلالية'], ['Prämisse', 'مقدمة منطقية'], ['Widerspruchsfreiheit', 'عدم التناقض']
 ], [
-  ['يمكن رؤية النجوم بالليل.', 'Die Sterne können nachts gesehen werden.'],
-  ['يجب إنهاء العمل اليوم.', 'Die Arbeit muss heute beendet werden.'],
-  ['ينبغي إرسال التقرير غداً.', 'Der Bericht sollte morgen geschickt werden.'],
-  ['سيُفتتح المتجر غداً.', 'Das Geschäft wird morgen geöffnet werden.']
+  ['إذا كانت المقارنة لا تراعي اختلاف الظروف، فإن نتائجها تكون محدودة الدلالة.', 'Wenn der Vergleich die unterschiedlichen Rahmenbedingungen außer Acht lässt, ist seine Aussagekraft entsprechend begrenzt.'],
+  ['ومن هذه الناحية، لا يمكن تعميم النتيجة على جميع الحالات.', 'Insofern lässt sich das Ergebnis nicht auf sämtliche Fälle übertragen.'],
+  ['وبما أن المقدمة الأولى غير مثبتة، فإن الاستنتاج يحتاج إلى مراجعة.', 'Da die erste Prämisse nicht belegt ist, bedarf die Schlussfolgerung einer Überprüfung.'],
+  ['وعليه، ينبغي التمييز بين الارتباط والسببية.', 'Demnach ist zwischen Korrelation und Kausalität zu unterscheiden.']
 ], [
-  ['Die Arbeit ___ heute beendet werden.', ['muss', 'ist', 'hat'], 'muss', 'Modal + Partizip II + werden.'],
-  ['Die Sterne ___ nachts gesehen werden.', ['können', 'sind', 'haben'], 'können', 'Modal + Partizip II + werden.'],
-  ['Passiv mit Modalverben wird gebildet mit:', ['Modal + Partizip II + werden', 'Modal + Partizip II', 'Modal + Infinitiv'], 'Modal + Partizip II + werden', 'التركيب الصحيح.'],
-  ['« kann gemacht werden » bedeutet:', ['يمكن فعله', 'يُفعل', 'فُعل'], 'يمكن فعله', 'مبني للمجهول.']
+  ['Welche Aussage beschreibt den Unterschied zwischen Korrelation und Kausalität?', ['Ein Zusammenhang belegt nicht automatisch eine Ursache-Wirkungs-Beziehung.', 'Zwei gemeinsam auftretende Merkmale verursachen sich immer gegenseitig.', 'Eine zeitliche Reihenfolge beweist grundsätzlich Kausalität.'], 'Ein Zusammenhang belegt nicht automatisch eine Ursache-Wirkungs-Beziehung.', 'Korrelation zeigt gemeinsames Auftreten; Kausalität verlangt einen begründeten Ursache-Wirkungs-Nachweis.'],
+  ['Welche Funktion hat «Insofern»?', ['Es schränkt eine Aussage auf einen bestimmten Gesichtspunkt ein.', 'Es ersetzt einen Beleg.', 'Es kennzeichnet eine wörtliche Rede.'], 'Es schränkt eine Aussage auf einen bestimmten Gesichtspunkt ein.', '«Insofern» stellt einen präzisierenden Bezug zum zuvor Gesagten her.'],
+  ['Was ist eine «Prämisse»?', ['Eine Voraussetzung, von der eine Argumentation ausgeht.', 'Das abschließende Literaturverzeichnis.', 'Eine stilistische Ausschmückung ohne Beweisfunktion.'], 'Eine Voraussetzung, von der eine Argumentation ausgeht.', 'Prämissen bilden die Ausgangspunkte eines Schlusses.'],
+  ['Welche Formulierung zieht eine nachvollziehbare Konsequenz?', ['Da die erste Prämisse nicht belegt ist, bedarf die Schlussfolgerung einer Überprüfung.', 'Das Ergebnis gefällt mir deshalb muss es stimmen.', 'Die Schlussfolgerung ist unabhängig von allen Voraussetzungen.'], 'Da die erste Prämisse nicht belegt ist, bedarf die Schlussfolgerung einer Überprüfung.', 'Die Aussage verknüpft Beleglage und Gültigkeit des Schlusses.']
 ]),
 
-L(7, 'Das Passiv in komplexen Zeitformen', [
-  ['ist gemacht worden', 'تم فعله'], ['war gemacht worden', 'كان قد تم'], ['wird gemacht werden', 'سيُفعل'], ['ist gemacht', 'مُنجز'],
-  ['war gemacht', 'كان مُنجزاً'], ['wird gemacht sein', 'سيكون مُنجزاً'], ['hätte gemacht werden müssen', 'كان يجب أن يُفعل'], ['hat gemacht werden müssen', 'كان يجب أن يُفعل']
+L(7, 'Hedging, Positionierung und wissenschaftliche Zurückhaltung', [
+  ['tendenziell', 'بوجه عام / من حيث الاتجاه'], ['unter Umständen', 'في بعض الظروف'], ['in begrenztem Maße', 'بدرجة محدودة'], ['es spricht einiges dafür', 'توجد مؤشرات ترجّح'],
+  ['plausibel', 'معقول / قابل للتصديق'], ['belastbar', 'موثوق / متين'], ['Einschränkung', 'قيد / تحفظ'], ['Geltungsbereich', 'نطاق الصلاحية']
 ], [
-  ['تم بيع كل التذاكر.', 'Alle Tickets sind verkauft worden.'],
-  ['كان قد تم بناء الجسر قبل عام 2000.', 'Die Brücke war vor 2000 gebaut worden.'],
-  ['سيُفتتح المتجر غداً.', 'Das Geschäft wird morgen geöffnet werden.'],
-  ['كان ينبغي إنجاز العمل.', 'Die Arbeit hätte gemacht werden müssen.']
+  ['توجد مؤشرات ترجّح أن هذا النمط يتكرر في سياقات مشابهة.', 'Es spricht einiges dafür, dass sich dieses Muster in vergleichbaren Kontexten wiederholt.'],
+  ['قد تكون النتيجة قابلة للتعميم ضمن نطاق محدود فقط.', 'Das Ergebnis ist unter Umständen nur in einem begrenzten Geltungsbereich verallgemeinerbar.'],
+  ['تبدو الفرضية معقولة، لكن الأدلة الحالية لا تكفي لحسمها.', 'Die Hypothese erscheint plausibel, doch die derzeitige Evidenz reicht zu ihrer abschließenden Beurteilung nicht aus.'],
+  ['ينبغي التعامل مع هذه التقديرات بحذر إلى حين توافر بيانات أكثر موثوقية.', 'Diese Einschätzungen sollten zurückhaltend bewertet werden, bis belastbarere Daten vorliegen.']
 ], [
-  ['Alle Tickets ___ verkauft worden.', ['sind', 'ist', 'war'], 'sind', 'Perfekt Passiv جمع + sind + Partizip II + worden.'],
-  ['Die Brücke ___ gebaut worden.', ['war', 'ist', 'wurde'], 'war', 'Plusquamperfekt Passiv.'],
-  ['Perfekt Passiv Struktur:', ['ist/sind + Partizip II + worden', 'war + Partizip II + worden', 'wird + Partizip II'], 'ist/sind + Partizip II + worden', 'التركيب الصحيح.'],
-  ['« hätte gemacht werden müssen » bedeutet:', ['كان يجب أن يُفعل', 'يجب أن يُفعل', 'سيكون مُنجزاً'], 'كان يجب أن يُفعل', 'ندم على ماضٍ.']
+  ['Welche Formulierung signalisiert eine begrenzte, nicht absolute Behauptung?', ['unter Umständen', 'ausnahmslos', 'zweifelsfrei in jedem Fall'], 'unter Umständen', '«Unter Umständen» markiert Bedingungen und begrenzt die Reichweite einer Aussage.'],
+  ['Was bedeutet «belastbare Daten»?', ['Daten, die einer kritischen Prüfung standhalten.', 'Daten, die ausschließlich vermutet werden.', 'Daten ohne erkennbare Herkunft.'], 'Daten, die einer kritischen Prüfung standhalten.', 'Belastbar bedeutet methodisch hinreichend zuverlässig.'],
+  ['Welche Aussage wahrt wissenschaftliche Zurückhaltung?', ['Die Hypothese erscheint plausibel, ist aber noch nicht abschließend belegt.', 'Die Hypothese muss wahr sein, weil sie plausibel klingt.', 'Weitere Prüfung ist grundsätzlich unnötig.'], 'Die Hypothese erscheint plausibel, ist aber noch nicht abschließend belegt.', 'Plausibilität und empirische Bestätigung werden klar unterschieden.'],
+  ['Der «Geltungsbereich» einer Aussage beschreibt …', ['die Grenzen, innerhalb derer sie zutrifft', 'die Anzahl ihrer Wörter', 'die Person, die sie formuliert hat'], 'die Grenzen, innerhalb derer sie zutrifft', 'Der Geltungsbereich bestimmt, auf welche Fälle eine Aussage anwendbar ist.']
 ]),
 
-L(8, 'Der Zustandspassiv', [
-  ['ist gemacht', 'مُنجز'], ['war gemacht', 'كان مُنجزاً'], ['ist geöffnet', 'مفتوح'], ['war geöffnet', 'كان مفتوحاً'],
-  ['ist geschlossen', 'مغلق'], ['war geschlossen', 'كان مغلقاً'], ['ist verheiratet', 'متزوج'], ['ist interessiert', 'مهتم']
+L(8, 'Implizite Kritik und pragmatische Bedeutungsnuancen', [
+  ['durchaus fragwürdig', 'مثار للشك بالفعل'], ['nicht unproblematisch', 'ليس خالياً من الإشكالات'], ['zu kurz greifen', 'يكون تبسيطاً مخلاً'], ['beschönigen', 'يجمّل الواقع / يهوّن'],
+  ['zwischen den Zeilen', 'بين السطور'], ['Unterton', 'نبرة ضمنية'], ['Relativierung', 'تقليل / تقييد'], ['Anspielung', 'تلميح']
 ], [
-  ['المتجر مفتوح.', 'Das Geschäft ist geöffnet.'],
-  ['الباب مغلق.', 'Die Tür ist geschlossen.'],
-  ['هو متزوج.', 'Er ist verheiratet.'],
-  ['أنا مهتم.', 'Ich bin interessiert.']
+  ['هذا التفسير يبسّط المسألة أكثر مما ينبغي.', 'Diese Erklärung greift deutlich zu kurz.'],
+  ['ليس من الدقيق وصف النتائج بأنها إيجابية بالكامل.', 'Es wäre nicht ganz zutreffend, die Ergebnisse uneingeschränkt als positiv zu bezeichnen.'],
+  ['قد يُفهم من التصريح، بين السطور، وجود تحفظات إضافية.', 'Zwischen den Zeilen lässt die Äußerung weitere Vorbehalte erkennen.'],
+  ['لا ينبغي تجميل أوجه القصور التي كشفها التقييم.', 'Die im Rahmen der Auswertung festgestellten Defizite sollten nicht beschönigt werden.']
 ], [
-  ['Das Geschäft ___ geöffnet.', ['ist', 'wird', 'wurde'], 'ist', 'Zustandspassiv: sein + Partizip II.'],
-  ['Die Tür ___ geschlossen.', ['ist', 'wird', 'wurde'], 'ist', 'Zustandspassiv.'],
-  ['Zustandspassiv wird gebildet mit:', ['sein + Partizip II', 'werden + Partizip II', 'haben + Partizip II'], 'sein + Partizip II', 'sein + التصريف الثالث.'],
-  ['« Die Tür ist geschlossen » bedeutet:', ['الباب مغلق (حالة)', 'الباب يُغلق (حدث)', 'الباب أُغلق (حدث)'], 'الباب مغلق (حالة)', 'حالة.']
+  ['Welche Formulierung übt Kritik, ohne sie unnötig scharf auszudrücken?', ['Es wäre nicht ganz zutreffend, …', 'Das ist kompletter Unsinn.', 'Nur ein völlig Ahnungsloser würde das sagen.'], 'Es wäre nicht ganz zutreffend, …', 'Die Formulierung relativiert höflich und lässt dennoch einen klaren Einwand erkennen.'],
+  ['Was bedeutet «eine Erklärung greift zu kurz»?', ['Sie berücksichtigt wichtige Aspekte nicht ausreichend.', 'Sie ist besonders ausführlich und vollständig.', 'Sie ist grammatisch zu lang.'], 'Sie berücksichtigt wichtige Aspekte nicht ausreichend.', 'Die Wendung kritisiert eine unzureichende Erklärung oder Analyse.'],
+  ['Welche Bedeutung hat «zwischen den Zeilen»?', ['Eine indirekt vermittelte Bedeutung erkennen.', 'Nur den Wortlaut ohne Kontext lesen.', 'Einen Text laut vorlesen.'], 'Eine indirekt vermittelte Bedeutung erkennen.', 'Die Wendung bezieht sich auf implizite Hinweise und Untertöne.'],
+  ['Warum ist «beschönigen» in einer kritischen Analyse relevant?', ['Es bezeichnet das verharmlosende oder günstiger darstellende Präsentieren von Tatsachen.', 'Es bedeutet, eine Aussage neutral zu zitieren.', 'Es bezeichnet das systematische Widerlegen einer These.'], 'Es bezeichnet das verharmlosende oder günstiger darstellende Präsentieren von Tatsachen.', 'Beschönigen heißt, negative Aspekte sprachlich abzuschwächen oder zu verdecken.']
 ]),
 
-L(9, 'Die Nominalisierung von Verben', [
-  ['das Lesen', 'القراءة'], ['das Schreiben', 'الكتابة'], ['das Essen', 'الأكل'], ['das Schlafen', 'النوم'],
-  ['das Schwimmen', 'السباحة'], ['das Kochen', 'الطبخ'], ['das Lernen', 'التعلم'], ['das Arbeiten', 'العمل']
+L(9, 'Paraphrase, Synthese und präzise Quellenintegration', [
+  ['sinngemäß wiedergeben', 'ينقل المعنى بصياغة أخرى'], ['zusammenführen', 'يدمج / يجمع'], ['herausarbeiten', 'يستخلص / يبرز'], ['in Beziehung setzen', 'يربط / يقارن'],
+  ['Kernaussage', 'الفكرة المحورية'], ['Quellenbeleg', 'دليل من المصدر'], ['eigenständige Formulierung', 'صياغة مستقلة'], ['Synthese', 'تركيب / توليف']
 ], [
-  ['القراءة ممتعة.', 'Das Lesen macht Spaß.'],
-  ['الكتابة صعبة.', 'Das Schreiben ist schwierig.'],
-  ['الأكل مهم.', 'Das Essen ist wichtig.'],
-  ['السباحة رياضة رائعة.', 'Das Schwimmen ist ein toller Sport.']
+  ['تتفق الدراستان في تأكيد أهمية السياق، لكنهما تختلفان في تفسير أسبابه.', 'Beide Studien unterstreichen die Bedeutung des Kontexts, setzen jedoch unterschiedliche Erklärungsschwerpunkte.'],
+  ['يمكن الجمع بين النتائج للوصول إلى تفسير أكثر شمولاً.', 'Die Ergebnisse lassen sich zu einer umfassenderen Deutung zusammenführen.'],
+  ['ينبغي نقل الفكرة المحورية للمصدر بصياغة مستقلة مع توثيقها.', 'Die Kernaussage der Quelle sollte eigenständig formuliert und zugleich belegt werden.'],
+  ['تتيح المقارنة إبراز أوجه الاتفاق والاختلاف بين المواقف.', 'Durch den Vergleich lassen sich Übereinstimmungen und Unterschiede zwischen den Positionen herausarbeiten.']
 ], [
-  ['___ macht Spaß.', ['Das Lesen', 'Lesen', 'Lesend'], 'Das Lesen', 'Nominalisierung: das + Infinitiv.'],
-  ['___ ist schwierig.', ['Das Schreiben', 'Schreiben', 'Schreibend'], 'Das Schreiben', 'Nominalisierung.'],
-  ['Nominalisierung von Verben:', ['das + Infinitiv', 'der + Infinitiv', 'die + Infinitiv'], 'das + Infinitiv', 'das + المصدر.'],
-  ['« das Schwimmen » bedeutet:', ['السباحة', 'السباح', 'يسبح'], 'السباحة', 'السباحة.']
+  ['Was kennzeichnet eine gelungene Paraphrase?', ['Sie gibt den Sinn eigenständig und korrekt wieder und weist die Quelle aus.', 'Sie ersetzt einzelne Wörter durch Synonyme, ohne den Satz zu verstehen.', 'Sie übernimmt den Wortlaut ohne Quellenangabe.'], 'Sie gibt den Sinn eigenständig und korrekt wieder und weist die Quelle aus.', 'Eine Paraphrase bewahrt den Sinn, verwendet eine eigenständige Formulierung und belegt die Quelle.'],
+  ['Was bedeutet «Ergebnisse zusammenführen»?', ['Befunde zu einer übergreifenden Deutung verbinden.', 'Alle Unterschiede absichtlich ausblenden.', 'Eine Quelle wortwörtlich kopieren.'], 'Befunde zu einer übergreifenden Deutung verbinden.', 'Zusammenführen bezeichnet die integrierende Synthese mehrerer Befunde.'],
+  ['Welche Formulierung beschreibt eine vergleichende Synthese?', ['Beide Studien unterstreichen X, setzen jedoch unterschiedliche Schwerpunkte.', 'Studie A existiert und Studie B auch.', 'Eine Studie ist gut und die andere schlecht.'], 'Beide Studien unterstreichen X, setzen jedoch unterschiedliche Schwerpunkte.', 'Die Formulierung verbindet Gemeinsamkeit und Unterschied in einer präzisen Aussage.'],
+  ['Warum ist ein «Quellenbeleg» wichtig?', ['Er macht die Herkunft übernommener Gedanken nachvollziehbar.', 'Er ersetzt die eigene Argumentation vollständig.', 'Er beweist automatisch, dass jede Quelle fehlerfrei ist.'], 'Er macht die Herkunft übernommener Gedanken nachvollziehbar.', 'Belege sichern Transparenz und ermöglichen die Überprüfung der Aussagen.']
 ]),
 
-L(10, 'Die Nominalisierung von Adjektiven', [
-  ['das Gute', 'الجيد'], ['das Schlechte', 'السيئ'], ['das Schöne', 'الجميل'], ['das Wichtige', 'المهم'],
-  ['das Mögliche', 'الممكن'], ['das Unmögliche', 'المستحيل'], ['das Beste', 'الأفضل'], ['das Neueste', 'الأحدث']
+L(10, 'Registerwechsel und adressatengerechte Kommunikation', [
+  ['adressatengerecht', 'ملائم للمخاطَب'], ['sachlich', 'موضوعي'], ['verbindlich', 'ملزم / حاسم'], ['umgangssprachlich', 'دارج'],
+  ['Fachöffentlichkeit', 'الجمهور المتخصص'], ['Laienpublikum', 'جمهور غير متخصص'], ['Tonlage', 'نبرة الخطاب'], ['Formulierungsstrategie', 'استراتيجية الصياغة']
 ], [
-  ['الجيد في الأمر هو...', 'Das Gute daran ist...'],
-  ['السيئ هو...', 'Das Schlechte ist...'],
-  ['الجميل هو...', 'Das Schöne ist...'],
-  ['المهم هو...', 'Das Wichtige ist...']
+  ['ينبغي تبسيط المصطلحات دون الإخلال بالدقة العلمية.', 'Fachbegriffe sollten erläutert werden, ohne die wissenschaftliche Präzision preiszugeben.'],
+  ['تتطلب الرسالة الموجهة إلى الجمهور العام نبرة واضحة وغير متعالية.', 'Eine Mitteilung an ein breites Publikum erfordert einen klaren und nicht herablassenden Ton.'],
+  ['في المراسلات الرسمية، ينبغي تجنب التعبيرات الدارجة والملتبسة.', 'In der formellen Korrespondenz sollten umgangssprachliche und mehrdeutige Wendungen vermieden werden.'],
+  ['تتغير استراتيجية الصياغة تبعاً للغرض والجمهور المستهدف.', 'Die Formulierungsstrategie richtet sich nach Kommunikationsziel und Zielgruppe.']
 ], [
-  ['___ daran ist...', ['Das Gute', 'Gut', 'Gutes'], 'Das Gute', 'Nominalisierung: das + صفة.'],
-  ['___ ist...', ['Das Schlechte', 'Schlecht', 'Schlechtes'], 'Das Schlechte', 'Nominalisierung.'],
-  ['Nominalisierung von Adjektiven:', ['das + Adjektiv', 'der + Adjektiv', 'die + Adjektiv'], 'das + Adjektiv', 'das + صفة.'],
-  ['« das Beste » bedeutet:', ['الأفضل', 'الأحسن', 'الأجمل'], 'الأفضل', 'الأفضل.']
+  ['Welche Strategie ist für ein Laienpublikum am besten geeignet?', ['Fachbegriffe erklären und präzise, zugänglich formulieren.', 'Möglichst viele unerklärte Abkürzungen verwenden.', 'Komplexität durch absichtlich unklare Sätze steigern.'], 'Fachbegriffe erklären und präzise, zugänglich formulieren.', 'Adressatengerechte Kommunikation verbindet Verständlichkeit und sachliche Genauigkeit.'],
+  ['Was bedeutet «verbindlich» in einer offiziellen Mitteilung?', ['klar festgelegt und verpflichtend', 'unverbindlich und rein hypothetisch', 'ausschließlich humorvoll'], 'klar festgelegt und verpflichtend', 'Im formellen Kontext kann «verbindlich» eine verpflichtende Geltung ausdrücken.'],
+  ['Welche Formulierung passt am ehesten zu formeller Korrespondenz?', ['Wir bitten Sie um eine Rückmeldung bis zum genannten Termin.', 'Schicken Sie mal schnell Bescheid.', 'Na, melden Sie sich halt irgendwann.'], 'Wir bitten Sie um eine Rückmeldung bis zum genannten Termin.', 'Die Formulierung ist höflich, eindeutig und registergerecht.'],
+  ['Wovon hängt ein angemessener Registerwechsel ab?', ['Von Ziel, Adressaten und Kommunikationssituation.', 'Ausschließlich von der Satzlänge.', 'Nur von der persönlichen Lieblingsformulierung.'], 'Von Ziel, Adressaten und Kommunikationssituation.', 'Registerwahl orientiert sich an Zweck, Publikum und Kontext.']
 ])
 
 );
