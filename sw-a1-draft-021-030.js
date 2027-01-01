@@ -47,7 +47,7 @@ L(24,'Mwili na afya — الجسم والصحة',[
 L(25,'Nguo na vitu binafsi — الملابس والأغراض الشخصية',[
 ['nguo','ملابس'],['shati','قميص'],['suruali','بنطال'],['kiatu','حذاء'],['kofia','قبعة'],['mfuko','حقيبة'],['saa ya mkononi','ساعة يد'],['kuvaa','ارتداء']
 ],[
-['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['حذائي جديد.','Kiatu changu ni kipya.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
+['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['قميصي أبيض.','Shati langu ni jeupe.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
 ],[
 ['«Nguo» تعني…',['ملابس','طعام','أثاث'],'ملابس','Nguo كلمة عامة للملابس أو الثياب.'],
 ['«Kuvaa» تعني…',['ارتداء','شراء','غسل'],'ارتداء','Kuvaa هو فعل ارتداء الملابس أو الأشياء.'],
@@ -87,7 +87,7 @@ L(28,'Mapendeleo na hisia — التفضيلات والمشاعر',[
 L(29,'Jana na kesho — الحديث البسيط عن الماضي والمستقبل',[
 ['jana','أمس'],['kesho','غداً'],['juzi','أول أمس'],['wiki iliyopita','الأسبوع الماضي'],['wiki ijayo','الأسبوع القادم'],['nilisoma','درست / قرأت'],['nitasoma','سأدرس / سأقرأ'],['nilikwenda','ذهبت']
 ],[
-['درست أمس.','Nilisoma jana.'],['سأدرس غداً.','Nitasoma kesho.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
+['درست أمس.','Nilisoma jana.'],['سأذهب إلى السوق غداً.','Nitaenda sokoni kesho.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
 ],[
 ['في «nilisoma»، السابقة «-li-» تدل على…',['الماضي','المستقبل','النفي'],'الماضي','-li- علامة زمن الماضي في هذا المثال.'],
 ['في «nitasoma»، السابقة «-ta-» تدل على…',['المستقبل','الماضي','الأمر'],'المستقبل','-ta- علامة زمن المستقبل في هذا المثال.'],
@@ -97,7 +97,7 @@ L(29,'Jana na kesho — الحديث البسيط عن الماضي والمست
 L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 ['mazungumzo','محادثة'],['marudio','مراجعة'],['kuelewa','الفهم'],['kuuliza','السؤال'],['kujibu','الإجابة'],['kuanza','البدء'],['kumaliza','الإنهاء'],['mazoezi','تمارين']
 ],[
-['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أريد تعلم السواحلية.','Ninataka kujifunza Kiswahili.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
+['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أتعلم السواحلية كل يوم.','Ninajifunza Kiswahili kila siku.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
 ],[
 ['«Mazungumzo» تعني…',['محادثة','مفردات','ساعة'],'محادثة','Mazungumzo تعني محادثة أو حديثاً.'],
 ['«Kujibu» تعني…',['الإجابة','السؤال','الاستماع'],'الإجابة','Kujibu هو فعل الإجابة أو الرد.'],
