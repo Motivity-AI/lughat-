@@ -478,7 +478,7 @@ L(30, 'Wissenschaftlicher Wortschatz: Forschung', [
   ['التجربة نجحت.', 'Das Experiment war erfolgreich.'],
   ['البيانات موثوقة.', 'Die Daten sind zuverlässig.']
 ], [
-  ['Die ___ ist wichtig.', ['Forschung', 'Stichprobe', 'Ergebnis'], 'Forschung', 'البحث.'],
+  ['Bezogen auf «Wissenschaftlicher Wortschatz: Forschung»: Welche Form passt in «Die ___ ist wichtig.»?', ['Forschung', 'Stichprobe', 'Ergebnis'], 'Forschung', 'البحث.'],
   ['Der ___ arbeitet am Projekt.', ['Forscher', 'Studie', 'Forschung'], 'Forscher', 'الباحث.'],
   ['« die Stichprobe » bedeutet:', ['العينة', 'البيانات', 'التجربة'], 'العينة', 'العينة.'],
   ['« die Daten » bedeutet:', ['البيانات', 'النتائج', 'العينة'], 'البيانات', 'البيانات.']
@@ -653,7 +653,7 @@ L(41, 'Umwelt und Nachhaltigkeit (C1)', [
   ['يجب تقليل الانبعاثات.', 'Die Emissionen müssen reduziert werden.'],
   ['حماية البيئة ضرورية.', 'Der Umweltschutz ist notwendig.']
 ], [
-  ['Die ___ ist wichtig.', ['Nachhaltigkeit', 'Emission', 'Ressource'], 'Nachhaltigkeit', 'الاستدامة.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Umwelt und Nachhaltigkeit (C1)» zu «Die ___ ist wichtig.»?', ['Nachhaltigkeit', 'Emission', 'Ressource'], 'Nachhaltigkeit', 'الاستدامة.'],
   ['Der ___ ist ein Problem.', ['Klimawandel', 'Fußabdruck', 'Ressource'], 'Klimawandel', 'تغير المناخ.'],
   ['« der Umweltschutz » bedeutet:', ['حماية البيئة', 'الاستدامة', 'التنوع الحيوي'], 'حماية البيئة', 'حماية البيئة.'],
   ['« die Artenvielfalt » bedeutet:', ['التنوع الحيوي', 'الموارد', 'الطاقة المتجددة'], 'التنوع الحيوي', 'التنوع الحيوي.']
@@ -714,7 +714,7 @@ L(45, 'Kultur und Gesellschaft (C1)', [
   ['التسامح ضروري.', 'Die Toleranz ist notwendig.']
 ], [
   ['Die ___ ist reich.', ['Kultur', 'Tradition', 'Identität'], 'Kultur', 'الثقافة.'],
-  ['Die ___ sind wichtig.', ['Traditionen', 'Kultur', 'Toleranz'], 'Traditionen', 'التقاليد.'],
+  ['Bezogen auf «Kultur und Gesellschaft (C1)»: Welche Form passt in «Die ___ sind wichtig.»?', ['Traditionen', 'Kultur', 'Toleranz'], 'Traditionen', 'التقاليد.'],
   ['« die Vielfalt » bedeutet:', ['التنوع', 'التسامح', 'الاندماج'], 'التنوع', 'التنوع.'],
   ['« das Erbe » bedeutet:', ['التراث', 'الهوية', 'التقاليد'], 'التراث', 'التراث.']
 ]),
@@ -728,7 +728,7 @@ L(46, 'Literatur und Sprache (C1)', [
   ['الأسلوب جميل.', 'Der Stil ist schön.'],
   ['المعنى واضح.', 'Die Bedeutung ist klar.']
 ], [
-  ['Die ___ ist wichtig.', ['Literatur', 'Sprache', 'Bedeutung'], 'Literatur', 'الأدب.'],
+  ['Für «Literatur und Sprache (C1)»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Literatur', 'Sprache', 'Bedeutung'], 'Literatur', 'الأدب.'],
   ['Der ___ ist berühmt.', ['Autor', 'Roman', 'Stil'], 'Autor', 'المؤلف.'],
   ['« die Metapher » bedeutet:', ['الاستعارة', 'الأسلوب', 'المعنى'], 'الاستعارة', 'الاستعارة.'],
   ['« die Erzählung » bedeutet:', ['القصة', 'الرواية', 'الأدب'], 'القصة', 'القصة.']
@@ -743,7 +743,7 @@ L(47, 'Kunst und Musik (C1)', [
   ['الفنان مشهور.', 'Der Künstler ist berühmt.'],
   ['هذا العمل تحفة.', 'Dieses Werk ist ein Meisterwerk.']
 ], [
-  ['Die ___ ist wichtig.', ['Kunst', 'Musik', 'Ausstellung'], 'Kunst', 'الفن.'],
+  ['Im Themenfeld «Kunst und Musik (C1)»: Welche Ergänzung vervollständigt «Die ___ ist wichtig.» sinnvoll?', ['Kunst', 'Musik', 'Ausstellung'], 'Kunst', 'الفن.'],
   ['Die ___ ist interessant.', ['Ausstellung', 'Galerie', 'Musik'], 'Ausstellung', 'المعرض.'],
   ['« das Meisterwerk » bedeutet:', ['التحفة', 'العمل', 'الفنان'], 'التحفة', 'التحفة.'],
   ['« der Künstler » bedeutet:', ['الفنان', 'المعرض', 'العمل'], 'الفنان', 'الفنان.']
@@ -758,8 +758,8 @@ L(48, 'Philosophie und Ethik (C1)', [
   ['الحرية أساسية.', 'Die Freiheit ist essenziell.'],
   ['الحقيقة مهمة.', 'Die Wahrheit ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Philosophie', 'Freiheit', 'Wahrheit'], 'Philosophie', 'الفلسفة.'],
-  ['Die ___ ist notwendig.', ['Ethik', 'Freiheit', 'Vernunft'], 'Ethik', 'الأخلاق.'],
+  ['Bezogen auf «Philosophie und Ethik (C1)»: Welche Form passt in «Die ___ ist wichtig.»?', ['Philosophie', 'Freiheit', 'Wahrheit'], 'Philosophie', 'الفلسفة.'],
+  ['Bezogen auf «Philosophie und Ethik (C1)»: Welche Form passt in «Die ___ ist notwendig.»?', ['Ethik', 'Freiheit', 'Vernunft'], 'Ethik', 'الأخلاق.'],
   ['« der Wert » bedeutet:', ['القيمة', 'المبدأ', 'الحرية'], 'القيمة', 'القيمة.'],
   ['« die Vernunft » bedeutet:', ['العقل', 'الحقيقة', 'الفلسفة'], 'العقل', 'العقل.']
 ]),
@@ -773,7 +773,7 @@ L(49, 'Geschichte und Vergangenheit (C1)', [
   ['الإمبراطورية كبيرة.', 'Das Reich war groß.'],
   ['علم الآثار يكتشف الماضي.', 'Die Archäologie entdeckt die Vergangenheit.']
 ], [
-  ['Die ___ ist wichtig.', ['Geschichte', 'Epoche', 'Revolution'], 'Geschichte', 'التاريخ.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Geschichte und Vergangenheit (C1)» zu «Die ___ ist wichtig.»?', ['Geschichte', 'Epoche', 'Revolution'], 'Geschichte', 'التاريخ.'],
   ['Die ___ veränderte die Welt.', ['Revolution', 'Geschichte', 'Zivilisation'], 'Revolution', 'الثورة.'],
   ['« das Reich » bedeutet:', ['الإمبراطورية', 'الثورة', 'القرن'], 'الإمبراطورية', 'الإمبراطورية.'],
   ['« die Archäologie » bedeutet:', ['علم الآثار', 'الحضارة', 'التاريخ'], 'علم الآثار', 'علم الآثار.']
@@ -788,8 +788,8 @@ L(50, 'Pädagogik und Bildung (C1)', [
   ['المنهج صعب.', 'Der Lehrplan ist schwierig.'],
   ['الجامعة كبيرة.', 'Die Universität ist groß.']
 ], [
-  ['Die ___ ist wichtig.', ['Bildung', 'Erziehung', 'Prüfung'], 'Bildung', 'التعليم.'],
-  ['Die ___ ist notwendig.', ['Erziehung', 'Bildung', 'Universität'], 'Erziehung', 'التربية.'],
+  ['Für «Pädagogik und Bildung (C1)»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Bildung', 'Erziehung', 'Prüfung'], 'Bildung', 'التعليم.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Pädagogik und Bildung (C1)» zu «Die ___ ist notwendig.»?', ['Erziehung', 'Bildung', 'Universität'], 'Erziehung', 'التربية.'],
   ['« die Didaktik » bedeutet:', ['علم التدريس', 'التعليم', 'المنهج'], 'علم التدريس', 'علم التدريس.'],
   ['« der Abschluss » bedeutet:', ['الشهادة', 'الاختبار', 'المنهج'], 'الشهادة', 'الشهادة.']
 ])
@@ -823,7 +823,7 @@ L(52, 'Psychologie und Psyche (C1)', [
   ['الشعور مهم.', 'Das Gefühl ist wichtig.'],
   ['الإدراك مهم.', 'Die Wahrnehmung ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Psyche', 'Emotion', 'Angst'], 'Psyche', 'النفس.'],
+  ['Im Themenfeld «Psychologie und Psyche (C1)»: Welche Ergänzung vervollständigt «Die ___ ist wichtig.» sinnvoll?', ['Psyche', 'Emotion', 'Angst'], 'Psyche', 'النفس.'],
   ['Das ___ ist komplex.', ['Verhalten', 'Gefühl', 'Kognition'], 'Verhalten', 'السلوك.'],
   ['« die Wahrnehmung » bedeutet:', ['الإدراك', 'الشعور', 'السلوك'], 'الإدراك', 'الإدراك.'],
   ['« die Störung » bedeutet:', ['الاضطراب', 'الشعور', 'الإدراك'], 'الاضطراب', 'الاضطراب.']
@@ -839,7 +839,7 @@ L(53, 'Soziologie und Gesellschaft (C1)', [
   ['المؤسسة قوية.', 'Die Institution ist stark.']
 ], [
   ['Die ___ verändert sich.', ['Gesellschaft', 'Schicht', 'Rolle'], 'Gesellschaft', 'المجتمع.'],
-  ['Die ___ sind wichtig.', ['Normen', 'Rolle', 'Institution'], 'Normen', 'المعايير.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Soziologie und Gesellschaft (C1)» zu «Die ___ sind wichtig.»?', ['Normen', 'Rolle', 'Institution'], 'Normen', 'المعايير.'],
   ['« die Schicht » bedeutet:', ['الطبقة', 'المجموعة', 'المؤسسة'], 'الطبقة', 'الطبقة.'],
   ['« die Ungleichheit » bedeutet:', ['عدم المساواة', 'التحول', 'الدور'], 'عدم المساواة', 'عدم المساواة.']
 ]),
@@ -853,7 +853,7 @@ L(54, 'Wirtschaftspolitik (C1)', [
   ['الميزانية متوازنة.', 'Der Haushalt ist ausgeglichen.'],
   ['الأزمة خطيرة.', 'Die Krise ist ernst.']
 ], [
-  ['Die ___ ist wichtig.', ['Wirtschaftspolitik', 'Steuer', 'Krise'], 'Wirtschaftspolitik', 'السياسة الاقتصادية.'],
+  ['Bezogen auf «Wirtschaftspolitik (C1)»: Welche Form passt in «Die ___ ist wichtig.»?', ['Wirtschaftspolitik', 'Steuer', 'Krise'], 'Wirtschaftspolitik', 'السياسة الاقتصادية.'],
   ['Die ___ sind hoch.', ['Steuern', 'Haushalt', 'Reform'], 'Steuern', 'الضرائب.'],
   ['« die Subvention » bedeutet:', ['الدعم', 'الضريبة', 'الإصلاح'], 'الدعم', 'الدعم.'],
   ['« die Krise » bedeutet:', ['الأزمة', 'الإصلاح', 'الديون'], 'الأزمة', 'الأزمة.']
@@ -869,7 +869,7 @@ L(55, 'Arbeitsmarkt und Beruf (C1)', [
   ['المقابلة غداً.', 'Das Vorstellungsgespräch ist morgen.']
 ], [
   ['Der ___ verändert sich.', ['Arbeitsmarkt', 'Vertrag', 'Kündigung'], 'Arbeitsmarkt', 'سوق العمل.'],
-  ['Die ___ sind wichtig.', ['Qualifikationen', 'Stelle', 'Bewerbung'], 'Qualifikationen', 'المؤهلات.'],
+  ['Für «Arbeitsmarkt und Beruf (C1)»: Welche Ergänzung macht «Die ___ sind wichtig.» grammatisch und inhaltlich korrekt?', ['Qualifikationen', 'Stelle', 'Bewerbung'], 'Qualifikationen', 'المؤهلات.'],
   ['« die Kompetenz » bedeutet:', ['الكفاءة', 'الوظيفة', 'المؤهل'], 'الكفاءة', 'الكفاءة.'],
   ['« die Kündigung » bedeutet:', ['الاستقالة', 'الوظيفة', 'العقد'], 'الاستقالة', 'الاستقالة.']
 ]),
@@ -883,7 +883,7 @@ L(56, 'Innovation und Forschung (C1)', [
   ['التقدم سريع.', 'Der Fortschritt ist schnell.'],
   ['الاختراق مهم.', 'Der Durchbruch ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Innovation', 'Erfindung', 'Patent'], 'Innovation', 'الابتكار.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Innovation und Forschung (C1)» zu «Die ___ ist wichtig.»?', ['Innovation', 'Erfindung', 'Patent'], 'Innovation', 'الابتكار.'],
   ['Die ___ ist erstaunlich.', ['Erfindung', 'Innovation', 'Entwicklung'], 'Erfindung', 'الاختراع.'],
   ['« der Durchbruch » bedeutet:', ['الاختراق', 'التقدم', 'الابتكار'], 'الاختراق', 'الاختراق.'],
   ['« das Patent » bedeutet:', ['براءة الاختراع', 'الاختراع', 'النموذج الأولي'], 'براءة الاختراع', 'براءة الاختراع.']
@@ -913,7 +913,7 @@ L(58, 'Globalisierung (C1)', [
   ['الترابط مهم.', 'Die Vernetzung ist wichtig.'],
   ['التبادل الثقافي مهم.', 'Der kulturelle Austausch ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Globalisierung', 'Handel', 'Kultur'], 'Globalisierung', 'العولمة.'],
+  ['Für «Globalisierung (C1)»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Globalisierung', 'Handel', 'Kultur'], 'Globalisierung', 'العولمة.'],
   ['Der ___ ist global.', ['Handel', 'Austausch', 'Wirtschaft'], 'Handel', 'التجارة.'],
   ['« die Vernetzung » bedeutet:', ['الترابط', 'التبادل', 'التنقل'], 'الترابط', 'الترابط.'],
   ['« die Abhängigkeit » bedeutet:', ['الاعتماد', 'التبادل', 'التنقل'], 'الاعتماد', 'الاعتماد.']
@@ -928,7 +928,7 @@ L(59, 'Demokratie und Recht (C1)', [
   ['الحرية مهمة.', 'Die Freiheit ist wichtig.'],
   ['العدالة ضرورية.', 'Die Gerechtigkeit ist notwendig.']
 ], [
-  ['Die ___ ist wichtig.', ['Demokratie', 'Freiheit', 'Gerechtigkeit'], 'Demokratie', 'الديمقراطية.'],
+  ['Im Themenfeld «Demokratie und Recht (C1)»: Welche Ergänzung vervollständigt «Die ___ ist wichtig.» sinnvoll?', ['Demokratie', 'Freiheit', 'Gerechtigkeit'], 'Demokratie', 'الديمقراطية.'],
   ['Die ___ sind grundlegend.', ['Rechte', 'Gesetze', 'Gerichte'], 'Rechte', 'الحقوق.'],
   ['« die Verfassung » bedeutet:', ['الدستور', 'القانون', 'المحكمة'], 'الدستور', 'الدستور.'],
   ['« die Gerechtigkeit » bedeutet:', ['العدالة', 'المساواة', 'الحرية'], 'العدالة', 'العدالة.']
@@ -944,7 +944,7 @@ L(60, 'Interkulturalität (C1)', [
   ['اللقاء مهم.', 'Die Begegnung ist wichtig.']
 ], [
   ['Die ___ unterscheiden sich.', ['Kulturen', 'Identitäten', 'Dialoge'], 'Kulturen', 'الثقافات.'],
-  ['Die ___ ist wichtig.', ['Identität', 'Toleranz', 'Vielfalt'], 'Identität', 'الهوية.'],
+  ['Bezogen auf «Interkulturalität (C1)»: Welche Form passt in «Die ___ ist wichtig.»?', ['Identität', 'Toleranz', 'Vielfalt'], 'Identität', 'الهوية.'],
   ['« die Differenz » bedeutet:', ['الاختلاف', 'الحوار', 'التنوع'], 'الاختلاف', 'الاختلاف.'],
   ['« die Begegnung » bedeutet:', ['اللقاء', 'الحوار', 'الاندماج'], 'اللقاء', 'اللقاء.']
 ])
@@ -993,8 +993,8 @@ L(63, 'Textanalyse und Interpretation (C1)', [
   ['المحتوى واضح.', 'Der Inhalt ist klar.'],
   ['الشكل مهم.', 'Die Form ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Analyse', 'Interpretation', 'Form'], 'Analyse', 'التحليل.'],
-  ['Die ___ ist notwendig.', ['Interpretation', 'Analyse', 'Struktur'], 'Interpretation', 'التفسير.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Textanalyse und Interpretation (C1)» zu «Die ___ ist wichtig.»?', ['Analyse', 'Interpretation', 'Form'], 'Analyse', 'التحليل.'],
+  ['Für «Textanalyse und Interpretation (C1)»: Welche Ergänzung macht «Die ___ ist notwendig.» grammatisch und inhaltlich korrekt?', ['Interpretation', 'Analyse', 'Struktur'], 'Interpretation', 'التفسير.'],
   ['« die Aussage » bedeutet:', ['المضمون', 'الشكل', 'القصد'], 'المضمون', 'المضمون.'],
   ['« die Absicht » bedeutet:', ['القصد', 'الأثر', 'المحتوى'], 'القصد', 'القصد.']
 ]),
@@ -1023,8 +1023,8 @@ L(65, 'Fachsprache Recht', [
   ['العقد ملزم.', 'Der Vertrag ist bindend.'],
   ['الحق مهم.', 'Der Anspruch ist wichtig.']
 ], [
-  ['Das ___ ist klar.', ['Gesetz', 'Paragraph', 'Vertrag'], 'Gesetz', 'القانون.'],
-  ['Die ___ ist wichtig.', ['Vorschrift', 'Klausel', 'Haftung'], 'Vorschrift', 'اللائحة.'],
+  ['Bezogen auf «Fachsprache Recht»: Welche Form passt in «Das ___ ist klar.»?', ['Gesetz', 'Paragraph', 'Vertrag'], 'Gesetz', 'القانون.'],
+  ['Für «Fachsprache Recht»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Vorschrift', 'Klausel', 'Haftung'], 'Vorschrift', 'اللائحة.'],
   ['Welcher Vertragsbestandteil legt eine besondere Regel oder Bedingung fest?', ['البند', 'المادة', 'العقد'], 'البند', 'البند.'],
   ['Wer trägt rechtlich die Verantwortung für einen entstandenen Schaden?', ['المسؤولية', 'الموعد', 'الحق'], 'المسؤولية', 'المسؤولية.']
 ]),
@@ -1038,8 +1038,8 @@ L(66, 'Fachsprache Medizin', [
   ['الأعراض خطيرة.', 'Die Symptome sind ernst.'],
   ['الفحص ضروري.', 'Die Untersuchung ist notwendig.']
 ], [
-  ['Die ___ ist früh.', ['Diagnose', 'Therapie', 'Prognose'], 'Diagnose', 'التشخيص.'],
-  ['Die ___ ist wirksam.', ['Therapie', 'Diagnose', 'Prävention'], 'Therapie', 'العلاج.'],
+  ['Bezogen auf «Fachsprache Medizin»: Welche Form passt in «Die ___ ist früh.»?', ['Diagnose', 'Therapie', 'Prognose'], 'Diagnose', 'التشخيص.'],
+  ['Bezogen auf «Fachsprache Medizin»: Welche Form passt in «Die ___ ist wirksam.»?', ['Therapie', 'Diagnose', 'Prävention'], 'Therapie', 'العلاج.'],
   ['« das Symptom » bedeutet:', ['العَرَض', 'المرض', 'الفحص'], 'العَرَض', 'العَرَض.'],
   ['« die Prognose » bedeutet:', ['الإنذار', 'التشخيص', 'العلاج'], 'الإنذار', 'الإنذار.']
 ]),
@@ -1055,7 +1055,7 @@ L(67, 'Fachsprache Technik', [
 ], [
   ['Das ___ ist effektiv.', ['Verfahren', 'System', 'Anlage'], 'Verfahren', 'الإجراء.'],
   ['Die ___ ist groß.', ['Anlage', 'Funktion', 'Leistung'], 'Anlage', 'المحطة.'],
-  ['« die Schnittstelle » bedeutet:', ['الواجهة', 'النظام', 'المكون'], 'الواجهة', 'الواجهة.'],
+  ['Wie ist «die Schnittstelle» im Themenfeld «Fachsprache Technik» präzise zu verstehen?', ['الواجهة', 'النظام', 'المكون'], 'الواجهة', 'الواجهة.'],
   ['« die Leistung » bedeutet:', ['الأداء', 'الوظيفة', 'الصيانة'], 'الأداء', 'الأداء.']
 ]),
 
@@ -1068,8 +1068,8 @@ L(68, 'Fachsprache Umwelt', [
   ['حماية البيئة ضرورية.', 'Wirksamer Umweltschutz setzt verbindliche Standards voraus.'],
   ['الطاقة مهمة.', 'Die Energie ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Nachhaltigkeit', 'Emission', 'Energie'], 'Nachhaltigkeit', 'الاستدامة.'],
-  ['Der ___ ist ein Problem.', ['Klimawandel', 'Umweltschutz', 'Fußabdruck'], 'Klimawandel', 'تغير المناخ.'],
+  ['Im Themenfeld «Fachsprache Umwelt»: Welche Ergänzung vervollständigt «Die ___ ist wichtig.» sinnvoll?', ['Nachhaltigkeit', 'Emission', 'Energie'], 'Nachhaltigkeit', 'الاستدامة.'],
+  ['Bezogen auf «Fachsprache Umwelt»: Welche Form passt in «Der ___ ist ein Problem.»?', ['Klimawandel', 'Umweltschutz', 'Fußabdruck'], 'Klimawandel', 'تغير المناخ.'],
   ['« die Ressource » bedeutet:', ['المورد', 'الطاقة', 'البصمة'], 'المورد', 'المورد.'],
   ['Welche Vielfalt von Tier- und Pflanzenarten trägt zur Stabilität eines Ökosystems bei?', ['التنوع الحيوي', 'البيئة', 'الطاقة'], 'التنوع الحيوي', 'التنوع الحيوي.']
 ]),
@@ -1083,8 +1083,8 @@ L(69, 'Fachsprache Informatik', [
   ['الشبكة آمنة.', 'Das Netzwerk ist sicher.'],
   ['التشفير ضروري.', 'Die Verschlüsselung ist notwendig.']
 ], [
-  ['Die ___ ist wichtig.', ['Software', 'Hardware', 'Datenbank'], 'Software', 'البرمجيات.'],
-  ['Der ___ analysiert die Daten.', ['Algorithmus', 'Netzwerk', 'Sicherheit'], 'Algorithmus', 'الخوارزمية.'],
+  ['Bezogen auf «Fachsprache Informatik»: Welche Form passt in «Die ___ ist wichtig.»?', ['Software', 'Hardware', 'Datenbank'], 'Software', 'البرمجيات.'],
+  ['Bezogen auf «Fachsprache Informatik»: Welche Form passt in «Der ___ analysiert die Daten.»?', ['Algorithmus', 'Netzwerk', 'Sicherheit'], 'Algorithmus', 'الخوارزمية.'],
   ['« die Datenbank » bedeutet:', ['قاعدة البيانات', 'الشبكة', 'البرمجيات'], 'قاعدة البيانات', 'قاعدة البيانات.'],
   ['« die Verschlüsselung » bedeutet:', ['التشفير', 'الأمن', 'الواجهة'], 'التشفير', 'التشفير.']
 ]),
@@ -1098,9 +1098,9 @@ L(70, 'Fachsprache Pädagogik', [
   ['التقييم ضروري.', 'Die Evaluation ist notwendig.'],
   ['التحفيز مهم.', 'Die Motivation ist wichtig.']
 ], [
-  ['Die ___ ist wichtig.', ['Didaktik', 'Methodik', 'Evaluation'], 'Didaktik', 'علم التدريس.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Fachsprache Pädagogik» zu «Die ___ ist wichtig.»?', ['Didaktik', 'Methodik', 'Evaluation'], 'Didaktik', 'علم التدريس.'],
   ['Der ___ ist schwierig.', ['Lehrplan', 'Curriculum', 'Prüfung'], 'Lehrplan', 'المنهج.'],
-  ['« die Kompetenz » bedeutet:', ['الكفاءة', 'التحفيز', 'الاختبار'], 'الكفاءة', 'الكفاءة.'],
+  ['Wie ist «die Kompetenz» im Themenfeld «Fachsprache Pädagogik» präzise zu verstehen?', ['الكفاءة', 'التحفيز', 'الاختبار'], 'الكفاءة', 'الكفاءة.'],
   ['« die Evaluation » bedeutet:', ['التقييم', 'التحفيز', 'المقرر'], 'التقييم', 'التقييم.']
 ])
 
@@ -1118,10 +1118,10 @@ L(71, 'Fachsprache Psychologie', [
   ['يفسر تحليل السلوك الدوافع الفردية في ضوء الظروف الاجتماعية.', 'Die Verhaltensanalyse deutet individuelle Motive im Zusammenhang mit sozialen Rahmenbedingungen.'],
   ['الشخصية معقدة.', 'Die Persönlichkeit ist komplex.']
 ], [
-  ['Die ___ ist wichtig.', ['Kognition', 'Emotion', 'Therapie'], 'Kognition', 'الإدراك.'],
-  ['Die ___ ist wichtig.', ['Emotion', 'Kognition', 'Störung'], 'Emotion', 'العاطفة.'],
+  ['Für «Fachsprache Psychologie»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Kognition', 'Emotion', 'Therapie'], 'Kognition', 'الإدراك.'],
+  ['Bezogen auf «Fachsprache Psychologie»: Welche Form passt in «Die ___ ist wichtig.»?', ['Emotion', 'Kognition', 'Störung'], 'Emotion', 'العاطفة.'],
   ['« die Persönlichkeit » bedeutet:', ['الشخصية', 'السلوك', 'التحفيز'], 'الشخصية', 'الشخصية.'],
-  ['« die Störung » bedeutet:', ['الاضطراب', 'العلاج', 'الإدراك'], 'الاضطراب', 'الاضطراب.']
+  ['Wie ist «die Störung» im Themenfeld «Fachsprache Psychologie» präzise zu verstehen?', ['الاضطراب', 'العلاج', 'الإدراك'], 'الاضطراب', 'الاضطراب.']
 ]),
 
 L(72, 'Fachsprache Soziologie', [
@@ -1133,10 +1133,10 @@ L(72, 'Fachsprache Soziologie', [
   ['تحدد المعايير الاجتماعية ما يُعد سلوكاً مقبولاً في جماعة معينة.', 'Soziale Normen prägen, welches Verhalten innerhalb einer Gemeinschaft als akzeptabel gilt.'],
   ['تعتمد شرعية المؤسسة على الشفافية والمساءلة وثقة الجمهور.', 'Die Legitimität einer Institution beruht auf Transparenz, Rechenschaft und öffentlichem Vertrauen.']
 ], [
-  ['Die ___ verändert sich.', ['Gesellschaft', 'Schicht', 'Rolle'], 'Gesellschaft', 'المجتمع.'],
-  ['Die ___ sind wichtig.', ['Normen', 'Rolle', 'Institution'], 'Normen', 'المعايير.'],
-  ['« die Schicht » bedeutet:', ['الطبقة', 'المجموعة', 'المؤسسة'], 'الطبقة', 'الطبقة.'],
-  ['« die Ungleichheit » bedeutet:', ['عدم المساواة', 'التحول', 'الدور'], 'عدم المساواة', 'عدم المساواة.']
+  ['Bezogen auf «Fachsprache Soziologie»: Welche Form passt in «Die ___ verändert sich.»?', ['Gesellschaft', 'Schicht', 'Rolle'], 'Gesellschaft', 'المجتمع.'],
+  ['Im Themenfeld «Fachsprache Soziologie»: Welche Ergänzung vervollständigt «Die ___ sind wichtig.» sinnvoll?', ['Normen', 'Rolle', 'Institution'], 'Normen', 'المعايير.'],
+  ['Wie ist «die Schicht» im Themenfeld «Fachsprache Soziologie» präzise zu verstehen?', ['الطبقة', 'المجموعة', 'المؤسسة'], 'الطبقة', 'الطبقة.'],
+  ['Wie ist «die Ungleichheit» im Themenfeld «Fachsprache Soziologie» präzise zu verstehen?', ['عدم المساواة', 'التحول', 'الدور'], 'عدم المساواة', 'عدم المساواة.']
 ]),
 
 L(73, 'Fachsprache Politikwissenschaft', [
@@ -1150,7 +1150,7 @@ L(73, 'Fachsprache Politikwissenschaft', [
 ], [
   ['Die ___ hat angekündigt.', ['Regierung', 'Wahl', 'Partei'], 'Regierung', 'الحكومة.'],
   ['Das ___ diskutiert.', ['Parlament', 'Partei', 'Bürger'], 'Parlament', 'البرلمان.'],
-  ['« die Verfassung » bedeutet:', ['الدستور', 'الانتخابات', 'السياسة'], 'الدستور', 'الدستور.'],
+  ['Wie ist «die Verfassung» im Themenfeld «Fachsprache Politikwissenschaft» präzise zu verstehen?', ['الدستور', 'الانتخابات', 'السياسة'], 'الدستور', 'الدستور.'],
   ['« der Bürger » bedeutet:', ['المواطن', 'الحزب', 'البرلمان'], 'المواطن', 'المواطن.']
 ]),
 
@@ -1163,8 +1163,8 @@ L(74, 'Fachsprache Geschichtswissenschaft', [
   ['امتدت الإمبراطورية عبر مناطق ذات نظم إدارية وثقافات متباينة.', 'Das Reich erstreckte sich über Regionen mit unterschiedlichen Verwaltungssystemen und Kulturen.'],
   ['ينبغي فحص المصادر التاريخية نقدياً قبل تأويلها.', 'Die historische Quellenlage muss vor jeder Deutung kritisch geprüft werden.']
 ], [
-  ['Die ___ ist wichtig.', ['Geschichte', 'Epoche', 'Revolution'], 'Geschichte', 'التاريخ.'],
-  ['Die ___ veränderte die Welt.', ['Revolution', 'Geschichte', 'Zivilisation'], 'Revolution', 'الثورة.'],
+  ['Bezogen auf «Fachsprache Geschichtswissenschaft»: Welche Form passt in «Die ___ ist wichtig.»?', ['Geschichte', 'Epoche', 'Revolution'], 'Geschichte', 'التاريخ.'],
+  ['Bezogen auf «Fachsprache Geschichtswissenschaft»: Welche Form passt in «Die ___ veränderte die Welt.»?', ['Revolution', 'Geschichte', 'Zivilisation'], 'Revolution', 'الثورة.'],
   ['« die Epoche » bedeutet:', ['العصر', 'الحدث', 'القرن'], 'العصر', 'العصر.'],
   ['Welche Information hilft Forschenden, ein historisches Ereignis anhand von Dokumenten zu belegen?', ['المصدر', 'الإمبراطورية', 'الحضارة'], 'المصدر', 'المصدر.']
 ]),
@@ -1179,7 +1179,7 @@ L(75, 'Fachsprache Linguistik', [
   ['اللهجة تختلف.', 'Der Dialekt variiert.']
 ], [
   ['Die ___ ist eine wichtige Wissenschaft.', ['Linguistik', 'Grammatik', 'Semantik'], 'Linguistik', 'اللسانيات.'],
-  ['Die ___ ist notwendig.', ['Grammatik', 'Linguistik', 'Syntax'], 'Grammatik', 'النحو.'],
+  ['Im Themenfeld «Fachsprache Linguistik»: Welche Ergänzung vervollständigt «Die ___ ist notwendig.» sinnvoll?', ['Grammatik', 'Linguistik', 'Syntax'], 'Grammatik', 'النحو.'],
   ['« die Semantik » bedeutet:', ['الدلالة', 'التركيب', 'الصرف'], 'الدلالة', 'الدلالة.'],
   ['« der Dialekt » bedeutet:', ['اللهجة', 'اللغة', 'النطق'], 'اللهجة', 'اللهجة.']
 ]),
@@ -1194,7 +1194,7 @@ L(76, 'Fachsprache Philosophie', [
   ['الحقيقة نسبية.', 'Die Wahrheit ist relativ.']
 ], [
   ['Die ___ stellt Fragen.', ['Philosophie', 'Ethik', 'Metaphysik'], 'Philosophie', 'الفلسفة.'],
-  ['Die ___ ist wichtig.', ['Ethik', 'Philosophie', 'Wahrheit'], 'Ethik', 'الأخلاق.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Fachsprache Philosophie» zu «Die ___ ist wichtig.»?', ['Ethik', 'Philosophie', 'Wahrheit'], 'Ethik', 'الأخلاق.'],
   ['« die Erkenntnis » bedeutet:', ['المعرفة', 'الوجود', 'العقل'], 'المعرفة', 'المعرفة.'],
   ['« die Existenz » bedeutet:', ['الوجود', 'المعرفة', 'الحرية'], 'الوجود', 'الوجود.']
 ]),
@@ -1208,7 +1208,7 @@ L(77, 'Fachsprache Kunstwissenschaft', [
   ['الأسلوب مميز.', 'Der Stil ist einzigartig.'],
   ['يتيح المعرض منظوراً جديداً إلى حقبة لم تحظَ بالاهتمام الكافي.', 'Die Ausstellung eröffnet einen neuen Blick auf eine bislang wenig beachtete Epoche.']
 ], [
-  ['Die ___ ist wichtig.', ['Kunst', 'Epoche', 'Galerie'], 'Kunst', 'الفن.'],
+  ['Für «Fachsprache Kunstwissenschaft»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Kunst', 'Epoche', 'Galerie'], 'Kunst', 'الفن.'],
   ['Das ___ ist großartig.', ['Werk', 'Stil', 'Künstler'], 'Werk', 'العمل.'],
   ['« der Stil » bedeutet:', ['الأسلوب', 'العمل', 'الفنان'], 'الأسلوب', 'الأسلوب.'],
   ['« die Interpretation » bedeutet:', ['التفسير', 'العمل', 'المعرض'], 'التفسير', 'التفسير.']
@@ -1223,7 +1223,7 @@ L(78, 'Fachsprache Musikwissenschaft', [
   ['الحفل مميز.', 'Das Konzert ist besonders.'],
   ['التناغم مهم.', 'Die Harmonie ist wichtig.']
 ], [
-  ['Die ___ ist schön.', ['Musik', 'Komposition', 'Harmonie'], 'Musik', 'الموسيقى.'],
+  ['Bezogen auf «Fachsprache Musikwissenschaft»: Welche Form passt in «Die ___ ist schön.»?', ['Musik', 'Komposition', 'Harmonie'], 'Musik', 'الموسيقى.'],
   ['Die ___ ist großartig.', ['Komposition', 'Musik', 'Melodie'], 'Komposition', 'التأليف.'],
   ['« der Komponist » bedeutet:', ['المؤلف الموسيقي', 'الفنان', 'الآلة'], 'المؤلف الموسيقي', 'المؤلف الموسيقي.'],
   ['« der Rhythmus » bedeutet:', ['الإيقاع', 'اللحن', 'التناغم'], 'الإيقاع', 'الإيقاع.']
@@ -1239,7 +1239,7 @@ L(79, 'Fachsprache Theaterwissenschaft', [
   ['الجمهور يصفق.', 'Das Publikum applaudiert.']
 ], [
   ['Das ___ ist alt.', ['Theater', 'Stück', 'Bühne'], 'Theater', 'المسرح.'],
-  ['Das ___ ist großartig.', ['Stück', 'Theater', 'Publikum'], 'Stück', 'المسرحية.'],
+  ['Bezogen auf «Fachsprache Theaterwissenschaft»: Welche Form passt in «Das ___ ist großartig.»?', ['Stück', 'Theater', 'Publikum'], 'Stück', 'المسرحية.'],
   ['« die Regie » bedeutet:', ['الإخراج', 'الخشبة', 'الحوار'], 'الإخراج', 'الإخراج.'],
   ['« der Vorhang » bedeutet:', ['الستارة', 'الخشبة', 'الحوار'], 'الستارة', 'الستارة.']
 ]),
@@ -1288,7 +1288,7 @@ L(82, 'Führung und Leadership (C1)', [
   ['الفريق متحمس.', 'Das Team ist motiviert.'],
   ['الرؤية واضحة.', 'Die Vision ist klar.']
 ], [
-  ['Die ___ ist wichtig.', ['Führung', 'Leiter', 'Team'], 'Führung', 'القيادة.'],
+  ['Im Themenfeld «Führung und Leadership (C1)»: Welche Ergänzung vervollständigt «Die ___ ist wichtig.» sinnvoll?', ['Führung', 'Leiter', 'Team'], 'Führung', 'القيادة.'],
   ['Der ___ ist inspirierend.', ['Leiter', 'Führung', 'Team'], 'Leiter', 'القائد.'],
   ['« die Vision » bedeutet:', ['الرؤية', 'القرار', 'الاستراتيجية'], 'الرؤية', 'الرؤية.'],
   ['« die Motivation » bedeutet:', ['التحفيز', 'القيادة', 'الفريق'], 'التحفيز', 'التحفيز.']
@@ -1303,7 +1303,7 @@ L(83, 'Existenzgründung (C1)', [
   ['الشركة الناشئة تبتكر.', 'Das Start-up innoviert.'],
   ['نحتاج إلى تمويل.', 'Wir brauchen Finanzierung.']
 ], [
-  ['Die ___ ist wichtig.', ['Gründung', 'Gründer', 'Start-up'], 'Gründung', 'التأسيس.'],
+  ['Bezogen auf «Existenzgründung (C1)»: Welche Form passt in «Die ___ ist wichtig.»?', ['Gründung', 'Gründer', 'Start-up'], 'Gründung', 'التأسيس.'],
   ['Der ___ geht Risiken ein.', ['Gründer', 'Gründung', 'Innovation'], 'Gründer', 'المؤسس.'],
   ['« das Risiko » bedeutet:', ['المخاطرة', 'الفرصة', 'الاستثمار'], 'المخاطرة', 'المخاطرة.'],
   ['« der Businessplan » bedeutet:', ['خطة العمل', 'الاستثمار', 'الفرصة'], 'خطة العمل', 'خطة العمل.']
@@ -1318,7 +1318,7 @@ L(84, 'Marketing und Marktforschung (C1)', [
   ['قيس مدى انتشار العلامة التجارية بالاستناد إلى عينة تمثيلية.', 'Die Markenbekanntheit wurde anhand einer repräsentativen Stichprobe ermittelt.'],
   ['المنافسة قوية.', 'Der Wettbewerb ist stark.']
 ], [
-  ['Die ___ ist wichtig.', ['Marktforschung', 'Umfrage', 'Marke'], 'Marktforschung', 'بحوث السوق.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Marketing und Marktforschung (C1)» zu «Die ___ ist wichtig.»?', ['Marktforschung', 'Umfrage', 'Marke'], 'Marktforschung', 'بحوث السوق.'],
   ['Die ___ ist nützlich.', ['Umfrage', 'Marktforschung', 'Positionierung'], 'Umfrage', 'الاستبيان.'],
   ['« die Positionierung » bedeutet:', ['التموضع', 'الماركة', 'المنافسة'], 'التموضع', 'التموضع.'],
   ['« der Absatz » bedeutet:', ['التسويق', 'المنافسة', 'الصورة'], 'التسويق', 'التسويق.']
@@ -1334,7 +1334,7 @@ L(85, 'Kommunikation und Präsentation (C1)', [
   ['التبادل مفيد.', 'Der Austausch ist nützlich.']
 ], [
   ['Ich schicke dir eine ___', ['Nachricht', 'Empfänger', 'Austausch'], 'Nachricht', 'رسالة.'],
-  ['Die ___ ist wichtig.', ['Kommunikation', 'Empfänger', 'Sender'], 'Kommunikation', 'التواصل.'],
+  ['Für «Kommunikation und Präsentation (C1)»: Welche Ergänzung macht «Die ___ ist wichtig.» grammatisch und inhaltlich korrekt?', ['Kommunikation', 'Empfänger', 'Sender'], 'Kommunikation', 'التواصل.'],
   ['« der Sender » bedeutet:', ['المرسل', 'المستلم', 'الرسالة'], 'المرسل', 'المرسل.'],
   ['« der Empfänger » bedeutet:', ['المستلم', 'المرسل', 'الرد'], 'المستلم', 'المستلم.']
 ]),
@@ -1350,7 +1350,7 @@ L(86, 'Networking und Beziehungen (C1)', [
 ], [
   ['Das ___ ist wichtig.', ['Netzwerk', 'Kontakt', 'Treffen'], 'Netzwerk', 'الشبكة.'],
   ['Ich habe ein großes ___', ['Netzwerk', 'Beziehung', 'Kontakt'], 'Netzwerk', 'شبكة.'],
-  ['« die Zusammenarbeit » bedeutet:', ['التعاون', 'اللقاء', 'الفرصة'], 'التعاون', 'التعاون.'],
+  ['Wie ist «die Zusammenarbeit» im Themenfeld «Networking und Beziehungen (C1)» präzise zu verstehen?', ['التعاون', 'اللقاء', 'الفرصة'], 'التعاون', 'التعاون.'],
   ['« das Treffen » bedeutet:', ['اللقاء', 'التبادل', 'الشبكة'], 'اللقاء', 'اللقاء.']
 ]),
 
@@ -1365,7 +1365,7 @@ L(87, 'Persönliche Entwicklung (C1)', [
   ['الانضباط أساس النجاح.', 'Die Disziplin ist die Basis des Erfolgs.']
 ], [
   ['Ich arbeite an meiner persönlichen ___', ['Entwicklung', 'Ziel', 'Fortschritt'], 'Entwicklung', 'التطوير.'],
-  ['Das ___ ist wichtig.', ['Selbstvertrauen', 'Selbstwertgefühl', 'Motivation'], 'Selbstvertrauen', 'الثقة.'],
+  ['Bezogen auf «Persönliche Entwicklung (C1)»: Welche Form passt in «Das ___ ist wichtig.»?', ['Selbstvertrauen', 'Selbstwertgefühl', 'Motivation'], 'Selbstvertrauen', 'الثقة.'],
   ['« die Gewohnheit » bedeutet:', ['العادة', 'الهدف', 'التحفيز'], 'العادة', 'العادة.'],
   ['« der Misserfolg » bedeutet:', ['الفشل', 'النجاح', 'التقدم'], 'الفشل', 'الفشل.']
 ]),
@@ -1413,7 +1413,7 @@ L(90, 'Problemlösung (C1)', [
   ['هذه عقبة كبيرة.', 'Das ist ein großes Hindernis.']
 ], [
   ['Wir brauchen eine ___', ['Lösung', 'Ursache', 'Ansatz'], 'Lösung', 'حل.'],
-  ['Das ___ ist komplex.', ['Problem', 'Lösung', 'Hindernis'], 'Problem', 'المشكلة.'],
+  ['Bezogen auf «Problemlösung (C1)»: Welche Form passt in «Das ___ ist komplex.»?', ['Problem', 'Lösung', 'Hindernis'], 'Problem', 'المشكلة.'],
   ['« der Ansatz » bedeutet:', ['المقاربة', 'الطريقة', 'الحل'], 'المقاربة', 'المقاربة.'],
   ['« das Hindernis » bedeutet:', ['العقبة', 'الحل', 'السبب'], 'العقبة', 'العقبة.']
 ])
@@ -1433,7 +1433,7 @@ L(91, 'Kreativität und Innovation (C1)', [
   ['الإلهام يأتي فجأة.', 'Die Inspiration kommt plötzlich.'],
   ['هذا عمل أصيل.', 'Das ist ein originelles Werk.']
 ], [
-  ['Die ___ ist wichtig.', ['Kreativität', 'Idee', 'Inspiration'], 'Kreativität', 'الإبداع.'],
+  ['Im Themenfeld «Kreativität und Innovation (C1)»: Welche Ergänzung vervollständigt «Die ___ ist wichtig.» sinnvoll?', ['Kreativität', 'Idee', 'Inspiration'], 'Kreativität', 'الإبداع.'],
   ['Ich habe eine ___', ['Idee', 'Kreativität', 'Originalität'], 'Idee', 'فكرة.'],
   ['« die Inspiration » bedeutet:', ['الإلهام', 'الفكرة', 'الخيال'], 'الإلهام', 'الإلهام.'],
   ['« die Originalität » bedeutet:', ['الأصالة', 'الإبداع', 'الخيال'], 'الأصالة', 'الأصالة.']
@@ -1465,7 +1465,7 @@ L(93, 'Methodologie der Forschung (C1)', [
   ['العينة صغيرة.', 'Die Stichprobe ist klein.'],
   ['النتائج مهمة.', 'Die Ergebnisse sind wichtig.']
 ], [
-  ['Die ___ ist klar.', ['Methodologie', 'Hypothese', 'Schlussfolgerung'], 'Methodologie', 'المنهجية.'],
+  ['Bezogen auf «Methodologie der Forschung (C1)»: Welche Form passt in «Die ___ ist klar.»?', ['Methodologie', 'Hypothese', 'Schlussfolgerung'], 'Methodologie', 'المنهجية.'],
   ['Die ___ ist klein.', ['Stichprobe', 'Hypothese', 'Ergebnisse'], 'Stichprobe', 'العينة.'],
   ['« die Schlussfolgerung » bedeutet:', ['الخلاصة', 'النتيجة', 'الفرضية'], 'الخلاصة', 'الخلاصة.'],
   ['« die Referenz » bedeutet:', ['المرجع', 'المصدر', 'البيانات'], 'المرجع', 'المرجع.']
@@ -1482,7 +1482,7 @@ L(94, 'Akademisches Schreiben (C1)', [
   ['أضفت اقتباساً.', 'Ich habe ein Zitat hinzugefügt.']
 ], [
   ['Ich schreibe einen ___', ['Aufsatz', 'Zitat', 'Entwicklung'], 'Aufsatz', 'مقال.'],
-  ['Die ___ ist wichtig.', ['Einleitung', 'Aufsatz', 'Zitat'], 'Einleitung', 'المقدمة.'],
+  ['Bezogen auf «Akademisches Schreiben (C1)»: Welche Form passt in «Die ___ ist wichtig.»?', ['Einleitung', 'Aufsatz', 'Zitat'], 'Einleitung', 'المقدمة.'],
   ['« die Dissertation » bedeutet:', ['الأطروحة', 'المقال', 'الخلاصة'], 'الأطروحة', 'الأطروحة.'],
   ['« die Bibliografie » bedeutet:', ['الببليوغرافيا', 'الاقتباس', 'المقدمة'], 'الببليوغرافيا', 'الببليوغرافيا.']
 ]),
@@ -1529,8 +1529,8 @@ L(97, 'Debatte und Diskussion (C1)', [
   ['لدينا خلاف.', 'Wir haben eine Meinungsverschiedenheit.'],
   ['أريد أن أدافع عن رأيي.', 'Ich möchte meine Meinung verteidigen.']
 ], [
-  ['Die ___ ist interessant.', ['Debatte', 'Argument', 'Meinungsverschiedenheit'], 'Debatte', 'النقاش.'],
-  ['Mein ___ ist stark.', ['Argument', 'Debatte', 'Standpunkt'], 'Argument', 'حجة.'],
+  ['Bezogen auf «Debatte und Diskussion (C1)»: Welche Form passt in «Die ___ ist interessant.»?', ['Debatte', 'Argument', 'Meinungsverschiedenheit'], 'Debatte', 'النقاش.'],
+  ['Bezogen auf «Debatte und Diskussion (C1)»: Welche Form passt in «Mein ___ ist stark.»?', ['Argument', 'Debatte', 'Standpunkt'], 'Argument', 'حجة.'],
   ['« verteidigen » bedeutet:', ['يدافع', 'يدحض', 'يقنع'], 'يدافع', 'يدافع.'],
   ['« widerlegen » bedeutet:', ['يدحض', 'يدافع', 'يقنع'], 'يدحض', 'يدحض.']
 ]),
@@ -1546,7 +1546,7 @@ L(98, 'Essay und Abhandlung (C1)', [
   ['الخلاصة قوية.', 'Der Schluss ist stark.']
 ], [
   ['Der ___ ist strukturiert.', ['Essay', 'Beispiel', 'Stil'], 'Essay', 'مقال.'],
-  ['Die ___ ist klar.', ['These', 'Schluss', 'Einleitung'], 'These', 'أطروحة.'],
+  ['Welcher Ausdruck passt im fachlichen Kontext «Essay und Abhandlung (C1)» zu «Die ___ ist klar.»?', ['These', 'Schluss', 'Einleitung'], 'These', 'أطروحة.'],
   ['« die Struktur » bedeutet:', ['الهيكل', 'الأسلوب', 'الخلاصة'], 'الهيكل', 'الهيكل.'],
   ['Wie nennt man die charakteristische sprachliche Gestaltung eines Essays?', ['الأسلوب', 'الهيكل', 'الأطروحة'], 'الأسلوب', 'الأسلوب.']
 ]),
@@ -1561,7 +1561,7 @@ L(99, 'Leseverstehen (C1)', [
   ['هذا استنتاج صحيح.', 'Das ist eine korrekte Inferenz.'],
   ['المفردات صعبة.', 'Der Wortschatz ist schwierig.']
 ], [
-  ['Die ___ ist klar.', ['Hauptidee', 'Detail', 'Inferenz'], 'Hauptidee', 'الفكرة الرئيسية.'],
+  ['Für «Leseverstehen (C1)»: Welche Ergänzung macht «Die ___ ist klar.» grammatisch und inhaltlich korrekt?', ['Hauptidee', 'Detail', 'Inferenz'], 'Hauptidee', 'الفكرة الرئيسية.'],
   ['Der ___ hilft beim Verstehen.', ['Kontext', 'Bedeutung', 'Text'], 'Kontext', 'السياق.'],
   ['« die Inferenz » bedeutet:', ['الاستنتاج', 'السياق', 'التفصيل'], 'الاستنتاج', 'الاستنتاج.'],
   ['« das Thema » bedeutet:', ['الموضوع', 'التفصيل', 'الهيكل'], 'الموضوع', 'الموضوع.']
@@ -1622,6 +1622,16 @@ L(100, 'Abschlussprüfung C1', [
       }
     });
   });
+
+  const nonReviewPrompts = lessons
+    .filter(lesson => !/review|wiederholung|مراجعة/i.test(lesson.t || ''))
+    .flatMap(lesson => lesson.c.map(item =>
+      String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
+    ))
+    .filter(Boolean);
+  if (new Set(nonReviewPrompts).size !== nonReviewPrompts.length) {
+    errors.push('Repeated German C1 non-review assessment stems detected.');
+  }
 
   if (errors.length) {
     console.error('DE C1 validation errors:', errors);
