@@ -25,7 +25,7 @@ for(const [i,lesson] of lessons.entries()){
   assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());
  }
 }
-const normalizeEditorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+const normalizeEditorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/[\s\p{P}]+/gu, ' ').trim();
 const countDuplicates = values => {
  const counts = new Map();
  for (const value of values) {
