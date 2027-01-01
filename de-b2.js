@@ -1195,22 +1195,19 @@ L(74, 'Medizin und öffentliche Gesundheit', [
   ['« Behandlung » bedeutet:', ['علاج', 'تشخيص', 'لقاح'], 'علاج', 'العلاج.']
 ]),
 
-L(75, 'Psychologie und Wohlbefinden', [
-  ['Psychologie', 'علم النفس'], ['Stress', 'توتر'], ['Angst', 'قلق'], ['Depression', 'اكتئاب'],
-  ['Therapie', 'علاج'], ['Meditation', 'تأمل'], ['Wohlbefinden', 'رفاهية'], ['Gleichgewicht', 'توازن']
+L(75, 'Konfliktlösung und emotionale Selbstregulation', [
+  ['die Auseinandersetzung', 'خلاف / مواجهة'], ['einen Kompromiss schließen', 'يتوصل إلى حل وسط'], ['die Grenze setzen', 'يضع حدوداً'], ['sich zurückhalten', 'يضبط نفسه'], ['die Eskalation', 'تصعيد'], ['sachlich bleiben', 'يبقى موضوعياً'], ['die Perspektive wechseln', 'يغيّر وجهة النظر'], ['das Missverständnis', 'سوء فهم'], ['die Gesprächsbereitschaft', 'استعداد للحوار'], ['deeskalieren', 'يخفف التصعيد']
 ], [
-  ['أعاني من التوتر.', 'Ich leide an Stress.'],
-  ['أحتاج للاسترخاء.', 'Ich muss mich entspannen.'],
-  ['التأمل يساعد.', 'Meditation hilft.'],
-  ['الصحة النفسية مهمة.', 'Psychische Gesundheit ist wichtig.']
+  ['بدلاً من تبادل الاتهامات، حاولنا أن نتوصل إلى حل وسط.', 'Statt uns gegenseitig Vorwürfe zu machen, haben wir versucht, einen Kompromiss zu schließen.'],
+  ['رغم الاستفزاز، حافظت على هدوئي وبقيت موضوعياً.', 'Trotz der Provokation habe ich mich zurückgehalten und bin sachlich geblieben.'],
+  ['أدى سوء الفهم إلى تصعيد كان يمكن تجنبه.', 'Das Missverständnis führte zu einer Eskalation, die sich hätte vermeiden lassen.'],
+  ['غيّرنا وجهة النظر حتى نفهم موقف الطرف الآخر.', 'Wir haben die Perspektive gewechselt, um die Position der anderen Seite besser zu verstehen.']
 ], [
-  ['Ich leide an ___', ['Stress', 'Meditation', 'Therapie'], 'Stress', 'التوتر.'],
-  ['Die ___ hilft.', ['Meditation', 'Angst', 'Depression'], 'Meditation', 'التأمل.'],
-  ['« Angst » bedeutet:', ['قلق', 'توتر', 'اكتئاب'], 'قلق', 'القلق.'],
-  ['« Gleichgewicht » bedeutet:', ['توازن', 'رفاهية', 'علاج'], 'توازن', 'التوازن.']
-]),
-
-L(76, 'Literatur', [
+  ['Welche Formulierung beschreibt eine Einigung, bei der beide Seiten teilweise nachgeben?', ['einen Kompromiss schließen', 'eine Grenze setzen', 'einen Vorwurf erheben'], 'einen Kompromiss schließen', 'Einen Kompromiss schließen bedeutet, eine für beide Seiten tragbare Lösung zu vereinbaren.'],
+  ['Was hilft dabei, eine angespannte Diskussion zu beruhigen?', ['sachlich bleiben', 'die Eskalation fördern', 'persönliche Vorwürfe sammeln'], 'sachlich bleiben', 'Sachlich zu bleiben heißt, sich auf überprüfbare Argumente statt persönliche Angriffe zu konzentrieren.'],
+  ['«Das Missverständnis führte zu einer Eskalation» bedeutet:', ['سوء الفهم أدى إلى تصعيد', 'تم حل الخلاف فوراً', 'لم يحدث أي نقاش'], 'سوء الفهم أدى إلى تصعيد', 'Missverständnis هو سوء فهم، وEskalation تعني تصعيداً.'],
+  ['Welche Handlung zeigt Perspektivwechsel?', ['Die Lage aus Sicht der anderen Person betrachten.', 'Nur die eigene Meinung wiederholen.', 'Das Gespräch sofort abbrechen.'], 'Die Lage aus Sicht der anderen Person betrachten.', 'Die Perspektive wechseln يعني محاولة فهم الموقف من وجهة نظر أخرى.']
+]),L(76, 'Literatur', [
   ['Roman', 'رواية'], ['Lyrik', 'شعر'], ['Autor', 'مؤلف'], ['Handlung', 'حبكة'],
   ['Figur', 'شخصية'], ['Fiktion', 'خيال'], ['Sachbuch', 'غير خيالي'], ['Biografie', 'سيرة'],
   ['Autobiografie', 'سيرة ذاتية'], ['Bestseller', 'الأكثر مبيعاً']
@@ -1291,22 +1288,19 @@ L(80, 'Erbe und Traditionen', [
 /* ===== الدروس 81 - 90 ===== */
 window.LESSONS_B2.push(
 
-L(81, 'Hochschulstudium', [
-  ['Universität', 'جامعة'], ['Fakultät', 'كلية'], ['Bachelor', 'بكالوريوس'], ['Master', 'ماجستير'],
-  ['Doktor', 'دكتوراه'], ['Stipendium', 'منحة'], ['Studiengebühren', 'رسوم دراسية'], ['Campus', 'حرم جامعي']
+L(81, 'Forschungsprojekte und wissenschaftliche Zusammenarbeit', [
+  ['der Forschungsantrag', 'طلب تمويل بحثي'], ['die Datenerhebung', 'جمع البيانات'], ['die Stichprobe', 'عينة الدراسة'], ['die Auswertung', 'تحليل النتائج'], ['die Hypothese', 'فرضية'], ['die Fachzeitschrift', 'مجلة متخصصة'], ['die Begutachtung', 'مراجعة علمية'], ['die Kooperation', 'تعاون']
 ], [
-  ['أدرس في الجامعة.', 'Ich studiere an der Universität.'],
-  ['حصلت على منحة.', 'Ich habe ein Stipendium bekommen.'],
-  ['الرسوم مرتفعة.', 'Die Studiengebühren sind hoch.'],
-  ['الجامعة كبيرة.', 'Die Universität ist groß.']
+  ['قدّم الفريق طلباً للحصول على تمويل للمشروع.', 'Das Team reichte einen Forschungsantrag für das Projekt ein.'],
+  ['جُمعت البيانات وفق منهجية موحدة.', 'Die Daten wurden nach einer einheitlichen Methodik erhoben.'],
+  ['كانت عينة الدراسة أصغر مما خُطط له.', 'Die Stichprobe fiel kleiner aus als ursprünglich geplant.'],
+  ['نُشرت النتائج بعد مراجعتها في مجلة متخصصة.', 'Die Ergebnisse wurden nach der Begutachtung in einer Fachzeitschrift veröffentlicht.']
 ], [
-  ['Ich studiere an der ___', ['Universität', 'Stipendium', 'Fakultät'], 'Universität', 'الجامعة.'],
-  ['Für mein Studium erhielt ich ein ___, das meine Kosten teilweise deckt.', ['Stipendium', 'Semester', 'Campus'], 'Stipendium', 'المنحة الدراسية قد تساعد في تغطية تكاليف الدراسة.'],
-  ['« Bachelor » bedeutet:', ['بكالوريوس', 'ماجستير', 'دكتوراه'], 'بكالوريوس', 'البكالوريوس.'],
-  ['Welche Kosten zahlt man direkt an die Hochschule?', ['Studiengebühren', 'Stipendium', 'Wohnheim'], 'Studiengebühren', 'Studiengebühren هي الرسوم التي تُدفع للمؤسسة التعليمية.']
-]),
-
-L(82, 'Weiterbildung', [
+  ['Was wird in einem Forschungsantrag normalerweise begründet?', ['Fragestellung, Methode und benötigte Mittel', 'Die private Meinung aller Leser', 'Die endgültigen Ergebnisse vor Beginn der Studie'], 'Fragestellung, Methode und benötigte Mittel', 'Ein Forschungsantrag erläutert, was untersucht werden soll, wie die Untersuchung erfolgt und welche Ressourcen nötig sind.'],
+  ['Was bezeichnet «Stichprobe»?', ['Eine ausgewählte Teilgruppe für eine Untersuchung', 'Die abschließende Veröffentlichung', 'Die finanzielle Förderung'], 'Eine ausgewählte Teilgruppe für eine Untersuchung', 'Eine Stichprobe ist eine ausgewählte Gruppe, anhand derer Daten erhoben werden.'],
+  ['«Die Daten wurden erhoben» bedeutet:', ['تم جمع البيانات', 'تم حذف النتائج', 'تم رفض الفرضية'], 'تم جمع البيانات', 'Daten erheben bedeutet, Informationen systematisch zu sammeln.'],
+  ['Welche Reihenfolge ist in einem Forschungsprojekt plausibel?', ['Hypothese formulieren, Daten erheben, Ergebnisse auswerten', 'Ergebnisse veröffentlichen, dann die Fragestellung suchen', 'Stichprobe auswerten, bevor Daten vorliegen'], 'Hypothese formulieren, Daten erheben, Ergebnisse auswerten', 'Die Hypothese leitet die Untersuchung; anschließend werden Daten gesammelt und ausgewertet.']
+]),L(82, 'Weiterbildung', [
   ['Weiterbildung', 'تدريب'], ['Praktikum', 'تدريب'], ['Workshop', 'ورشة'], ['Seminar', 'ندوة'],
   ['Diplom', 'شهادة'], ['Zertifizierung', 'اعتماد'], ['Kompetenz', 'كفاءة'], ['Lernen', 'تعلّم']
 ], [
