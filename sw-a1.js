@@ -1,5 +1,4 @@
-/* LUGHAT GLOBAL — Kiswahili A1 learner runtime course. Generated from reviewed draft batches. */
-
+/* LUGHAT GLOBAL — generated Kiswahili A1 learner runtime from the ten validated draft batches. */
 window.LESSONS_A1 = [];
 
 /* sw-a1-draft-001-010.js */
@@ -10,7 +9,7 @@ window.LESSONS_A1 = [];
 /* LUGHAT GLOBAL — Kiswahili A1
    Foundation draft 001–010. Arabic support language.
    Not connected to the learner catalogue until the complete A1–C1 release gates pass. */
-window.LESSONS_A1 = window.LESSONS_A1 || [];
+window.LESSONS_A1 = [];
 
 const L = (n, t, w, s, c) => ({
   id: 'sw-a1-' + String(n).padStart(3, '0'),
@@ -21,7 +20,7 @@ window.LESSONS_A1.push(
 L(1, 'Salamu na adabu — التحيات والعبارات المهذبة', [
   ['habari','مرحباً / ما الأخبار؟'], ['hujambo','كيف حالك؟ (مفرد)'], ['sijambo','أنا بخير'], ['asante','شكراً'], ['karibu','أهلاً وسهلاً / تفضل'], ['tafadhali','من فضلك'], ['kwaheri','إلى اللقاء'], ['samahani','عذراً / المعذرة']
 ], [
-  ['مرحباً، كيف حالك؟','Habari, hujambo?'], ['أنا بخير، شكراً.','Sijambo, asante.'], ['أهلاً بك في صفّنا.','Karibu kwenye darasa letu.'], ['عذراً، هل يمكنك مساعدتي؟','Samahani, unaweza kunisaidia?']
+  ['مرحباً، كيف حالك؟','Habari, hujambo?'], ['أنا بخير، شكراً.','Sijambo, asante.'], ['أهلاً بك في دارنا.','Karibu nyumbani kwetu.'], ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?']
 ], [
   ['ما الرد الشائع على «Hujambo»؟',['Sijambo','Kwaheri','Asante'],'Sijambo','Sijambo تعني أنني بخير، وهي إجابة شائعة على Hujambo.'],
   ['«Tafadhali» تعني…',['من فضلك','إلى اللقاء','صباح الخير'],'من فضلك','Tafadhali تُستخدم لجعل الطلب مهذباً.'],
@@ -31,7 +30,7 @@ L(1, 'Salamu na adabu — التحيات والعبارات المهذبة', [
 L(2, 'Kujitambulisha — التعارف وتقديم النفس', [
   ['jina','اسم'], ['naitwa','اسمي / أُدعى'], ['mimi','أنا'], ['wewe','أنت'], ['yeye','هو / هي'], ['ninatoka','أنا من'], ['ninaishi','أنا أسكن'], ['nchi','بلد']
 ], [
-  ['اسمي أمينة.','Naitwa Amina.'], ['أنا من السودان.','Mimi ninatoka Sudan.'], ['أسكن بالقرب من البحر.','Mimi ninaishi karibu na bahari.'], ['ما اسمك؟','Jina lako nani?']
+  ['اسمي أمينة.','Naitwa Amina.'], ['أنا من السودان.','Mimi ninatoka Sudan.'], ['أسكن في دبي.','Ninaishi Dubai.'], ['ما اسمك؟','Jina lako nani?']
 ], [
   ['«Naitwa Amina» تعني…',['اسمي أمينة','أنا من أمينة','أين أمينة؟'],'اسمي أمينة','Naitwa يتبعها الاسم، ومعناها أُدعى.'],
   ['كيف تقول «أنا من السودان»؟',['Mimi ninatoka Sudan','Mimi nina maji','Wewe unatoka Sudan'],'Mimi ninatoka Sudan','Ninatoka تعني أنا قادم من أو أنا من.'],
@@ -51,7 +50,7 @@ L(3, 'Viwakilishi na sentensi rahisi — الضمائر والجمل البسي�
 L(4, 'Namba na umri — الأرقام والعمر', [
   ['sifuri','صفر'], ['moja','واحد'], ['mbili','اثنان'], ['tatu','ثلاثة'], ['nne','أربعة'], ['tano','خمسة'], ['kumi','عشرة'], ['umri','العمر']
 ], [
-  ['لدي أربعة أقلام.','Nina kalamu nne.'], ['عمري عشرون سنة.','Nina miaka ishirini.'], ['أريد ثلاثة أقلام.','Ninataka kalamu tatu.'], ['رقم هاتفي يبدأ بواحد.','Nambari yangu ya simu inaanza na moja.']
+  ['لدي كتابان.','Nina vitabu viwili.'], ['عمري عشرون سنة.','Nina miaka ishirini.'], ['أريد ثلاثة أقلام.','Ninataka kalamu tatu.'], ['رقم هاتفي يبدأ بواحد.','Nambari yangu ya simu inaanza na moja.']
 ], [
   ['«Tano» تعني…',['خمسة','أربعة','عشرة'],'خمسة','Tano هو العدد خمسة.'],
   ['«Kumi» تعني…',['عشرة','اثنان','صفر'],'عشرة','Kumi هو العدد عشرة.'],
@@ -71,7 +70,7 @@ L(5, 'Familia na watu — الأسرة والأشخاص', [
 L(6, 'Nyumba na vitu — المنزل والأشياء', [
   ['nyumba','منزل'], ['chumba','غرفة'], ['mlango','باب'], ['dirisha','نافذة'], ['meza','طاولة'], ['kiti','كرسي'], ['kitabu','كتاب'], ['vitabu','كتب']
 ], [
-  ['الكرسي قرب النافذة.','Kiti kiko karibu na dirisha.'], ['الغرفة كبيرة.','Chumba ni kikubwa.'], ['ضع الكوب على الطاولة من فضلك.','Weka kikombe mezani tafadhali.'], ['الستارة بيضاء.','Pazia ni jeupe.']
+  ['الكتاب على الطاولة.','Kitabu kiko juu ya meza.'], ['الغرفة كبيرة.','Chumba ni kikubwa.'], ['افتح الباب من فضلك.','Fungua mlango tafadhali.'], ['النافذة مفتوحة.','Dirisha liko wazi.']
 ], [
   ['«Nyumba» تعني…',['منزل','نافذة','كرسي'],'منزل','Nyumba هي كلمة المنزل أو البيت.'],
   ['ما جمع «kitabu»؟',['vitabu','watoto','viti'],'vitabu','في فئة KI/VI تتحول بادئة KI إلى VI في الجمع: kitabu/vitabu.'],
@@ -88,7 +87,7 @@ L(7, 'Chakula na vinywaji — الطعام والمشروبات', [
   ['«Wali» هو…',['أرز مطبوخ','خبز','لحم'],'أرز مطبوخ','Wali هو الأرز المطبوخ، ويُعد طعاماً أساسياً في مناطق كثيرة.'],
   ['كيف تقول «أنا أحب الشاي»؟',['Ninapenda chai','Ninakunywa nyumba','Ninatoka chai'],'Ninapenda chai','Ninapenda تعني أنا أحب، وchai تعني الشاي.']
 ]),
-L(8, 'Kutoa maelekezo ya njia — إعطاء إرشادات الطريق', [
+L(8, 'Mahali na maelekezo — الأماكن والاتجاهات', [
   ['wapi','أين'], ['hapa','هنا'], ['pale','هناك'], ['karibu na','بالقرب من'], ['mbali na','بعيد عن'], ['shule','مدرسة'], ['hospitali','مستشفى'], ['soko','سوق']
 ], [
   ['أين المدرسة؟','Shule iko wapi?'], ['المستشفى قريب من السوق.','Hospitali iko karibu na soko.'], ['أنا هنا.','Mimi niko hapa.'], ['المنزل بعيد عن المحطة.','Nyumba iko mbali na kituo.']
@@ -101,7 +100,7 @@ L(8, 'Kutoa maelekezo ya njia — إعطاء إرشادات الطريق', [
 L(9, 'Wakati na siku — الوقت وأيام الأسبوع', [
   ['leo','اليوم'], ['kesho','غداً'], ['jana','أمس'], ['sasa','الآن'], ['asubuhi','الصباح'], ['jioni','المساء'], ['Jumatatu','الاثنين'], ['Jumapili','الأحد']
 ], [
-  ['سأطبخ الطعام غداً.','Nitapika chakula kesho.'], ['أنا أعمل اليوم.','Ninafanya kazi leo.'], ['نلتقي في المساء.','Tunakutana jioni.'], ['نزور جدتنا يوم السبت.','Tunamtembelea bibi Jumamosi.']
+  ['سأدرس غداً.','Nitasoma kesho.'], ['أنا أعمل اليوم.','Ninafanya kazi leo.'], ['نلتقي في المساء.','Tunakutana jioni.'], ['الأحد يوم راحة.','Jumapili ni siku ya mapumziko.']
 ], [
   ['«Kesho» تعني…',['غداً','أمس','اليوم'],'غداً','Kesho تعني اليوم التالي، أي غداً.'],
   ['«Jana» تعني…',['أمس','الآن','الأسبوع القادم'],'أمس','Jana تشير إلى اليوم السابق.'],
@@ -111,7 +110,7 @@ L(9, 'Wakati na siku — الوقت وأيام الأسبوع', [
 L(10, 'Shughuli za kila siku — الأنشطة اليومية', [
   ['kuamka','الاستيقاظ'], ['kuenda','الذهاب'], ['kula','الأكل'], ['kunywa','الشرب'], ['kusoma','الدراسة / القراءة'], ['kufanya kazi','العمل'], ['kulala','النوم'], ['kila siku','كل يوم']
 ], [
-  ['أستحم قبل الإفطار.','Ninaoga kabla ya kifungua kinywa.'], ['أذهب إلى العمل.','Ninaenda kazini.'], ['أدرس السواحلية كل يوم.','Ninasoma Kiswahili kila siku.'], ['أنام في الليل.','Ninalala usiku.']
+  ['أستيقظ في الصباح.','Ninaamka asubuhi.'], ['أذهب إلى العمل.','Ninaenda kazini.'], ['أدرس السواحلية كل يوم.','Ninasoma Kiswahili kila siku.'], ['أنام في الليل.','Ninalala usiku.']
 ], [
   ['«Kulala» تعني…',['النوم','الأكل','الذهاب'],'النوم','Kulala هو المصدر الذي يعني النوم.'],
   ['«Kila siku» تعني…',['كل يوم','كل أسبوع','كل شهر'],'كل يوم','Kila siku تعني يومياً أو كل يوم.'],
@@ -131,10 +130,10 @@ L(10, 'Shughuli za kila siku — الأنشطة اليومية', [
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
-L(11,'Kupanga safari kwa usafiri wa umma — التخطيط للسفر بالمواصلات العامة',[
+L(11,'Usafiri na safari — المواصلات والسفر',[
 ['basi','حافلة'],['gari','سيارة'],['treni','قطار'],['ndege','طائرة'],['kituo','محطة'],['tiketi','تذكرة'],['safari','رحلة'],['kuondoka','المغادرة']
 ],[
-['أذهب إلى السوق بالحافلة.','Ninaenda sokoni kwa basi.'],['متى تصل الحافلة؟','Basi linafika saa ngapi?'],['أريد تذكرة واحدة.','Ninataka tiketi moja.'],['تغادر الطائرة اليوم.','Ndege inaondoka leo.']
+['أذهب إلى السوق بالحافلة.','Ninaenda sokoni kwa basi.'],['أين محطة القطار؟','Kituo cha treni kiko wapi?'],['أريد تذكرة واحدة.','Ninataka tiketi moja.'],['تغادر الطائرة اليوم.','Ndege inaondoka leo.']
 ],[
 ['«Basi» تعني…',['حافلة','قطار','سيارة'],'حافلة','Basi هي الحافلة.'],
 ['«Tiketi» تعني…',['تذكرة','محطة','رحلة'],'تذكرة','Tiketi هي تذكرة السفر أو الدخول.'],
@@ -144,9 +143,9 @@ L(11,'Kupanga safari kwa usafiri wa umma — التخطيط للسفر بالم�
 L(12,'Ununuzi na bei — التسوق والأسعار',[
 ['kununua','الشراء'],['kuuza','البيع'],['bei','سعر'],['pesa','مال'],['ghali','غالٍ'],['rahisi','رخيص / سهل بحسب السياق'],['duka','متجر'],['kiasi','كمية / مقدار']
 ],[
-['هل يمكنني الدفع بالهاتف؟','Naweza kulipa kwa simu?'],['هذا غالٍ جداً.','Hii ni ghali sana.'],['أريد شراء الفواكه من السوق.','Ninataka kununua matunda sokoni.'],['لدي مال قليل.','Nina pesa kidogo.']
+['كم سعر هذا؟','Hii ni bei gani?'],['هذا غالٍ جداً.','Hii ni ghali sana.'],['أريد شراء الخبز.','Ninataka kununua mkate.'],['لدي مال قليل.','Nina pesa kidogo.']
 ],[
-['Katika sentensi «Bei ya mkate ni shilingi elfu mbili», neno «bei» linamaanisha nini?',['سعر','مال','متجر'],'سعر','Bei ni kiasi cha fedha kinacholipwa kwa bidhaa.'],
+['«Bei» تعني…',['سعر','متجر','مال'],'سعر','Bei هي السعر أو الثمن.'],
 ['«Kununua» تعني…',['الشراء','البيع','الدفع'],'الشراء','Kununua هو فعل الشراء.'],
 ['«Ghali sana» تعني…',['غالٍ جداً','رخيص جداً','قريب جداً'],'غالٍ جداً','Ghali تعني غالٍ وsana تعني جداً.'],
 ['أي عبارة تسأل عن السعر؟',['Hii ni bei gani?','Unatoka wapi?','Unaenda lini?'],'Hii ni bei gani?','Bei gani تعني أي سعر أو كم الثمن.']
@@ -154,17 +153,17 @@ L(12,'Ununuzi na bei — التسوق والأسعار',[
 L(13,'Rangi na sifa — الألوان والصفات',[
 ['rangi','لون'],['nyekundu','أحمر'],['nyeupe','أبيض'],['nyeusi','أسود'],['kubwa','كبير'],['dogo','صغير'],['zuri','جميل (مؤنث/فئة توافقية)'],['safi','نظيف']
 ],[
-['السيارة حمراء.','Gari ni jekundu.'],['الكتاب أبيض.','Kitabu ni cheupe.'],['المنزل كبير.','Nyumba ni kubwa.'],['غرفة الجلوس فيها ثلاثة كراسٍ.','Sebule ina viti vitatu.']
+['السيارة حمراء.','Gari ni jekundu.'],['الكتاب أبيض.','Kitabu ni cheupe.'],['المنزل كبير.','Nyumba ni kubwa.'],['الغرفة نظيفة.','Chumba ni safi.']
 ],[
 ['«Rangi» تعني…',['لون','حجم','سعر'],'لون','Rangi تعني اللون.'],
 ['ما معنى «nyeupe»؟',['أبيض','أسود','أحمر'],'أبيض','Nyeupe صفة اللون الأبيض، ويتغير شكل الصفة أحياناً حسب فئة الاسم.'],
 ['أي جملة تعني «المنزل كبير»؟',['Nyumba ni kubwa','Nyumba ni dogo','Gari ni jekundu'],'Nyumba ni kubwa','Kubwa تعني كبير، وتستخدم مع nyumba في هذا المثال.'],
 ['«Safi» تعني…',['نظيف','غالٍ','بعيد'],'نظيف','Safi تعني نظيف أو مرتب بحسب السياق.']
 ]),
-L(14,'Mabadiliko ya hali ya hewa — تغيرات الطقس',[
+L(14,'Hali ya hewa — الطقس',[
 ['hali ya hewa','الطقس'],['jua','شمس'],['mvua','مطر'],['upepo','رياح'],['baridi','برد'],['joto','حرارة'],['mawingu','غيوم'],['kunyesha','أن تمطر']
 ],[
-['الطقس حار اليوم.','Hali ya hewa ni ya joto leo.'],['الرياح تهب بقوة.','Upepo unavuma kwa nguvu.'],['الشمس مشرقة.','Jua linawaka.'],['الجو بارد في الصباح.','Hali ya hewa ni baridi asubuhi.']
+['الطقس حار اليوم.','Hali ya hewa ni ya joto leo.'],['تمطر الآن.','Mvua inanyesha sasa.'],['الشمس مشرقة.','Jua linawaka.'],['الجو بارد في الصباح.','Hali ya hewa ni baridi asubuhi.']
 ],[
 ['«Mvua» تعني…',['مطر','شمس','رياح'],'مطر','Mvua هي المطر.'],
 ['«Baridi» تعني…',['بارد','حار','مشرق'],'بارد','Baridi تعني بارد أو البرودة.'],
@@ -286,7 +285,7 @@ L(24,'Mwili na afya — الجسم والصحة',[
 L(25,'Nguo na vitu binafsi — الملابس والأغراض الشخصية',[
 ['nguo','ملابس'],['shati','قميص'],['suruali','بنطال'],['kiatu','حذاء'],['kofia','قبعة'],['mfuko','حقيبة'],['saa ya mkononi','ساعة يد'],['kuvaa','ارتداء']
 ],[
-['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['أرتدي حذاءً أسود.','Ninavaa kiatu cheusi.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
+['أرتدي قميصاً أبيض.','Ninavaa shati jeupe.'],['قميصي أبيض.','Shati langu ni jeupe.'],['أين حقيبتي؟','Mfuko wangu uko wapi?'],['هذه قبعتك.','Hii ni kofia yako.']
 ],[
 ['«Nguo» تعني…',['ملابس','طعام','أثاث'],'ملابس','Nguo كلمة عامة للملابس أو الثياب.'],
 ['«Kuvaa» تعني…',['ارتداء','شراء','غسل'],'ارتداء','Kuvaa هو فعل ارتداء الملابس أو الأشياء.'],
@@ -326,7 +325,7 @@ L(28,'Mapendeleo na hisia — التفضيلات والمشاعر',[
 L(29,'Jana na kesho — الحديث البسيط عن الماضي والمستقبل',[
 ['jana','أمس'],['kesho','غداً'],['juzi','أول أمس'],['wiki iliyopita','الأسبوع الماضي'],['wiki ijayo','الأسبوع القادم'],['nilisoma','درست / قرأت'],['nitasoma','سأدرس / سأقرأ'],['nilikwenda','ذهبت']
 ],[
-['درست أمس.','Nilisoma jana.'],['سأدرس غداً.','Nitasoma kesho.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
+['درست أمس.','Nilisoma jana.'],['سأذهب إلى السوق غداً.','Nitaenda sokoni kesho.'],['ذهبت إلى السوق.','Nilikwenda sokoni.'],['سنذهب الأسبوع القادم.','Tutaenda wiki ijayo.']
 ],[
 ['في «nilisoma»، السابقة «-li-» تدل على…',['الماضي','المستقبل','النفي'],'الماضي','-li- علامة زمن الماضي في هذا المثال.'],
 ['في «nitasoma»، السابقة «-ta-» تدل على…',['المستقبل','الماضي','الأمر'],'المستقبل','-ta- علامة زمن المستقبل في هذا المثال.'],
@@ -336,7 +335,7 @@ L(29,'Jana na kesho — الحديث البسيط عن الماضي والمست
 L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 ['mazungumzo','محادثة'],['marudio','مراجعة'],['kuelewa','الفهم'],['kuuliza','السؤال'],['kujibu','الإجابة'],['kuanza','البدء'],['kumaliza','الإنهاء'],['mazoezi','تمارين']
 ],[
-['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أتحدث السواحلية كل يوم.','Ninazungumza Kiswahili kila siku.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
+['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أتحدث السواحلية في المنزل.','Ninazungumza Kiswahili nyumbani.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
 ],[
 ['«Mazungumzo» تعني…',['محادثة','مفردات','ساعة'],'محادثة','Mazungumzo تعني محادثة أو حديثاً.'],
 ['«Kujibu» تعني…',['الإجابة','السؤال','الاستماع'],'الإجابة','Kujibu هو فعل الإجابة أو الرد.'],
@@ -355,17 +354,17 @@ L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 window.LESSONS_A1 = window.LESSONS_A1 || [];
 const L = (n,t,w,s,c) => ({id:'sw-a1-'+String(n).padStart(3,'0'),t,w,s,c});
 window.LESSONS_A1.push(
-L(31,'Hali ya hewa — الطقس',[
+L(31,'Mabadiliko ya hali ya hewa — تغيرات الطقس',[
 ['hali ya hewa','حالة الطقس'],['mvua','مطر'],['jua','شمس'],['upepo','رياح'],['mawingu','غيوم'],['baridi','برد'],['joto','حرارة'],['kunyesha','يهطل / تمطر']
 ],[
-['اليوم الجو حار.','Leo kuna joto.'],['المطر يهطل الآن.','Mvua inanyesha sasa.'],['الغيوم تغطي السماء.','Mawingu yanafunika anga.'],['الرياح قوية.','Upepo una nguvu.']
+['اليوم الجو حار.','Leo kuna joto.'],['السماء مليئة بالغيوم.','Mawingu yamejaa angani.'],['الطقس حار.','Hali ya hewa ni ya joto.'],['الرياح قوية.','Upepo una nguvu.']
 ],[
 ['«Mvua» تعني…',['مطر','شمس','رياح'],'مطر','Mvua تعني المطر.'],
 ['«Baridi» تعني…',['برد','حرارة','غيوم'],'برد','Baridi تعني البرد أو البرودة.'],
 ['«Mawingu» تعني…',['غيوم','أمطار','شمس'],'غيوم','Mawingu جمع wingu، أي الغيوم.'],
 ['كيف تقول «الجو حار»؟',['Kuna joto','Kuna baridi','Kuna mvua'],'Kuna joto','Joto تعني الحرارة، والتعبير kuna joto شائع لوصف الجو الحار.']
 ]),
-L(32,'Usafiri na safari — المواصلات والسفر',[
+L(32,'Kupanga safari kwa usafiri wa umma — التخطيط للسفر بالمواصلات العامة',[
 ['usafiri','مواصلات / نقل'],['basi','حافلة'],['gari','سيارة'],['treni','قطار'],['ndege','طائرة'],['kituo','محطة'],['tiketi','تذكرة'],['kusafiri','السفر']
 ],[
 ['أذهب بالحافلة.','Ninasafiri kwa basi.'],['المحطة قريبة.','Kituo kiko karibu.'],['لدي تذكرة.','Nina tiketi.'],['الطائرة تصل اليوم.','Ndege inawasili leo.']
@@ -375,7 +374,7 @@ L(32,'Usafiri na safari — المواصلات والسفر',[
 ['«Kusafiri» تعني…',['السفر','الطبخ','الدراسة'],'السفر','Kusafiri هو فعل السفر.'],
 ['«Kituo» تعني…',['محطة','شارع','منزل'],'محطة','Kituo تعني محطة أو مركزاً بحسب السياق.']
 ]),
-L(33,'Mahali na maelekezo — الأماكن والاتجاهات',[
+L(33,'Kutoa maelekezo ya njia — إعطاء إرشادات الطريق',[
 ['kushoto','يسار'],['kulia','يمين'],['mbele','أمام'],['nyuma','خلف'],['karibu','قريب'],['mbali','بعيد'],['barabara','طريق'],['kona','زاوية']
 ],[
 ['المتجر على اليمين.','Duka liko upande wa kulia.'],['المدرسة قريبة.','Shule iko karibu.'],['امشِ إلى الأمام.','Tembea mbele.'],['المنزل بعيد.','Nyumba iko mbali.']
@@ -388,7 +387,7 @@ L(33,'Mahali na maelekezo — الأماكن والاتجاهات',[
 L(34,'Duka na manunuzi — المتجر والتسوق',[
 ['duka','متجر'],['bei','سعر'],['pesa','مال'],['kununua','الشراء'],['kuuza','البيع'],['ghali','غالي'],['nafuu','رخيص / مناسب السعر'],['chenji','باقي النقود']
 ],[
-['كم سعر هذا؟','Hii ni bei gani?'],['أريد شراء الخبز.','Ninataka kununua mkate.'],['هذا غالٍ.','Hii ni ghali.'],['أعطني الباقي من فضلك.','Nipe chenji tafadhali.']
+['هل يمكنني الدفع بالهاتف؟','Naweza kulipa kwa simu?'],['أريد شراء الفاكهة.','Ninataka kununua matunda.'],['هذا غالٍ.','Hii ni ghali.'],['أعطني الباقي من فضلك.','Nipe chenji tafadhali.']
 ],[
 ['«Bei» تعني…',['سعر','مال','متجر'],'سعر','Bei تعني السعر أو الثمن.'],
 ['«Kununua» تعني…',['الشراء','البيع','الدفع'],'الشراء','Kununua هو فعل الشراء.'],
@@ -490,7 +489,7 @@ L(42,'Mimea na mazingira — النباتات والبيئة',[
 L(43,'Nyumba na vyumba — المنزل والغرف',[
 ['nyumba','منزل'],['chumba','غرفة'],['sebule','غرفة جلوس'],['jikoni','مطبخ / في المطبخ'],['bafuni','في الحمام'],['mlango','باب'],['dirisha','نافذة'],['paa','سقف']
 ],[
-['منزلي كبير.','Nyumba yangu ni kubwa.'],['الغرفة نظيفة.','Chumba ni safi.'],['افتح الباب.','Fungua mlango.'],['النافذة مفتوحة.','Dirisha liko wazi.']
+['منزلي كبير.','Nyumba yangu ni kubwa.'],['المطبخ نظيف.','Jikoni ni safi.'],['افتح الباب.','Fungua mlango.'],['الباب مفتوح.','Mlango uko wazi.']
 ],[
 ['«Nyumba» تعني…',['منزل','غرفة','نافذة'],'منزل','Nyumba تعني بيتاً أو منزلاً.'],
 ['«Mlango» تعني…',['باب','سقف','سرير'],'باب','Mlango هو الباب.'],
@@ -500,7 +499,7 @@ L(43,'Nyumba na vyumba — المنزل والغرف',[
 L(44,'Samani na vifaa — الأثاث والأدوات',[
 ['meza','طاولة'],['kiti','كرسي'],['kitanda','سرير'],['kabati','خزانة'],['taa','مصباح'],['ufunguo','مفتاح'],['saa','ساعة'],['kioo','مرآة / زجاج']
 ],[
-['الكتاب على الطاولة.','Kitabu kiko juu ya meza.'],['اجلس على الكرسي.','Kaa kwenye kiti.'],['المفتاح في الخزانة.','Ufunguo uko kabatini.'],['المصباح جديد.','Taa ni mpya.']
+['القلم على الطاولة.','Kalamu iko juu ya meza.'],['اجلس على الكرسي.','Kaa kwenye kiti.'],['المفتاح في الخزانة.','Ufunguo uko kabatini.'],['المصباح جديد.','Taa ni mpya.']
 ],[
 ['«Meza» تعني…',['طاولة','كرسي','سرير'],'طاولة','Meza تعني طاولة.'],
 ['«Kitanda» تعني…',['سرير','خزانة','مصباح'],'سرير','Kitanda تعني سريراً.'],
@@ -530,7 +529,7 @@ L(46,'Mwili na mavazi — الجسم والملابس في الاستخدام',[
 L(47,'Shughuli za burudani — أنشطة وقت الفراغ',[
 ['mchezo','لعبة / مباراة'],['muziki','موسيقى'],['kusoma','القراءة'],['kuimba','الغناء'],['kucheza','اللعب / الرقص'],['kutembea','المشي'],['kuogelea','السباحة'],['kupumzika','الراحة']
 ],[
-['أحب الموسيقى.','Ninapenda muziki.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['نلعب كرة القدم بعد المدرسة.','Tunacheza mpira baada ya shule.'],['أريد أن أرتاح.','Nataka kupumzika.']
+['أحب قراءة الكتب.','Ninapenda kusoma vitabu.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['الأطفال يدرسون في الفصل.','Watoto wanasoma darasani.'],['أريد أن أرتاح.','Nataka kupumzika.']
 ],[
 ['«Kuimba» تعني…',['الغناء','القراءة','المشي'],'الغناء','Kuimba هو فعل الغناء.'],
 ['«Kutembea» تعني…',['المشي','السباحة','النوم'],'المشي','Kutembea تعني المشي أو التنزه.'],
@@ -582,7 +581,7 @@ window.LESSONS_A1.push(
 L(51,'Nambari na kiasi — الأرقام والكميات',[
 ['moja','واحد'],['mbili','اثنان'],['tatu','ثلاثة'],['nne','أربعة'],['tano','خمسة'],['nyingi','كثير'],['chache','قليل'],['kiasi','كمية']
 ],[
-['لدي كتابان.','Nina vitabu viwili.'],['هناك ثلاثة كراسي.','Kuna viti vitatu.'],['أريد قليلاً من الماء.','Ninataka maji kidogo.'],['لدينا كتب كثيرة.','Tuna vitabu vingi.']
+['لدي دفتران.','Nina madaftari mawili.'],['هناك ثلاثة كراسي.','Kuna viti vitatu.'],['أريد قليلاً من الماء.','Ninataka maji kidogo.'],['لدينا كتب كثيرة.','Tuna vitabu vingi.']
 ],[
 ['«Tano» تعني…',['خمسة','ثلاثة','اثنان'],'خمسة','Tano هو العدد خمسة.'],
 ['«Chache» تعني…',['قليل','كثير','كبير'],'قليل','Chache تدل على عدد قليل.'],
@@ -592,7 +591,7 @@ L(51,'Nambari na kiasi — الأرقام والكميات',[
 L(52,'Siku na miezi — أيام الأسبوع والشهور',[
 ['Jumatatu','الاثنين'],['Jumanne','الثلاثاء'],['Jumatano','الأربعاء'],['Alhamisi','الخميس'],['Ijumaa','الجمعة'],['Jumamosi','السبت'],['Jumapili','الأحد'],['mwezi','شهر / قمر']
 ],[
-['اليوم يوم الاثنين.','Leo ni Jumatatu.'],['غداً يوم الجمعة.','Kesho ni Ijumaa.'],['الأحد يوم راحة.','Jumapili ni siku ya mapumziko.'],['هذا الشهر طويل.','Mwezi huu ni mrefu.']
+['اليوم يوم الاثنين.','Leo ni Jumatatu.'],['غداً يوم الجمعة.','Kesho ni Ijumaa.'],['السبت يوم راحة.','Jumamosi ni siku ya mapumziko.'],['هذا الشهر طويل.','Mwezi huu ni mrefu.']
 ],[
 ['«Jumatano» تعني…',['الأربعاء','الاثنين','السبت'],'الأربعاء','Jumatano هو يوم الأربعاء.'],
 ['«Ijumaa» تعني…',['الجمعة','الخميس','الأحد'],'الجمعة','Ijumaa هو يوم الجمعة.'],
@@ -672,7 +671,7 @@ L(59,'Maelezo ya vitu — وصف الأشياء',[
 L(60,'Mazungumzo na marudio — محادثة ومراجعة',[
 ['jina','اسم'],['umri','عمر'],['mahali pa kazi','مكان العمل'],['lugha','لغة'],['nchi','بلد'],['kuishi','العيش'],['kutoka','من / الخروج'],['kupenda','الحب / التفضيل']
 ],[
-['ما اسمك؟','Jina lako ni nani?'],['أنا من السودان.','Mimi natoka Sudan.'],['أعيش في دبي.','Ninaishi Dubai.'],['أتحدث العربية وأتعلم السواحلية.','Ninazungumza Kiarabu na ninajifunza Kiswahili.']
+['ما اسمك؟','Jina lako ni nani?'],['أنا من السودان.','Mimi natoka Sudan.'],['أعيش في وسط المدينة.','Ninaishi katikati ya jiji.'],['أتحدث العربية وأتعلم السواحلية.','Ninazungumza Kiarabu na ninajifunza Kiswahili.']
 ],[
 ['«Lugha» تعني…',['لغة','بلد','اسم'],'لغة','Lugha تعني لغة.'],
 ['«Nchi» تعني…',['بلد','مدينة','أسرة'],'بلد','Nchi تعني دولة أو بلداً.'],
@@ -724,7 +723,7 @@ L(63,'Mgahawani — في المطعم والمقهى',[
 L(64,'Mialiko na wageni — الدعوات والضيوف',[
 ['alika','ادعُ'],['mwaliko','دعوة'],['mgeni','ضيف'],['karibisha','رحّب'],['tembelea','زُر'],['karibu nyumbani','أهلاً في البيت'],['tafadhali ingia','تفضل بالدخول'],['furaha','فرح']
 ],[
-['أدعوك إلى منزلي.','Ninakualika nyumbani kwangu.'],['أهلاً بك في بيتنا.','Karibu nyumbani kwetu.'],['الضيف هنا.','Mgeni yuko hapa.'],['يسعدني أن أراك.','Ninafurahi kukuona.']
+['أدعوك إلى منزلي.','Ninakualika nyumbani kwangu.'],['من فضلك ابقَ معنا.','Tafadhali kaa nasi.'],['الضيف هنا.','Mgeni yuko hapa.'],['يسعدني أن أراك.','Ninafurahi kukuona.']
 ],[
 ['«Mgeni» تعني…',['ضيف','صديق فقط','جار'],'ضيف','Mgeni تعني ضيفاً أو زائراً.'],
 ['«Alika» تعني…',['ادعُ','غادر','انتظر'],'ادعُ','Alika فعل أمر بمعنى ادعُ.'],
@@ -764,7 +763,7 @@ L(67,'Darasani — في الفصل الدراسي',[
 L(68,'Usafiri wa umma — المواصلات العامة',[
 ['usafiri','مواصلات / نقل'],['treni','قطار'],['tiketi','تذكرة'],['ratiba','جدول'],['kituo','محطة'],['safari','رحلة'],['ondoka','غادر'],['chelewa','تأخر']
 ],[
-['أين محطة القطار؟','Kituo cha treni kiko wapi?'],['اشتريت تذكرة.','Nimenunua tiketi.'],['القطار يغادر الآن.','Treni inaondoka sasa.'],['الحافلة متأخرة.','Basi limechelewa.']
+['متى تغادر الحافلة؟','Basi linaondoka saa ngapi?'],['حجزت تذكرة الرحلة.','Nimehifadhi tiketi ya safari.'],['القطار يغادر الآن.','Treni inaondoka sasa.'],['الحافلة متأخرة.','Basi limechelewa.']
 ],[
 ['«Tiketi» تعني…',['تذكرة','محطة','رحلة'],'تذكرة','Tiketi تعني تذكرة سفر.'],
 ['«Ratiba» تعني…',['جدول','شارع','مقعد'],'جدول','Ratiba تعني جدولاً أو برنامج مواعيد.'],
@@ -809,7 +808,7 @@ L(71,'Sokoni: matunda na mboga — في السوق: الفواكه والخضر�
 ['أريد كيلوغراماً من الموز.','Nataka kilo moja ya ndizi.'],['كم سعر البرتقال؟','Bei ya machungwa ni ngapi?'],['الطماطم طازجة.','Nyanya ni safi.'],['أشتري الخضروات من السوق.','Ninanunua mboga sokoni.']
 ],[
 ['«Ndizi» تعني…',['موز','برتقال','بطاطس'],'موز','Ndizi تعني الموز.'],
-['Mteja akiuliza «Bei ya machungwa ni ngapi?», anataka kujua nini?',['سعر البرتقال','مكان السوق','عدد البرتقال'],'سعر البرتقال','Swali linaomba kujua gharama ya machungwa.'],
+['«Bei» تعني…',['سعر','سوق','فاكهة'],'سعر','Bei تعني السعر أو الثمن.'],
 ['«Viazi» تعني…',['بطاطس','طماطم','خضروات'],'بطاطس','Viazi تعني البطاطس.'],
 ['«Kilo» تعني…',['كيلوغرام','لتر','قطعة'],'كيلوغرام','Kilo اختصار شائع لكيلوغرام.']
 ]),
@@ -866,7 +865,7 @@ L(76,'Familia na mahusiano — العائلة والعلاقات',[
 L(77,'Mahali na majengo — الأماكن والمباني',[
 ['jengo','مبنى'],['ghorofa','طابق / مبنى سكني'],['ngazi','درج'],['lifti','مصعد'],['mlango','باب'],['ufunguo','مفتاح'],['paa','سقف'],['ukuta','جدار']
 ],[
-['المفتاح على الطاولة.','Ufunguo uko mezani.'],['المصعد هنا.','Lifti iko hapa.'],['افتح الباب من فضلك.','Fungua mlango tafadhali.'],['الغرفة في الطابق الثاني.','Chumba kiko ghorofa ya pili.']
+['المفتاح على الطاولة.','Ufunguo uko mezani.'],['المصعد هنا.','Lifti iko hapa.'],['افتح النافذة من فضلك.','Fungua dirisha tafadhali.'],['الغرفة في الطابق الثاني.','Chumba kiko ghorofa ya pili.']
 ],[
 ['«Ufunguo» تعني…',['مفتاح','باب','جدار'],'مفتاح','Ufunguo هو المفتاح.'],
 ['«Ngazi» تعني…',['درج','مصعد','سقف'],'درج','Ngazi تعني الدرج أو السلالم.'],
@@ -886,7 +885,7 @@ L(78,'Safari: maandalizi — الاستعداد للسفر',[
 L(79,'Hisia na maoni — المشاعر والآراء',[
 ['furahi','افرح'],['huzuni','حزن'],['hasira','غضب'],['ogopa','خف'],['penda','أحب'],['chukia','أكره'],['fikiri','فكّر'],['amini','اعتقد / آمن']
 ],[
-['أشعر بالسلام الداخلي اليوم.','Nina amani moyoni leo.'],['لا تخف.','Usiogope.'],['أحب هذا الكتاب.','Ninapenda kitabu hiki.'],['أعتقد أن هذا جيد.','Nafikiri hii ni nzuri.']
+['أنا سعيد لأنني استرحت.','Nina furaha kwa sababu nimepumzika.'],['لا تخف.','Usiogope.'],['أحب هذا الكتاب.','Ninapenda kitabu hiki.'],['أعتقد أن هذا جيد.','Nafikiri hii ni nzuri.']
 ],[
 ['«Huzuni» تعني…',['حزن','فرح','غضب'],'حزن','Huzuni تعني الحزن.'],
 ['«Ogopa» تعني…',['خف','افرح','أحب'],'خف','Ogopa فعل بمعنى خف أو اشعر بالخوف.'],
@@ -924,7 +923,7 @@ window.LESSONS_A1.push(
   L(82,'Kununua sokoni — الشراء في السوق',[
     ['bei','سعر'],['pesa','مال'],['kilo','كيلوغرام'],['nusu','نصف'],
     ['nunua','اشترِ'],['uza','بِع'],['ghali','غالٍ'],['nafuu','رخيص/مناسب السعر']
-  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["سعر الموز مناسب اليوم.","Bei ya ndizi ni nafuu leo."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
+  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["سعر الموز مناسب.","Bei ya ndizi ni nafuu."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
     ['ما معنى bei؟',['سعر','مال','كيلوغرام'],'سعر','bei تعني السعر.'],
     ['كيف نقول «نصف»؟',['nusu','kilo','ghali'],'nusu','nusu تعني نصف.'],
     ['ما عكس ghali في هذا الدرس؟',['nafuu','pesa','nunua'],'nafuu','nafuu تعني مناسب السعر أو رخيص.'],
@@ -942,7 +941,7 @@ window.LESSONS_A1.push(
   L(84,'Saa na miadi — الوقت والمواعيد',[
     ['saa','ساعة/وقت'],['dakika','دقيقة'],['nusu saa','نصف ساعة'],['mapema','مبكراً'],
     ['baadaye','لاحقاً'],['sasa','الآن'],['miadi','موعد'],['chelewa','تأخر']
-  ],[["سنلتقي لاحقاً.","Tutaonana baadaye."],["وصلت مبكراً.","Nimefika mapema."],["انتظر خمس دقائق.","Subiri dakika tano."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
+  ],[["لدي موعد غداً.","Nina miadi kesho."],["وصلت مبكراً.","Nimefika mapema."],["تستغرق الرحلة خمس دقائق.","Safari inachukua dakika tano."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
     ['ما معنى sasa؟',['الآن','لاحقاً','مبكراً'],'الآن','sasa تعني الآن.'],
     ['كيف نقول «دقيقة»؟',['dakika','saa','miadi'],'dakika','dakika تعني دقيقة.'],
     ['ما معنى baadaye؟',['لاحقاً','الآن','تأخر'],'لاحقاً','baadaye تعني لاحقاً.'],
@@ -951,7 +950,7 @@ window.LESSONS_A1.push(
   L(85,'Kazi za kila siku — العمل اليومي',[
     ['amka','استيقظ'],['oga','استحم'],['vaa','ارتدِ'],['anza','ابدأ'],
     ['maliza','أنه'],['pumzika','استرح'],['safiri','سافر'],['rudi','عُد']
-  ],[["أستيقظ صباحاً.","Ninaamka asubuhi."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أرتاح بعد العمل.","Ninapumzika baada ya kazi."]],[
+  ],[["أرتدي ملابسي قبل الخروج.","Ninavaa nguo kabla ya kutoka."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أستريح قليلاً بعد الغداء.","Ninapumzika kidogo baada ya chakula cha mchana."]],[
     ['ما معنى amka؟',['استيقظ','استرح','عُد'],'استيقظ','amka تعني استيقظ.'],
     ['كيف نقول «استرح»؟',['pumzika','maliza','anza'],'pumzika','pumzika تعني استرح.'],
     ['ما معنى rudi؟',['عُد','سافر','ارتدِ'],'عُد','rudi تعني عُد.'],
@@ -987,7 +986,7 @@ window.LESSONS_A1.push(
   L(89,'Shughuli za jamii — أنشطة المجتمع',[
     ['mkutano','اجتماع'],['sherehe','احتفال'],['muziki','موسيقى'],['wimbo','أغنية'],
     ['cheza','ارقص/العب'],['imba','غنِّ'],['karibu','أهلاً/مرحباً'],['pamoja','معاً']
-  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["يلتقي السكان في الملعب.","Wakazi wanakutana uwanjani."]],[
+  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["الأصدقاء يرقصون معاً.","Marafiki wanacheza pamoja."]],[
     ['ما معنى mkutano؟',['اجتماع','احتفال','أغنية'],'اجتماع','mkutano تعني اجتماع.'],
     ['كيف نقول «موسيقى»؟',['muziki','wimbo','cheza'],'muziki','muziki تعني موسيقى.'],
     ['ما معنى pamoja؟',['معاً','اليوم','أهلاً'],'معاً','pamoja تعني معاً.'],
@@ -1040,7 +1039,7 @@ window.LESSONS_A1.push(
     ['karatasi','ورقة'],['kalamu','قلم'],['andika','اكتب'],['soma','اقرأ']
   ],[
     ['أكتب رسالة إلكترونية.','Ninaandika barua pepe.'],['الحاسوب على المكتب.','Kompyuta iko ofisini.'],
-    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['حاسبي يعمل جيداً.','Kompyuta yangu inafanya kazi vizuri.']
+    ['اقرأ هذه الورقة.','Soma karatasi hii.'],['بطارية هاتفي جيدة.','Simu yangu ina betri nzuri.']
   ],[
     ['ما معنى ofisi؟',['مكتب','هاتف','ورقة'],'مكتب','ofisi تعني مكتباً.'],
     ['كيف نقول «قلم»؟',['kalamu','karatasi','kompyuta'],'kalamu','kalamu تعني قلم.'],
@@ -1063,8 +1062,8 @@ window.LESSONS_A1.push(
     ['tafadhali','من فضلك'],['asante','شكراً'],['samahani','عذراً'],['karibu','أهلاً/تفضل'],
     ['pole','آسف/سلامتك'],['hongera','تهانينا'],['naomba','أرجو/أطلب'],['radhi','عفو/مسامحة']
   ],[
-    ['من فضلك، أرشدني إلى المحطة.','Tafadhali, nionyeshe njia ya kwenda kituoni.'],['شكراً لأنك ساعدتني.','Asante kwa kunisaidia.'],
-    ['عذراً، أين المحطة؟','Samahani, kituo kiko wapi?'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
+    ['من فضلك، ساعدني.','Tafadhali, nisaidie.'],['أشكرك على مساعدتك.','Nashukuru kwa msaada wako.'],
+    ['أرجو أن تدلني على موقع المحطة.','Naomba unielekeze mahali pa kituo.'],['تهانينا على النجاح.','Hongera kwa kufaulu.']
   ],[
     ['ما معنى tafadhali؟',['من فضلك','شكراً','عذراً'],'من فضلك','tafadhali تستخدم للطلب بأدب.'],
     ['كيف نقول «تهانينا»؟',['hongera','pole','radhi'],'hongera','hongera تعني تهانينا.'],
@@ -1075,7 +1074,7 @@ window.LESSONS_A1.push(
     ['furaha','فرح'],['huzuni','حزن'],['hasira','غضب'],['hofu','خوف'],
     ['uchovu','تعب'],['njaa','جوع'],['kiu','عطش'],['amani','سلام']
   ],[
-    ['أنا أشعر بالفرح اليوم.','Nina furaha leo.'],['هو يشعر بالتعب.','Ana uchovu.'],
+    ['سعدت اليوم بتلقي أخبار سارة.','Leo nimefurahi kupokea habari njema.'],['هو يشعر بالتعب.','Ana uchovu.'],
     ['الأطفال جائعون.','Watoto wana njaa.'],['نريد السلام.','Tunataka amani.']
   ],[
     ['ما معنى huzuni؟',['حزن','فرح','سلام'],'حزن','huzuni تعني الحزن.'],
@@ -1111,7 +1110,7 @@ window.LESSONS_A1.push(
     ['pasipoti','جواز سفر'],['tiketi','تذكرة'],['begi','حقيبة'],['safari','رحلة'],
     ['uwanja wa ndege','مطار'],['hoteli','فندق'],['weka','ضع'],['sahau','انسَ']
   ],[
-    ['جواز سفري في الحقيبة.','Pasipoti yangu iko kwenye begi.'],['اشتريت تذكرة.','Nimenunua tiketi.'],
+    ['وضعت جواز سفري في الحقيبة.','Nimeweka pasipoti yangu kwenye begi.'],['اشتريت تذكرة.','Nimenunua tiketi.'],
     ['المطار بعيد.','Uwanja wa ndege uko mbali.'],['لا تنسَ حقيبتك.','Usisahau begi lako.']
   ],[
     ['ما معنى pasipoti؟',['جواز سفر','تذكرة','حقيبة'],'جواز سفر','pasipoti تعني جواز سفر.'],
