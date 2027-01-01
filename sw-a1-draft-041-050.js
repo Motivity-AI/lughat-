@@ -67,7 +67,7 @@ L(46,'Mwili na mavazi — الجسم والملابس في الاستخدام',[
 L(47,'Shughuli za burudani — أنشطة وقت الفراغ',[
 ['mchezo','لعبة / مباراة'],['muziki','موسيقى'],['kusoma','القراءة'],['kuimba','الغناء'],['kucheza','اللعب / الرقص'],['kutembea','المشي'],['kuogelea','السباحة'],['kupumzika','الراحة']
 ],[
-['أحب الموسيقى.','Ninapenda muziki.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['الأطفال يلعبون.','Watoto wanacheza.'],['أريد أن أرتاح.','Nataka kupumzika.']
+['أحب قراءة الكتب.','Ninapenda kusoma vitabu.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['الأطفال يلعبون.','Watoto wanacheza.'],['أريد أن أرتاح.','Nataka kupumzika.']
 ],[
 ['«Kuimba» تعني…',['الغناء','القراءة','المشي'],'الغناء','Kuimba هو فعل الغناء.'],
 ['«Kutembea» تعني…',['المشي','السباحة','النوم'],'المشي','Kutembea تعني المشي أو التنزه.'],
