@@ -39,17 +39,17 @@ for (const lesson of opening) {
     assert.ok(q[3].trim(), lesson.id + ': explanation missing ' + i);
   }
 }
-const b2Examples = new Set(b2.flatMap(x => x.s.map(pair => normalize(pair[0]))));
+const targetText = pair => pair.find(value => typeof value === 'string' && !/[\\u0600-\\u06FF]/u.test(value)) || pair[0];\nconst b2Examples = new Set(b2.flatMap(x => x.s.map(pair => normalize(targetText(pair)))));
 const b2Prompts = new Set(b2.flatMap(x => x.c.map(q => normalize(q[0]))));
 const repeatedExamples = [];
 const repeatedPrompts = [];
 for (const lesson of opening) {
-  for (const pair of lesson.s) if (b2Examples.has(normalize(pair[0]))) repeatedExamples.push(lesson.id + ': ' + pair[0]);
+  for (const pair of lesson.s) if (b2Examples.has(normalize(targetText(pair)))) repeatedExamples.push(lesson.id + ': ' + targetText(pair));
   for (const q of lesson.c) if (b2Prompts.has(normalize(q[0]))) repeatedPrompts.push(lesson.id + ': ' + q[0]);
 }
 assert.equal(repeatedExamples.length, 0, 'German C1 opening repeats B2 examples: ' + repeatedExamples.join(' | '));
 assert.equal(repeatedPrompts.length, 0, 'German C1 opening repeats B2 prompts: ' + repeatedPrompts.join(' | '));
-const c1Examples = opening.flatMap(x => x.s.map(pair => normalize(pair[0])));
+const c1Examples = opening.flatMap(x => x.s.map(pair => normalize(targetText(pair))));
 const c1Prompts = opening.flatMap(x => x.c.map(q => normalize(q[0])));
 assert.equal(new Set(c1Examples).size, c1Examples.length, 'German C1 opening contains duplicate examples');
 assert.equal(new Set(c1Prompts).size, c1Prompts.length, 'German C1 opening contains duplicate prompts');
