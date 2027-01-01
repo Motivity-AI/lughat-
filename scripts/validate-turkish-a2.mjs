@@ -25,5 +25,17 @@ for(const [i,lesson] of lessons.entries()){
   assert.ok(q[1].includes(q[2]));assert.ok(q[3]&&q[3].trim());
  }
 }
+const normalizeEditorial = value => String(value || '').normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+const countDuplicates = values => {
+ const counts = new Map();
+ for (const value of values) {
+  const key = normalizeEditorial(value);
+  if (key) counts.set(key, (counts.get(key) || 0) + 1);
+ }
+ return [...counts.values()].filter(count => count > 1).length;
+};
+assert.equal(countDuplicates(lessons.map(lesson => lesson.t)), 0, 'Turkish A2 must not repeat lesson titles');
+assert.equal(countDuplicates(lessons.flatMap(lesson => lesson.s.map(pair => pair[1]))), 0, 'Turkish A2 must not repeat target-language example sentences');
+assert.equal(countDuplicates(lessons.flatMap(lesson => lesson.c.map(question => question[0]))), 0, 'Turkish A2 must not repeat assessment question stems');
 console.log('PASS — Turkish A2 foundation batch: 100 lessons; '+lessons.reduce((n,x)=>n+x.w.length,0)+' vocabulary items; '+lessons.reduce((n,x)=>n+x.c.length,0)+' explained practice questions.');
 console.log('STRUCTURAL PASS — native-speaker editorial review is still recommended.');
