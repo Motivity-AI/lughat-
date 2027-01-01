@@ -69,7 +69,7 @@ for (const lesson of auditLessons) {
 
 const promptOccurrences = new Map();
 const isReviewLesson = title => /review|revision|revisión|repaso|ripasso|ripetizione|revisione|révision|wiederholung|marudio|mapitio|مراجعة|اختبار/i.test(title || '');
-const normalizePrompt = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+const normalizePrompt = value => String(value || '').normalize('NFKC').toLocaleLowerCase('sw').replace(/[\s\p{P}]+/gu, ' ').trim();
 for (const lesson of auditLessons) {
   if (isReviewLesson(lesson.t)) continue;
   for (const question of lesson.c) {
