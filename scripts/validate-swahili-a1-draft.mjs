@@ -61,7 +61,7 @@ for (const lesson of auditLessons) {
     vocabOccurrences.get(key).push(lesson.id);
   }
   for (const [arabic, swahili] of lesson.s) {
-    const key = String(swahili).normalize('NFKC').toLocaleLowerCase('sw').replace(/[\\s\\p{P}]+/gu, ' ').trim();
+    const key = String(swahili).normalize('NFKC').toLocaleLowerCase('sw').replace(/[\s\p{P}]+/gu, ' ').trim();
     if (!exampleOccurrences.has(key)) exampleOccurrences.set(key, []);
     exampleOccurrences.get(key).push({ lesson: lesson.id, arabic });
   }
