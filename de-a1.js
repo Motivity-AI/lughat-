@@ -157,7 +157,7 @@ L(10, 'الوقت والساعة والروتين', [
   ['أنام في العاشرة مساءً.', 'Ich schlafe um zehn Uhr abends.']
 ], [
   ['Der Unterricht beginnt ___ neun Uhr.', ['um', 'am', 'im'], 'um', 'نستخدم um مع الساعة المحددة.'],
-  ['Morgen means:', ['صباح', 'مساء', 'ليل'], 'صباح', 'Morgen تعني صباح.'],
+  ['When talking about daily routines, what does «Morgen» refer to?', ['صباح', 'مساء', 'ليل'], 'صباح', 'Morgen تعني صباح.'],
   ['Ich ___ um sechs Uhr auf.', ['wache', 'wachst', 'wachen'], 'wache', 'مع ich نستخدم wache + auf.'],
   ['Es ist zehn Uhr means:', ['الساعة العاشرة', 'عشرة أيام', 'عشرة كتب'], 'الساعة العاشرة', 'Es ist … Uhr لقراءة الساعة.']
 ])
@@ -469,7 +469,7 @@ L(30, 'الساعة والمواعيد والحياة اليومية', [
   ['القطار يغادر مبكراً.', 'Der Zug fährt früh ab.']
 ], [
   ['Die Besprechung beginnt ___ acht Uhr.', ['um', 'am', 'im'], 'um', 'نستخدم um مع الساعة المحددة.'],
-  ['Morgen means:', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Morgen تعني غداً.'],
+  ['When arranging an appointment for the next day, what does «morgen» mean?', ['غداً', 'أمس', 'اليوم'], 'غداً', 'Morgen تعني غداً.'],
   ['Ich bin fünf Minuten ___.', ['spät', 'früh', 'hungrig'], 'spät', 'Spät تعني متأخر.'],
   ['Wochenende means:', ['عطلة نهاية الأسبوع', 'بداية الأسبوع', 'منتصف اليوم'], 'عطلة نهاية الأسبوع', 'Wochenende تعني عطلة نهاية الأسبوع.']
 ])
@@ -661,7 +661,7 @@ L(42, 'ظروف التكرار', [
   ['لا أذهب أبداً.', 'Ich gehe nie.']
 ], [
   ['Ich wache ___ früh auf.', ['immer', 'immer zu', 'immer in'], 'immer', 'Immer ظرف تكرار.'],
-  ['Nie means:', ['أبداً', 'دائماً', 'غالباً'], 'أبداً', 'Nie تعني أبداً.'],
+  ['Which frequency adverb indicates that an action never happens?', ['أبداً', 'دائماً', 'غالباً'], 'أبداً', 'Nie تعني أبداً.'],
   ['Immer means:', ['دائماً', 'أبداً', 'أحياناً'], 'دائماً', 'Immer تعني دائماً.'],
   ['Position of frequency adverb in main clause:', ['بعد الفعل', 'قبل الفعل', 'آخر الجملة'], 'بعد الفعل', 'يوضع عادةً بعد الفعل المصرّف.']
 ]),
@@ -1474,10 +1474,10 @@ L(94, 'الأرقام والكميات', [
   ['نصف المشاركين سيصلون بالحافلة.', 'Die Hälfte der Teilnehmer kommt mit dem Bus.'],
   ['المتجر يبيع دستة بيض في كل عبوة.', 'Der Laden verkauft ein Dutzend Eier pro Packung.']
 ], [
-  ['100 =', ['hundert', 'tausend', 'zehn'], 'hundert', '100 = hundert.'],
-  ['1,000 =', ['tausend', 'hundert', 'eine Million'], 'tausend', '1,000 = tausend.'],
-  ['Half of 10 =', ['5', '2', '20'], '5', 'نصف العشرة خمسة.'],
-  ['Ein Dutzend =', ['12', '10', '20'], '12', 'الدستة 12.']
+  ['Which German number word represents one hundred?', ['hundert', 'tausend', 'zehn'], 'hundert', '100 = hundert.'],
+  ['Which German number word represents one thousand?', ['tausend', 'hundert', 'eine Million'], 'tausend', '1,000 = tausend.'],
+  ['What is half of ten?', ['5', '2', '20'], '5', 'نصف العشرة خمسة.'],
+  ['How many units does «ein Dutzend» represent?', ['12', '10', '20'], '12', 'الدستة 12.']
 ]),
 
 L(95, 'ظروف الزمن والتعبيرات الزمنية', [
@@ -1522,7 +1522,7 @@ L(97, 'أنشطة نهاية الأسبوع', [
 ], [
   ['Ich ___ meine Familie am Wochenende.', ['besuche', 'besuchst', 'besuchen'], 'besuche', 'مع ich نستخدم besuche.'],
   ['Wir ___ einen Film zusammen.', ['schauen', 'schaust', 'schaut'], 'schauen', 'مع wir نستخدم schauen.'],
-  ['"sich entspannen" means:', ['يسترخي', 'يعمل', 'يذهب'], 'يسترخي', 'Sich entspannen = يسترخي.'],
+  ['Which German reflexive expression describes relaxing during free time?', ['يسترخي', 'يعمل', 'يذهب'], 'يسترخي', 'Sich entspannen = يسترخي.'],
   ['"ausgehen" means:', ['يخرج', 'يدخل', 'ينام'], 'يخرج', 'Ausgehen = يخرج.']
 ]),
 
@@ -1600,6 +1600,16 @@ L(100, 'مراجعة نهائية شاملة', [
       }
     });
   });
+  const normalizedNonReviewPrompts = lessons
+    .filter(lesson => !/review|revision|revisión|repaso|ripasso|ripetizione|revisione|révision|wiederholung|marudio|mapitio|مراجعة|اختبار/i.test(lesson.t || ''))
+    .flatMap(lesson => lesson.c.map(item =>
+      String(item[0] || '').normalize('NFKC').toLocaleLowerCase('de-DE').replace(/[\s\p{P}]+/gu, ' ').trim()
+    ))
+    .filter(Boolean);
+  if (new Set(normalizedNonReviewPrompts).size !== normalizedNonReviewPrompts.length) {
+    throw new Error('Repeated German assessment stems detected in de-a1.js.');
+  }
+
   if (errors.length) console.error('DE A1 validation errors:', errors);
   else console.log('DE A1 loaded successfully: 100 lessons.');
 })();
