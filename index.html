@@ -1017,6 +1017,7 @@ function vHome(){
     <div class="journey-actions">
       ${session?`<button class="journey-primary" data-a="resume">▶ واصل رحلتك الآن</button>`:firstLesson?`<button class="journey-primary" data-a="start" data-v="${esc(firstLesson.id)}">🚀 ابدأ أول درس</button>`:`<button class="journey-primary" data-a="place">🎯 اكتشف مستواك</button>`}
       <button class="journey-secondary" data-a="place">🎯 ${session?'راجع مستواك':'اختبر مستواك أولاً'}</button>
+      <button class="journey-secondary" data-a="shareFriend">💌 ادعُ صديقاً</button>
     </div>
     <div class="conversation-launch" dir="rtl"><span class="cl-icon" aria-hidden="true">🎙️</span><div class="cl-copy"><b>مختبر المحادثة · تكلّم بثقة</b><small>تدرّب على مواقف الحياة بلغتك الحالية، واستمع ثم تحدث بصوتك.</small></div><button data-a="conversationHome">ابدأ المحادثة ←</button></div>
     <div class="journey-meta">
@@ -1864,6 +1865,21 @@ const A={
       if('speechSynthesis' in window)pickVoice();
       save();msg='تم تفعيل منهج '+(item.nativeName||item.name)+' بنجاح.';view='home';render();
     }catch(error){console.error('Language switch failed:',error);msg='تعذر تحميل المنهج. بقيت بياناتك ولغتك السابقة كما هي.';render();}
+  },
+  async shareFriend(){
+    const url=window.location.origin+window.location.pathname;
+    const message=['🌍 تعلّم لغة جديدة وافتح لنفسك أبواباً جديدة مع لغات!','دروس ومناهج متدرجة وتمارين تفاعلية من A1 إلى C1.','جرّب المنصة مجاناً: '+url].join(String.fromCharCode(10));
+    if(navigator.share){
+      try{await navigator.share({title:'لغات — ادعُ صديقاً',text:message,url});return}
+      catch(error){if(error&&error.name==='AbortError')return;console.warn('Native sharing unavailable; using clipboard fallback.',error)}
+    }
+    try{
+      if(navigator.clipboard&&window.isSecureContext){
+        await navigator.clipboard.writeText(message);
+        msg='تم نسخ دعوة لغات ورابط المنصة. أرسلها إلى صديقك!';render();return;
+      }
+    }catch(error){console.warn('Clipboard sharing unavailable:',error)}
+    window.prompt('انسخ رسالة الدعوة وأرسلها إلى صديقك:',message);
   },
   saveProfileName(){
     const input=document.getElementById('profileName');
