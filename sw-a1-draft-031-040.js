@@ -7,7 +7,7 @@ window.LESSONS_A1.push(
 L(31,'Mabadiliko ya hali ya hewa — تغيرات الطقس',[
 ['hali ya hewa','حالة الطقس'],['mvua','مطر'],['jua','شمس'],['upepo','رياح'],['mawingu','غيوم'],['baridi','برد'],['joto','حرارة'],['kunyesha','يهطل / تمطر']
 ],[
-['اليوم الجو حار.','Leo kuna joto.'],['المطر يهطل الآن.','Mvua inanyesha sasa.'],['الشمس مشرقة.','Jua linawaka.'],['الرياح قوية.','Upepo una nguvu.']
+['اليوم الجو حار.','Leo kuna joto.'],['السماء مليئة بالغيوم.','Mawingu yamejaa angani.'],['الطقس حار.','Hali ya hewa ni ya joto.'],['الرياح قوية.','Upepo una nguvu.']
 ],[
 ['«Mvua» تعني…',['مطر','شمس','رياح'],'مطر','Mvua تعني المطر.'],
 ['«Baridi» تعني…',['برد','حرارة','غيوم'],'برد','Baridi تعني البرد أو البرودة.'],
@@ -37,7 +37,7 @@ L(33,'Kutoa maelekezo ya njia — إعطاء إرشادات الطريق',[
 L(34,'Duka na manunuzi — المتجر والتسوق',[
 ['duka','متجر'],['bei','سعر'],['pesa','مال'],['kununua','الشراء'],['kuuza','البيع'],['ghali','غالي'],['nafuu','رخيص / مناسب السعر'],['chenji','باقي النقود']
 ],[
-['كم سعر هذا؟','Hii ni bei gani?'],['أريد شراء الخبز.','Ninataka kununua mkate.'],['هذا غالٍ.','Hii ni ghali.'],['أعطني الباقي من فضلك.','Nipe chenji tafadhali.']
+['هل يمكنني الدفع بالهاتف؟','Naweza kulipa kwa simu?'],['أريد شراء الفاكهة.','Ninataka kununua matunda.'],['هذا غالٍ.','Hii ni ghali.'],['أعطني الباقي من فضلك.','Nipe chenji tafadhali.']
 ],[
 ['«Bei» تعني…',['سعر','مال','متجر'],'سعر','Bei تعني السعر أو الثمن.'],
 ['«Kununua» تعني…',['الشراء','البيع','الدفع'],'الشراء','Kununua هو فعل الشراء.'],

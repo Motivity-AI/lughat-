@@ -13,7 +13,7 @@ window.LESSONS_A1.push(
   L(82,'Kununua sokoni — الشراء في السوق',[
     ['bei','سعر'],['pesa','مال'],['kilo','كيلوغرام'],['nusu','نصف'],
     ['nunua','اشترِ'],['uza','بِع'],['ghali','غالٍ'],['nafuu','رخيص/مناسب السعر']
-  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["هذا السعر غالٍ.","Bei hii ni ghali."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
+  ],[["كم سعر كيلو واحد؟","Bei ya kilo moja ni ngapi?"],["أريد نصف كيلو.","Ninataka nusu kilo."],["سعر الموز مناسب.","Bei ya ndizi ni nafuu."],["لدي مال كافٍ.","Nina pesa za kutosha."]],[
     ['ما معنى bei؟',['سعر','مال','كيلوغرام'],'سعر','bei تعني السعر.'],
     ['كيف نقول «نصف»؟',['nusu','kilo','ghali'],'nusu','nusu تعني نصف.'],
     ['ما عكس ghali في هذا الدرس؟',['nafuu','pesa','nunua'],'nafuu','nafuu تعني مناسب السعر أو رخيص.'],
@@ -31,7 +31,7 @@ window.LESSONS_A1.push(
   L(84,'Saa na miadi — الوقت والمواعيد',[
     ['saa','ساعة/وقت'],['dakika','دقيقة'],['nusu saa','نصف ساعة'],['mapema','مبكراً'],
     ['baadaye','لاحقاً'],['sasa','الآن'],['miadi','موعد'],['chelewa','تأخر']
-  ],[["سنلتقي لاحقاً.","Tutaonana baadaye."],["وصلت مبكراً.","Nimefika mapema."],["انتظر خمس دقائق.","Subiri dakika tano."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
+  ],[["لدي موعد غداً.","Nina miadi kesho."],["وصلت مبكراً.","Nimefika mapema."],["تستغرق الرحلة خمس دقائق.","Safari inachukua dakika tano."],["لدي موعد الساعة الثانية.","Nina miadi saa mbili."]],[
     ['ما معنى sasa؟',['الآن','لاحقاً','مبكراً'],'الآن','sasa تعني الآن.'],
     ['كيف نقول «دقيقة»؟',['dakika','saa','miadi'],'dakika','dakika تعني دقيقة.'],
     ['ما معنى baadaye؟',['لاحقاً','الآن','تأخر'],'لاحقاً','baadaye تعني لاحقاً.'],
@@ -40,7 +40,7 @@ window.LESSONS_A1.push(
   L(85,'Kazi za kila siku — العمل اليومي',[
     ['amka','استيقظ'],['oga','استحم'],['vaa','ارتدِ'],['anza','ابدأ'],
     ['maliza','أنه'],['pumzika','استرح'],['safiri','سافر'],['rudi','عُد']
-  ],[["أستيقظ صباحاً.","Ninaamka asubuhi."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أعود إلى المنزل مساءً.","Ninarudi nyumbani jioni."]],[
+  ],[["أرتدي ملابسي قبل الخروج.","Ninavaa nguo kabla ya kutoka."],["أستحم قبل العمل.","Ninaoga kabla ya kazi."],["أبدأ العمل الساعة الثالثة.","Ninaanza kazi saa tatu."],["أستريح قليلاً بعد الغداء.","Ninapumzika kidogo baada ya chakula cha mchana."]],[
     ['ما معنى amka؟',['استيقظ','استرح','عُد'],'استيقظ','amka تعني استيقظ.'],
     ['كيف نقول «استرح»؟',['pumzika','maliza','anza'],'pumzika','pumzika تعني استرح.'],
     ['ما معنى rudi؟',['عُد','سافر','ارتدِ'],'عُد','rudi تعني عُد.'],
@@ -76,7 +76,7 @@ window.LESSONS_A1.push(
   L(89,'Shughuli za jamii — أنشطة المجتمع',[
     ['mkutano','اجتماع'],['sherehe','احتفال'],['muziki','موسيقى'],['wimbo','أغنية'],
     ['cheza','ارقص/العب'],['imba','غنِّ'],['karibu','أهلاً/مرحباً'],['pamoja','معاً']
-  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["الأطفال يلعبون.","Watoto wanacheza."]],[
+  ],[["هناك اجتماع اليوم.","Kuna mkutano leo."],["نحن نغني معاً.","Tunaimba pamoja."],["أهلاً بك في الاحتفال.","Karibu kwenye sherehe."],["الأصدقاء يرقصون معاً.","Marafiki wanacheza pamoja."]],[
     ['ما معنى mkutano؟',['اجتماع','احتفال','أغنية'],'اجتماع','mkutano تعني اجتماع.'],
     ['كيف نقول «موسيقى»؟',['muziki','wimbo','cheza'],'muziki','muziki تعني موسيقى.'],
     ['ما معنى pamoja؟',['معاً','اليوم','أهلاً'],'معاً','pamoja تعني معاً.'],

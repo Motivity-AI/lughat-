@@ -37,7 +37,7 @@ L(63,'Mgahawani — في المطعم والمقهى',[
 L(64,'Mialiko na wageni — الدعوات والضيوف',[
 ['alika','ادعُ'],['mwaliko','دعوة'],['mgeni','ضيف'],['karibisha','رحّب'],['tembelea','زُر'],['karibu nyumbani','أهلاً في البيت'],['tafadhali ingia','تفضل بالدخول'],['furaha','فرح']
 ],[
-['أدعوك إلى منزلي.','Ninakualika nyumbani kwangu.'],['أهلاً بك في بيتنا.','Karibu nyumbani kwetu.'],['الضيف هنا.','Mgeni yuko hapa.'],['يسعدني أن أراك.','Ninafurahi kukuona.']
+['أدعوك إلى منزلي.','Ninakualika nyumbani kwangu.'],['من فضلك ابقَ معنا.','Tafadhali kaa nasi.'],['الضيف هنا.','Mgeni yuko hapa.'],['يسعدني أن أراك.','Ninafurahi kukuona.']
 ],[
 ['«Mgeni» تعني…',['ضيف','صديق فقط','جار'],'ضيف','Mgeni تعني ضيفاً أو زائراً.'],
 ['«Alika» تعني…',['ادعُ','غادر','انتظر'],'ادعُ','Alika فعل أمر بمعنى ادعُ.'],
@@ -77,7 +77,7 @@ L(67,'Darasani — في الفصل الدراسي',[
 L(68,'Usafiri wa umma — المواصلات العامة',[
 ['usafiri','مواصلات / نقل'],['treni','قطار'],['tiketi','تذكرة'],['ratiba','جدول'],['kituo','محطة'],['safari','رحلة'],['ondoka','غادر'],['chelewa','تأخر']
 ],[
-['أين محطة القطار؟','Kituo cha treni kiko wapi?'],['اشتريت تذكرة.','Nimenunua tiketi.'],['القطار يغادر الآن.','Treni inaondoka sasa.'],['الحافلة متأخرة.','Basi limechelewa.']
+['متى تغادر الحافلة؟','Basi linaondoka saa ngapi?'],['حجزت تذكرة الرحلة.','Nimehifadhi tiketi ya safari.'],['القطار يغادر الآن.','Treni inaondoka sasa.'],['الحافلة متأخرة.','Basi limechelewa.']
 ],[
 ['«Tiketi» تعني…',['تذكرة','محطة','رحلة'],'تذكرة','Tiketi تعني تذكرة سفر.'],
 ['«Ratiba» تعني…',['جدول','شارع','مقعد'],'جدول','Ratiba تعني جدولاً أو برنامج مواعيد.'],

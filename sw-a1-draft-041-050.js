@@ -27,7 +27,7 @@ L(42,'Mimea na mazingira — النباتات والبيئة',[
 L(43,'Nyumba na vyumba — المنزل والغرف',[
 ['nyumba','منزل'],['chumba','غرفة'],['sebule','غرفة جلوس'],['jikoni','مطبخ / في المطبخ'],['bafuni','في الحمام'],['mlango','باب'],['dirisha','نافذة'],['paa','سقف']
 ],[
-['منزلي كبير.','Nyumba yangu ni kubwa.'],['الغرفة نظيفة.','Chumba ni safi.'],['افتح الباب.','Fungua mlango.'],['النافذة مفتوحة.','Dirisha liko wazi.']
+['منزلي كبير.','Nyumba yangu ni kubwa.'],['المطبخ نظيف.','Jikoni ni safi.'],['افتح الباب.','Fungua mlango.'],['الباب مفتوح.','Mlango uko wazi.']
 ],[
 ['«Nyumba» تعني…',['منزل','غرفة','نافذة'],'منزل','Nyumba تعني بيتاً أو منزلاً.'],
 ['«Mlango» تعني…',['باب','سقف','سرير'],'باب','Mlango هو الباب.'],
@@ -37,7 +37,7 @@ L(43,'Nyumba na vyumba — المنزل والغرف',[
 L(44,'Samani na vifaa — الأثاث والأدوات',[
 ['meza','طاولة'],['kiti','كرسي'],['kitanda','سرير'],['kabati','خزانة'],['taa','مصباح'],['ufunguo','مفتاح'],['saa','ساعة'],['kioo','مرآة / زجاج']
 ],[
-['الكتاب على الطاولة.','Kitabu kiko juu ya meza.'],['اجلس على الكرسي.','Kaa kwenye kiti.'],['المفتاح في الخزانة.','Ufunguo uko kabatini.'],['المصباح جديد.','Taa ni mpya.']
+['القلم على الطاولة.','Kalamu iko juu ya meza.'],['اجلس على الكرسي.','Kaa kwenye kiti.'],['المفتاح في الخزانة.','Ufunguo uko kabatini.'],['المصباح جديد.','Taa ni mpya.']
 ],[
 ['«Meza» تعني…',['طاولة','كرسي','سرير'],'طاولة','Meza تعني طاولة.'],
 ['«Kitanda» تعني…',['سرير','خزانة','مصباح'],'سرير','Kitanda تعني سريراً.'],
@@ -67,7 +67,7 @@ L(46,'Mwili na mavazi — الجسم والملابس في الاستخدام',[
 L(47,'Shughuli za burudani — أنشطة وقت الفراغ',[
 ['mchezo','لعبة / مباراة'],['muziki','موسيقى'],['kusoma','القراءة'],['kuimba','الغناء'],['kucheza','اللعب / الرقص'],['kutembea','المشي'],['kuogelea','السباحة'],['kupumzika','الراحة']
 ],[
-['أحب الموسيقى.','Ninapenda muziki.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['الأطفال يلعبون.','Watoto wanacheza.'],['أريد أن أرتاح.','Nataka kupumzika.']
+['أحب قراءة الكتب.','Ninapenda kusoma vitabu.'],['نقرأ كتاباً.','Tunasoma kitabu.'],['الأطفال يدرسون في الفصل.','Watoto wanasoma darasani.'],['أريد أن أرتاح.','Nataka kupumzika.']
 ],[
 ['«Kuimba» تعني…',['الغناء','القراءة','المشي'],'الغناء','Kuimba هو فعل الغناء.'],
 ['«Kutembea» تعني…',['المشي','السباحة','النوم'],'المشي','Kutembea تعني المشي أو التنزه.'],
