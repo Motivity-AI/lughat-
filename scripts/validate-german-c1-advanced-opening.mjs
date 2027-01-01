@@ -39,7 +39,8 @@ for (const lesson of opening) {
     assert.ok(q[3].trim(), lesson.id + ': explanation missing ' + i);
   }
 }
-const targetText = pair => pair.find(value => typeof value === 'string' && !/[\\u0600-\\u06FF]/u.test(value)) || pair[0];\nconst b2Examples = new Set(b2.flatMap(x => x.s.map(pair => normalize(targetText(pair)))));
+const targetText = pair => pair.find(value => typeof value === 'string' && !/[\u0600-\u06FF]/u.test(value)) || pair[0];
+const b2Examples = new Set(b2.flatMap(x => x.s.map(pair => normalize(targetText(pair)))));
 const b2Prompts = new Set(b2.flatMap(x => x.c.map(q => normalize(q[0]))));
 const repeatedExamples = [];
 const repeatedPrompts = [];
