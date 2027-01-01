@@ -202,7 +202,7 @@ L(13, 'Passiv: fortgeschrittene Formen', [
 ], [
   ['القهوة تُزرع في البرازيل.', 'Kaffee wird in Brasilien angebaut.'],
   ['بُني هذا المنزل عام 1900.', 'Dieses Haus wurde 1900 gebaut.'],
-  ['سيُفتتح المتجر غداً.', 'Das Geschäft wird morgen geöffnet werden.'],
+  ['يجب تقديم المستندات قبل يوم الجمعة.', 'Die Unterlagen müssen bis Freitag eingereicht werden.'],
   ['كان يُستخدم في الماضي.', 'Es wurde früher benutzt.']
 ], [
   ['Kaffee ___ in Brasilien angebaut.', ['wird', 'wurde', 'ist'], 'wird', 'Passiv Präsens.'],
@@ -413,7 +413,7 @@ L(26, 'Infinitiv mit zu: Verben 1', [
   ['توقف عن التدخين.', 'Er hat aufgehört zu rauchen.']
 ], [
   ['Ich vermeide ___', ['zu lügen', 'lügen', 'lüge'], 'zu lügen', 'Vermeiden + zu + Infinitiv.'],
-  ['Er hat aufgehört ___ rauchen.', ['zu', 'mit', 'von'], 'zu', 'Aufhören + zu + Infinitiv.'],
+  ['Sie hat aufgehört, sich über jede Kleinigkeit ___ beschweren.', ['zu', 'mit', 'von'], 'zu', 'Aufhören + zu + Infinitiv: aufhören, etwas zu tun.'],
   ['« vorschlagen » wird gefolgt von:', ['zu + Infinitiv', 'dass + Satz', 'Infinitiv'], 'zu + Infinitiv', 'Vorschlagen + zu + Infinitiv.'],
   ['« versuchen » wird gefolgt von:', ['zu + Infinitiv', 'Infinitiv', 'dass'], 'zu + Infinitiv', 'Versuchen + zu + Infinitiv.']
 ]),
@@ -440,7 +440,7 @@ L(28, 'Infinitiv mit zu: Bedeutungswechsel', [
 ], [
   ['تذكرت أن أغلق الباب.', 'Ich habe daran gedacht, die Tür zu schließen.'],
   ['أتذكر إغلاق الباب.', 'Ich erinnere mich daran, die Tür geschlossen zu haben.'],
-  ['توقف عن التدخين.', 'Er hat aufgehört zu rauchen.'],
+  ['توقفت عن الشكوى من كل تفصيل صغير.', 'Sie hat aufgehört, sich über jede Kleinigkeit zu beschweren.'],
   ['توقف ليدخن سيجارة.', 'Er hat angehalten, um zu rauchen.']
 ], [
   ['Ich erinnere mich daran, die Tür ___ zu haben.', ['geschlossen', 'schließen', 'schloss'], 'geschlossen', 'Erinnern + Partizip II + zu haben.'],
