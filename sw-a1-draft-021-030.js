@@ -97,7 +97,7 @@ L(29,'Jana na kesho — الحديث البسيط عن الماضي والمست
 L(30,'Marudio na mazungumzo — مراجعة وحوار شامل',[
 ['mazungumzo','محادثة'],['marudio','مراجعة'],['kuelewa','الفهم'],['kuuliza','السؤال'],['kujibu','الإجابة'],['kuanza','البدء'],['kumaliza','الإنهاء'],['mazoezi','تمارين']
 ],[
-['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أتعلم السواحلية كل يوم.','Ninajifunza Kiswahili kila siku.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
+['مرحباً، اسمي علي.','Habari, naitwa Ali.'],['أنا أعيش هنا وأعمل في مكتب.','Ninaishi hapa na ninafanya kazi ofisini.'],['أتحدث السواحلية في المنزل.','Ninazungumza Kiswahili nyumbani.'],['شكراً، أراك غداً.','Asante, tutaonana kesho.']
 ],[
 ['«Mazungumzo» تعني…',['محادثة','مفردات','ساعة'],'محادثة','Mazungumzo تعني محادثة أو حديثاً.'],
 ['«Kujibu» تعني…',['الإجابة','السؤال','الاستماع'],'الإجابة','Kujibu هو فعل الإجابة أو الرد.'],
