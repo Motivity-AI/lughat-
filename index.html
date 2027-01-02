@@ -410,7 +410,7 @@ function voiceSel(){
   return `<select class="ti" id="vs" style="width:auto;max-width:200px" aria-label="الصوت">${v.map(x=>`<option value="${esc(x.name)}" ${VOICE&&VOICE.name===x.name?'selected':''}>${esc(x.name)} — ${esc(x.lang||'')}</option>`).join('')}</select>`;
 }
 function speechTestPhrase(){
-  return ({it:'Ciao, come stai?',es:'Hola. El perro de Ramón corre cerca de cinco cerezas.',fr:'Bonjour, comment ça va?',de:'Hallo, wie geht es dir?',tr:'Merhaba, nasılsın?',ru:'Здравствуйте! Как дела? Я изучаю русский язык.',ar:'مرحباً، كيف حالك؟',en:'Hello, how are you?'})[ACTIVE_LANGUAGE]||'Hello, how are you?';
+  return ({it:'Ciao, come stai?',es:'Hola. El perro de Ramón corre cerca de cinco cerezas.',fr:'Bonjour, comment ça va?',de:'Hallo, wie geht es dir?',tr:'Merhaba, nasılsın?',ru:'Здравствуйте! Как дела? Я изучаю русский язык.',sw:'Habari, unaendeleaje? Ninajifunza Kiswahili.',ar:'مرحباً، كيف حالك؟',en:'Hello, how are you?'})[ACTIVE_LANGUAGE]||'Hello, how are you?';
 }
 function speak(t,r=.95){
   if(!t)return;

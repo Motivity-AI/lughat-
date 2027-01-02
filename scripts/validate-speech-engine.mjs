@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const source = fs.readFileSync(new URL('../speech-engine.js', import.meta.url), 'utf8');
+const appHtml = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+assert.match(appHtml, /sw:'Habari, unaendeleaje\? Ninajifunza Kiswahili\.'/,
+  'the Swahili voice preview must use a Swahili phrase rather than falling back to English');
 const window = {};
 vm.runInNewContext(source, { window }, { timeout: 5000 });
 const voices = [
