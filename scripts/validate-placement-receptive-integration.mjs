@@ -16,6 +16,9 @@ assert.match(html, /addXP\(place\.score\*6\)/, 'legacy placement XP award must r
 assert.equal((html.match(/addXP\(place\.score\*6\)/g) || []).length, 1, 'placement must not award legacy XP twice');
 assert.match(html, /هذا قياس أولي لفهم الجمل، وليس اختباراً كاملاً/, 'learner-facing limitations must be explicit');
 assert.match(html, /الكتابة والمحادثة لم تُقاسا بمراجعة بشرية/, 'writing and speaking must remain explicitly unassessed');
+assert.match(engine, /TASKS_PER_SKILL_LEVEL = 4/, 'receptive assessment must keep the documented two tasks per skill and level');
+assert.match(html, /بأربع مهام لكل مستوى ولكل مهارة/, 'learner-facing report must match the actual two-task-per-skill sample');
+assert.match(html, /ثماني مهام إجمالاً بين القراءة والاستماع لكل مستوى/, 'learner-facing report must distinguish total tasks across the two receptive skills');
 assert.match(engine, /استمع إلى الجملة ثم اختر معناها/, 'listening prompt must not reveal the target sentence');
 assert.match(evidence, /Productive skills require human-reviewed evidence/, 'productive skills must not be inferred from automated scoring');
 
