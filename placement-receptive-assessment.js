@@ -6,7 +6,9 @@
   const TASKS_PER_SKILL_LEVEL = 2;
 
   function seeded(seed) {
-    let state = Number(seed == null ? 20270101 : seed) >>> 0;
+    // Learners receive a fresh sample by default; an explicit seed remains reproducible in tests.
+    if (seed === undefined || seed === null) return Math.random;
+    let state = Number(seed) >>> 0;
     return function () {
       state += 0x6D2B79F5;
       let t = state;
