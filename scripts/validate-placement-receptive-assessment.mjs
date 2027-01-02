@@ -49,4 +49,19 @@ assert.throws(() => engine.create(insufficientGroups, { seed: 1 }),
   /Insufficient unique bilingual sentence pairs for A1/);
 assert.throws(() => engine.grade(tasks, tasks.slice(1).map(task => task.answer)),
   /Answers must match the receptive task count/);
+
+function createWithRandom(random) {
+  const math = Object.create(Math);
+  math.random = random;
+  const isolated = { window: {}, Math: math };
+  vm.runInNewContext(fs.readFileSync(new URL('../placement-receptive-assessment.js', import.meta.url), 'utf8'), isolated);
+  return isolated.window.LUGHAT_RECEPTIVE_ASSESSMENT.create(groups);
+}
+const lowRandomSample = createWithRandom(() => 0);
+const highRandomSample = createWithRandom(() => 0.999999);
+assert.notDeepEqual(
+  lowRandomSample.map(task => task.targetText),
+  highRandomSample.map(task => task.targetText),
+  'unseeded learner attempts must use fresh runtime randomness rather than a shared fixed assessment'
+);
 console.log('Receptive assessment task generation passed: 2 reading + 2 listening tasks per CEFR band, unique distractors, deterministic sampling, bilingual sentence integrity and objective evidence records.');
