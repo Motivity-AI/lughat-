@@ -1440,19 +1440,20 @@ L(90, 'Wettkampf und Sportorganisation', [
 /* ===== الدروس 91 - 100 ===== */
 window.LESSONS_B2.push(
 
-L(91, 'Kommunikation', [
-  ['Kommunikation', 'تواصل'], ['Nachricht', 'رسالة'], ['Empfänger', 'مستلم'], ['Absender', 'مرسل'],
-  ['Rückmeldung', 'رد'], ['Austausch', 'تبادل'], ['klar', 'واضح'], ['präzise', 'دقيق']
+L(91, 'Kommunikation und professionelle Rückmeldung', [
+  ['Kommunikationsziel', 'هدف التواصل'], ['Kernaussage', 'الفكرة الأساسية'], ['Missverständnis', 'سوء فهم'], ['Rückfrage', 'سؤال استيضاحي'],
+  ['Rückmeldung', 'ملاحظات / رد'], ['Ansprechpartner', 'جهة الاتصال / الشخص المعني'], ['nachvollziehbar', 'واضح ويمكن تتبعه'], ['präzisieren', 'يدقّق / يوضّح'],
+  ['weiterleiten', 'يحوّل / يمرّر'], ['verbindlich', 'ملزم / مؤكد']
 ], [
-  ['سأرسل لك رسالة.', 'Ich schicke dir eine Nachricht.'],
-  ['التواصل مهم.', 'Kommunikation ist wichtig.'],
-  ['الرد واضح.', 'Die Antwort ist klar.'],
-  ['التبادل مفيد.', 'Der Austausch ist nützlich.']
+  ['أوضحتُ الهدف من الرسالة في الجملة الأولى.', 'Ich habe das Kommunikationsziel gleich im ersten Satz erläutert.'],
+  ['طلبتُ توضيحاً لأن التعليمات تحتمل أكثر من تفسير.', 'Ich bat um eine Präzisierung, weil die Anweisung mehrere Deutungen zuließ.'],
+  ['أرسل المسؤول الملاحظات إلى الشخص المعني.', 'Der Verantwortliche leitete die Rückmeldung an den zuständigen Ansprechpartner weiter.'],
+  ['ينبغي أن تكون الخطوات المتفق عليها واضحة وملزمة.', 'Die vereinbarten Schritte sollten nachvollziehbar und verbindlich sein.']
 ], [
-  ['Ich schicke dir eine ___', ['Nachricht', 'Empfänger', 'Austausch'], 'Nachricht', 'رسالة.'],
-  ['Welche Institution oder Tätigkeit ist für die öffentliche Gesundheit wichtig?', ['Kommunikation', 'Empfänger', 'Absender'], 'Kommunikation', 'التواصل.'],
-  ['« Absender » bedeutet:', ['مرسل', 'مستلم', 'رسالة'], 'مرسل', 'المرسل.'],
-  ['« Empfänger » bedeutet:', ['مستلم', 'مرسل', 'رد'], 'مستلم', 'المستلم.']
+  ['Warum stellt eine Person eine Rückfrage?', ['Um eine unklare Information genauer zu verstehen', 'Um das Gespräch ohne Grund zu beenden', 'Um eine bereits klare Aussage zu wiederholen'], 'Um eine unklare Information genauer zu verstehen', 'تُطرح الأسئلة الاستيضاحية لإزالة الغموض والتأكد من فهم المقصود.'],
+  ['Was sollte eine Kernaussage leisten?', ['Die wichtigste Information knapp vermitteln', 'Alle Nebendetails ungeordnet sammeln', 'Das Thema wechseln'], 'Die wichtigste Information knapp vermitteln', 'الفكرة الأساسية تنقل أهم معلومة بصورة مركزة.'],
+  ['Was bedeutet «weiterleiten» in der Kommunikation?', ['Eine Nachricht an eine zuständige Person senden', 'Eine Nachricht absichtlich löschen', 'Eine Aussage ins Gegenteil verkehren'], 'Eine Nachricht an eine zuständige Person senden', 'Weiterleiten يعني تمرير الرسالة إلى جهة أو شخص آخر.'],
+  ['Welche Formulierung beschreibt eine verbindliche Vereinbarung?', ['Alle Beteiligten halten sich an die festgelegten Schritte.', 'Jede Person kann die Abmachung jederzeit ignorieren.', 'Niemand weiß, wer die Aufgabe übernimmt.'], 'Alle Beteiligten halten sich an die festgelegten Schritte.', 'Verbindlich تعني أن الاتفاق مؤكد ويُنتظر الالتزام به.']
 ]),
 
 L(92, 'Sprachen und Übersetzung', [
