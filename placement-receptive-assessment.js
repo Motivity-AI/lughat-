@@ -3,7 +3,7 @@
 
   const LEVELS = Object.freeze(['A1', 'A2', 'B1', 'B2', 'C1']);
   const SKILLS = Object.freeze(['reading', 'listening']);
-  const TASKS_PER_SKILL_LEVEL = 2;
+  const TASKS_PER_SKILL_LEVEL = 4;
 
   function seeded(seed) {
     // Learners receive a fresh sample by default; an explicit seed remains reproducible in tests.
