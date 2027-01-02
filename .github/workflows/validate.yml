@@ -144,6 +144,8 @@ jobs:
         run: node scripts/validate-invite-a-friend.mjs
       - name: Validate independent CEFR skill evidence aggregation
         run: node scripts/validate-placement-skill-evidence.mjs
+      - name: Validate conflict-aware overall placement reconciliation
+        run: node scripts/validate-placement-reconciliation.mjs
       - name: Validate every published language and CEFR level
         run: node scripts/validate-published-courses.mjs
       - name: Validate Spanish runtime integration through C1
