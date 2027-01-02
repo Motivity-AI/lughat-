@@ -13,6 +13,14 @@ const cataloguePath = path.join(root, "languages.json");
 const failures = [];
 const seenIds = new Set();
 const summary = [];
+const receptiveSandbox = { window: {} };
+vm.runInNewContext(
+  fs.readFileSync(path.join(root, "placement-receptive-assessment.js"), "utf8"),
+  receptiveSandbox,
+  { timeout: 5000, filename: "placement-receptive-assessment.js" }
+);
+const receptiveAssessment = receptiveSandbox.window.LUGHAT_RECEPTIVE_ASSESSMENT;
+if (!receptiveAssessment) throw new Error("Receptive placement engine is unavailable");
 
 function fail(message) { failures.push(message); }
 function nonEmpty(value) { return typeof value === "string" && value.trim().length > 0; }
@@ -74,6 +82,7 @@ if (!catalogue || !Array.isArray(catalogue.languages)) {
 
 for (const language of catalogue.languages) {
   if (!language || language.status !== "available") continue;
+  const receptiveGroups = {};
   if (!Array.isArray(language.levels) || !language.levels.length ||
       !language.courseFiles || typeof language.courseFiles !== "object") {
     fail((language.code || "unknown") + ": available language has no course mappings");
@@ -105,10 +114,22 @@ for (const language of catalogue.languages) {
         continue;
       }
       lessons.forEach((lesson, index) => validateLesson(lesson, language, level, index));
+      receptiveGroups[level] = lessons;
       summary.push(language.code + " " + level + ": " + lessons.length + " lessons");
     } catch (error) {
       fail(language.code + " " + level + ": execution failed: " + error.message);
     }
+  }
+  if (language.levels.length === 5 && ["A1", "A2", "B1", "B2", "C1"].every(level => receptiveGroups[level])) {
+    try {
+      const sample = receptiveAssessment.create(receptiveGroups, { seed: 20270102 });
+      if (sample.length !== 40) fail(language.code + ": receptive assessment must provide 40 tasks across A1-C1");
+      summary.push(language.code + ": receptive pool supports 4 reading + 4 listening tasks per CEFR level");
+    } catch (error) {
+      fail(language.code + ": insufficient unique receptive sentence pairs: " + error.message);
+    }
+  } else {
+    fail(language.code + ": receptive assessment requires all five CEFR levels A1-C1");
   }
 }
 
