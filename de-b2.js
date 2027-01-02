@@ -218,7 +218,7 @@ L(14, 'Passiv mit Modalverben', [
   ['يمكن رؤية النجوم بالليل.', 'Die Sterne können nachts gesehen werden.'],
   ['يجب إنهاء العمل اليوم.', 'Die Arbeit muss heute beendet werden.'],
   ['ينبغي إرسال التقرير غداً.', 'Der Bericht sollte morgen geschickt werden.'],
-  ['سيُفتتح المتجر غداً.', 'Das Geschäft wird morgen geöffnet werden.']
+  ['يجب تسجيل جميع الزوار عند المدخل.', 'Alle Besucher müssen am Eingang registriert werden.']
 ], [
   ['Die Arbeit ___ heute beendet werden.', ['muss', 'ist', 'hat'], 'muss', 'Modal + Partizip II + werden.'],
   ['Die Sterne ___ nachts gesehen werden.', ['können', 'sind', 'haben'], 'können', 'Modal + Partizip II + werden.'],
