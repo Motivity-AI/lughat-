@@ -1419,40 +1419,20 @@ L(89, 'Ehrenamt und gemeinschaftliche Aktivitäten', [
   ['« sich engagieren » bedeutet:', ['ينخرط / يشارك بفاعلية', 'ينسحب نهائياً', 'يتجاهل الآخرين'], 'ينخرط / يشارك بفاعلية', 'Sich engagieren bedeutet, sich aktiv für eine Sache oder Gruppe einzusetzen.'],
   ['Welche Formulierung beschreibt einen Ausgleich zum Beruf?', ['Eine sinnvolle Tätigkeit neben der Arbeit', 'Eine zusätzliche Überstunde', 'Eine verspätete Rechnung'], 'Eine sinnvolle Tätigkeit neben der Arbeit', 'Ein Ausgleich bietet Abwechslung und hilft, verschiedene Lebensbereiche in Balance zu halten.']
 ]),
-L(90, 'Wettkampf und Sportorganisation', [
-  ['Athlet', 'رياضي'], ['Meisterschaft', 'بطولة'], ['Turnier', 'دورة'], ['Schiedsrichter', 'حكم'],
-  ['Zuschauer', 'متفرج'], ['Spielstand', 'نتيجة'], ['Trainer', 'مدرب'], ['Teamkollege', 'زميل فريق'],
-  ['Gegner', 'خصم'], ['Medaille', 'ميدالية']
+L(90, 'Wettbewerbsphasen und Turnierorganisation', [
+  ['Qualifikation', 'تصفيات / تأهل'], ['Vorrunde', 'الدور التمهيدي'], ['Halbfinale', 'نصف النهائي'], ['Endrunde', 'الأدوار النهائية'],
+  ['Austragungsort', 'مكان إقامة المنافسة'], ['Gastgeber', 'الجهة المستضيفة'], ['ausscheiden', 'يخرج من المنافسة'], ['sich qualifizieren', 'يتأهل'],
+  ['antreten', 'يشارك / ينافس'], ['die Begegnung', 'مواجهة رياضية']
 ], [
-  ['تأهل الفريق إلى الدور النهائي بعد فوزه المستحق.', 'Nach seinem verdienten Sieg hat sich das Team für das Finale qualifiziert.'],
-  ['ستُقام المباراة الافتتاحية على الملعب الوطني.', 'Das Eröffnungsspiel findet im Nationalstadion statt.'],
-  ['احتسب الحكم ركلة جزاء بعد مراجعة اللقطة.', 'Nach der Überprüfung der Szene entschied der Schiedsrichter auf Elfmeter.'],
-  ['حطمت العداءة الرقم القياسي الوطني في سباق 400 متر.', 'Die Läuferin stellte im 400-Meter-Lauf einen neuen nationalen Rekord auf.']
+  ['تأهل المنتخب إلى نصف النهائي بعد فوزه في الدور التمهيدي.', 'Die Nationalmannschaft qualifizierte sich nach ihrem Sieg in der Vorrunde für das Halbfinale.'],
+  ['ستستضيف المدينة الأدوار النهائية هذا الصيف.', 'Die Stadt wird in diesem Sommer die Endrunde ausrichten.'],
+  ['خرج الفريق من البطولة رغم أدائه القوي.', 'Das Team schied trotz seiner starken Leistung aus dem Turnier aus.'],
+  ['تقام المواجهة في مكان محايد.', 'Die Begegnung findet an einem neutralen Austragungsort statt.']
 ], [
-  ['Welcher sportliche Wettbewerb beginnt morgen?', ['Meisterschaft', 'Medaille', 'Spielstand'], 'Meisterschaft', 'البطولة.'],
-  ['Welche Person auf dem Spielfeld zeigte die rote Karte?', ['Schiedsrichter', 'Trainer', 'Zuschauer'], 'Schiedsrichter', 'الحكم.'],
-  ['Wie nennt man eine Person, die ein Sportereignis verfolgt?', ['متفرج', 'لاعب', 'مدرب'], 'متفرج', 'المتفرج.'],
-  ['Wie bezeichnet man das Team oder die Person, gegen die man antritt?', ['خصم', 'زميل', 'حكم'], 'خصم', 'الخصم.']
-])
-
-);
-
-/* ===== الدروس 91 - 100 ===== */
-window.LESSONS_B2.push(
-
-L(91, 'Kommunikation', [
-  ['Kommunikation', 'تواصل'], ['Nachricht', 'رسالة'], ['Empfänger', 'مستلم'], ['Absender', 'مرسل'],
-  ['Rückmeldung', 'رد'], ['Austausch', 'تبادل'], ['klar', 'واضح'], ['präzise', 'دقيق']
-], [
-  ['سأرسل لك رسالة.', 'Ich schicke dir eine Nachricht.'],
-  ['التواصل مهم.', 'Kommunikation ist wichtig.'],
-  ['الرد واضح.', 'Die Antwort ist klar.'],
-  ['التبادل مفيد.', 'Der Austausch ist nützlich.']
-], [
-  ['Ich schicke dir eine ___', ['Nachricht', 'Empfänger', 'Austausch'], 'Nachricht', 'رسالة.'],
-  ['Welche Institution oder Tätigkeit ist für die öffentliche Gesundheit wichtig?', ['Kommunikation', 'Empfänger', 'Absender'], 'Kommunikation', 'التواصل.'],
-  ['« Absender » bedeutet:', ['مرسل', 'مستلم', 'رسالة'], 'مرسل', 'المرسل.'],
-  ['« Empfänger » bedeutet:', ['مستلم', 'مرسل', 'رد'], 'مستلم', 'المستلم.']
+  ['In welcher Phase wird entschieden, welche Teams an der Endrunde teilnehmen dürfen?', ['Qualifikation', 'Halbzeitpause', 'Siegerehrung'], 'Qualifikation', 'تحدد التصفيات الفرق التي يسمح لها بالوصول إلى المرحلة التالية.'],
+  ['Welche Runde folgt normalerweise auf das Halbfinale?', ['Finale', 'Vorrunde', 'Qualifikation'], 'Finale', 'تأتي المباراة النهائية بعد نصف النهائي.'],
+  ['Was bedeutet «ausscheiden» im Turnier?', ['Nicht weiterkommen', 'Den Wettbewerb organisieren', 'Einen Wettbewerb beginnen'], 'Nicht weiterkommen', 'Ausscheiden يعني الخروج من المنافسة وعدم الانتقال إلى الدور التالي.'],
+  ['Was ist ein «Austragungsort»?', ['Der Ort, an dem ein Wettbewerb stattfindet', 'Die Person, die das Team trainiert', 'Der Preis für den Sieger'], 'Der Ort, an dem ein Wettbewerb stattfindet', 'Austragungsort هو المكان الذي تُقام فيه المنافسة.']
 ]),
 
 L(92, 'Sprachen und Übersetzung', [
