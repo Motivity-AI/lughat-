@@ -593,16 +593,16 @@ L(38, 'Inversion nach einschränkenden und negativen Ausdrücken', [
   ['nie', 'أبداً'], ['selten', 'نادراً'], ['kaum', 'بالكاد'], ['sobald', 'ما إن'],
   ['nicht nur', 'ليس فقط'], ['unter keinen Umständen', 'تحت أي ظرف'], ['auf keinen Fall', 'بأي حال'], ['niemals', 'أبداً']
 ], [
-  ['ما إن غادر القطار المحطة حتى بدأ المطر.', 'Kaum hatte der Zug den Bahnhof verlassen, begann es zu regnen.'],
-  ['تحت أي ظرف لا يجوز نشر البيانات السرية.', 'Unter keinen Umständen dürfen vertrauliche Daten weitergegeben werden.'],
-  ['ليس فقط أنها أنهت المشروع، بل إنها عرضت النتائج أيضاً.', 'Nicht nur hat sie das Projekt abgeschlossen, sondern sie hat auch die Ergebnisse vorgestellt.']
+  ['ما إن انتهى الاجتماع حتى أرسل المدير محضر الجلسة.', 'Kaum war die Sitzung beendet, schickte die Leiterin das Protokoll.'],
+  ['تحت أي ظرف لا يجوز نشر البيانات السرية دون موافقة.', 'Unter keinen Umständen dürfen vertrauliche Daten ohne Zustimmung veröffentlicht werden.'],
+  ['لم يكتفِ الفريق بتحليل النتائج، بل اقترح أيضاً خطوات عملية.', 'Nicht nur analysierte das Team die Ergebnisse, sondern es schlug auch konkrete Maßnahmen vor.'],
+  ['نادراً ما تُتخذ قرارات بهذا الحجم دون استشارة الخبراء.', 'Selten werden Entscheidungen dieser Tragweite ohne Rücksprache mit Fachleuten getroffen.']
 ], [
-  ['Kaum hatte der Zug den Bahnhof verlassen, ___ es zu regnen.', ['begann', 'beginnt', 'beginnen'], 'begann', 'في الجملة الرئيسية يأتي الفعل المصرف في المرتبة الثانية بعد الجملة المتقدمة.'],
-  ['Unter keinen Umständen ___ vertrauliche Daten weitergegeben werden.', ['dürfen', 'darf', 'durften'], 'dürfen', 'الفاعل الجمع Daten يتطلب dürfen.'],
-  ['Welche Wortstellung folgt auf « nicht nur » am Satzanfang?', ['Verb vor Subjekt', 'Subjekt vor Verb', 'Infinitiv am Satzanfang'], 'Verb vor Subjekt', 'عند تقديم nicht nur تأتي صيغة الفعل المصرف قبل الفاعل.'],
-  ['Welche Aussage beschreibt die Inversion?', ['Das finite Verb steht vor dem Subjekt.', 'Das Subjekt steht immer zuerst.', 'Das Verb steht immer am Satzende.'], 'Das finite Verb steht vor dem Subjekt.', 'في هذا التركيب يتقدم الفعل المصرف على الفاعل.']
+  ['Kaum war die Sitzung beendet, ___ die Leiterin das Protokoll.', ['schickte', 'schicken', 'geschickt'], 'schickte', 'بعد الجملة المتقدمة بـ Kaum يأتي الفعل المصرف مباشرة في الجملة الرئيسية.'],
+  ['Unter keinen Umständen ___ vertrauliche Daten ohne Zustimmung veröffentlicht werden.', ['dürfen', 'darf', 'durfte'], 'dürfen', 'Daten جمع؛ لذلك نستخدم dürfen مع المبني للمجهول.'],
+  ['Welche Fortsetzung bildet einen korrekten Gegensatz mit « nicht nur ... sondern auch »?', ['Nicht nur prüfte sie den Vertrag, sondern sie dokumentierte auch jede Änderung.', 'Nicht nur sie prüfte den Vertrag, sondern dokumentierte auch jede Änderung.', 'Nicht nur prüfte sie den Vertrag, sondern auch jede Änderung dokumentierte.'], 'Nicht nur prüfte sie den Vertrag, sondern sie dokumentierte auch jede Änderung.', 'يحافظ التركيب على الفعل المصرف في المرتبة الثانية في كل جملة رئيسية.'],
+  ['Welche Aussage beschreibt die Stellung des finiten Verbs nach einer vorangestellten Einschränkung?', ['Das finite Verb steht unmittelbar nach dem vorangestellten Ausdruck.', 'Das finite Verb steht immer hinter allen Ergänzungen.', 'Das finite Verb entfällt im Hauptsatz.'], 'Das finite Verb steht unmittelbar nach dem vorangestellten Ausdruck.', 'عند تقديم التعبير المقيد أو المنفي يأتي الفعل المصرف بعده مباشرة.']
 ]),
-
 L(39, 'Spaltsätze (Cleft sentences)', [
   ['Es ist...der', 'إنه...الذي'], ['Es war...der', 'كان...الذي'], ['Was...ist', 'ما...هو'], ['Was ich brauche, ist', 'ما أحتاجه هو'],
   ['Es ist weil', 'إنه بسبب'], ['Der Grund ist', 'السبب هو'], ['Alles was ich will', 'كل ما أريده'], ['Die Sache, die', 'الشيء الذي']
