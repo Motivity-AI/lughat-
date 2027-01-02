@@ -64,4 +64,4 @@ assert.notDeepEqual(
   highRandomSample.map(task => task.targetText),
   'unseeded learner attempts must use fresh runtime randomness rather than a shared fixed assessment'
 );
-console.log('Receptive assessment task generation passed: 2 reading + 2 listening tasks per CEFR band, unique distractors, deterministic sampling, bilingual sentence integrity and objective evidence records.');
+console.log('Receptive assessment task generation passed: 4 reading + 4 listening tasks per CEFR band, unique distractors, deterministic sampling, bilingual sentence integrity and objective evidence records.');
