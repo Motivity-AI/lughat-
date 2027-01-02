@@ -33,5 +33,18 @@ for (const [index, lesson] of lessons.entries()) {
     assert.ok(question[3] && question[3].trim(), lesson.id + ': explanation required');
   }
 }
+
+const exampleOccurrences = new Map();
+const normalizeExample = value => String(value || '').normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/[\s\p{P}]+/gu, ' ').trim();
+for (const lesson of lessons) {
+  for (const [, target] of lesson.s) {
+    const key = normalizeExample(target);
+    if (!exampleOccurrences.has(key)) exampleOccurrences.set(key, []);
+    exampleOccurrences.get(key).push(lesson.id);
+  }
+}
+const repeatedExamples = [...exampleOccurrences].filter(([, ids]) => ids.length > 1);
+assert.equal(repeatedExamples.length, 0, 'Turkish A1 target-language example sentences must be unique after Unicode and punctuation normalization: ' + JSON.stringify(repeatedExamples));
+console.log('PASS — Turkish A1: cross-lesson target-language examples are unique.');
 console.log('PASS — Turkish A1 course: 100 lessons, ' + ids.size + ' unique IDs, vocabulary/sentences/questions structurally valid.');
 console.log('STRUCTURAL PASS — native-speaker editorial review is still recommended.');
