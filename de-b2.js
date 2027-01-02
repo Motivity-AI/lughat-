@@ -440,15 +440,14 @@ L(28, 'Infinitiv mit zu: Bedeutungswechsel', [
 ], [
   ['تذكرت أن أغلق الباب.', 'Ich habe daran gedacht, die Tür zu schließen.'],
   ['أتذكر إغلاق الباب.', 'Ich erinnere mich daran, die Tür geschlossen zu haben.'],
-  ['توقفت عن الشكوى من كل تفصيل صغير.', 'Sie hat aufgehört, sich über jede Kleinigkeit zu beschweren.'],
-  ['توقف ليدخن سيجارة.', 'Er hat angehalten, um zu rauchen.']
+  ['أنهت الموظفة مراجعة التقرير ثم توقفت عن تدوين الملاحظات.', 'Die Mitarbeiterin beendete die Prüfung des Berichts und hörte dann auf, Notizen zu machen.'],
+  ['توقف السائق عند المحطة لكي يسأل عن الطريق.', 'Der Fahrer hielt an, um nach dem Weg zu fragen.']
 ], [
-  ['Ich erinnere mich daran, die Tür ___ zu haben.', ['geschlossen', 'schließen', 'schloss'], 'geschlossen', 'Erinnern + Partizip II + zu haben.'],
-  ['Er hat aufgehört ___ rauchen.', ['zu', 'mit', 'von'], 'zu', 'Aufhören + zu + Infinitiv.'],
-  ['Er hat angehalten, ___ rauchen.', ['um zu', 'zu', 'zu dem'], 'um zu', 'Um zu = لـ (هدف).'],
-  ['« bedauern + zu + Infinitiv » bedeutet:', ['يندم على', 'يحاول', 'يتوقف'], 'يندم على', 'ندم على.']
+  ['Ich erinnere mich daran, die Tür ___ zu haben.', ['geschlossen', 'schließen', 'schloss'], 'geschlossen', 'Erinnern an eine abgeschlossene Handlung: daran, etwas getan zu haben.'],
+  ['Die Mitarbeiterin hörte auf, ___ zu machen.', ['Notizen', 'Notiz', 'notiert'], 'Notizen', 'في هذا المثال يأتي الفعل aufhören مع مصدر zu؛ والمفعول به هو Notizen.'],
+  ['Der Fahrer hielt an, ___ nach dem Weg zu fragen.', ['um', 'ohne', 'statt'], 'um', 'um ... zu يوضح الغرض من التوقف.'],
+  ['Welche Bedeutung hat « bedauern, etwas getan zu haben »?', ['الندم على فعل شيء في الماضي', 'التخطيط لفعل شيء لاحقاً', 'الاستمرار في فعل شيء'], 'الندم على فعل شيء في الماضي', 'bedauern مع zu haben يشير إلى الندم على فعل سابق.']
 ]),
-
 L(29, 'Kausativ: etwas machen lassen', [
   ['machen lassen', 'يُرتب لفعل شيء'], ['schneiden lassen', 'يقص'], ['reparieren lassen', 'يصلح'], ['streichen lassen', 'يدهن'],
   ['Wartung', 'صيانة'], ['organisieren', 'يرتب'], ['engagieren', 'يستأجر'], ['reparieren', 'يصلح'],
