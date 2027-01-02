@@ -4,5 +4,5 @@
  */
 window.LUGHAT_ANALYTICS_CONFIG = Object.freeze({
   provider: "cloudflare-web-analytics",
-  token: ""
+  token: "5305c6b137274c9f8e969322912fbcad"
 });
