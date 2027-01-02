@@ -36,7 +36,7 @@ assert.deepEqual(tasks.map(task => task.id + task.targetText + task.options.join
   repeat.map(task => task.id + task.targetText + task.options.join('|')),
   'seeded task selection must be deterministic');
 const evidence = engine.grade(tasks, tasks.map(task => task.answer));
-assert.equal(evidence.length, 20);
+assert.equal(evidence.length, 40);
 assert.ok(evidence.every(item => item.score === 1 && item.maxScore === 1 && item.method === 'objective'));
 assert.equal(evidence.filter(item => item.skill === 'reading').length, 20);
 assert.equal(evidence.filter(item => item.skill === 'listening').length, 20);
