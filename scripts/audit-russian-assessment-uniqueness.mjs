@@ -6,7 +6,7 @@ const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const prompts = new Map();
 const answerSets = new Map();
 const summary = [];
-const normalize = value => String(value || '').normalize('NFKC').trim().replace(/\\s+/g, ' ').replace(/[؟?!.،,؛;:…]+$/u, '').toLocaleLowerCase('ar');
+const normalize = value => String(value || '').normalize('NFKC').trim().replace(/\s+/g, ' ').replace(/[؟?!.،,؛;:…]+$/u, '').toLocaleLowerCase('ar');
 let lessonCount = 0;
 let questionCount = 0;
 
